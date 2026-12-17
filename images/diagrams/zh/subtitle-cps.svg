@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="字幕字符数、显示秒数、CPS 以及项目工作线与地区平台规格的双重判断">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / SUBTITLE CPS / TWO CHECKS</text>
+  <text x="54" y="110" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="34" font-weight="700">项目可读性与平台交付，分开判断</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">01 / 固定计数口径</text>
+  <text x="82" y="266" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">字符数（含标点）</text>
+  <text x="82" y="310" fill="#171513" font-family="Consolas,monospace" font-size="40" font-weight="700">24</text>
+  <text x="82" y="362" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">实际显示时长</text>
+  <text x="82" y="406" fill="#171513" font-family="Consolas,monospace" font-size="40" font-weight="700">2.0 s</text>
+  <rect x="82" y="452" width="286" height="116" rx="10" fill="#e9f0f3"/>
+  <text x="102" y="486" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">入点 / 出点决定秒数</text>
+  <text x="102" y="518" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="15">空格、标点、换行先写规则</text>
+  <text x="102" y="546" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="15">不同平台口径可能不同</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">02 / 先算平均密度</text>
+  <text x="446" y="270" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="18">CPS = 字符数 ÷ 显示秒数</text>
+  <text x="446" y="316" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">24 ÷ 2.0 = 12 CPS</text>
+  <rect x="446" y="350" width="386" height="96" rx="10" fill="#e9f0f3"/>
+  <text x="466" y="384" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">计算器通用提示：9–15“合适”</text>
+  <text x="466" y="418" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">这是提示，不是平台认证</text>
+  <text x="446" y="494" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">修改后重新计数、重新计算</text>
+  <text x="446" y="532" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">删字 / 延长 / 拆分并给独立时长</text>
+  <text x="446" y="570" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">两条各 1 秒，CPS 仍是 12</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">03 / 两条判断线</text>
+  <rect x="910" y="244" width="288" height="146" rx="10" fill="#e9f0f3"/>
+  <text x="930" y="278" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="16" font-weight="700">A / 项目工作线</text>
+  <text x="930" y="314" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">教学假设：≤ 12 CPS</text>
+  <text x="930" y="348" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">回答：本片是否读得完？</text>
+  <text x="930" y="374" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="14">目标设备实播复核</text>
+  <rect x="910" y="410" width="288" height="162" rx="10" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="444" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="16" font-weight="700">B / 地区或平台规格</text>
+  <text x="930" y="480" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">查现行书面版本与口径</text>
+  <text x="930" y="514" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">回答：能否按约交付？</text>
+  <text x="930" y="548" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">未取得规范：状态写“待核”</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">看哪里：24 字 / 2 秒 → 12 CPS → 两条判断线</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">据此做什么：先优化文本，再分别签记</text>
+</svg>

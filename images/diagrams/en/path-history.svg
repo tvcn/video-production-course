@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Image History: From Works to Executable Judgement</title>
+  <desc id="desc">Four steps select works, observe details, compare old method with new capability and limit, and transfer one lesson to today. Synchronized sound and digital editing demonstrate the structure. Missing evidence stays pending; chronology is not a progress ranking.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.ink{fill:#191713}.muted{fill:#665f55}.accent{fill:#166a72}.card{fill:#fffdf8;stroke:#191713;stroke-opacity:.18}.grid{stroke:#191713;stroke-opacity:.16;fill:none}.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,monospace}.label{font-size:13px;font-weight:700;letter-spacing:1px}.body{font-size:14px}.small{font-size:13px}.head{font-size:21px;font-weight:700}.title{font-size:36px;font-weight:700}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#166a72"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <rect width="1280" height="9" fill="#166a72"/>
+  <text x="54" y="55" class="accent mono label">TVCN / IMAGE HISTORY / EVIDENCE BEFORE DATES</text>
+  <text x="54" y="107" class="ink sans title">Image history: explain change, not dates</text>
+  <text x="1226" y="105" text-anchor="end" class="muted sans body">Output: four old-method / capability / limit comparisons</text>
+  <line x1="54" y1="137" x2="1226" y2="137" class="grid"/>
+
+  <g class="sans">
+    <rect x="54" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="76" y="200" class="accent mono label">STEP 01 / SELECT</text>
+    <text x="76" y="242" class="ink head">Select four works</text>
+    <text x="76" y="278" class="ink body"><tspan x="76">Photo · sound film · TV · generated video</tspan><tspan x="76" dy="25">Record version, duration and source</tspan></text>
+
+    <rect x="351" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="373" y="200" class="accent mono label">STEP 02 / OBSERVE</text>
+    <text x="373" y="242" class="ink head">Watch five minutes</text>
+    <text x="373" y="278" class="ink body"><tspan x="373">Note image, action and sound</tspan><tspan x="373" dy="25">Use one observable detail</tspan></text>
+
+    <rect x="648" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="670" y="200" class="accent mono label">STEP 03 / COMPARE</text>
+    <text x="670" y="242" class="ink head">Map three fields</text>
+    <text x="670" y="278" class="ink body"><tspan x="670">Old method → capability → new limit</tspan><tspan x="670" dy="25">Reverse-check: what worked without it?</tspan></text>
+
+    <rect x="945" y="164" width="281" height="157" rx="12" fill="#e3eeee" stroke="#166a72" stroke-opacity=".35"/>
+    <text x="967" y="200" class="accent mono label">STEP 04 / APPLY</text>
+    <text x="967" y="242" class="ink head">Bring one to today</text>
+    <text x="967" y="278" class="ink body"><tspan x="967">Turn one historical limit into an action</tspan><tspan x="967" dy="25">Example: record 20 seconds of room tone</tspan></text>
+  </g>
+  <g stroke="#166a72" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="327" y1="242" x2="348" y2="242"/><line x1="624" y1="242" x2="645" y2="242"/><line x1="921" y1="242" x2="942" y2="242"/>
+  </g>
+
+  <text x="54" y="366" class="accent sans label">EXAMPLE STRUCTURE / WORK DETAILS SUPPORT CAPABILITY; MISSING EVIDENCE STAYS PENDING</text>
+  <g class="sans">
+    <rect x="54" y="384" width="1172" height="246" rx="12" class="card"/>
+    <rect x="54" y="384" width="1172" height="44" rx="12" fill="#191713"/>
+    <rect x="54" y="416" width="1172" height="12" fill="#191713"/>
+    <text x="74" y="413" fill="#fffdf8" class="small">Work node</text>
+    <text x="253" y="413" fill="#fffdf8" class="small">Old method</text>
+    <text x="446" y="413" fill="#fffdf8" class="small">New capability</text>
+    <text x="659" y="413" fill="#fffdf8" class="small">New limit</text>
+    <text x="892" y="413" fill="#fffdf8" class="small">Decision today</text>
+    <line x1="233" y1="384" x2="233" y2="630" class="grid"/><line x1="426" y1="384" x2="426" y2="630" class="grid"/>
+    <line x1="639" y1="384" x2="639" y2="630" class="grid"/><line x1="862" y1="384" x2="862" y2="630" class="grid"/>
+    <line x1="54" y1="462" x2="1226" y2="462" class="grid"/><line x1="54" y1="546" x2="1226" y2="546" class="grid"/>
+
+    <text x="74" y="459" class="ink head"><tspan x="74">Sound film</tspan><tspan x="74" dy="25" class="muted small">Late-1920s excerpt</tspan></text>
+    <text x="253" y="459" class="ink body"><tspan x="253">Location, post-dub or</tspan><tspan x="253" dy="25">other method: verify</tspan></text>
+    <text x="446" y="459" class="ink body"><tspan x="446">Continuous sound can</tspan><tspan x="446" dy="25">shape acting and cuts</tspan></text>
+    <text x="659" y="459" class="ink body"><tspan x="659">Continuity constrains</tspan><tspan x="659" dy="25">camera and performance</tspan></text>
+    <text x="892" y="459" fill="#166a72" class="body"><tspan x="892">Record room tone</tspan><tspan x="892" dy="25">before an interview</tspan></text>
+
+    <text x="74" y="543" class="ink head"><tspan x="74">Digital editing</tspan><tspan x="74" dy="25" class="muted small">2000s workflow</tspan></text>
+    <text x="253" y="543" class="ink body"><tspan x="253">Edit suites, film and</tspan><tspan x="253" dy="25">linear workflows</tspan></text>
+    <text x="446" y="543" class="ink body"><tspan x="446">Laptops can repeatedly</tspan><tspan x="446" dy="25">revise shot order</tspan></text>
+    <text x="659" y="543" class="ink body"><tspan x="659">Cost shifts to storage,</tspan><tspan x="659" dy="25">backup and versions</tspan></text>
+    <text x="892" y="543" fill="#166a72" class="body"><tspan x="892">Check version and</tspan><tspan x="892" dy="25">open backups before export</tspan></text>
+
+    <text x="74" y="606" class="muted small">Rule: dates locate, they do not rank. Old and new methods may coexist; conclusions cover only the viewed version.</text>
+  </g>
+  <line x1="54" y1="659" x2="1226" y2="659" class="grid"/>
+  <text x="54" y="691" class="muted mono small">ORIGINAL TVCN DIAGRAM · NOT HISTORICAL FOOTAGE</text>
+  <text x="1226" y="691" text-anchor="end" class="muted sans small">Acceptance: another reader can retell the relation</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="16 比 9 原片到 9 比 16 最大裁切的像素关系，以及几何结果与安全构图的区别">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / ASPECT CROP / GEOMETRY FIRST</text>
+  <text x="54" y="110" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="34" font-weight="700">最大裁切给像素，不给安全构图</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">01 / 源片有效尺寸</text>
+  <rect x="82" y="258" width="286" height="161" rx="8" fill="#dfe9ed" stroke="#3d6d8a" stroke-width="3"/>
+  <text x="225" y="326" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="28" font-weight="700">3840 × 2160</text>
+  <text x="225" y="366" text-anchor="middle" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="18">16:9 / 方形像素</text>
+  <text x="82" y="466" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">源比例 ≈ 1.7778</text>
+  <text x="82" y="500" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">先排除代理与额外裁切</text>
+  <rect x="82" y="534" width="286" height="42" rx="8" fill="#e9f0f3"/>
+  <text x="225" y="562" text-anchor="middle" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">源片比 9:16 更宽 → 裁宽</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">02 / 最大内接裁切</text>
+  <rect x="446" y="250" width="386" height="217" rx="8" fill="#efe2d5"/>
+  <rect x="600" y="250" width="104" height="217" fill="#dfe9ed" stroke="#3d6d8a" stroke-width="3"/>
+  <text x="520" y="342" text-anchor="middle" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">左侧裁掉</text>
+  <text x="520" y="374" text-anchor="middle" fill="#171513" font-family="Consolas,monospace" font-size="21">≈ 1312.5px</text>
+  <text x="756" y="342" text-anchor="middle" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">右侧裁掉</text>
+  <text x="756" y="374" text-anchor="middle" fill="#171513" font-family="Consolas,monospace" font-size="21">≈ 1312.5px</text>
+  <text x="652" y="342" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="18" font-weight="700">1215</text>
+  <text x="652" y="374" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="18" font-weight="700">×2160</text>
+  <text x="446" y="504" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">保留宽度 = 2160 × 9 ÷ 16</text>
+  <text x="446" y="548" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">保留像素 ≈ 31.64%</text>
+  <text x="446" y="580" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">只说明几何像素，不说明主体安全</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">03 / 交付前另做三查</text>
+  <circle cx="928" cy="270" r="13" fill="#3d6d8a"/>
+  <text x="928" y="276" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">1</text>
+  <text x="954" y="276" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">目标像素是否够用</text>
+  <circle cx="928" cy="326" r="13" fill="#3d6d8a"/>
+  <text x="928" y="332" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">2</text>
+  <text x="954" y="332" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">完整动作是否被切掉</text>
+  <circle cx="928" cy="382" r="13" fill="#3d6d8a"/>
+  <text x="928" y="388" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">3</text>
+  <text x="954" y="388" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="17">字幕与界面是否遮挡</text>
+  <rect x="910" y="434" width="288" height="136" rx="10" fill="#e9f0f3"/>
+  <text x="930" y="468" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">教学交付假设：1080×1920</text>
+  <text x="930" y="502" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">1215×2160 可等比缩小</text>
+  <text x="930" y="536" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">仍须目标画幅预览签记</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">看哪里：源片 → 1215×2160 → 三查</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">据此做什么：定裁切，再做安全构图验收</text>
+</svg>

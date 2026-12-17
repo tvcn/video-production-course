@@ -1,0 +1,181 @@
+---
+id: tools.producing.budget-contingency
+site: tools
+type: article
+lang: zh
+route_role: core
+translation_key: tools.producing.budget-contingency
+translation_status: source
+title: "预算预备金：先触发，再审批，每天预测完工"
+summary: 把已排预算与预备金分开，先识别风险是否已有专门额度，再用书面触发、分级审批和余额台账避免重复计提；每天以实际、待付与完工预测决定是否继续动用。
+slug: budget-contingency
+aliases: [budget-contingency]
+canonical_site: tools
+canonical_path: /article/budget-contingency/
+status: published
+difficulty: beginner
+stage: producing
+format: workflow
+tools: [budget, output]
+authors: ["TVCN 工具组"]
+reviewers: [technical-reviewer]
+diagram: /images/diagrams/zh/budget-contingency.svg
+diagram_alt: 预备金闭环图：风险先进入已有额度或预备金，触发后分级审批，实际支出扣减余额，每天的完工预测回到风险与预算判断
+diagram_caption: 看风险入口、审批门和完工预测三个位置：已有专门额度的风险先走原科目，只有未覆盖的不确定支出才进入预备金；审批后的实际金额才扣余额，EAC 每天回到预算门。图中为 TVCN 原创教学示意，不是真实账目。
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+source_kind: sourced
+test_context: "2026-11-28 复核 90000 元基线、9000 元预备金、4200 元场地账单及 88500 元完工预测的算术与去重逻辑。全部金额、10%、审批权限与雨天两小时均为教学设定；未核对市场报价、真实合同、税务或任何项目账目。"
+known_failures: "已知失败：10% 不保证覆盖所有风险；概率与影响只是规划假设，不能预测真实事故；可退押金不是成本，承诺与发票口径必须一致；紧急安全停工不能因未签批而延误，事后补记仍需审批；本页不替代会计、保险或法律审查。"
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S139, S130]
+related: [tools.producing.budget-map, tools.guide.budget-quote]
+---
+<!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+## 图解
+
+<figure class="article-diagram" data-media-id="budget-contingency-core">
+  <img src="/images/diagrams/zh/budget-contingency.svg" width="1280" height="720" alt="预备金闭环图：风险先进入已有额度或预备金，触发后分级审批，实际支出扣减余额，每天的完工预测回到风险与预算判断">
+  <figcaption>看风险入口、审批门和完工预测三个位置：已有专门额度的风险先走原科目，只有未覆盖的不确定支出才进入预备金；审批后的实际金额才扣余额，EAC 每天回到预算门。图中为 TVCN 原创教学示意，不是真实账目。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<figure data-media-id="tools-budget-contingency-deep-check">
+  <img src="/images/diagrams/zh/tools-budget-contingency-check-zh.svg" width="1280" height="720" alt="预算预备金：先触发，再审批，每天预测完工 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：冻结版本化生产基线 B0；建立风险表。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 先看结论
+
+预备金不是“总预算再乘一次 10%”，而是**已批准基线之外、专门处理已识别不确定风险的额度**。先问天气、场地、人员或设备风险是否已有专门科目；有就先用原额度，余额不足时才评估预备金。没有触发条件、证据和审批人，不应扣款。
+
+每天收工更新实际成本、已承诺待付、剩余工作估算 ETC 和预备金预测动用 R，得到 **EAC=实际＋ETC＋R**。本页教学例总授权 99000 元、EAC 88500 元，尚有 10500 元总体余量；但未发生的预备金不能提前花掉。触发、审批、余额和完工预测形成闭环，才能决定加预算、改范围或降风险。
+
+## 适用条件
+
+| 输入或条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 已批准生产基线 B0 | 版本化预算、工作分解和签字记录 | 把未批准愿望清单当基线 |
+| 预备金基数与比例 | 项目风险政策和授权边界 | 对含税、含押金或含预备金的总额再乘 10% |
+| 风险登记与既有专门额度 | 风险表、场地条款、保险与人员预算 | 同一雨天风险在专门额度和预备金各算一次 |
+| 可观察触发与证明 | 天气记录、场地确认、故障单或报价 | 写“需要就用”而没有客观事件 |
+| 审批权限与时限 | 预算第一页的授权矩阵 | 现场先花后补，或一个人可无限额批准 |
+| 支出、承诺与可退押金 | 合同、采购单、发票和付款记录 | 把押金、承诺和发票重复计入成本 |
+| 完工预测口径 | 每日成本表、剩余任务和已批变更 | 只汇报已花金额，不预测剩余工作 |
+| 关闭与释放规则 | 结算审批和未使用额度处理约定 | 杀青后把余额直接当利润或继续挪作他用 |
+
+适合有明确授权人、预算版本和每日成本记录的制作项目。概率、金额与阈值必须由项目团队重新评估；本页不提供通用 10% 标准，也不把保险赔付、合同权利或税务处理自动算入模型。
+
+## 怎么做
+
+1. 冻结版本化生产基线 B0，列出每项数量、单价、税费口径、承诺与付款节点；后续变更保留版本，不覆盖历史。
+2. 建立风险表，为每项写明触发、影响、负责人和证据。先匹配已有专门额度、保险或供应商条款，再判断是否存在未覆盖部分。
+3. 只对未覆盖风险估算预备金。可用“概率×影响”或情景金额作教学排序，但不要把概率加权值当作可随意动用的现金额度。
+4. 按授权基数设一笔 C0；本页 B0=90000 元、教学比例 10%，C0=9000 元，总授权 T=B0+C0=99000 元。比例与基数只计一次。
+5. 写触发、证明、优先动作、单笔与累计审批权限、通知时限。教学矩阵：制片可批不超过 2000 元，超过须导演与出资方联批；安全风险先停工。
+6. 建立余额台账：可用=C0−已批准动用＋合规退回。批准不等于实际成本，记录时区分承诺、发票、付款与可退押金。
+7. 每天更新实际 A、剩余工作 ETC 和预测预备金动用 R；EAC=A＋ETC＋R。不要在整个 ETC 之外再重复加同一风险，也不要把未承诺余额全加进 EAC。
+8. 当 EAC 超过 T、余额不足或触发超出权限时，提交变更：降风险、改范围、延后任务或增加授权。完工后按实结算并释放未用额度，保留审批链。
+
+先去重再授权，是因为“已有额度＋预备金”很容易把同一风险收两次费。先预测完工再看余额，是因为“账上还有钱”不代表剩余工作一定做得完。
+
+## 完整例子
+
+条件：以下均为教学设定。生产基线 B0 为 90000 元，其中已含雨天场地预留 3000 元和演员待命额度 1800 元。预备金 C0=9000 元，总授权 T=99000 元。教学审批线为单笔 2000 元；没有真实账单、合同或市场询价。
+
+### 完整代入与核对表
+
+| 步骤 | 计算或操作 | 结果 |
+|---|---|---|
+| 1 | 锁定不含预备金的生产基线 | B0=90000 元，含雨天场地 3000 元与演员待命 1800 元 |
+| 2 | 只计一次教学预备金：90000×10% | C0=9000 元；T=90000＋9000=99000 元 |
+| 3 | 雨天超过 2 小时，场地追加账单 4200 元 | 先用已有 3000 元；仅未覆盖 1200 元进入审批，不重复计提 |
+| 4 | 设备替代租赁最终账单 650 元；另付可退押金 800 元 | 预备金动用 650 元；押金 800 元记可退资产，不计成本 |
+| 5 | 预备金余额=9000−1200−650 | 7150 元；批准、承诺、发票与付款状态分别记录 |
+| 6 | 某日实际 A=60000 元，剩余工作 ETC=28000 元，预测预备金动用 R=500 元 | A＋ETC=88000 元；R 只含未列入 ETC 的已识别风险 |
+| 7 | EAC=60000＋28000＋500 | 88500 元；相对 T 的总体余量=99000−88500=10500 元 |
+| 8 | 完工核对：预备金实际动用 1850 元，未用 7150 元 | 若其他基线不变，未用预备金 7150 元释放；可退押金另核对退回 |
+
+最终决定：雨天事件没有为同一 3000 元额度重复计提；设备押金没有混入成本。EAC 88500 元低于授权 99000 元，但其中 500 元只是预测动用，不能提前消费。若 R 升至 2500 元，EAC 将变为 90500 元，仍低于授权；若同日发现 ETC 漏算 10000 元已批工作，EAC 应为 98500 元，剩余总体余量仅 500 元，应先核对漏项与风险是否重复，再决定是否增加授权，而不是继续宣称“还有 10%”。
+
+## 决策表
+
+| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
+|---|---|---|---|
+| 风险已有专门额度 | 先用原科目并保留证据 | 仅对未覆盖部分申请预备金 | 风险表、预算行与动用记录指向同一事项 |
+| 触发但金额未定 | 取得报价并设批准上限 | 先采取降风险动作 | 审批上限、承诺和最终发票可对应 |
+| 单笔超过 2000 元教学线 | 导演与出资方联批 | 拆单规避审批 | 授权矩阵、签字和时间完整 |
+| 安全风险正在扩大 | 先停工和隔离，再立即上报 | 启用应急预案并事后补记 | 事故记录、通知和补批时间齐全 |
+| 预备金余额不足 | 调整范围或申请正式增补 | 延后非关键任务 | 新版 EAC 与授权版本一致 |
+| EAC 上升但仍低于 T | 更新预测并监控触发 | 释放可取消承诺 | 每日 EAC 与余额台账可复算 |
+| 项目提前完工 | 按实结算并释放未用额度 | 经批准转入另一独立项目 | 关闭审批和账目余额一致 |
+
+## 失败与修复
+
+| 现象 | 真正原因 | 修复动作 |
+|---|---|---|
+| 总预算先含 10%，又加风险额度 | 基数与风险重复计提 | 回到 B0＋C0，逐项标出来源 |
+| 雨天既扣 3000 元又扣 4200 元 | 已有场地额度与追加账单未先去重 | 原额度用 3000，只审批未覆盖的 1200 |
+| 可退押金让 EAC 增加 800 元 | 押金与成本口径混淆 | 转记可退资产，核对最终退回 |
+| EAC 等于实际＋ETC＋全部余额 | 把未发生预备金当确定成本 | 只加已识别预测动用 R，另列可用余额 |
+| 余额够但月底必然超支 | ETC 漏项或风险影响上升 | 重估剩余任务、承诺和 R，更新 EAC |
+| 现场先拆单再付款 | 审批权限被拆单规避 | 合并关联事项，按累计金额补审并追责 |
+| 杀青后余额被直接挪走 | 缺少关闭与释放审批 | 冻结余额，完成实结和授权人签收 |
+
+### 别踩
+
+不要把 10% 当固定行业规则；不要用“几乎一定发生”代替概率与触发；不要把批准额、承诺、发票和付款相加；不要重复列同一风险；不要在未完工时释放全部余额。
+
+## 验收清单
+
+- [ ] B0 与 C0 基数、比例、版本和授权人明确，99000 元教学总授权只计一次。
+- [ ] 每项风险先核对既有额度，雨天 3000 元没有被重复计提。
+- [ ] 4200 元雨天账单只用 1200 元未覆盖部分进入预备金审批。
+- [ ] 650 元设备成本与 800 元可退押金分列，余额复算为 7150 元。
+- [ ] 2000 元教学审批线、累计权限、紧急停工和补报时限均已写明。
+- [ ] 每日 A、ETC、R 与 EAC=88500 元可复算，10500 元总体余量口径清楚。
+- [ ] 风险、报价、批准、承诺、发票、付款和退回均能互相追踪。
+- [ ] 完工结算与未用额度释放有签批，所有金额与阈值标明为教学设定。
+
+## 可复用产出
+
+<a href="../../assets/templates/budget-contingency-record.zh.md" download>下载预备金触发、审批与完工预测记录模板（Markdown）</a>
+
+模板包含风险去重、基数与授权、触发审批、余额台账、每日实际与完工预测、变更和关闭签收。每笔动用使用唯一编号，后续补票或退回沿用同一编号。
+
+## 边界
+
+- 10%、90000 元、9000 元、2000 元审批线及所有事件金额均为教学设定，不是行业标准、市场报价或真实项目记录。
+- 概率与情景金额用于排序和沟通，不保证风险发生概率、保险赔付或最终成本。
+- EAC 依赖一致的承诺、发票、付款和押金口径；本页不替代会计、税务、保险或合同审查。
+- 最终以授权预算版本、每日预测、实结账目和未用额度释放签收共同验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《预算预备金：先触发，再审批，每天预测完工》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：John Sears · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-camera-zenit-11-on-a-tripod" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-400.webp 640w, /assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<!-- SOURCES_START -->
+## 来源与方法说明
+
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。官方入口登记于 2026-12-16。用于核对核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
+
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+<!-- SOURCES_END -->

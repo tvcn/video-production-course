@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="十进制容量、码率、预留与可录时间以及三份独立备份之间的关系">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / STORAGE TIME / DECIMAL GB</text>
+  <text x="54" y="110" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="34" font-weight="700">先统一 GB，再排单卡录制窗口</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">01 / 容量单位先对齐</text>
+  <text x="82" y="266" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">计算器输入：标称容量</text>
+  <text x="82" y="306" fill="#171513" font-family="Consolas,monospace" font-size="34" font-weight="700">128 GB</text>
+  <text x="82" y="340" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="15">1GB = 8000Mb（十进制）</text>
+  <line x1="82" y1="366" x2="368" y2="366" stroke="#d8d0c4"/>
+  <text x="82" y="402" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">仅按二进制换算</text>
+  <text x="82" y="440" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">≈ 119.2 GiB</text>
+  <rect x="82" y="478" width="286" height="90" rx="10" fill="#f2e9df"/>
+  <text x="102" y="512" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">不要把 GiB 再填进 GB 字段</text>
+  <text x="102" y="544" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="15">格式化可用量另行记录</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">02 / 码率与预留一起算</text>
+  <text x="446" y="256" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">录制码率</text>
+  <text x="832" y="256" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="26" font-weight="700">200 Mbps</text>
+  <text x="446" y="304" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">预留空间</text>
+  <text x="832" y="304" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="26" font-weight="700">128 × 10% = 12.8GB</text>
+  <text x="446" y="352" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">规划容量</text>
+  <text x="832" y="352" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="26" font-weight="700">115.2 GB</text>
+  <line x1="446" y1="382" x2="832" y2="382" stroke="#d8d0c4"/>
+  <text x="446" y="420" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="16">分钟 = 容量 × 8000 ÷ 码率 ÷ 60 × 0.90</text>
+  <rect x="446" y="454" width="386" height="116" rx="12" fill="#e9f0f3"/>
+  <text x="466" y="492" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="16" font-weight="700">单卡估算可录</text>
+  <text x="466" y="540" fill="#171513" font-family="Consolas,monospace" font-size="42" font-weight="700">76.8 min</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700">03 / 三份目的地分别排</text>
+  <rect x="910" y="244" width="288" height="72" rx="9" fill="#e9f0f3"/>
+  <text x="930" y="274" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">原卡</text>
+  <text x="930" y="301" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">录制中：规划 ≤ 115.2GB</text>
+  <rect x="910" y="334" width="288" height="72" rx="9" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="364" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">备份 A</text>
+  <text x="930" y="391" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">独立媒体 + 容量 + 校验</text>
+  <rect x="910" y="424" width="288" height="72" rx="9" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="454" fill="#3d6d8a" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700">备份 B</text>
+  <text x="930" y="481" fill="#171513" font-family="Microsoft YaHei,sans-serif" font-size="16">独立媒体 + 容量 + 校验</text>
+  <rect x="910" y="520" width="288" height="52" rx="9" fill="#f2e9df"/>
+  <text x="1054" y="553" text-anchor="middle" fill="#b95c3d" font-family="Microsoft YaHei,sans-serif" font-size="16" font-weight="700">三份都完成，才叫备份闭环</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">看哪里：GB → 规划容量 → 76.8 分钟</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Microsoft YaHei,sans-serif" font-size="13">据此做什么：排卡、排换卡、排两份备份</text>
+</svg>
