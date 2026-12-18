@@ -14,6 +14,9 @@ legacy_path: "/en/drama/audio/"
 translation_key: "ai.drama-audio"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"Dialogue track, lip-sync picture, ambience/effects/music stems, final mix and a measurement and rights log.","Time":"2–4 hours","Cost":"¥30–150 planning allowance","Level":"Intermediate","Not for":"Cloning a voice without consent or imitating a celebrity. This workflow does not support either."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

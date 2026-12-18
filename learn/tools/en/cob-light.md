@@ -32,6 +32,8 @@ sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: sourced
 ---
+
+<p>Place the COB light 1.5 m from the subject, add a 90 cm soft box, and check the face at 50% brightness on the camera monitor before shooting.</p>
 <p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from "90 cm softbox, one meter from the face, 50% power" and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

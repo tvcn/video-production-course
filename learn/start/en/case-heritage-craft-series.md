@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 ---
+
+<p>Before filming the bamboo-weaving series, write a 3-part shot plan that records each step, the maker hands, and a 20-second finished-work shot.</p>
 <!-- DEEP_DIVE_START -->
 Across three short episodes the crew must follow the master's full process without interrupting his rhythm and keep tool sounds audible. The field conditions are: the master works only four hours a day and processes cannot pause. Available resources are about 32000 CNY, 8 schedule slots, 28 shots and 5 crew positions, with three four-minute episodes and twelve craft shorts as the final deliverable.
 

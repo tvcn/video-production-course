@@ -14,6 +14,9 @@ legacy_path: "/workflow/"
 translation_key: "ai.workflow"
 hero_eyebrow: "排障交付 / 管理页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"项目文件夹模板 + 命名规则 + 版本表 + 备份清单。","时间":"30–60 分钟","花费":"¥0","难度":"零基础","不适合":"只做一条 15 秒、永远不回头的人；但你也该存授权。"}
 meta: ["管理页","TVCN AI Desk","编辑 2026-11-28"]
 ---

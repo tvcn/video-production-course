@@ -113,7 +113,7 @@ related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calcul
 
 ### 阶段 3 · 开机准备（第 2 天上午）
 
-- 必读：[场地许可](https://context.tvcn.org/article/location-release/)、[窗光](https://main.tvcn.org/article/window-light/)。
+- 必读：[场地许可](https://context.tvcn.org/article/location-release/)、[窗光](https://learn.tvcn.org/article/window-light/)。
 - 动作：准备录屏画面与出镜机位；确认学生复核时间；锁定麦克风。
 - 产物：`prep-checklist.md`。
 - 模板字段：`location` 的场地 / 机位 / 光源 / 复核时间栏。

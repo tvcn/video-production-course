@@ -14,6 +14,9 @@ legacy_path: "/en/drama/script/"
 translation_key: "ai.drama-script"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"script-record v1: logline, fixed facts, cast and prop limits, five beats, sixteen shot rows, decisions and fault log.","Time":"1–2 hours","Cost":"¥0 with an existing text tool","Level":"Beginner","Not for":"A series universe, ensemble drama, complex stunt work or a story that needs extensive post-production. The first episode should answer one problem with two characters in one main location."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

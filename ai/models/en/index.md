@@ -14,6 +14,9 @@ legacy_path: "/en/models/"
 translation_key: "ai.models"
 hero_eyebrow: "Tools & models / Model hub"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A one-page model matrix with primary / backup / never for dialogue, action, product.","Time":"30 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want one model to do everything. No model does."}
 meta: ["Model hub","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -140,6 +143,14 @@ Read [/en/models/h3/](h3.md) for dialogue, or [/en/models/seedance-kling/](seeda
 - [H3 →](h3.md)
 - [Seedance / Kling →](seedance-kling.md)
 - [ComfyUI →](../../tools/en/comfyui.md)
+
+## Common failures and misconceptions
+
+A common misconception is reading the longest duration and highest resolution as reliable output; failures cluster around fast hands, whip pans and long dialogue. Test short shots locally and avoid judging from one demo clip.
+
+## Worked example
+
+For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

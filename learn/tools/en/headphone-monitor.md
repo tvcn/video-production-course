@@ -31,6 +31,8 @@ sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: sourced
 ---
+
+<p>Use closed-back headphones to check 30 seconds of dialogue, room noise, and a -12 dBFS level peak before pressing record.</p>
 <p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the "clean" you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

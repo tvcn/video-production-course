@@ -37,6 +37,8 @@ sources:
 - S30
 - S26
 ---
+
+<p>Test HDR on the actual set: lock exposure on a 400-nit monitor, record a 10-second highlight check, and keep the SDR delivery file as backup.</p>
 <!-- DEEP_DIVE_START -->
 <p>HDR is not lifting shadows infinitely; it preserves information from window to dark corner. Expose so highlights just avoid clipping, confirmed with false color or waveform; leave noise room in shadows and decide later how far to push.</p>
 <!-- DIAGRAM_START -->

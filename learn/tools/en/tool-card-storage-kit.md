@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-travel-kit, main.case.case-brand-product-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
+
+<p>Pack 2 cards, 1 card reader, 1 SSD, and a labeled cable pouch, then test a 10-second record to both cards before leaving for the shoot.</p>
 <!-- DEEP_DIVE_START -->
 <p>Backup kit: reader, SSD, hard drive; offload, verify, and move offsite the same day. This page joins Minimum, Working and Team into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,8 @@ sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
 source_kind: sourced
 ---
+
+<p>Move the softbox from 0.5 m to 1.5 m from the subject, compare the cheek shadow on the camera monitor, and pick the softer distance before recording.</p>
 <p>Bigger and closer means softer; move the box before changing the light. Softness comes from the size of the emitting area and its distance to the subject, not from the brand or the stated wattage. This page treats distance and area as two variables you can change separately: first move the same box to see how the shadow edge and eye light respond, then — if the room allows — try a larger box to confirm the gain comes from area. Change both at once and you will never know which one did the work.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

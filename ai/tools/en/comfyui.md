@@ -14,6 +14,9 @@ legacy_path: "/en/tools/comfyui/"
 translation_key: "ai.tools-comfyui"
 hero_eyebrow: "Tools & models / Tool guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One local 5s clip + a hardware limit note + a decision: local or cloud.","Time":"2–4 hours","Cost":"¥0 + electricity","Level":"Intermediate","Not for":"8GB laptop, no NVIDIA GPU, or a deadline today."}
 meta: ["Tool guide","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -128,6 +131,14 @@ Run Wan/LTX in [/models/wan-ltx/](../../models/zh/wan-ltx.md), or go back to [/e
 - [Model matrix →](../../models/en/index.md)
 - [H3 →](../../models/en/h3.md)
 - [Budget →](../../start/zh/budget.md)
+
+## Common failures and misconceptions
+
+Common failures are VRAM out-of-memory errors, node-version conflicts and model files in the wrong folder; the misconception is assuming another user screenshot means your machine can run it. Record 1 minimal reproduction before installing dozens of plugins.
+
+## Worked example
+
+For example, run a first 5-second 768p sample on an 8GB GPU: install 2 required node packs, generate 1 clip from 1 reference image, and log peak VRAM and runtime; if one run exceeds 10 minutes, cut the shot to 3 seconds before adding batches.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

@@ -14,6 +14,9 @@ legacy_path: "/en/short/product/"
 translation_key: "ai.short-product"
 hero_eyebrow: "Short-form / Task guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"15-second 9:16 video, product reference pack, clean package-artwork plates, reference-versus-final comparison strip and rights/claims check.","Time":"2–5 hours","Cost":"¥20–150 (planning range)","Level":"Intermediate","Not for":"Do not generate a real branded bottle for commercial use without the owner's permission. Use your own product or a properly licensed fictional one."}
 meta: ["Task guide","TVCN AI Desk","Edited 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/tools/auto-edit/"
 translation_key: "ai.tools-auto-edit"
 hero_eyebrow: "工具与模型 / 知识页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"30 秒粗剪 + 字幕 + 一条失败/人工修正记录。","时间":"1–2 小时","花费":"¥0–50","难度":"零基础","不适合":"想\"一键生成 90 秒短剧\"的人；会翻车。"}
 meta: ["知识页","TVCN AI Desk","编辑 2026-11-28"]
 ---

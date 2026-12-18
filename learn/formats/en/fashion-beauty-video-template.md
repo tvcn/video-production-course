@@ -90,6 +90,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Fashion &amp; Beauty Template: One Sheet to Shoot. <span class="media-credit">Photo: Jengod · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Write the six beats (hook, product, texture, use, proof, close) with one picture and one sound cue each.
+2. Mark the 3 mandatory beauty shots (face, hands, product) and time each to 2–4 seconds.
+3. Read the sheet aloud for 30 seconds and cut any beat that does not show the product or its result.
+
 <!-- SOURCES_START -->
 Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
 

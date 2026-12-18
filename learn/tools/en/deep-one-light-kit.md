@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 ---
+
+<p>For a one-light interview, put the softbox 45 degrees to one side, place a reflector 1 m on the other side, and set camera white balance before a 10-second test.</p>
 <p>One light is enough only when soft area, bounce position and colour temperature agree. This page joins One-Light Portrait: Direction First, Softbox: Size Decides Softness and Reflector: Five Surfaces, One Job into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

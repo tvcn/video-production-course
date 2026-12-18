@@ -14,6 +14,9 @@ legacy_path: "/brand/"
 translation_key: "ai.brand"
 hero_eyebrow: "短视频 / 扩展任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"30–60 秒 16:9 或 9:16 成片 + mood board + 音乐授权。","时间":"1–2 天","花费":"¥50–200","难度":"进阶","不适合":"需要产品卖点/口播的人；去 /short/product/ 或 /short/talking-head/。"}
 meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---
@@ -139,6 +142,14 @@ mood board 不是拼美图，是定 5 个参数：色温（冷/暖）、对比�
 - [MV/概念 →](../../music-video/zh/index.md)
 - [旅拍/空间 →](../../travel/zh/index.md)
 - [模型矩阵 →](../../models/zh/index.md)
+
+## 常见失败与误读
+
+常见失败是色调前后不一致、字幕样式超过 3 种和品牌露出过晚；误读是镜头越多越有氛围。避免堆素材，先定 1 套视觉规则再拍。
+
+## 具体算例
+
+例如做一条 30 秒品牌氛围片：拍 6 个各 5 秒的 B-roll 镜头，统一 1 套色调和 1 种字幕样式，保留 2 个备选结尾，最后按 3 个平台比例各导出 1 版。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 

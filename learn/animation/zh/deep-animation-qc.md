@@ -210,6 +210,15 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
+## 决策表
+
+| 验收维度 | 通过标准 | 常见返工原因 |
+| --- | --- | --- |
+| 动作节奏 | 关键姿态清晰、节奏可读 | 关键帧平均分布，没有停顿 |
+| 变形体积 | 挤压拉伸时体积近似守恒 | 只改宽度不改高度 |
+| 交接记录 | 镜头编号、版本、问题单齐全 | 文件名写成 final 覆盖旧版 |
+
 <!-- SOURCES_START -->
 要回到这条 QC 链的上游，读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)；横向对照 [从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)；下游看 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
 

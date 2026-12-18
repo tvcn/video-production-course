@@ -14,6 +14,9 @@ legacy_path: "/en/fix/compression/"
 translation_key: "ai.fix-compression"
 hero_eyebrow: "Fix & deliver / Troubleshooting"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One compression checklist and one passing export file.","Time":"20–40 minutes","Cost":"0 CNY","Level":"Beginner","Not for":"If source footage is out of focus or too low-resolution, this is not an encoding issue; return to capture or generation."}
 meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -103,6 +106,14 @@ After compression passes, finish 12-item QC at /en/deliver/export/ or check othe
 - [Export & QC →](../../deliver/en/export.md)
 - [Fix desk →](index.md)
 - [Editing →](../../drama/en/edit.md)
+
+## Common failures and misconceptions
+
+A common misconception is compressing or sharpening harder when the picture looks soft; failures usually start in the source, frame rate or bitrate setting. Locate whether the problem is the master, the export or platform re-compression before fixing it.
+
+## Worked example
+
+For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

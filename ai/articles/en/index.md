@@ -14,6 +14,9 @@ legacy_path: "/en/articles/"
 translation_key: "ai.articles"
 hero_eyebrow: "INDEX / AI"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: editorial
+last_verified: 2026-11-28
 task: {}
 meta: []
 ---

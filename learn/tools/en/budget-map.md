@@ -158,6 +158,12 @@ The typical failure on this page is "The shoot ran out of money halfway through 
 <figcaption>Stock/documentary context photo, not a test of this page: Budget: Four Buckets, One Decision. <span class="media-credit">Photo: Dennis Dudda · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. List must-pay costs first: crew, rentals, insurance and permits.
+2. Add visible costs (art, location, wardrobe) and cap them at 60% of the remaining budget.
+3. Mark 2 swap items and a 10% contingency line; cut a visible item before touching a must-pay line.
+
 <!-- SOURCES_START -->
 Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Budget Contingency: Trigger, Approval and Forecast to Finish](https://tools.tvcn.org/en/article/budget-contingency/) sideways.
 

@@ -90,6 +90,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Sports Film Template: One Sheet to Shoot. <span class="media-credit">Photo: U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. List the six beats (setup, training, action, slow-mo, reaction, result) with picture, sound and duration.
+2. Mark 3 must-have shots (whistle, peak action, team huddle) and assign a camera position to each.
+3. Run a 30-second read and cut any beat that cannot be shot with your longest lens.
+
 <!-- SOURCES_START -->
 Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
 

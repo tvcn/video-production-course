@@ -14,6 +14,9 @@ legacy_path: "/explainer/"
 translation_key: "ai.explainer"
 hero_eyebrow: "短视频 / 扩展任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"60–120 秒 16:9 或 9:16 成片 + 脚本 + 字幕 + 录屏素材。","时间":"2–4 小时","花费":"¥20–100","难度":"零基础","不适合":"需要复杂动画演示/三维建模的人；AI 插入镜头不等于技术动画。"}
 meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

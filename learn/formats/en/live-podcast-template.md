@@ -91,6 +91,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Live &amp; Podcast Template: One Sheet to Shoot. <span class="media-credit">Photo: Daderot · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Define the six beats (cold open, guest, topic 1, topic 2, audience, close) with picture, sound and duration.
+2. Mark 2 camera angles and 1 main audio source, and assign an operator to each.
+3. Run a 30-second rehearsal and cut any beat that has no picture change or no clear speaker.
+
 <!-- SOURCES_START -->
 Read [Live Streaming Kit](https://tvcn.org/en/article/tool-card-live-kit/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
 

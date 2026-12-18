@@ -14,6 +14,9 @@ legacy_path: "/en/drama/character/"
 translation_key: "ai.drama-character"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"Per character: 6–10 selected references, one versioned character card, a 3×3 consistency test and a rights record.","Time":"2–4 hours","Cost":"¥0–80 planning allowance","Level":"Beginner; patience required","Not for":"Using a celebrity or an unauthorised real person's likeness for commercial work. This workflow does not provide that method."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

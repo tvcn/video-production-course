@@ -68,7 +68,7 @@ source_kind: sourced
 <p>用同一条 4K 10-bit 时间线，测四件事：50% 速度回放、代理切换、调色节点、导出时间。记录机器、显卡、软件版本、缓存设置。没有做的：实验室跑分、跨平台大规模对比。</p>
 
 <p><strong>继续读：后期与交付中枢</strong></p>
-<ul><li><a href="/article/nle-compare/">剪辑软件怎么选：项目先定</a></li><li><a href="/article/davinci-node/">达芬奇节点：节点不是滤镜</a></li><li><a href="/article/color-management/">色彩管理：把 LUT 放在正确的位置</a></li><li><a href="/article/export-h264/">H.264 导出：码率与兼容</a></li><li><a href="/article/export-prores/">ProRes 导出：归档与交付</a></li><li><a href="/article/audio-noise-fix/">底噪排查：从房间开始</a></li><li><a href="/article/delivery-specs/">交付：别在最后导错文件</a></li><li><a href="/article/proxy-create/">代理生成：剪辑不卡</a></li><li><a href="/article/buy-storage/">购买项目存储：速度、容量与备份</a></li><li><a href="/article/model-comparison/">模型对比：按镜头类型测</a></li></ul>
+<ul><li><a href="/article/nle-compare/">剪辑软件怎么选：项目先定</a></li><li><a href="/article/davinci-node/">达芬奇节点：节点不是滤镜</a></li><li><a href="/article/color-management/">色彩管理：把 LUT 放在正确的位置</a></li><li><a href="/article/export-h264/">H.264 导出：码率与兼容</a></li><li><a href="/article/export-prores/">ProRes 导出：归档与交付</a></li><li><a href="/article/audio-noise-fix/">底噪排查：从房间开始</a></li><li><a href="/article/delivery-specs/">交付：别在最后导错文件</a></li><li><a href="/article/proxy-create/">代理生成：剪辑不卡</a></li><li><a href="/article/buy-storage/">购买项目存储：速度、容量与备份</a></li><li><a href="https://ai.tvcn.org/models/">模型矩阵：按镜头选，不按排行榜选</a></li></ul>
 
 <p><strong>核验与价格日期</strong></p>
 <p>核验日期：2026-11-23。软件价格与订阅规则以厂商页面为准；本页只做流程与短时测试，不写跑分。</p>

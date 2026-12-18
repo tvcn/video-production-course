@@ -33,6 +33,8 @@ sources:
 - S31
 - S29
 ---
+
+<p>Before shooting, build a shot list that walks from the entry to the living room in six camera moves, and time each move to the room’s real walking distance.</p>
 <p>Real estate video easily becomes a wide-angle sweep: every room appears, and after it the viewer still does not know what living there feels like. The problem is not a wide enough lens; there is no route. The viewer sees square metres, not life.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>

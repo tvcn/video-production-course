@@ -14,6 +14,9 @@ legacy_path: "/en/knowledge/subtitles/"
 translation_key: "ai.knowledge-subtitles"
 hero_eyebrow: "Tools & models / Delivery skill"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"SRT, VTT and one translated terminology sheet.","Time":"30–50 minutes","Cost":"0–60 CNY","Level":"Beginner","Not for":"Live captions or overlapping multi-speaker meeting notes need dedicated live tools and realtime review."}
 meta: ["Delivery skill","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -103,6 +106,14 @@ After captions, run full export QC at /en/deliver/export/ or improve voice at /e
 - [Export & QC →](../../deliver/en/export.md)
 - [AI voice limits →](ai-voice.md)
 - [Editing →](../../drama/en/edit.md)
+
+## Common failures and misconceptions
+
+Common failures are misheard names, dropped numbers and shifted subtitle timing; the misconception is that natural voice means accurate content. Do not skip human review or treat automatic output as final.
+
+## Worked example
+
+For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

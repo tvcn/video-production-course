@@ -33,6 +33,8 @@ sources:
 - S57
 source_kind: sourced
 ---
+
+<p>After a shoot day, copy cards to 2 drives, upload a third copy off-site, and verify the checksum of 3 sample files before formatting any card.</p>
 <p>Backup is not one copy; three copies, two media types and one off-site copy bring footage home. This page joins 3-2-1 Backup: Finish It Today, NAS: Shared Storage, Shared Rules and LTO Archive: Cold, Cheap, Slow into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

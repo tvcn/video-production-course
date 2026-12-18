@@ -33,6 +33,8 @@ sources:
 - S30
 source_kind: sourced
 ---
+
+<p>Set the camera to log or raw, white-balance it under the actual lights, and record a 10-second colour chart before the first shot of the day.</p>
 <p>Colour is not a LUT; wrong order of management, primary and LUT makes it dirtier. This page joins Color Management: Put the LUT in the Right Place, Primary Correction: Exposure and White Balance and LUT: A Starting Point, Not a Finish into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

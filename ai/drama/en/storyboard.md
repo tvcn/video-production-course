@@ -14,6 +14,9 @@ legacy_path: "/en/drama/storyboard/"
 translation_key: "ai.drama-storyboard"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"storyboard-record v1: fifteen field definitions, sixteen planned rows, reference register, routing decisions, risks and state history.","Time":"1–2 hours","Cost":"¥0 during planning","Level":"Beginner","Not for":"The script is not accepted, you intend to rewrite the plot while generating, or you cannot supply character and location references. Return to script or character work first."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

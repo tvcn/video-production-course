@@ -14,6 +14,9 @@ legacy_path: "/en/start/route/"
 translation_key: "ai.start-route"
 hero_eyebrow: "Start here / Starter path"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One route card: deliverable, length, tools, budget, deadline, kill criteria.","Time":"10 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want to test five models at once. Pick one route first."}
 meta: ["Starter path","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -127,6 +130,14 @@ Go to [/en/drama/](../../drama/en/index.md) for story, or [/en/short/15s/](../..
 - [15s short →](../../short/en/15s.md)
 - [Tools →](../../tools/en/index.md)
 - [Budget →](../zh/budget.md)
+
+## Common failures and misconceptions
+
+Common failures are briefs missing delivery ratios or deadlines, and rights gaps surfacing just before publish; the misconception is treating verbal permission as commercial clearance. Avoid fixing process after the fact and clear the checklist before work starts.
+
+## Worked example
+
+For example, take a 15-second brand short: write 1 core selling point, 3 must-have shots, 2 delivery ratios and 1 deadline into the brief; clear 6 rights items (footage, font, music, likeness, location, trademark) before publishing. Keep this brief, shot list and rights record in one shared folder so the editor and client can check status without another meeting.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

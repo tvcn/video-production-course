@@ -32,6 +32,8 @@ deep_minutes: 9
 related: [main.method.method-subtitle-bad, main.method.method-thumbnail-weak, context.history.16mm]
 source_kind: experience
 ---
+
+<p>Write the 3-act shot plan first: 5 slow establishing shots, 1 interview scene, and a 30-second ending image before shooting.</p>
 <!-- DEEP_DIVE_START -->
 <p>Show only the first eight seconds to someone who has not seen it, muted, then ask: who did you see, what did they want, what blocked them? If they cannot answer, the opening has not started. Do not use music or titles to supply the answer.</p>
 <!-- DIAGRAM_START -->

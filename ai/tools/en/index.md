@@ -14,6 +14,9 @@ legacy_path: "/en/tools/"
 translation_key: "ai.tools"
 hero_eyebrow: "Tools & models / Tool hub"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A named tool stack + one backup per category.","Time":"20 minutes","Cost":"¥0–100/month","Level":"Beginner","Not for":"You want to install all 21. You will not finish a video."}
 meta: ["Tool hub","TVCN AI Desk","Edited 2026-11-28"]
 ---

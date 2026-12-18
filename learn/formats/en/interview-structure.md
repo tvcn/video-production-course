@@ -193,6 +193,15 @@ source_kind: sourced
 <figcaption>Stock/documentary context photo, not a test of this page: Interview Structure: The Question Matters More. <span class="media-credit">Photo: William Murphy · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
+## Decision table
+
+| Material type | Placement | Test |
+| --- | --- | --- |
+| Core claim | Opening or chapter turn | One sentence answers the viewer question |
+| Concrete story | Middle | Has a person, time and number |
+| Counterexample | Before the ending | States where the claim does not apply |
+
 <!-- SOURCES_START -->
 Read [Dialogue](https://story.tvcn.org/en/article/dialogue/) upstream, [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [Documentary Short](https://formats.tvcn.org/en/article/documentary/) sideways.
 

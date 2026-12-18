@@ -202,6 +202,15 @@ source_kind: sourced
 <figcaption>Stock/documentary context photo, not a test of this page: Animation QC: from shot to asset. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
+## Decision table
+
+| QC dimension | Pass standard | Common rework cause |
+| --- | --- | --- |
+| Motion timing | Key poses read clearly with clear beats | Keys spaced evenly with no holds |
+| Volume | Squash and stretch keep volume roughly constant | Width changes without height |
+| Handoff | Shot ID, version and issue list are complete | Files overwritten as final |
+
 <!-- SOURCES_START -->
 For the upstream view, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/); compare [From Blockout to Animatic](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways; then read [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream.
 

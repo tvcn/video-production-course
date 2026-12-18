@@ -14,6 +14,9 @@ legacy_path: "/en/start/client-brief/"
 translation_key: "ai.start-client-brief"
 hero_eyebrow: "Start here / Pre-production"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A one-page brief plus a shot-count and budget estimate sheet.","Time":"30–45 minutes","Cost":"0 CNY (manual)","Level":"Beginner","Not for":"Projects already contracted with a locked storyboard should go to delivery pages; this page is only for unclear briefs."}
 meta: ["Pre-production","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -111,6 +114,14 @@ Once the brief is confirmed, choose a route at /en/start/route/ or start your fi
 - [Starter route →](route.md)
 - [First 15s →](../../short/en/15s.md)
 - [Export & QC →](../../deliver/en/export.md)
+
+## Common failures and misconceptions
+
+Common failures are briefs missing delivery ratios or deadlines, and rights gaps surfacing just before publish; the misconception is treating verbal permission as commercial clearance. Avoid fixing process after the fact and clear the checklist before work starts.
+
+## Worked example
+
+For example, take a 15-second brand short: write 1 core selling point, 3 must-have shots, 2 delivery ratios and 1 deadline into the brief; clear 6 rights items (footage, font, music, likeness, location, trademark) before publishing.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

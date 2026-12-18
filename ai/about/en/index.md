@@ -14,6 +14,9 @@ legacy_path: "/en/about/"
 translation_key: "ai.about"
 hero_eyebrow: "About / AI Video Field Guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: editorial
+last_verified: 2026-11-28
 task: {}
 meta: []
 ---

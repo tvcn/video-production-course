@@ -14,6 +14,9 @@ legacy_path: "/en/short/"
 translation_key: "ai.short"
 hero_eyebrow: "Short-form / Format hub"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One 3-shot plan + three 5s tests + one exportable cut.","Time":"30–90 minutes","Cost":"¥0–50","Level":"Beginner","Not for":"You want to compress a 90-second story into 15 seconds. Pick one selling point or one action."}
 meta: ["Format hub","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -145,6 +148,14 @@ Read [/en/short/15s/](15s.md) for the full 15s walkthrough, or [/en/deliver/expo
 - [Demo lab →](../../lab/en/index.md)
 - [Tools →](../../tools/en/index.md)
 - [Export →](../../deliver/en/export.md)
+
+## Common failures and misconceptions
+
+Common failures are warped product labels, hands passing through objects and brand-colour drift; another misconception is mistaking generation speed for delivery speed. Check all 3 items on every final clip before delivery.
+
+## Worked example
+
+For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

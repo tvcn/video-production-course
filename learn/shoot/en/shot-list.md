@@ -153,6 +153,12 @@ Leave one blank page at the end for what you find on set. The unplanned shots ar
 <figcaption>Stock/documentary context photo, not a test of this page: Write a Shot List Someone Else Can Run. <span class="media-credit">Photo: Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Number every setup in shooting order and give each a duration, camera position and sound source.
+2. Add one fallback line per risky shot (weather, permit, light) so another crew member can run the list alone.
+3. Read the list aloud and delete any shot that has no purpose or no time slot in the day.
+
 <!-- SOURCES_START -->
 Read [Notes to Actors: One Executable Sentence](https://story.tvcn.org/en/article/notes-to-actor/) upstream, [Renting Lighting: List and Damage](https://tools.tvcn.org/en/article/rent-lighting/) downstream and [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) sideways.
 

@@ -14,6 +14,9 @@ legacy_path: "/drama/character/"
 translation_key: "ai.drama-character"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"每个角色 6–10 张参考 + 一页角色卡 + 授权记录。","时间":"2–4 小时","花费":"¥0–80","难度":"零基础可，需耐心","不适合":"想用明星脸/未授权真人脸做商用片的人；本站不提供这类做法。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

@@ -172,6 +172,15 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
+## 决策表
+
+| 粗剪检查 | 保留条件 | 处理方式 |
+| --- | --- | --- |
+| 主线清晰 | 去掉后观众会看不懂 | 保留并前置 |
+| 信息重复 | 同一信息出现第二次 | 留信息更具体的一次 |
+| 节奏拖沓 | 连续两段没有新信息 | 合并或删去一段 |
+
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)。
 

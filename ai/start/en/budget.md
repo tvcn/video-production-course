@@ -14,6 +14,9 @@ legacy_path: "/en/start/budget/"
 translation_key: "ai.start-budget"
 hero_eyebrow: "Start here / Decision page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A budget sheet: cloud spend, hardware, electricity, subscriptions, time, payback period.","Time":"30–60 minutes","Cost":"¥0 (calculation only)","Level":"Beginner","Not for":"You want a GPU to make video free. Hardware swaps per-second billing for electricity and time, not zero cost."}
 meta: ["Decision page","TVCN AI Desk","Edited 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/en/workflow/team-review/"
 translation_key: "ai.workflow-team-review"
 hero_eyebrow: "Fix & deliver / Team workflow"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One timecoded revision sheet and one newly numbered version file.","Time":"30 minutes per round","Cost":"0 CNY","Level":"Beginner","Not for":"Formal commercials needing executive sign-off or legal review should follow contract approval meetings."}
 meta: ["Team workflow","TVCN AI Desk","Edited 2026-11-28"]
 ---

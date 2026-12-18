@@ -14,6 +14,9 @@ legacy_path: "/en/drama/shots/"
 translation_key: "ai.drama-shots"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"Sixteen-row shot record with select/final files, A/B/C take history, failure classes, continuity review and actual or estimated cost.","Time":"1–2 days","Cost":"¥150–400 planning allowance per episode","Level":"Intermediate","Not for":"Expecting one prompt to produce an entire episode. This workflow operates at shot level and requires human selection."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/en/fix/"
 translation_key: "ai.fix"
 hero_eyebrow: "Fix & deliver / Symptom desk"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A symptom card: symptom, cause, first fix, retest result.","Time":"10–30 minutes","Cost":"¥0–20","Level":"Beginner","Not for":"You want a magic prompt that fixes every shot. No prompt does."}
 meta: ["Symptom desk","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -116,6 +119,14 @@ Go to [/en/tools/](../../tools/en/index.md) for tool boundaries, [/en/models/](.
 - [Models →](../../models/en/index.md)
 - [Export & QC →](../../deliver/en/export.md)
 - [Demo lab →](../../lab/en/index.md)
+
+## Common failures and misconceptions
+
+A common misconception is compressing or sharpening harder when the picture looks soft; failures usually start in the source, frame rate or bitrate setting. Locate whether the problem is the master, the export or platform re-compression before fixing it.
+
+## Worked example
+
+For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

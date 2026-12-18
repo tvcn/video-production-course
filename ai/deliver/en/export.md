@@ -14,6 +14,9 @@ legacy_path: "/en/deliver/export/"
 translation_key: "ai.deliver-export"
 hero_eyebrow: "Fix & deliver / Delivery guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"MP4 + SRT + cover + delivery note + QC sheet.","Time":"1–2 hours","Cost":"¥0","Level":"Beginner","Not for":"You need a broadcast master; this is social/web delivery."}
 meta: ["Delivery guide","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -131,6 +134,14 @@ Archive the project in [/workflow/](../../workflow/zh/index.md), or go back to [
 - [Drama →](../../drama/en/index.md)
 - [Export →](export.md)
 - [Tools →](../../tools/en/index.md)
+
+## Common failures and misconceptions
+
+Common failures are subtitles cropped by a ratio change, audio peaks over limit and inconsistent filenames; the misconception is that exporting one MP4 finishes delivery. Avoid testing only one platform and check every version before upload.
+
+## Worked example
+
+For example, deliver a 30-second 1080p film: keep 1 master and export 3 platform versions (16:9, 9:16, 1:1); run 6 QC checks on each (picture, audio, subtitles, borders, bitrate, filename) and confirm all 3 play before upload.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

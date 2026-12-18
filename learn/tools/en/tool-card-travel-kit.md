@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
+
+<p>For a 3-day shoot, pack 1 camera, 3 batteries, 2 cards, a compact tripod, and a 10-second test clip before leaving for the shoot.</p>
 <!-- DEEP_DIVE_START -->
 <p>Travel light: one body, one lens, small stabilizer, two batteries, one ND, one pouch. This page joins Light, Full and Leave behind into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->

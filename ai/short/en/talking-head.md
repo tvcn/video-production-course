@@ -14,6 +14,9 @@ legacy_path: "/en/short/talking-head/"
 translation_key: "ai.short-talking-head"
 hero_eyebrow: "Short-form / Task guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"30–60-second 9:16 video, sentence-level audio and timing sheet, permission record, captions, cover and publishing-path record.","Time":"1–2 hours","Cost":"¥20–100 (planning range)","Level":"Beginner","Not for":"Do not impersonate a real person, celebrity or expert, or present a synthetic presenter as a genuine customer or specialist."}
 meta: ["Task guide","TVCN AI Desk","Edited 2026-11-28"]
 ---

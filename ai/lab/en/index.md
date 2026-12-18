@@ -14,6 +14,9 @@ legacy_path: "/en/lab/"
 translation_key: "ai.lab"
 hero_eyebrow: "Tools & models / Interactive lab"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One recipe timeline + one three-tool stack + one first-test record.","Time":"10–40 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want one-click finished video. This gives recipes, order and checks, not generation."}
 meta: ["Interactive lab","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -268,6 +271,14 @@ Take the selected stack to [/en/drama/](../../drama/en/index.md), [/en/short/15s
 - [Model matrix →](../../models/en/index.md)
 - [Drama →](../../drama/en/index.md)
 - [First 15s →](../../short/en/15s.md)
+
+## Common failures and misconceptions
+
+Common failures are using different prompts for each model and scoring by taste alone; the misconception is treating one run as a general conclusion. Avoid a single sample and lock conditions while recording full results.
+
+## Worked example
+
+For example, run one model comparison: use the same 5-second prompt across 3 models, generate 2 clips per model (6 total), score each on clarity, motion, text and audio from 1 to 5, and record 1 table before choosing.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

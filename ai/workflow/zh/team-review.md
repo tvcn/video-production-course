@@ -14,6 +14,9 @@ legacy_path: "/workflow/team-review/"
 translation_key: "ai.workflow-team-review"
 hero_eyebrow: "排障交付 / 协作流程"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"1 份带时间码的修改单 + 1 个新版本号文件。","时间":"30 分钟/轮","花费":"¥0","难度":"入门","不适合":"需要客户高层现场决策或法务审稿的正式广告片，应按合同约定单独设审批会。"}
 meta: ["协作流程","TVCN AI Desk","编辑 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/en/drama/continuity-check/"
 translation_key: "ai.drama-continuity-check"
 hero_eyebrow: "Drama / Continuity check"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A 16-row continuity sheet plus three locked character reference portraits.","Time":"45–70 minutes","Cost":"0–80 CNY for retest generations","Level":"Intermediate","Not for":"Single-shot product close-ups or landscape-only films with no cross-shot character continuity."}
 meta: ["Continuity check","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -104,6 +107,14 @@ Once continuity passes, add voice and lip sync at /en/drama/audio/ and rough-cut
 - [Character consistency →](character.md)
 - [Shot generation →](shots.md)
 - [Storyboard →](storyboard.md)
+
+## Common failures and misconceptions
+
+The common failure is character and screen-direction drift by shot 2; the misconception is treating one good generated shot as a usable scene. Return to the reference images and shot plan rather than hiding continuity errors with more rerolls.
+
+## Worked example
+
+For example, build a 15-second vertical drama opening as 4 beats: conflict action at 0–3s, reaction shot at 4s, reversal at 8s, and a 4-second hook at the end; generate 2 candidate versions, polish only 1, and log the attempts and time per version.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

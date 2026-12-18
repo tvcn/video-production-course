@@ -97,6 +97,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Corporate Video Template: One Sheet to Shoot. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Fill the six beats with one picture, one sound cue and a duration each; keep every beat to one shot before rolling.
+2. Read the pass line aloud and cut any beat that fails it, instead of adding another camera angle.
+3. Time a 30-second table read; if the plan runs long, drop a beat rather than shortening every shot.
+
 <!-- SOURCES_START -->
 Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Fashion & Beauty Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/fashion-beauty-video-template/) sideways.
 

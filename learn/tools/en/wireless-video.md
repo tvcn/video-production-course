@@ -31,6 +31,8 @@ sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
 source_kind: sourced
 ---
+
+<p>Test the wireless video link at 10 m, note the latency on a clap, and pick a 5 GHz channel before shooting.</p>
 <p>Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Wireless video sells convenience, not reliability — it will not suit follow focus just because the box says "low latency," and working in an empty room today says nothing about tomorrow's Wi-Fi and crowds. This page breaks "can I use it" into three measurable things: end-to-end latency, where the dropouts fall across the set, and what happens when signal is lost. Measure before you decide who gets the feed, instead of putting the whole crew on one link that stops everyone at once.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

@@ -14,6 +14,9 @@ legacy_path: "/music-video/"
 translation_key: "ai.music-video"
 hero_eyebrow: "短视频 / 扩展任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"15–60 秒 9:16 成片 + beat map + 风格板。","时间":"1–2 天","花费":"¥50–200","难度":"进阶","不适合":"想做完整歌曲 MV/多人舞蹈的人；首版只做 15–60 秒概念段。"}
 meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

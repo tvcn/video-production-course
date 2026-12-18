@@ -171,6 +171,15 @@ The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as 
 <figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
+## Decision table
+
+| Rough-cut check | Keep when | Action |
+| --- | --- | --- |
+| Clear spine | Removing it confuses the viewer | Keep and move earlier |
+| Repeated info | Same point appears twice | Keep the more specific take |
+| Slow pacing | Two beats add no new info | Merge or cut one |
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) sideways.
 

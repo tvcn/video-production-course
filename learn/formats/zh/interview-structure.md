@@ -192,6 +192,15 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：William Murphy · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
+## 决策表
+
+| 素材类型 | 使用位置 | 判断标准 |
+| --- | --- | --- |
+| 核心观点句 | 开场或章节转折 | 一句话能回答观众的问题 |
+| 细节故事 | 中段 | 有具体人物、时间与数字 |
+| 反例与限制 | 结尾前 | 说明观点不适用的条件 |
+
 <!-- SOURCES_START -->
 上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/)。
 

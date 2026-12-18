@@ -14,6 +14,9 @@ legacy_path: "/short/product/"
 translation_key: "ai.short-product"
 hero_eyebrow: "短视频 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"15 秒 9:16 产品片 + 产品参考包 + 包装字母版 + 参考图/成片标签对比条 + 合规检查。","时间":"2–5 小时","花费":"¥20–150","难度":"进阶","不适合":"没有产品授权/自有产品的人；不要生成真实品牌瓶子做商用。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

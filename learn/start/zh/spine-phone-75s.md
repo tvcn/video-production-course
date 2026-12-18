@@ -119,7 +119,7 @@ related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot
   <figcaption>看两处机位与光源，比清单四项是否打勾，据此决定是否开机。图为 TVCN 制作示意。</figcaption>
 </figure>
 
-- 必读：[场地许可](https://context.tvcn.org/article/location-release/)、[窗光](https://tvcn.org/article/window-light/)。
+- 必读：[场地许可](https://context.tvcn.org/article/location-release/)、[窗光](https://learn.tvcn.org/article/window-light/)。
 - 动作：定窗边机位与书桌机位；手机锁曝光；家里拍摄写一张自有场地说明。
 - 产物：`prep-checklist.md`。
 - 模板字段：`location` 的场地 / 机位 / 光源 / 授权栏。

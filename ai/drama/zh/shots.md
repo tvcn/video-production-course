@@ -14,6 +14,9 @@ legacy_path: "/drama/shots/"
 translation_key: "ai.drama-shots"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"90 秒素材包：16 条 select/final + A/B/C 记录 + 成本表。","时间":"1–2 天","花费":"¥150–400/集","难度":"进阶","不适合":"想一条提示生成整集的人；AI 视频目前是镜头级，不是整集级。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/en/drama/"
 translation_key: "ai.drama"
 hero_eyebrow: "Drama / Task hub"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"90s 1080×1920 MP4 + SRT + character bible + shot list.","Time":"2–4 days","Cost":"¥150–500","Level":"Intermediate","Not for":"You have one afternoon and no script."}
 meta: ["Task hub","TVCN AI Desk","Edited 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/en/start/rights-clearance/"
 translation_key: "ai.start-rights-clearance"
 hero_eyebrow: "Start here / Rights check"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A six-item rights checklist and one asset source and licence list.","Time":"20–40 minutes","Cost":"0–200 CNY per month for plan checks","Level":"Beginner","Not for":"Content involving real news events, medical claims or financial promises needs separate legal review beyond this page."}
 meta: ["Rights check","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -104,6 +107,14 @@ After rights pass, run the export spec check at /en/deliver/export/ or fix pictu
 - [Export & QC →](../../deliver/en/export.md)
 - [Fix desk →](../../fix/en/index.md)
 - [Hardware & budget →](budget.md)
+
+## Common failures and misconceptions
+
+Common failures are briefs missing delivery ratios or deadlines, and rights gaps surfacing just before publish; the misconception is treating verbal permission as commercial clearance. Avoid fixing process after the fact and clear the checklist before work starts.
+
+## Worked example
+
+For example, take a 15-second brand short: write 1 core selling point, 3 must-have shots, 2 delivery ratios and 1 deadline into the brief; clear 6 rights items (footage, font, music, likeness, location, trademark) before publishing.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

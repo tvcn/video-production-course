@@ -115,7 +115,7 @@ Recompute: four parts of 30 seconds, 150 seconds, 90 seconds and 30 seconds add 
 
 ### Stage 3 · Prepare to shoot (day 2 morning)
 
-- Read: [Location release](https://context.tvcn.org/en/article/location-release/) and [Window light](https://tvcn.org/en/article/window-light/).
+- Read: [Location release](https://context.tvcn.org/en/article/location-release/) and [Window light](https://learn.tvcn.org/en/article/window-light/).
 - Action: prepare the screen capture and the camera position; book the reviewer; lock the microphone.
 - Artifact: `prep-checklist.md`.
 - Template fields: `location` columns for site / camera / light / review time.

@@ -14,6 +14,9 @@ legacy_path: "/about/"
 translation_key: "ai.about"
 hero_eyebrow: "关于 / AI 视频工作库"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: editorial
+last_verified: 2026-11-28
 task: {}
 meta: []
 ---

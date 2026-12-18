@@ -121,7 +121,7 @@ Recompute: eight shots of 8 seconds, 9 seconds, 10 seconds, 10 seconds, 12 secon
   <figcaption>See two positions and the light, compare four checklist ticks, and decide whether to shoot. TVCN diagram.</figcaption>
 </figure>
 
-- Read: [Location release](https://context.tvcn.org/en/article/location-release/) and [Window light](https://tvcn.org/en/article/window-light/).
+- Read: [Location release](https://context.tvcn.org/en/article/location-release/) and [Window light](https://learn.tvcn.org/en/article/window-light/).
 - Action: fix a window position and a desk position; lock phone exposure; write a home-location note.
 - Artifact: `prep-checklist.md`.
 - Template fields: `location` columns for site / camera / light source / permission.

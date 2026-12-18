@@ -14,6 +14,9 @@ legacy_path: "/drama/storyboard/"
 translation_key: "ai.drama-storyboard"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"分镜任务记录表 v1：15 字段定义 + 16 行完整代入例 + 模型/参考路由 + 风险与状态记录。","时间":"1–2 小时","花费":"¥0（规划阶段）","难度":"零基础","不适合":"还没有通过验收的剧本、想边生成边改剧情、或无法提供角色/场景参考的人；先回剧本或角色页。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

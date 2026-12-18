@@ -14,6 +14,9 @@ legacy_path: "/en/models/seedance-kling/"
 translation_key: "ai.models-seedance-kling"
 hero_eyebrow: "Tools & models / Model guide"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"18 clips + a comparison table + cost per usable second.","Time":"3–5 hours","Cost":"¥80–250","Level":"Intermediate","Not for":"You only watched a demo and want to commit to an annual plan."}
 meta: ["Model guide","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -117,6 +120,14 @@ Read the model matrix at [/en/models/](index.md) for local/4K, or [/en/drama/](.
 - [Model matrix →](index.md)
 - [H3 →](h3.md)
 - [Drama →](../../drama/en/index.md)
+
+## Common failures and misconceptions
+
+A common misconception is reading the longest duration and highest resolution as reliable output; failures cluster around fast hands, whip pans and long dialogue. Test short shots locally and avoid judging from one demo clip.
+
+## Worked example
+
+For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

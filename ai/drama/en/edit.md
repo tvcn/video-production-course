@@ -14,6 +14,9 @@ legacy_path: "/en/drama/edit/"
 translation_key: "ai.drama-edit"
 hero_eyebrow: "Drama / Task page"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"1080×1920 MP4, SRT, cover frame, EDL, editable project, export preset, QC record and rights notes.","Time":"3–5 hours","Cost":"¥0–50 planning allowance","Level":"Beginner; basic Jianying or DaVinci helpful","Not for":"Expecting automatic editing to replace story judgment. Automation can save mechanical work, not direct the episode."}
 meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
 ---

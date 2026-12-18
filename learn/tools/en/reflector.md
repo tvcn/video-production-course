@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.guide.rent-camera, tools.guide.rent-lighting, shoot.camera.composition]
 source_kind: experience
 ---
+
+<p>Hold a white reflector 1 m below the face, switch to silver for a 1-stop stronger fill, and check the camera monitor before the shot.</p>
 <p>The five surfaces are five fill strengths, not five styles; start white, not silver. Of the five, white, silver and gold add fill, while black takes light away — treating them as "style filters" to swap at random only scrambles skin tone and light direction. This page sets out a fixed lighting order so every surface change has a reason and a comparison shot.</p>
 <!-- DIAGRAM_START -->
 <figure class="article-diagram" data-media-id="reflector-core">

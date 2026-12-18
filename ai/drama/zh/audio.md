@@ -14,6 +14,9 @@ legacy_path: "/drama/audio/"
 translation_key: "ai.drama-audio"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"对白轨 + 口型镜头 + 环境声/音效 + -14 LUFS 混音。","时间":"2–4 小时","花费":"¥30–150","难度":"进阶","不适合":"想用未授权声音克隆/明星配音的人；不做。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

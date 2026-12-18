@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [tools.tutorial.lighting-window, tools.producing.location-scout, shoot.lighting.lighting-style]
 source_kind: experience
 ---
+
+<p>Place one light 45 degrees off the subject nose, flag the spill, and record a 10-second camera test before the interview.</p>
 <!-- DEEP_DIVE_START -->
 <p>With one lamp, decide where it comes from: side-back for a rim, side-front for the face, top for pressure. Wrong direction cannot be saved by ten more lamps. Fill with a white wall, foam board or reflector, not a second lamp from the same side.</p>
 <!-- DIAGRAM_START -->

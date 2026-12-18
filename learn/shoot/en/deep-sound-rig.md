@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 ---
+
+<p>For a two-person interview, set the boom as primary and two wireless lavs as backup, and record 30 seconds of room tone before shooting.</p>
 <p>Reliable location sound comes from dual system, wireless backup and boom position, not one expensive mic. This page joins Dual-System Sound: Slate and Timecode, Wireless Lav: Hide It, Back It Up and Boom Operator: Follow the Action, Not the Line into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -14,6 +14,9 @@ legacy_path: "/start/budget/"
 translation_key: "ai.start-budget"
 hero_eyebrow: "开始 / 决策页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"一张预算表：云支出、硬件、电费、订阅、时间，以及回本周期。","时间":"30–60 分钟","花费":"¥0（只做计算）","难度":"零基础","不适合":"想靠买显卡\"一劳永逸\"的人；硬件只是把按秒费换成电费和时间，不是免费。"}
 meta: ["决策页","TVCN AI Desk","编辑 2026-11-28"]
 ---

@@ -14,6 +14,9 @@ legacy_path: "/drama/script/"
 translation_key: "ai.drama-script"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"剧本记录表 v1：logline + 人物/场景约束 + 5 段节拍 + 16 行镜头草案 + 决策/故障记录。","时间":"1–2 小时","花费":"¥0（已有文本工具）","难度":"零基础","不适合":"连续剧宇宙、多线群像、依赖复杂动作或大量后期的故事；首版只做一集一个问题、两个角色、一个场景。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

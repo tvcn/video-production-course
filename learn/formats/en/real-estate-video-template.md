@@ -90,6 +90,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Real Estate &amp; Space Template: One Sheet to Shoot. <span class="media-credit">Photo: Malcolmxl5 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Draw the route from entry to main room in six shots, writing picture, sound and duration for each.
+2. Mark 3 selling features (light, space, storage) and give each one its own beat.
+3. Read the sheet for 30 seconds and cut any room that does not move the route forward.
+
 <!-- SOURCES_START -->
 Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
 

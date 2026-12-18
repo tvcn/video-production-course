@@ -91,6 +91,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <figcaption>Stock/documentary context photo, not a test of this page: Food &amp; Table Template: One Sheet to Shoot. <span class="media-credit">Photo: DogsRNice · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+## Three-step run-through
+
+1. Write the six beats (dish reveal, ingredients, action, texture, taste, close) with one picture and one sound cue each.
+2. Mark the 3 must-have shots (steam, pour, bite) and time each to 2–4 seconds.
+3. Read the sheet aloud for 30 seconds and cut any beat that delays the first bite.
+
 <!-- SOURCES_START -->
 Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
 

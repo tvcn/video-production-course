@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 ---
+
+<p>For a 12-minute community theatre trailer, shoot 6 rehearsal scenes and 2 interviews, then finish with a 90-second cut for social media.</p>
 <!-- DEEP_DIVE_START -->
 With only a rehearsal and opening night available under low stage light, the trailer still has to distinguish three very different plays. The field conditions are: filming is limited to one rehearsal and opening night under dim stage light. Available resources are about 12000 CNY, 3 schedule slots, 12 shots and 4 crew positions, with a 90-second season trailer and three play cutdowns as the final deliverable.
 

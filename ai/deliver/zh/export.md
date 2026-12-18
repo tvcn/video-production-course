@@ -14,6 +14,9 @@ legacy_path: "/deliver/export/"
 translation_key: "ai.deliver-export"
 hero_eyebrow: "排障交付 / 交付页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: editorial
+last_verified: 2026-11-28
 task: {"产出":"成片 MP4 + SRT + 封面帧 + 交付清单 + QC 表。","时间":"1–2 小时","花费":"¥0","难度":"零基础","不适合":"需要广播级/影院级母版的人；首版只做社媒/网络交付。"}
 meta: ["交付页","TVCN AI Desk","编辑 2026-11-28"]
 ---
@@ -140,6 +143,14 @@ ffmpeg -i input.mp4 -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 -c:
 - [修复 →](../../fix/zh/index.md)
 - [项目/版本 →](../../workflow/zh/index.md)
 - [自动剪辑 →](../../tools/zh/auto-edit.md)
+
+## 常见失败与误读
+
+常见失败是比例裁切掉字幕、声音峰值超标和文件名混乱；误读是把导出一个 MP4 当成完成交付。避免只测一个平台，核对每个版本后再上传。
+
+## 具体算例
+
+例如交付一条 30 秒 1080p 成片：保留 1 份母版，再导出 16:9、9:16、1:1 三个平台版本；每个版本过 6 项 QC（画面、声音、字幕、黑边、码率、文件名），确认 3 个版本都能播放再上传。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 

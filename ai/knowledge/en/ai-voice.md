@@ -14,6 +14,9 @@ legacy_path: "/en/knowledge/ai-voice/"
 translation_key: "ai.knowledge-ai-voice"
 hero_eyebrow: "Tools & models / Tool boundary"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A 90-second WAV voice-over, a pronunciation sheet and a rights record.","Time":"40–70 minutes","Cost":"0–100 CNY","Level":"Beginner","Not for":"Celebrity impressions, dialect acting or live agent voice need human talent or dedicated dialogue stacks."}
 meta: ["Tool boundary","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -101,6 +104,14 @@ After voice-over, add lip sync and ambience at /en/drama/audio/ or check exports
 - [Voice and lip sync →](../../drama/en/audio.md)
 - [Talking head →](../../short/en/talking-head.md)
 - [Export & QC →](../../deliver/en/export.md)
+
+## Common failures and misconceptions
+
+Common failures are misheard names, dropped numbers and shifted subtitle timing; the misconception is that natural voice means accurate content. Do not skip human review or treat automatic output as final.
+
+## Worked example
+
+For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

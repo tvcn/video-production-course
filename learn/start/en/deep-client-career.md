@@ -33,6 +33,8 @@ sources:
 - S04
 source_kind: sourced
 ---
+
+<p>On your first paid client job, send a 1-page brief with the shot count, delivery date, usage scope, and a 30% deposit before booking the shoot day.</p>
 <p>A client is not won by the lowest quote; scope, delivery and revisions decide whether it is a sustainable business. This page joins Career & Clients, How to Get the First Client and Your Quote Is Too Low into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

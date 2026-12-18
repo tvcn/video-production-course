@@ -14,6 +14,9 @@ legacy_path: "/short/talking-head/"
 translation_key: "ai.short-talking-head"
 hero_eyebrow: "短视频 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"30–60 秒 9:16 口播片 + 分句录音/计时表 + 授权记录 + 字幕 + 封面 + 平台点击路径。","时间":"1–2 小时","花费":"¥20–100","难度":"零基础","不适合":"想冒充真人/明星/专家的人；不做。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

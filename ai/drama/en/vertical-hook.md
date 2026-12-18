@@ -14,6 +14,9 @@ legacy_path: "/en/drama/vertical-hook/"
 translation_key: "ai.drama-vertical-hook"
 hero_eyebrow: "Drama / Drama craft"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"Three hook scripts plus one eight-shot opening storyboard.","Time":"40–60 minutes","Cost":"30–120 CNY for generation tests","Level":"Beginner","Not for":"Brand mood films or slow documentary shorts do not need conflict in the first three seconds; do not force this recipe."}
 meta: ["Drama craft","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -102,6 +105,14 @@ Once the hook works, finish the 16-shot board at /en/drama/storyboard/ or lock c
 - [Storyboard →](storyboard.md)
 - [Character consistency →](character.md)
 - [Shot generation →](shots.md)
+
+## Common failures and misconceptions
+
+The common failure is character and screen-direction drift by shot 2; the misconception is treating one good generated shot as a usable scene. Return to the reference images and shot plan rather than hiding continuity errors with more rerolls.
+
+## Worked example
+
+For example, build a 15-second vertical drama opening as 4 beats: conflict action at 0–3s, reaction shot at 4s, reversal at 8s, and a 4-second hook at the end; generate 2 candidate versions, polish only 1, and log the attempts and time per version.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

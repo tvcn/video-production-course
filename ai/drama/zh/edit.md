@@ -14,6 +14,9 @@ legacy_path: "/drama/edit/"
 translation_key: "ai.drama-edit"
 hero_eyebrow: "短剧 / 任务页"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"产出":"90 秒 1080×1920 成片 + SRT 字幕 + 封面帧 + QC 表。","时间":"3–5 小时","花费":"¥0–50","难度":"零基础可，会剪映更好","不适合":"想靠 AI 自动剪完就发的人；自动剪辑只能省粗活，不能替导演。"}
 meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 ---

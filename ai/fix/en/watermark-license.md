@@ -14,6 +14,9 @@ legacy_path: "/en/fix/watermark-license/"
 translation_key: "ai.fix-watermark-license"
 hero_eyebrow: "Fix & deliver / Troubleshooting"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"One provenance sheet and one replacement version that passes rights checks.","Time":"30–60 minutes","Cost":"0–200 CNY","Level":"Beginner","Not for":"Cases already receiving legal letters or platform infringement complaints must go to counsel and official appeals, not just this page."}
 meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -102,6 +105,14 @@ Once provenance passes, finish at /en/deliver/export/ or build a pre-release hab
 - [Rights check →](../../start/en/rights-clearance.md)
 - [Export & QC →](../../deliver/en/export.md)
 - [Fix desk →](index.md)
+
+## Common failures and misconceptions
+
+A common misconception is compressing or sharpening harder when the picture looks soft; failures usually start in the source, frame rate or bitrate setting. Locate whether the problem is the master, the export or platform re-compression before fixing it.
+
+## Worked example
+
+For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

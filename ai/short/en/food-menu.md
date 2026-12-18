@@ -14,6 +14,9 @@ legacy_path: "/en/short/food-menu/"
 translation_key: "ai.short-food-menu"
 hero_eyebrow: "Short-form / Category recipe"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A 20-second vertical dish short, three dish photos and one post caption.","Time":"2–3 hours","Cost":"0–120 CNY","Level":"Beginner","Not for":"Molecular-cuisine process films or multi-guest brand pieces need a longer brand-film structure."}
 meta: ["Category recipe","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -105,6 +108,14 @@ Once dish shorts are stable, move to /en/short/product/ or manage your asset lib
 - [Product video →](product.md)
 - [Export & QC →](../../deliver/en/export.md)
 - [Export & QC →](../../deliver/en/export.md)
+
+## Common failures and misconceptions
+
+Common failures are warped product labels, hands passing through objects and brand-colour drift; another misconception is mistaking generation speed for delivery speed. Check all 3 items on every final clip before delivery.
+
+## Worked example
+
+For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

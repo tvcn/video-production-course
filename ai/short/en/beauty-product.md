@@ -14,6 +14,9 @@ legacy_path: "/en/short/beauty-product/"
 translation_key: "ai.short-beauty-product"
 hero_eyebrow: "Short-form / Category recipe"
 updated: "2026-11-28"
+review_due: "2027-05-28"
+source_kind: sourced
+last_verified: 2026-11-28
 task: {"Output":"A 15-second vertical film, three texture stills and one claim review sheet.","Time":"1–2 days","Cost":"80–300 CNY","Level":"Beginner","Not for":"Clinical before-after or medical efficacy claims need separate compliance and lab evidence; this page does not replace them."}
 meta: ["Category recipe","TVCN AI Desk","Edited 2026-11-28"]
 ---
@@ -103,6 +106,14 @@ After compliance passes, review the general product structure at /en/short/produ
 - [Product video →](product.md)
 - [Talking head →](talking-head.md)
 - [Export & QC →](../../deliver/en/export.md)
+
+## Common failures and misconceptions
+
+Common failures are warped product labels, hands passing through objects and brand-colour drift; another misconception is mistaking generation speed for delivery speed. Check all 3 items on every final clip before delivery.
+
+## Worked example
+
+For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
