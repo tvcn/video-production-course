@@ -32,6 +32,7 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Camera movement is not motion for its own sake; it serves blocking, coverage and the cut. This page joins Handheld: Let Breathing Into the Frame, Stabilizer: Walk Like You Mean It and Coverage: Do Not Shoot One Angle into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: set the input with "10-second three-step takes at 24mm and 50mm stay
 | Hand-off gate of Coverage: Do Not Shoot One Angle | Single page and a third review | Do not shoot the whole scene in one size; that is repetition, not… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -127,14 +126,6 @@ Failure contrast: if the 24mm take in step 3 drifts beyond 2 percent of frame he
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-filming-at-round-table-club-building-again-new-orlea-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp" alt="Licensed stock context photo related to Camera move: handheld, stabiliser, coverage (not a test of this page)" width="1280" height="730" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Camera move: handheld, stabiliser, coverage. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -153,4 +144,6 @@ Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

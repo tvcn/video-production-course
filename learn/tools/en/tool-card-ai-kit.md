@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>An AI workflow is not "one prompt and a finished film." Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
@@ -54,8 +55,6 @@ Conclusion:AI workflow: script, reference, generator, upscale, comp, disclosure;
 1. Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log
 2. Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list
 3. Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Lock what must not change</strong></p>
 <ul><li><strong>Minimum:</strong> one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log.</li><li><strong>Working:</strong> character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list.</li><li><strong>Insured:</strong> local backups, model/version records and a live-action fallback; a failed generation does not stop the project.</li></ul>
@@ -115,11 +114,7 @@ Worked example: generating 3 shots at 5 yuan each costs 15 yuan; if 2 shots need
 
 <a href="../../assets/templates/tool-card-ai-kit-record.en.md" download>Download the AI Workflow Kit work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The same character changes face, hair and clothes across angles — so you keep rerolling", with "Script, reference, generator, upscale, comp, and label." as the first action and "[ ] The same character across three angles keeps face, hair, wardrobe and light direction" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -163,5 +158,6 @@ Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/art
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "AI Workflow Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

@@ -36,6 +36,7 @@ related:
 - tools.deep-lighting-safety
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The six-minute safety animation must remain legible on an older 720p projector while making the cause of five high-risk actions obvious. The field conditions are: no real accident footage and output must stay legible on a 720p projector. Available resources are about 28000 CNY, 7 schedule slots, 30 shots and 5 crew positions, with a six-minute training animation and one storyboard check sheet as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 30 shots, 7 checks, 5 positions, a all 5 checkpoints present accept
 
 <a href="../../assets/templates/case-2d-safety-explainer-record.en.md" download>Download the Six-Minute 2D Safety Training Animation Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="animation-case-2d-safety-explainer-deep-check">
   <img src="/images/diagrams/en/case-2d-safety-explainer-check.svg" width="1280" height="720" alt="Six-Minute 2D Safety Training Animation Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect for dangerous actions plus readable subtitles, and step 3 reaches match between animated checkpoints and script text at all 5 checkpoints present; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-performance-direct
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

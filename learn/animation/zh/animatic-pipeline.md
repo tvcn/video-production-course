@@ -33,6 +33,7 @@ sources:
 - S63
 - S59
 
+content_type: practical-guide
 ---
 <p>Animatic 用临时配音、简单画面和准确时长，检查镜头能不能接、节奏是否成立。每个镜头标秒数，配音先录，不要等动画完成再配。</p>
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：Animatic：配音、定时、改镜头。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [从 Blockout 到 Animatic：一条可审的动画链](https://animation.tvcn.org/article/deep-blockout-to-animatic/)。
 
@@ -161,5 +163,7 @@ sources:
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「Animatic 先锁三样，再进动画」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「先定时间，再定细节」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
+
 

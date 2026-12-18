@@ -35,6 +35,7 @@ sources:
 - S31
 - S52
 - S52
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>LED volume work starts with tracking, then light. If tracking drifts, a beautiful background will not stick.</p>
@@ -112,8 +113,6 @@ Recompute: shoot a 10-second pan and a 10-second push with 0 frames of backgroun
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "LED Volume: Track First, Light Second"; use the matching page when the problem belongs elsewhere.", with "Shoot a pan and a push-in to check background tracking and latency" as the first action and "Ten-second pan and push-in: no lag, drift or frame jump at the background edge" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Shoot a pan and a push-in to check background tracking and latency.". If any of the three items does not match, return to step one and write down why.
@@ -134,12 +133,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/led-volume-record.en.md" download>Download the led volume work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-s-ance-de-projection-cin-ucad-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-400.webp 640w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-800.webp" alt="Licensed stock context photo related to LED Volume: Track First, Light Second (not a test of this page)" width="1280" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: LED Volume: Track First, Light Second. <span class="media-credit">Photo: 4MAPS · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -157,5 +150,6 @@ Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/artic
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Wall light and colour temperature" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
 

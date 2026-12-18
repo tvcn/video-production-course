@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI lab: three demo recipes + a 10-second tool picker"
 summary: "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/lab/"
 legacy_path: "/en/lab/"
 translation_key: "ai.lab"
 hero_eyebrow: "Tools & models / Interactive lab"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One recipe timeline + one three-tool stack + one first-test record.","Time":"10–40 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want one-click finished video. This gives recipes, order and checks, not generation."}
-meta: ["Interactive lab","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Interactive lab","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Three demos: structure first, not the highlight reel
 
@@ -252,7 +255,7 @@ Negative: face swap, extra hands, garbled text, camera shake, background jump.
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

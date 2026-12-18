@@ -34,9 +34,9 @@ sources:
 test_context: "本文用虚构教学场景演示证据链、时间码与记录表；未声称完成真实客户拍摄、观众实测或平台数据验证。"
 known_failures: "需主动检查：同意范围变化、人物临时撤回、变化未发生、采访与现场声矛盾，以及用旁白补造因果。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
-
 
 ## 制作路线
 
@@ -50,8 +50,6 @@ verified: 2026-11-28
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -173,10 +171,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 <h3>案例：8 分钟纪录短片，等来一个“变化”才开机（匿名复合复盘）</h3>
 <p>此标题用于兼容旧内容导航。本段只提供方法，不把虚构摊贩例子描述成匿名客户复盘，也不沿用其中的预算、客户成果或平台表现。可复用的是等待真实决定和逐句核对证据，不可照搬的是具体人物、时长和授权条件。</p>
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-surveyor-television-camera" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-400.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-800.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -195,4 +189,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 <li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI：国家档案馆</a> — 2026-11-28 访问。用于理解档案、来源和作品语境的术语；不用于证明本文的变化结构、时间码或观众反应。</li>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、公正性、伤害与同意等编辑原则；不是拍摄授权文件，也不替代发布地法律与平台规则。</li>
 </ul>
+
 <!-- SOURCES_END -->
+

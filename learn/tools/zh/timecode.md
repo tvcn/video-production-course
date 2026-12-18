@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S132, S139, S122]
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>单机、短片段或后期能轻松手动对齐时，不必上时间码。设备越多，同步链越容易出故障。本页把「对时」和「防漂移」当成两件独立的事：开机前 jam 一次只是起点，真正决定后期能不能一次对上的是拍了一整天之后的漂移量。把时间码当"设一次就完"，正是多机合板翻车的原因。</p>
 <!-- DIAGRAM_START -->
@@ -149,6 +150,7 @@ jam sync 只是把几台设备的时钟在某个瞬间对齐，之后每台机�
 <figcaption>图库/纪实示意，不是本页实测：时间码：多机同步。 <span class="media-credit">摄影：dan paluska · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -157,4 +159,6 @@ jam sync 只是把几台设备的时钟在某个瞬间对齐，之后每台机�
 - [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。官方入口登记于 2026-12-16。用于核对核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -30,6 +30,7 @@ sources: [S100, S104, S150]
 related: [main.method.method-no-light, main.method.method-no-script, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>别一个长镜头拍完就收工；剪辑时没有替代。</p>
 <!-- DIAGRAM_START -->
@@ -138,6 +139,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：镜头不够剪。 <span class="media-credit">摄影：Dzkouslavia · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -146,5 +148,7 @@ source_kind: sourced
 - [S150] [The Black List：The Black List](https://blcklst.com/)。官方入口登记于 2026-12-16。用于核对核对剧本评估与行业对接入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261006155709/https://blcklst.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+
 

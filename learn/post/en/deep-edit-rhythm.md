@@ -32,6 +32,7 @@ sources:
 - S60
 - S30
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Rhythm is not fast cutting; fine cut, parallel scenes and music advance on the same beat. This page joins Fine Cut: Remove the Rough Edges, Parallel Editing: When Do Two Lines Meet? and Music Editing: Let the Music Follow the Action into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: remove at least 3 named rough cuts per scene so the joins stop bitin
 | Hand-off gate of Music Editing: Let the Music Follow the Action | Single page and a third review | Do not fill every gap with music; without an exit, the entrance has no force. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -127,14 +126,6 @@ Failure contrast: if music fills every gap in step 4, its entry carries no force
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-35mm-film-on-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-35mm-film-on-edit-400.webp 640w, /assets/media/derived/photo-post-35mm-film-on-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-35mm-film-on-edit-800.webp" alt="Licensed stock context photo related to Edit rhythm: fine cut, parallel, music (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Edit rhythm: fine cut, parallel, music. <span class="media-credit">Photo: DurbeK82 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -153,4 +144,6 @@ Read [The Pacing Is Flat](https://tvcn.org/en/article/method-pacing-flat/) upstr
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
+

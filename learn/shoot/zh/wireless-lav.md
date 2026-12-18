@@ -32,6 +32,7 @@ sources:
 - S27
 - S23
 
+content_type: practical-guide
 ---
 <p>现场先扫频，避开电视台和 Wi-Fi 密集段；发射器贴近身体，接收器高于人群，天线不要贴金属。每套麦备一条有线备份，录到机身或第二录音机。</p>
 <!-- DIAGRAM_START -->
@@ -147,6 +148,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：无线领夹：藏麦与备份。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [1895：把电影史变成可执行的制作检查](https://context.tvcn.org/article/1895/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [双系统录音：合板不靠猜](https://shoot.tvcn.org/article/dual-system-sound/)。
 
@@ -154,5 +156,7 @@ sources:
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「无线麦先扫频率，再谈距离」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+
 

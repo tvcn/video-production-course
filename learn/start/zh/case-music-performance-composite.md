@@ -31,6 +31,7 @@ sources: [S148, S100, S101]
 source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型音乐表演项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可能由不同权利人控制；时码漂移、播放设备延迟、现场噪声和危险动作都会改变结果，授权表不能替代项目所在地的专业审查。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型音乐表演项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>
@@ -173,6 +174,7 @@ known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可
 <figcaption>图库/纪实示意，不是本页实测：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -181,4 +183,6 @@ known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可
 - [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

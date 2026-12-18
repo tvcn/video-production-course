@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio, ai.drama-character, ai.drama-edit]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "角色与场景连续性核对表：不让第 7 镜换一张脸"
 summary: "短剧生成到中段最容易出现衣服变款、发型跳变、光线方向反了。用一张 6 栏连续性表逐镜核对，先把参考图、光向和道具位置写死。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/drama/continuity-check/"
 legacy_path: "/drama/continuity-check/"
 translation_key: "ai.drama-continuity-check"
 hero_eyebrow: "短剧 / 质量核对"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"16 行连续性核对表 + 3 张角色定妆参考图。","时间":"45–70 分钟","花费":"¥0–80（重生成测试）","难度":"进阶","不适合":"单镜头产品特写或纯空镜短片，没有跨镜头人物连续性需求。"}
-meta: ["质量核对","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["质量核对","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 6 栏连续性表
 
@@ -105,7 +108,7 @@ meta: ["质量核对","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -126,9 +129,9 @@ meta: ["质量核对","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 具体算例
 
-例如做一条 15 秒竖屏短剧开场：第 1–3 秒给冲突动作，第 4 秒切到反应镜头，第 8 秒抛出反转，最后 4 秒留钩子；生成 2 套候选，只精修其中 1 套，记录每套的抽卡次数与耗时。
+例如第 7 镜对 16 镜短剧做连续性检查：把角色外套拉链、门框颜色和发型 3 个标记与第 3 镜参考板逐项对比；有 2 项漂移就挂参考图只重抽第 7 镜 1 次，仍漂移则改成 2 秒反应特写。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Kling official](https://klingai.kuaishou.com/)
-- [Runway official](https://dev.runwayml.com/)
+- [Kling official](https://kling.ai/quickstart/kling-4-model-user-guide)
+- [Runway official](https://docs.dev.runwayml.com/)

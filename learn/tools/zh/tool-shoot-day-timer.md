@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 天 8 小时拍摄日要完成 6 场戏，需要用 30 分钟为 1 个时间块，算清换场、吃饭和每场拍摄各占几块，留出至少 2 块缓冲。</p>
@@ -76,8 +77,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“拍摄日时间块工具第 5 场超时 1 块”，优先动作是“调度比预估复杂”，验证时看“吃掉 1 块缓冲并把最后 1 场压到 1 块”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“8 小时拆为 16 个 30 分钟块”作为第一项，配合“先把 8 小时换成 16 个 30 分钟块，标出吃饭 1 块和换场 1 块的位置。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 8 小时拆为 16 个 30 分钟块 |
 | 失效条件 | 症状：时间块和实际不符；原因：通告单没按块写；修复：把时间、块号一起发给全员。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-video-editor" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-400.webp 640w, /assets/media/derived/photo-tools-video-editor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-800.webp" alt="拍摄日时间块工具：8 小时拍 6 场的 30 分钟块 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍摄日时间块工具：8 小时拍 6 场的 30 分钟块。 <span class="media-credit">摄影：Maurice TUYISHIME · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

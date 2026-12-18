@@ -35,9 +35,9 @@ sources:
 test_context: "The 90-second case is a fictional teaching exercise for a repair brand; no real client spend, performance increase, viewing data or return is claimed."
 known_failures: "Check vague slogans, staged product displays, unsupported results, implied claims, uncleared music or fonts, and dependence on subtitles after brand identifiers are removed."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
-
 
 ## Production route
 
@@ -51,10 +51,6 @@ Follow these six stages to take "Brand Film: Make Them Believe One Sentence" fro
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
 
 ## Diagram
 
@@ -174,8 +170,6 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 <h3>Case: a 90-second brand film that needed two cities removed (anonymous composite)</h3>
 <p>This heading preserves the legacy navigation label. The paragraph does not supply or repeat an anonymous client, cities, budget or outcomes; the 90-second repair exercise is explicitly fictional. Removing cities and spectacle unrelated to human evidence is reusable. The specific setting, brand promise and authorization conditions are not.</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-studio-wien-schautv-schau-aktuell" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-400.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp" alt="Licensed stock context photo related to Brand Film: Make Them Believe One Sentence (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Brand Film: Make Them Believe One Sentence. <span class="media-credit">Photo: Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -194,4 +188,6 @@ Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tv
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.</li>
 <li>[S42] <a href="https://www.khanacademy.org/partner-content/pixar">Pixar in a Box: Storytelling</a> — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices; not a source for brand strategy, pricing or marketing performance.</li>
 </ul>
+
 <!-- SOURCES_END -->
+

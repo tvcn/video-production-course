@@ -31,6 +31,7 @@ sources:
 - S42
 - S43
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Good dialogue does not say the inner truth; a character says one thing and does another. This page joins Subtext: The Thing Under the Line, Monologue: Give It a Listener and a Block and Ensemble Scene: Give Everyone a Task into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -63,8 +64,6 @@ Conclusion: 1 listener cannot leave and shows a visible reaction; the speaker do
 | Hand-off gate of Ensemble Scene: Give Everyone a Task | Single page and a third review | Do not line up extras waiting for lines; an empty background makes the space false. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -126,12 +125,6 @@ Failure contrast: if viewers know the hidden meaning in step 2 without watching 
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
 <figure class="article-photo" data-media-id="photo-story-color-video-camera-jvc-ky2000-used-by-tvn" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-400.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp" alt="Licensed stock context photo related to Dialogue subtext: one person can play (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue subtext: one person can play. <span class="media-credit">Photo: Sfs90 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -149,4 +142,6 @@ Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) u
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+
 <!-- SOURCES_END -->
+

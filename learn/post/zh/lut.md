@@ -33,6 +33,7 @@ sources:
 - S25
 - S30
 - S30
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别把 LUT 当修复工具；它只会把问题染成统一的颜色。</p>
@@ -114,8 +115,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「LUT：起点不是终点」这一个问题”，优先动作是“套 LUT 前先把曝光和白平衡做平。”，验证时看“套 LUT 前素材曝光正确、白平衡中性”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“套 LUT 前先把曝光和白平衡做平。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -130,8 +129,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“套 LUT 前先把曝光和白平衡做平”；记下一个时间码和一处差异，再决定是否保留。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-indomix-sound-engineer" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-indomix-sound-engineer-400.webp 640w, /assets/media/derived/photo-post-indomix-sound-engineer-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-indomix-sound-engineer-800.webp" alt="LUT：起点不是终点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="755" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -151,5 +148,6 @@ sources:
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「调色验收记录」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210132759/https://acescentral.com/)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「节点顺序」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

@@ -31,8 +31,8 @@ sources:
 - S31
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>For a one-light interview, put the softbox 45 degrees to one side, place a reflector 1 m on the other side, and set camera white balance before a 10-second test.</p>
 <p>One light is enough only when soft area, bounce position and colour temperature agree. This page joins One-Light Portrait: Direction First, Softbox: Size Decides Softness and Reflector: Five Surfaces, One Job into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -52,7 +52,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: set a single-light portrait and leave a record another person can use to reproduce the same shadow direction. Conclusion: set the input with the light at 45 degrees and one metre from the face with its position logged, run one minimal action with the nose shadow clearly showing light direction, and judge hand-off with softbox size chosen only after direction is confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -65,10 +64,7 @@ Task: set a single-light portrait and leave a record another person can use to r
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet.
 2. Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.
@@ -77,7 +73,6 @@ This page is for creators who know the three single pages and need to join them 
 5. Archive the angle, distance, softbox size and reflector surface so the next person can place the light.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. The light stays at 45 degrees and one metre from the face; the same softbox shoots once at 0.8 m and once at 1.5 m, with white reflector first and gold second.
 
@@ -124,16 +119,9 @@ Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-one-light-kit-record.en.md" download>Download the One-light kit: softbox, reflector, colour record template (Markdown)</a> The template carries this page's own fields: the 45-degree position and one-metre baseline, the observed nose-shadow direction, two frames at 0.8 m and 1.5 m, catchlight size change, and the white versus gold white-balance record. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sony-pcm-7030-of-dr-20111102a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-400.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp" alt="Licensed stock context photo related to One-light kit: softbox, reflector, colour (not a test of this page)" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +140,6 @@ Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstre
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

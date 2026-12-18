@@ -34,6 +34,7 @@ sources:
 - S52
 - S53
 - S32
+content_type: practical-guide
 ---
 <p>稳定器调平顺序：锁轴、装相机、调前后和左右、看三轴是否都停在任意角度。每次换镜头或加滤镜都要重调；不平衡的电机耗电、发热、抖动。</p>
 <!-- DIAGRAM_START -->
@@ -159,6 +160,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：稳定器调平：开机前五分钟。 <span class="media-credit">摄影：-stk · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/)，横向读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)。
 
@@ -167,5 +169,7 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先断电、再调平，最后装镜头」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「调平顺序：先锁轴，再开机」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

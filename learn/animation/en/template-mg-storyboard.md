@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: before producing a motion-graphics film, use one board to split 30 seconds into three 10-second scenes and log the entry second and motion for four layers in each scene.</p>
@@ -77,8 +78,6 @@ Conditions: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 3 x 10 seconds = 30 s
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A number cell in the MG storyboard is empty", with "The copy is not defined yet" as the first action and "Add one concrete number and entry second before continuing" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Header states 30 seconds, 3 scenes, 25fps" and note the date, conditions and observed result while running "Fill the header with title, 30 seconds, 3 scenes and 25fps; reserve one four-layer block per scene.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Header states 30 seconds, 3 scenes, 25fps |
 | Failure condition | Symptom: Board seconds disagree with timeline; Cause: Seconds were estimated at 30fps; Fix: Recalculate at 25fps and update the board. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-storyboard-iv-n-l-pez-fuente" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-400.webp 640w, /assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-800.webp" alt="Licensed stock context photo related to Motion-graphics storyboard: a 3-scene, 4-layer template (not a test of this page)" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Motion-graphics storyboard: a 3-scene, 4-layer template. <span class="media-credit">Photo: Iván López Fuente · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

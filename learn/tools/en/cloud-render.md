@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.cob-light, tools.tutorial.color-checker, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing. This page treats upload, render, and download-and-rerun as three separate bills: measure real upstream first, price one test shot second, then count reruns and final download. Time is only saved when all three are accounted for — looking at price per frame alone is how upload and iterations eat the saving.</p>
 <!-- DIAGRAM_START -->
@@ -163,10 +164,13 @@ Experience page. An AI-assisted desk review of the page Cloud Render: Cost and T
 <figcaption>Stock/documentary context photo, not a test of this page: Cloud Render: Cost and Transfer. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Render Budget](https://animation.tvcn.org/en/article/deep-render-budget/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of "Cloud Render: Cost and Transfer", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

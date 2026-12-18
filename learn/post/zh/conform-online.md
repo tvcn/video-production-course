@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.cutting-points, post.deep.deep-asset-management, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -122,8 +123,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“XML 打开后时长对了，但每个变速镜头取错帧”，优先动作是“导出前把变速和嵌套拍平”，验证时看“逐镜检查源文件、入出点、速度、变换后帧号一致。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“120% 变速镜头回批后全部取错帧：导出前未把变速与嵌套拍平，也没留 handles；修复：套底前拍平嵌套与变速，或按剪辑软件官方流程烘焙并保留 handles。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“EDL/XML 的时码、帧率、reel 能对上。”作为第一项，配合“导出前把变速、嵌套与转场拍平，或按剪辑软件流程烘焙并保留 handles。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -135,10 +134,6 @@ source_kind: sourced
 <p>低成本：单机回批 + 基础核对，¥2,000–5,000。中成本：完整套底、调色、VFX 回批、版本输出，¥5,000–20,000。高成本：多机位、多版本、HDR、字幕/片头分离，¥20,000–60,000+。</p>
 
 <ul><li>EDL/XML 的时码、帧率、reel 能对上。</li><li>每个剪辑点至少 12 帧 handles。</li><li>逐镜检查源文件、入出点、速度、变换。</li><li>VFX 版本与母版分开。</li><li>母版唯一，平台版可追溯。</li><li>交付前完整看一遍母版。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-post-production-studio-4038854593" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-400.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-800.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +153,6 @@ source_kind: sourced
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「母版与版本：命名比软件重要」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「先判断：什么时候需要 Online」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「回批：EDL/XML 只是地址，不是素材」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

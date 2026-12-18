@@ -32,6 +32,7 @@ sources:
 - S29
 - S57
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。 本页把「3-2-1 备份：当天做完」「NAS：团队共享」「LTO 归档：长期冷备」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -51,7 +52,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：把一天拍下来的卡，在收工当天变成三份能找到、能核对的拷贝，交出一份别人能照着找到的记录。
 
 结论：输入以「当天完成三份拷贝，文件数一致」锁定；动作以「使用两种介质，其中一份在异地或云端」检查；交接以「卡格式化发生在三份确认之后」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -70,7 +70,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 把卡上的文件数记为 N，先在机器上抽一段确认能正常回放；N 没记下就不格式化卡。
 2. 当天做三份拷贝：工作盘一份、第二块盘一份、异地或云端一份，每份各自数出文件数。
 3. 三份文件数都等于 N 才继续；少一个就先查缺的是哪一个文件，补齐后重数三份。
@@ -79,7 +78,6 @@ source_kind: sourced
 6. 1 TB 的 LTO 只做长期归档；三份确认后才格式化卡，让下一个人按记录独立找到三份。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是一张 1 TB 的卡；文件数记为 N，3 份拷贝、2 种介质。N 由现场实际清点得出，不预设数量。
 
@@ -127,16 +125,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-backup-321-record.zh.md" download>下载3-2-1 备份：从卡到异地记录模板（Markdown）</a> 模板包含本页专属字段：卡上文件数 N、三份拷贝各自的文件数与存放位置、介质种类、异地或云端标记、写权限分配、卡格式化时点。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-vision-mixer-22114818135" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vision-mixer-22114818135-400.webp 640w, /assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp" alt="3-2-1 备份：从卡到异地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,4 +147,6 @@ source_kind: sourced
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+
 <!-- SOURCES_END -->
+

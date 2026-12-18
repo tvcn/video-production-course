@@ -1,4 +1,7 @@
 ---
+related: [ai.models-h3.en, ai.models.en, ai.models-wan-ltx.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Seedance 2.5 vs Kling 4.0: 30 seconds, action, and character consistency"
 summary: "Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodies, 4K mode and lip sync. The right question is not 'which is stronger' but 'which shot is this'."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/models/seedance-kling/"
 legacy_path: "/en/models/seedance-kling/"
 translation_key: "ai.models-seedance-kling"
 hero_eyebrow: "Tools & models / Model guide"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"18 clips + a comparison table + cost per usable second.","Time":"3–5 hours","Cost":"¥80–250","Level":"Intermediate","Not for":"You only watched a demo and want to commit to an annual plan."}
-meta: ["Model guide","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Model guide","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Capability table
 
@@ -102,7 +105,7 @@ Realistic, low saturation, no text/logo. 3 attempts each.
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -127,7 +130,7 @@ A common misconception is reading the longest duration and highest resolution as
 
 ## Worked example
 
-For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.
+For example, generate the same 8-second action shot—one actor running three steps and turning—in Seedance 2.5 and Kling 4.0; score identity, foot contact and turnaround smoothness from 1–5, and send the shot only to the model scoring at least 4 on identity and 3 on motion.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

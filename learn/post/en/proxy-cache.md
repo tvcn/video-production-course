@@ -35,6 +35,7 @@ sources:
 - S35
 - S29
 - S60
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A proxy is a low-resolution copy for editing; a cache is a preview file generated for playback. Deleting cache does not lose media; deleting proxies takes the timeline offline. Keep them in separate folders.</p>
@@ -108,11 +109,7 @@ Worked example: 4K footage at 400 Mbps transcoded to 40 Mbps proxies is 10% of t
 
 <a href="../../assets/templates/proxy-cache-record.en.md" download>Download the Proxy and Cache: Do Not Fill the Drive First work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not let a cleaner app delete "media cache" in one click", with "Put proxies and cache on a second SSD." as the first action and "Proxies and cache sit on the second drive and the edit drive still has free space" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -127,8 +124,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Put proxies and cache on a second SSD.". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe-400.webp 640w, /assets/media/derived/photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe-800.webp" alt="Licensed stock context photo related to Proxy and Cache: Do Not Fill the Drive First (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -148,5 +143,6 @@ Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.t
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Proxies and cache are different things" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

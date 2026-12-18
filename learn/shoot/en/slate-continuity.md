@@ -33,6 +33,7 @@ related: [shoot.production.shot-list, shoot.art.prop-continuity, post.editing.fi
 test_context: "Record-flow review on 2026-11-28: a teaching record with one scene across two shoot days, two setups and three takes was used to check numbering, action boundaries, preferred ranges and write-back. Scene, dates, files and states are fictional teaching assumptions; no camera, editing software or live set was tested."
 known_failures: "Known failures: duplicate take numbers; \"same as before\" survives a new shoot day; files are not logged; references have no version; changes do not reach camera, wardrobe, props and editorial; preferred entries lack action ranges; records are reconstructed from memory; mirroring, frame or timecode bases differ."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -160,8 +161,6 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 
 Experience page. An AI-assisted desk review of the page Slate and Continuity: Make Every Take Traceable for the Edit checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-15" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp" alt="Licensed stock context photo related to Slate and Continuity: Make Every Take Traceable for the Edit (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Slate and Continuity: Make Every Take Traceable for the Edit. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -180,5 +179,5 @@ Experience page. An AI-assisted desk review of the page Slate and Continuity: Ma
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/civil-drones). Official entry registered on 2026-12-16. Checks Checks EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Build a 16-row storyboard that generation and edit can share"
 summary: "A storyboard is not a beautiful drawing. It is the execution contract between an approved script and sixteen trackable shots: fifteen fields, one timeline and no guessing at the moment of generation."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/storyboard/"
 legacy_path: "/en/drama/storyboard/"
 translation_key: "ai.drama-storyboard"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"storyboard-record v1: fifteen field definitions, sixteen planned rows, reference register, routing decisions, risks and state history.","Time":"1–2 hours","Cost":"¥0 during planning","Level":"Beginner","Not for":"The script is not accepted, you intend to rewrite the plot while generating, or you cannot supply character and location references. Return to script or character work first."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: fifteen fields are the contract
 
@@ -238,7 +241,7 @@ Finish with items requiring human confirmation. A static review is not a generat
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

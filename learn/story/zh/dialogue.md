@@ -30,6 +30,7 @@ sources:
 - S84
 source_kind: sourced
 related: [story.directing.directing-debut, story.directing.directing-nonactors, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -211,6 +212,7 @@ related: [story.directing.directing-debut, story.directing.directing-nonactors, 
 <figcaption>图库/纪实示意，不是本页实测：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Megmegsmegs · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [影像前史：条件变成可执行检查](https://context.tvcn.org/article/deep-image-history/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
 
@@ -219,4 +221,6 @@ related: [story.directing.directing-debut, story.directing.directing-nonactors, 
 - [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界；不证明本页对白句式、45 秒预算或具体场景效果。 · 无公开快照（2026-12-16 查询）
 - 经验边界：本页提供的是可复用写作与排练方法，不声称来自具名客户、真实受访者或实验室测试。文中的办公室、人物、台词、时长与反应均为 TVCN 编写的演示条件。
 - 采用前应在自己的剧本、演员和片长条件下重新读稿；需要舞台训练、声音表演或特定戏剧体系时，另查对应专业资料。
+
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Vertical Drama Hook: Conflict First, Context Second"
 summary: "Vertical viewers may swipe at second two. Do not open with a title card or scenery: start on a visible conflict, an odd action or a line with a cost, then supply relationships by seconds four to eight."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/vertical-hook/"
 legacy_path: "/en/drama/vertical-hook/"
 translation_key: "ai.drama-vertical-hook"
 hero_eyebrow: "Drama / Drama craft"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"Three hook scripts plus one eight-shot opening storyboard.","Time":"40–60 minutes","Cost":"30–120 CNY for generation tests","Level":"Beginner","Not for":"Brand mood films or slow documentary shorts do not need conflict in the first three seconds; do not force this recipe."}
-meta: ["Drama craft","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Drama craft","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Three hook types that work
 
@@ -91,7 +94,7 @@ Big title cards, city aerials, a slow walk toward camera, two seconds of black o
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -112,9 +115,9 @@ The common failure is character and screen-direction drift by shot 2; the miscon
 
 ## Worked example
 
-For example, build a 15-second vertical drama opening as 4 beats: conflict action at 0–3s, reaction shot at 4s, reversal at 8s, and a 4-second hook at the end; generate 2 candidate versions, polish only 1, and log the attempts and time per version.
+For example, cut two 3-second openings for the same 15-second episode: A starts with the slap, B starts with the line “She is not my sister.” Show both to 5 viewers, keep the version that makes at least 3 ask who she is, then lock the rest of the cut.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Kling official](https://klingai.kuaishou.com/)
-- [MiniMax](https://www.minimax.io/)
+- [Kling official](https://kling.ai/quickstart/kling-4-model-user-guide)
+- [MiniMax](https://platform.minimax.io/docs/guides/video-generation)

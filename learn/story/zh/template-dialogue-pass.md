@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：把一场 400 字对白压到 280 字以内，同时保留人物目标和结尾变化；需要 3 轮删改记录，每轮写清删了多少字和为什么。</p>
@@ -76,8 +77,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“对白精修记录表第 1 轮只删了 10 字”，优先动作是“满篇都是重复解释”，验证时看“标出 3 条已知信息并删到 360 字以内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“记录表含 3 轮删改及每轮前后字数”作为第一项，配合“第 1 轮读 2 遍，标出重复已知信息，删到 360 字以内并写 1 条删除理由。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 | 观测结果 | 记录表含 3 轮删改及每轮前后字数 |
 | 失效条件 | 症状：删掉关键信息；原因：把道具线索当废话；修复：恢复该句并改删另一句解释。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-photo-leica-24x36-camera-1965-touring-club-italiano" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-400.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1066" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：对白精修记录表：3 轮删改把 400 字压到 280 字。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

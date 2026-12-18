@@ -29,6 +29,7 @@ deep_minutes: 9
 sources: [S127, S112, S120, S119]
 related: [tools.tutorial.set-mediabay, tools.capability.shotgun-mic, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -191,6 +192,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：示波器监视：曝光与色彩。 <span class="media-credit">摄影：Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -200,4 +202,6 @@ source_kind: sourced
 - [S119] [Shure：Shure 用户指南](https://pubs.shure.com/guide/)。官方入口登记于 2026-12-16。用于核对核对动圈、电容与无线话筒使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

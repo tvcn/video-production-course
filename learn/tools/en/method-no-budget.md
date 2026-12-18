@@ -35,6 +35,7 @@ sources:
 - S20
 - S04
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Zero budget can shoot a small space, few characters, natural light, short runtime. Compress the script to one room, two people, one afternoon; do not keep five locations and call it low budget.</p>
 <!-- DIAGRAM_START -->
@@ -136,8 +137,6 @@ Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot fini
 
 <a href="../../assets/templates/method-no-budget-record.en.md" download>Download the Your Budget Is Zero work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li><li>Apply the Your Budget Is Zero check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Your Budget Is Zero exercise so another person can repeat it.</li></ul>
@@ -157,8 +156,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Three unaffordable things cut first</li><li>Scenes written around the room</li><li>One window or one practical only</li><li>Shoot in the stable light window</li><li>Block and bounce instead of buying</li><li>White balance and exposure locked</li><li>Wired mic or phone close to subject</li><li>Three times of day separate the room</li><li>The limit becomes visible style</li><li>Savings spent on one visible detail</li></ul><p>Zero budget is not no conditions. It is writing the conditions into the script so the film admits what it is from the first second.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-400.webp 640w, /assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-800.webp" alt="Licensed stock context photo related to Your Budget Is Zero (not a test of this page)" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Your Budget Is Zero. <span class="media-credit">Photo: [w.] · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -172,5 +169,6 @@ Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/a
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no budget, change scale, not standards" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
 

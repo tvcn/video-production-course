@@ -35,6 +35,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>A waveform shows where brightness sits: black on the left, white on the right. Check whether skin sits slightly above the middle, then whether highlights touch the top and shadows pile at the bottom. A shot can average correctly and still leave the face in black.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0
 
 <a href="../../assets/templates/waveform-record.en.md" download>Download the Waveform: Exposure You Can Measure work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Skin sits between 55 and 65 IRE with no flat white patch.</li><li><strong>2.</strong> Sky or window still holds detail and the trace does not sit on the ceiling.</li><li><strong>3.</strong> When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
@@ -137,8 +136,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Check whether highlights touch the top of the waveform</li><li>Then check where skin sits</li><li>Read overall brightness last</li><li>Match exposure across the whole scene</li><li>Recheck after every camera move</li><li>Recheck after every lens change</li><li>Without a waveform, set zebras to ninety-five</li><li>With false color, watch purple or red for highlights</li><li>Shoot three seconds of gray card or white paper first</li><li>Play back and check the right edge of the histogram</li></ul><p>The waveform is not there to make you a technician; it is there so playback does not make you curse. One look on set saves an hour in post.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp" alt="Licensed stock context photo related to Waveform: Exposure You Can Measure (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Waveform: Exposure You Can Measure. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -157,5 +154,6 @@ Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/arti
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the distribution, not one peak" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

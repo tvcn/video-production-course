@@ -1,4 +1,7 @@
 ---
+related: [ai.workflow.en, ai.start-route.en, ai.models.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Small-Team Review and Version Naming: One 30-Minute Revision Loop"
 summary: "The worst review note is “it feels off”. Give each round three fixed questions, timecoded comments and one version number so notes land on specific shots instead of reopening the whole direction."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/workflow/team-review/"
 legacy_path: "/en/workflow/team-review/"
 translation_key: "ai.workflow-team-review"
 hero_eyebrow: "Fix & deliver / Team workflow"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One timecoded revision sheet and one newly numbered version file.","Time":"30 minutes per round","Cost":"0 CNY","Level":"Beginner","Not for":"Formal commercials needing executive sign-off or legal review should follow contract approval meetings."}
-meta: ["Team workflow","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Team workflow","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Ask only three questions per round
 
@@ -90,7 +93,7 @@ Rewrite “the pace feels slow” as “00:08-00:12 has a four-second wide; trim
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -107,5 +110,5 @@ Once review is stable, see export settings and QC rules at /en/deliver/export/.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Adobe](https://www.adobe.com/)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [Blackmagic Design](https://www.blackmagicdesign.com/products/davinciresolve)

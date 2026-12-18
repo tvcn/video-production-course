@@ -31,6 +31,7 @@ deep_minutes: 9
 related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoot.camera.composition]
 test_context: "编辑复核：逐项核对双方目标、阻力、代价、升级和示例因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：未量化观众理解效果；类型、文化和制作规模会改变有效冲突强度；外部课程不证明本文示例；三幕比例、片长和现场安全须另按项目确认。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -160,6 +161,7 @@ known_failures: "已知限制：未量化观众理解效果；类型、文化和
 <figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：John Moffat · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)。
 
@@ -167,4 +169,6 @@ known_failures: "已知限制：未量化观众理解效果；类型、文化和
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的四格、三轮升级与记录表是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只用于展示可检查的因果关系。
+
 <!-- SOURCES_END -->
+

@@ -35,6 +35,7 @@ sources:
 test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公开文档核对术语，并用构造帧表检查流程可执行性；未声明完成软件性能、客户项目或真实镜头实测。"
 known_failures: "常见失败：关键姿势读不清、breakdown 只补距离不改变速度、分层同步造成贴纸感、循环末帧速度与首帧不连续、导出帧率解释错误。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -197,6 +198,7 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 <figcaption>图库/纪实示意，不是本页实测：2D 动画：关键帧、Breakdown、循环。 <span class="media-credit">摄影：Apple arts studios-motion capture · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -205,4 +207,6 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 - [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对数字关键帧、图层时序与下游输出检查；不支撑手绘 breakdown 的绘制规则或本文的延迟帧数。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：本文的五姿势流程、分层延迟和记录字段是 TVCN 的可复用构造演练，未统计客户项目或拍摄次数，不声称来自某一真实镜头。帧数、坐标和验收步骤应按实际项目重新计算和审查。
+
 <!-- SOURCES_END -->
+

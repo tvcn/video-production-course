@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.cloud-render, tools.capability.cob-light, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits "can this camera do the job" into three repeatable self-tests instead of a spec-sheet contest.</p>
 <!-- DIAGRAM_START -->
@@ -157,10 +158,13 @@ The template has a condition sheet, a log for the three tests, failure attributi
 <figcaption>Stock/documentary context photo, not a test of this page: Cine Camera: Sensor, Mount, Codec. <span class="media-credit">Photo: Heathart · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed lens, card and one continuous 4K 60p recording; it covers the selection and use limits of "Cine Camera: Sensor, Mount, Codec", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and formats are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

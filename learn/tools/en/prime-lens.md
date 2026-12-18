@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.proxy-create, tools.delivery.publish-checklist, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For fast coverage of many shot sizes or tight spaces, a zoom is more practical; a prime is not "more professional," only more constrained. This page puts the prime's value on one verifiable thing: it makes you change position, which usually beats turning a zoom ring.</p>
 <!-- DIAGRAM_START -->
@@ -160,10 +161,13 @@ Experience page. An AI-assisted desk review of the page Prime Lens: Move Your Fe
 <figcaption>Stock/documentary context photo, not a test of this page: Prime Lens: Move Your Feet. <span class="media-credit">Photo: Runner1616 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed prime, one indoor walking exercise and three positions; it covers the selection and use limits of "Prime Lens: Move Your Feet", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two meters and 35mm figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a two-host podcast team must live-stream a 60-minute video show within a three-camera, two-mic budget, logging camera roles, audio backup and switching rhythm in a sheet.</p>
@@ -72,8 +73,6 @@ Conditions: 60 minutes, 3 cameras, 2 mics, one cut every 15 seconds. Recalc: 60 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the 60-minute live podcast test one mic is silent", with "Battery was not switched on" as the first action and "Swap batteries and play back 30 seconds to confirm waveform" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Audio and picture drift; Cause: Recorder and camera frame rates differ; Fix: Set both to 25fps and align with a clap.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three camera roles: 1 wide plus 2 close-ups, all 25fps" and note the date, conditions and observed result while running "Camera 1 takes a two-shot wide, camera 2 a medium close-up of host A and camera 3 of host B, all at 25fps.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Audio and picture drift; Cause: Re
 | Observed result | Three camera roles: 1 wide plus 2 close-ups, all 25fps |
 | Failure condition | Symptom: Audio and picture drift; Cause: Recorder and camera frame rates differ; Fix: Set both to 25fps and align with a clap. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-400.webp 640w, /assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp" alt="Licensed stock context photo related to Case breakdown: a 3-camera setup for a 60-minute live podcast video (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 3-camera setup for a 60-minute live podcast video. <span class="media-credit">Photo: Frans Berkelaar · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Audio and picture drift; Cause: Re
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

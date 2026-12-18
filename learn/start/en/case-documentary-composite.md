@@ -31,6 +31,7 @@ sources: [S152, S100, S105]
 source_kind: sourced
 test_context: "This anonymised composite teaching review merges multiple similar documentary projects. People, places, clients, amounts, runtimes, equipment and outcomes are teaching assumptions; there are no real client data or effectiveness statistics."
 known_failures: "Consent can be withdrawn or unclear; masking and blurring do not remove every re-identification risk; unrepeatable events can lack picture or sound; interview, music and archive clips may lack editing or distribution permission."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption.</p>
@@ -156,8 +157,6 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 
 Experience page. An AI-assisted desk review of the page Documentary case: ninety minutes that cannot be repeated checked the conclusion and limits sections, 4 boundary bullets, 40 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="Licensed stock context photo related to Documentary case: ninety minutes that cannot be repeated (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Documentary case: ninety minutes that cannot be repeated. <span class="media-credit">Photo: Wistula · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,5 +174,5 @@ Experience page. An AI-assisted desk review of the page Documentary case: ninety
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S29
 - S13
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Delivery is not one export; master, QC and platform specs must align once or the launch comes back. This page joins Mastering: One File to Rule the Delivery, QC: Black Frames, Frozen Frames, Dead Audio and Platform Deliverables: One Master, Many Safe Areas into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: the root holds 1 master file named with date and version; every plat
 | Hand-off gate of Platform Deliverables: One Master, Many Safe Areas | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -127,12 +126,6 @@ Failure contrast: if centre cropping leaves only half the product in step 3, ret
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
 <figure class="article-photo" data-media-id="photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-400.webp 640w, /assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi-800.webp" alt="Licensed stock context photo related to Master delivery: master, QC, platform (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Master delivery: master, QC, platform. <span class="media-credit">Photo: W.carter · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -151,4 +144,6 @@ Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/p
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
+

@@ -35,6 +35,7 @@ related:
 - post.color.hdr
 - main.playbook.spine-phone-75s
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 纪录单集要跟完面包房的真实夜班，在 18 天里积累 40 条关键场景并控制粗剪节奏。 现场条件写着：只能在真实夜班跟拍且不能安排重演；现有资源约 120000 元预算、18 次排期、40 条镜头和 9 个岗位，最终交付是45 分钟纪录单集与 1 份素材授权台账。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>；<a href="https://post.tvcn.org/article/hdr/">HDR：先有 HDR 的素材和监看</a>；<a href="https://main.tvcn.org/article/spine-phone-75s/">贯通主干：7 天用手机做一条 75 秒短片</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

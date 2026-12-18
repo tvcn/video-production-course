@@ -34,6 +34,7 @@ sources:
 - S41
 - S42
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Subtext is saying A while wanting B; the director makes B visible.</p>
@@ -107,11 +108,7 @@ Worked example: a 2 pages scene of 120 words per page has 240 words; cut 30% of 
 
 <a href="../../assets/templates/subtext-record.en.md" download>Download the Subtext: The Thing Under the Line work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Subtext: The Thing Under the Line", these three moves make it worse", with "Give each line a hidden action: she says "whatever" and closes the menu" as the first action and "Every key line has a contradicting or offsetting action." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -124,7 +121,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every key line has a contradicting or offsetting action.</li><li><strong>2.</strong> The actor plays the hand and body, not the hidden line aloud.</li><li><strong>3.</strong> The audience can name what is said and what is actually wanted.</li></ul>
 
 <ul><li>Every key line has a contradicting or offsetting action.</li><li>The actor plays the hand and body, not the hidden line aloud.</li><li>The audience can name what is said and what is actually wanted.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Subtext: The Thing Under the Line"; start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the cluster-level judgement, then return here.
 
@@ -148,5 +144,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

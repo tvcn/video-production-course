@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.field-monitor, tools.capability.field-recorder, shoot.camera.exposure]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Check in order: face at acceptable brightness, windows and lamps not clipped, shadows holding detail. When all three cannot coexist, protect the face, then highlights; shadows may go under.</p>
@@ -102,11 +103,7 @@ Conditions: Check exposure in order: waveform for distribution
 
 <a href="../../assets/templates/exposure-check-record.en.md" download>Download the Exposure Check: Waveform, Zebra, False Color work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes ""Correct exposure" is not one number.", with "Shoot a ten-second test before the first take." as the first action and "Waveform: skin at 60–75%, white wall under 95%." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Waveform, zebra, and false color are all checked in a ten-second test.</li><li><strong>2.</strong> Highlights stay below the waveform ceiling and faces sit within 95 percent zebra.</li><li><strong>3.</strong> The first take rolls only after all three pass, with a test file.</li></ul>
 
 <ul><li>Waveform, zebra, and false color are all checked in a ten-second test.</li><li>Highlights stay below the waveform ceiling and faces sit within 95 percent zebra.</li><li>The first take rolls only after all three pass, with a test file.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Exposure Check: Waveform, Zebra, False Color"; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
 
@@ -149,8 +145,6 @@ Experience page. An AI-assisted desk review of the page Exposure Check: Waveform
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-dj-rupture-lecture-demo-in-chattanooga" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-400.webp 640w, /assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-800.webp" alt="Licensed stock context photo related to Exposure Check: Waveform, Zebra, False Color (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Exposure Check: Waveform, Zebra, False Color. <span class="media-credit">Photo: Michael Miller · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +161,6 @@ Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibili
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Exposure Check: Waveform, Zebra, False Color", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

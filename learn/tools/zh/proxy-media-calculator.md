@@ -35,6 +35,7 @@ related:
 - post.sound.sound-post-workflow
 - main.article.main-shoot-day-contingency
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 4K 原片还没开拍就可能塞满硬盘，先在剪辑前把代理、缓存和备份四个数字算清。 现场条件写着：代理长边不超过 1280 且必须保留原始时间码；现有资源约 0 元预算、1 次排期、4 条镜头和 2 个岗位，最终交付是一张含原片、代理、缓存和备份的硬盘规划表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>；<a href="https://post.tvcn.org/article/sound-post-workflow/">声音后期：从对白到终混的顺序</a>；<a href="https://main.tvcn.org/article/main-shoot-day-contingency/">拍摄日意外预案：下雨、设备坏、演员迟到各留几小时</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

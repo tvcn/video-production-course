@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S134, S127, S131]
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>只拍低码率照片或短视频时，不必为最高规格付钱。卡的速度超过机身写入上限，多出的钱不会变成画质。本页把「峰值速度」和「持续写入」当成两件独立的事：先看机身写入上限，再测持续写入会不会掉，最后算一天素材量的容量。三项各自成立，这张卡才算能用——混在一起看广告数字，最容易在长镜头中途停下来。</p>
 <!-- DIAGRAM_START -->
@@ -154,6 +155,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：CFexpress 卡：速度与发热。 <span class="media-credit">摄影：WillThomas · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -162,4 +164,6 @@ source_kind: sourced
 - [S131] [B&H：B&H Explora](https://www.bhphotovideo.com/explora)。官方入口登记于 2026-12-16。用于核对核对摄影器材选购与技术入门文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

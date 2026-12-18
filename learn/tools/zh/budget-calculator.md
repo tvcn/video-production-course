@@ -30,6 +30,7 @@ sources: [S127, S132, S97, S144]
 related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.camera.axis-line]
 source_kind: sourced
 known_failures: "比例可能不符合真实报价结构；税费、汇率、现金流、押金与变更审批未纳入计算；示例不能当作市场报价或结算结果。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -186,6 +187,7 @@ known_failures: "比例可能不符合真实报价结构；税费、汇率、现
 <figcaption>图库/纪实示意，不是本页实测：预算计算器：四块怎么分。 <span class="media-credit">摄影：Amuzujoe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -195,4 +197,6 @@ known_failures: "比例可能不符合真实报价结构；税费、汇率、现
 - [S144] [Tilta：Tilta 支持](https://tilta.com/support/)。官方入口登记于 2026-12-16。用于核对核对套件、供电与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

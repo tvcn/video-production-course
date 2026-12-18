@@ -31,6 +31,7 @@ sources: [S102, S148, S97]
 source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar food-film projects; durations, ingredient batches, equipment, budget and outcomes are teaching assumptions, with no real client data, taste test or effectiveness statistics."
 known_failures: "Water release, light colour, display colour and microphone placement can alter results; a passing image does not establish food safety, and the page's timing lines cannot replace local food rules."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All timing, batches and settings demonstrate production decisions only.</p>
@@ -159,8 +160,6 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 - Twenty minutes is this page's shooting-freshness line, not a food-safety deadline; storage, temperature and allergen control must follow local rules.
 - Final acceptance uses actual files, batch records, colour references and target playback. This page has no real client data, taste evaluation, distribution outcome or success rate.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp" alt="Licensed stock context photo related to Food case: colour, freshness and thirty seconds (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Food case: colour, freshness and thirty seconds. <span class="media-credit">Photo: MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -178,5 +177,5 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 - [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

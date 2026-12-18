@@ -31,6 +31,7 @@ deep_minutes: 9
 sources: [S127, S128, S124]
 related: [tools.capability.nd-gel, tools.tutorial.night-practical, shoot.camera.nd-filter]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Fix aperture and ISO, then slow the shutter to the target; the needed reduction is ND stops = log2(current shutter ÷ target shutter) . From 1/50 to 1/200 is four times less light, so two stops.</p>
@@ -116,11 +117,7 @@ Recompute: start at 1/50, f/2.8 and ISO 100, fit 2 stops of ND, record 30 second
 
 <a href="../../assets/templates/nd-calculator-record.en.md" download>Download the ND Calculator: Change Filters Without Guessing work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "After fitting ND the frame has a colour cast, vignette or long-exposure noise", with "Treat the number as a starting point; shoot a test clip for cast and vignette" as the first action and "Playback shows acceptable exposure, colour and corners, not just a correct number" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -129,7 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Check
 
 <ul><li>Shutter, aperture, and ISO match the on-set settings.</li><li>Ambient EV is measured, not guessed.</li><li>Calculated ND stops match the filter and exposure lands on target.</li><li>Apply the ND Calculator: Change Filters Without Guessing check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the ND Calculator: Change Filters Without Guessing exercise so another person can repeat it.</li></ul>
-
 
 > Intent split: this page covers the practical details of "ND Calculator: Change Filters Without Guessing"; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
 
@@ -143,8 +139,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 Experience page. An AI-assisted desk review of the page ND Calculator: Change Filters Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-audio-mixers-musicvox" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixers-musicvox-400.webp 640w, /assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp" alt="Licensed stock context photo related to ND Calculator: Change Filters Without Guessing (not a test of this page)" width="1280" height="773" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: ND Calculator: Change Filters Without Guessing. <span class="media-credit">Photo: AKX_ from Finland · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -157,6 +151,5 @@ Experience page. An AI-assisted desk review of the page ND Calculator: Change Fi
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 - [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

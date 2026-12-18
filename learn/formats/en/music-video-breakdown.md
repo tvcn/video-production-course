@@ -32,6 +32,7 @@ sources:
 - S42
 - S14
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -56,8 +55,6 @@ Follow these six stages to take "Music Video Breakdown: Map Song Structure to Im
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
@@ -110,8 +107,6 @@ Conclusion:A nine-beat breakdown of a three-and-a-half-minute music video: intro
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
 Conditions: A nine-beat breakdown of a three-and-a-half-minute music video: intro motif
 
 | Step | Operation | Observable result |
@@ -140,16 +135,12 @@ This page solves one concrete problem and does not replace other pages
 
 <a href="../../assets/templates/music-video-breakdown-record.en.md" download>Download the Music Video Breakdown: Map Song Structure to Image work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-music-video-breakdown-deep-check">
   <img src="/images/diagrams/en/formats-music-video-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Every line changes location so the verse has no breathing space", with "0:30–0:50" as the first action and "Verse gives space, not a new location per line." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -158,8 +149,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>A repeatable motif in the first ten seconds.</li><li>Verse gives space, not a new location per line.</li><li>Pre-chorus narrows framing/space.</li><li>First chorus escalates through action.</li><li>Bridge holds one long take/still.</li><li>Final chorus puts three motifs in one frame.</li><li>Outro returns to the first motif, changed.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-400.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp" alt="Licensed stock context photo related to Music Video Breakdown: Map Song Structure to Image (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -178,5 +167,6 @@ Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

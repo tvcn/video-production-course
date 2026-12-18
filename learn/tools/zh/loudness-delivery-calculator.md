@@ -35,6 +35,7 @@ related:
 - post.delivery.qc
 - main.case.case-food-composite
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 平台交付最常见的退稿不是画面而是响度超线，所以需要把目标、实测和增益差值一次算清。 现场条件写着：不得改变对白清晰度且只能做线性增益与轻量限幅；现有资源约 0 元预算、1 次排期、8 条镜头和 2 个岗位，最终交付是带响度报告的平台交付母版。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/child-actors/">拍孩子：给任务，不给指令</a>；<a href="https://post.tvcn.org/article/qc/">技术检查：黑帧、静帧、断音</a>；<a href="https://main.tvcn.org/article/case-food-composite/">美食案例：色彩、时效与三十秒</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

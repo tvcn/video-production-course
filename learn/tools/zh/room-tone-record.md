@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.scope-monitor, tools.tutorial.set-mediabay, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>房间声不是静音，是空间底噪。每个主要机位录 30 秒：所有人不动、不说话的同一麦克风、同一增益。剪辑时用它填对白之间的缝，声音才不会突然“死掉”。</p>
@@ -103,8 +104,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“房间声不能修掉对白里的噪声。它只提供连续底噪”，优先动作是“每场录 30 秒。”，验证时看“每个场景都有 30 秒环境声文件。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“每场录 30 秒。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -113,7 +112,6 @@ source_kind: experience
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每个场景都有 30 秒环境声文件。</li><li><strong>2.</strong> 录制时全组静止，没有脚步和说话。</li><li><strong>3.</strong> 回放里没有空调或冰箱的持续低频。</li></ul>
 
 <ul><li>每个场景都有 30 秒环境声文件。</li><li>录制时全组静止，没有脚步和说话。</li><li>回放里没有空调或冰箱的持续低频。</li></ul>
-
 
 > 意图分工：本页负责「环境音录制：三十秒规则」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。
 
@@ -141,8 +139,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-400.webp 640w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-800.webp" alt="环境音录制：三十秒规则 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：环境音录制：三十秒规则。 <span class="media-credit">摄影：Stephan Ridgway from Sydney, Australia · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -159,5 +155,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 7 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「环境音录制：三十秒规则」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。
+
 <!-- SOURCES_END -->
 

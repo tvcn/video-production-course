@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-light-led, tools.guide.buy-monitor, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -61,8 +62,6 @@ Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses chec
 
 ## Worked example
 
-Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
-
 | Check | Pass line | Record |
 |---|---|---|
 | Color rendering | Natural skin tone, no green or magenta cast | 4K face playback |
@@ -70,8 +69,6 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Color temperature | No color jump between two lights in the same scene | Two-light comparison |
 | Noise | 1 No fan noise at the tested distance | 30 seconds of sync sound |
 | Light control | Can achieve two:1–4:1 Lighting ratio | Diffusion/flags |
-
-Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 <!-- RECALC_CHECK -->
 <p>Recalculation check: substitute the 800, 1, 30, 1, 4, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
@@ -89,18 +86,12 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 <a href="../../../assets/templates/buy-light-kit-record.en.md" download>Download the Buying a Light Kit: Soft Before Bright check record (Markdown)</a>
 
-The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
-
 <h2>First decision: which link is missing</h2><p>Buy one large soft source plus a reflector/diffusion, then a second light. The first light must dim, hold color, and run quiet. On a budget, solve direction and softness on a face before buying color effects.</p><p><strong>Fits:</strong></p><ul><li>Interview/voiceover, one or two</li><li>Indoor product, controlled ratio</li><li>Small crew, fast setup</li></ul><p><strong>Does not fit:</strong></p><ul><li>Large events needing high output</li><li>Bright exteriors needing power</li><li>Complex color effects</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Put the light through a softbox on a face. Shoot normal skin, shadow side, and highlight. Record 30 seconds of sync sound for fan noise. Put two lights at the same temperature on one wall and compare.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Color rendering</td><td>Natural skin tone, no green or magenta cast</td><td>4K face playback</td></tr><tr><td>Output</td><td>ISO 800 usable after diffusion</td><td>Light meter or waveform</td></tr><tr><td>Color temperature</td><td>No color jump between two lights in the same scene</td><td>Two-light comparison</td></tr><tr><td>Noise</td><td>1 No fan noise at the tested distance</td><td>30 seconds of sync sound</td></tr><tr><td>Light control</td><td>Can achieve two:1–4:1 Lighting ratio</td><td>Diffusion/flags</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>One COB + softbox + stand</td><td>Limited output/color</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Two COBs + softbox/grid + reflector</td><td>Battery/control extra</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Three lights, RGB, pro control, wireless</td><td>Weight and power</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>One light + reflector</li><li>Rent two COBs</li><li>Window light + diffusion</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Softbox on face in 4K</li><li>Meter ISO 800 through diffusion</li><li>Two-light color match</li><li>Record fan at 1m</li><li>Build 2:1/4:1 ratio</li></ol><figure data-media-id="tools-buy-light-kit-deep-check">
   <img src="/images/diagrams/en/tools-buy-light-kit-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skin looks green or magenta and dirty The light renders colour poorly; only peak output was compared Shoot a skin sample; if the cast shows, switch to a better-rendering light". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "First light is soft and dimmable." and note the date, conditions and observed result while running "Softbox on face in 4K". If any of the three items does not match, return to step one and write down why.
 
@@ -130,8 +121,6 @@ The typical failure on this page is "Skin looks green or magenta and dirty The l
 <h2>Boundary: brighter is not better</h2>
 <p>Too much output flattens the room and makes the subject squint. Give the face direction, then match power to aperture and distance; do not use power to solve a small-light problem.</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-portes-affiches-lumineux-leds-lille-03" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-400.webp 640w, /assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-800.webp" alt="Licensed stock context photo related to Buying a Light Kit: Soft Before Bright (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Buying a Light Kit: Soft Before Bright. <span class="media-credit">Photo: Lamiot · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -149,5 +138,6 @@ Read [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continue: lighting hub" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

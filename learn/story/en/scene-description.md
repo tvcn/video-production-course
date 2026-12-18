@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>Scene description is not novelistic atmosphere. Write "one unwashed cup on the table, another soaking in the sink," not "she feels her life out of control." The first can be shot; the second can only be acted.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 1 visible-and-audible page, 1-2 actions per paragraph, 2 objects
 
 <a href="../../assets/templates/scene-description-record.en.md" download>Download the Scene Description: Only What the Camera Can See work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every description can be shot or recorded; no interior monologue remains.</li><li><strong>2.</strong> States like anxiety or hesitation are replaced with concrete actions.</li><li><strong>3.</strong> A DP and a sound recordist can mark setups and sounds from one page.</li></ul>
@@ -139,8 +138,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>One action per paragraph</li><li>No inner adjectives</li><li>No empty mood words</li><li>Every action is filmable</li><li>Props do work on first appearance</li><li>Space relationships are clear</li><li>Light and sound are visible or audible</li><li>Blank lines between actions</li><li>Full name on first appearance</li><li>Read it once; the actor knows where the hands go</li></ul><p>A scene description is not prose; it is a construction drawing for the camera and the actor.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-400.webp 640w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp" alt="Licensed stock context photo related to Scene Description: Only What the Camera Can See (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene Description: Only What the Camera Can See. <span class="media-credit">Photo: Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -158,5 +155,6 @@ Read [Montage: Shots Learned to Mean](https://context.tvcn.org/en/article/montag
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write only what the camera can see and hear" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

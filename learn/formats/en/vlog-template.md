@@ -35,6 +35,7 @@ sources:
 - S15
 - S29
 - S14
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A vlog template runs departure, encounter, change; the change can be small but must happen.</p>
@@ -104,8 +105,6 @@ Recompute: a vlog in 60 seconds runs 3 sections (depart, encounter, change), giv
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "An aerial landscape opens the vlog and the reason for the trip is missing", with "Open with one line: why this place, this time" as the first action and "The first five seconds state a reason, not a skyline" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with the reason for departure.". If any of the three items does not match, return to step one and write down why.
@@ -123,10 +122,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Reusable output
 
 <a href="../../assets/templates/vlog-template-record.en.md" download>Download the vlog template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-radio-mart-broadcast-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-radio-mart-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-800.webp" alt="Licensed stock context photo related to Vlog Template: Go, Meet, Change (not a test of this page)" width="1280" height="833" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +141,6 @@ Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlo
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

@@ -34,6 +34,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>The ending does not explain the choice; it shows the first consequence. If she stays, show her setting down the bag. If she leaves, show the door closing behind her. Stop after the action and let the audience supply the sentence.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Final decision: 15 seconds in 2 shots, 3 viewers naming the choice, 0 explanator
 
 <a href="../../assets/templates/ending-choice-record.en.md" download>Download the Ending: Stop After the Choice work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The final shot is an action after the choice with no explanatory voice-over.</li><li><strong>2.</strong> The audience can name what was chosen and what was given up.</li><li><strong>3.</strong> The ten-second explanation version is weaker and the final cut stops on action.</li></ul>
@@ -138,12 +137,9 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Stop after the choice</li><li>The audience knows what he chose</li><li>The audience knows what it cost</li><li>The last shot shows the result</li><li>No dialogue summarizes the theme</li><li>Closed ending answers the main question</li><li>Open ending leaves a new one</li><li>The answer sits inside an action</li><li>The last beat is quieter</li><li>Someone else can name the loss</li></ul><p>An ending does not close the story; it sends the audience out carrying the cost.</p>
 <!-- DEEP_DIVE_END -->
 
-
 > Intent split: this page covers the practical details of "Ending: Stop After the Choice"; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
-
-
 
 <figure class="article-photo" data-media-id="photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-400.webp 640w, /assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp" alt="Licensed stock context photo related to Ending: Stop After the Choice (not a test of this page)" width="1280" height="779" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,5 +158,6 @@ Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) 
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop after the choice" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

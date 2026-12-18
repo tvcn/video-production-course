@@ -34,6 +34,7 @@ test_context: '复核环境：公开编辑准则、访谈结构与匿名复合�
 known_failures: '已知失败：空泛问题、单机误当双机剪辑、遗漏同意范围；AI 画面、截图和摆拍必须明确标注。'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -180,8 +181,6 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -191,7 +190,6 @@ source_kind: sourced
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-400.webp 640w, /assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：William Murphy · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
-
 
 ## 决策表
 
@@ -217,8 +215,6 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
 
 <h2>参考与延伸阅读 / 方法依据</h2>
@@ -227,4 +223,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 <li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube 社区准则</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。仅支撑发布前平台风险检查，不支撑访谈创意、镜头选择或本文复合案例。</li>
 </ul>
 <p>经验说明：问题改写、单双机决策、现场记录和验收复述是 TVCN 的可复用制作方法，不声称来自某一个真实客户。匿名复合案例只演示结构取舍，不提供可识别的客户事实。</p>
+
 <!-- SOURCES_END -->
+

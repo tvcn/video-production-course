@@ -35,6 +35,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Vlog 的开场不是航拍风景，而是“我为什么来这里”。一句话交代理由，再接第一个动作；观众有了问题，才会容忍路上的空白。</p>
 <!-- DIAGRAM_START -->
@@ -148,6 +149,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：旅拍 Vlog 结构：先给一个地方的理由。 <span class="media-credit">摄影：Faisal Akram from Dhaka, Bangladesh · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [爱迪生 Kinetoscope：一个人看的电影](https://context.tvcn.org/article/edison-kinetoscope/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)。
 
@@ -156,5 +158,7 @@ source_kind: sourced
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「先给地方一个理由，再给风景」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+
 

@@ -36,6 +36,7 @@ sources:
 test_context: "The example uses 25 fps non-drop-frame timecodes. All characters, shots and readings are fictional teaching assumptions; no client screening or on-machine rerun is claimed."
 known_failures: "Check for proxy stutter, insufficient source handles, mismatched sound versions, and subtitle or music drift after ripple edits."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -172,6 +173,7 @@ Take thirty seconds of footage. Cut a baseline at natural shot endings, duplicat
 <figcaption>Stock/documentary context photo, not a test of this page: Pacing Is Not Speed; It Is When They Want the Next Line. <span class="media-credit">Photo: Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) upstream, [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) downstream and [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) sideways.
 
@@ -180,4 +182,6 @@ Read [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/art
 - [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and playback terminology; not used to prove shot-removal rules, reaction durations or example outcomes. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Used to check project timeline and editing entry points; linked-clip and proxy behavior still require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
+

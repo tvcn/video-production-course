@@ -27,12 +27,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S102, S152]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.playbook.spine-course-5m, context.law.music-license]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：2 名摄像 + 1 名剪辑，4 小时活动，90 秒快剪，6 段结构 5+15+20+20+20+10 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -209,8 +208,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.p
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“主舞台致辞现场声没录上”，优先动作是“用备用机位或领夹备份声，不用配乐假装原声”，验证时看“每段致辞有可核对的同期声文件”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败现象：S03 主舞台致辞只有画面，调音台录音文件为空。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 5+15+20+20+20+10 秒相加为 90 秒”作为第一项，配合“活动前 1 天确认场地许可、拍摄禁区、主舞台流程和 6 段结构，把 12 条主素材清单发给 2 名摄像。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -247,4 +244,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.p
 - [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

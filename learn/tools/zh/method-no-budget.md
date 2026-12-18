@@ -32,6 +32,7 @@ sources:
 - S20
 - S04
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>零预算能拍的是小空间、少角色、自然光、短时长。把剧本压到一个房间、两个人、一个下午；不要用“低成本”当借口保留五个场景。</p>
 <!-- DIAGRAM_START -->
@@ -164,6 +165,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：预算为零。 <span class="media-credit">摄影：[w.] · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
 
@@ -172,5 +174,7 @@ source_kind: sourced
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没钱时先换“规模”，不换“标准”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「零预算项目，先定“不能做什么”」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
+
 

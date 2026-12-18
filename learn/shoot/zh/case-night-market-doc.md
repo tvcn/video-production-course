@@ -35,6 +35,7 @@ related:
 - post.delivery.archive
 - tools.guide.budget-quote
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 夜市高峰只有四小时，油烟、噪声和不足两平方米的摊位限制正在同时压缩拍摄空间。 现场条件写着：只能在晚市高峰拍摄且摊位空间不足 2 平方米；现有资源约 8000 元预算、2 次排期、14 条镜头和 3 个岗位，最终交付是90 秒纪录短片与 6 条摊主人物卡。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/actor-adjustment/">给演员调整：只给动词，不给形容词</a>；<a href="https://post.tvcn.org/article/archive/">归档：三年后还能打开</a>；<a href="https://tools.tvcn.org/article/budget-quote/">预算与报价：把风险写进数字</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

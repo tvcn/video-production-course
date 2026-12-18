@@ -31,6 +31,7 @@ sources: [S100, S105, S148]
 source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型运动跟拍项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "赛事时刻不能重演，天气、观众和选手状态也不可控；长焦可能受雾霭和遮挡影响，风噪、姓名误写与平台规则会造成不可逆错误，必须准备降级方案。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型运动跟拍项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>
@@ -178,6 +179,7 @@ known_failures: "赛事时刻不能重演，天气、观众和选手状态也不
 <figcaption>图库/纪实示意，不是本页实测：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：NASA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -186,4 +188,6 @@ known_failures: "赛事时刻不能重演，天气、观众和选手状态也不
 - [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

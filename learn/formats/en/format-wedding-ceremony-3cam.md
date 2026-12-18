@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Wedding ceremony three-camera plan: covering ten minutes without missing key moments, Three wedding cameras: A holds the front throughout, B covers side close-ups of rings and vows, C roams for reactions, all in position two minutes before three key moments. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: ten-minute ceremony, 600 seconds, three cameras, three key moments. 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Wedding ceremony three-camera plan: covering ten minutes without missing key moments step 1: Assign cameras: A holds a frontal medium, B shoots hands and faces at drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Assign cameras: A holds a frontal medium, B shoots hands and faces at 45 degrees from the side and C roams behind guests." and note the date, conditions and observed result while running "Assign cameras: A holds a frontal medium, B shoots hands and faces at 45 degrees from the side and C roams behind guests.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

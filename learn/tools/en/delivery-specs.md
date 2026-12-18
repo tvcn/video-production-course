@@ -34,6 +34,7 @@ sources:
 - S28
 test_context: "This is a delivery workflow with a teaching calculation. No real client files, platform upload results or device tests were performed; the example bitrate, capacity and filenames are illustrative."
 known_failures: "Platform requirements change. Encoders, source material, colour pipelines, playback devices and recipient environments can all change the result; a specification sheet cannot replace file inspection."
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -175,6 +176,7 @@ Write the intended destinations and required specifications into the next shooti
 <figcaption>Stock/documentary context photo, not a test of this page: Delivery Specifications: Turn Requirements into Acceptable Files. <span class="media-credit">Photo: CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Publish Checklist](https://tools.tvcn.org/en/article/publish-checklist/) sideways.
 
@@ -184,4 +186,6 @@ Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Mast
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules. · No public snapshot (checked 2026-12-16)
 
 Experience note: this page turns specification confirmation, mastering, derivation, file inspection and receipts into a reusable workflow. It claims no real platform upload, device test or client acceptance. Replace every example field with current project information.
+
 <!-- SOURCES_END -->
+

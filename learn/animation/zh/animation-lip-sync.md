@@ -35,6 +35,7 @@ sources:
 test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公开文档核对时间线、关键帧、图层和音频预览术语，并用 72 帧构造台词检查流程可执行性；未声明完成语音识别精度、真实演员口型或客户镜头实测。"
 known_failures: "常见失败：按字母逐字切形、闭唇音早于或晚于释放点、元音停留过长造成咀嚼感、眼睛与嘴同帧、头部逐字点头、换音频后沿用旧帧表。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -211,6 +212,7 @@ verified: 2026-11-22
 <figcaption>图库/纪实示意，不是本页实测：口型：先对辅音，再画表情。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
@@ -219,4 +221,6 @@ verified: 2026-11-22
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、音频预览和下游输出检查；不支撑本文的闭唇帧号、表情偏移或语言判断。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：四组嘴形、声音事件表和表情偏移是 TVCN 的可复用构造演练，未统计客户台词、演员次数或识别准确率。帧号仅用于说明操作顺序，实际项目必须以定稿声音和母语审听为准。
+
 <!-- SOURCES_END -->
+

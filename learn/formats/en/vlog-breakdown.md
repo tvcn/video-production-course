@@ -33,6 +33,7 @@ sources:
 - S15
 - S29
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -42,8 +43,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -57,8 +56,6 @@ Follow these six stages to take "Vlog Breakdown: One Discovery in Ninety Seconds
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/) — decide what can be generated and label generated shots.
 
@@ -114,8 +111,6 @@ Conclusion:An eight-beat breakdown of a ninety-second travel vlog: action, place
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
 Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 
 | Step | Operation | Observable result |
@@ -147,8 +142,6 @@ This page only covers "Vlog Breakdown: One Discovery in Ninety Seconds"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "An aerial of scenery opens with no action in three seconds", with "0:00–0:03" as the first action and "Action in the first three seconds, not a drone." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Action in the first three seconds, not a drone." and note the date, conditions and observed result while running "Action in the first three seconds, not a drone.". If any of the three items does not match, return to step one and write down why.
@@ -160,10 +153,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/vlog-breakdown-record.en.md" download>Download the vlog breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp" alt="Licensed stock context photo related to Vlog Breakdown: One Discovery in Ninety Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -183,5 +172,6 @@ Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/articl
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the Structure" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

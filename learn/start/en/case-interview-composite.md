@@ -31,6 +31,7 @@ sources: [S152, S148, S100]
 source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar interview projects; question durations, equipment, budget and edit outcomes are teaching assumptions, with no real client data, interviewee quotations or effectiveness statistics."
 known_failures: "Consent scope, third-party privacy, withdrawal requests and platform rules vary by region and project; this page offers no legal guarantee, and a permission record does not replace local professional advice."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All answer themes, timecodes and edit allocations are teaching designs.</p>
@@ -165,8 +166,6 @@ Download and duplicate the [interview question-chain, privacy and edit-permissio
 
 Experience page. An AI-assisted desk review of the page Interview case: question chain, privacy and two cameras checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="Licensed stock context photo related to Interview case: question chain, privacy and two cameras (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview case: question chain, privacy and two cameras. <span class="media-credit">Photo: Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -184,5 +183,5 @@ Experience page. An AI-assisted desk review of the page Interview case: question
 - [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 sources: [S73, S106, S110]
 related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -173,6 +174,7 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 <figcaption>图库/纪实示意，不是本页实测：合成验收卡：先同光，再修边。 <span class="media-credit">摄影：eyeliam from Portland, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -181,4 +183,6 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 - [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

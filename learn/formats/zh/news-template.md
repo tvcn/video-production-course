@@ -32,6 +32,7 @@ sources:
 - S83
 - S16
 - S16
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别让背景段变成历史课；观众要的是这件事为什么现在发生。</p>
@@ -101,8 +102,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「新闻模板：现场、背景、影响」这一个问题”，优先动作是“现场发生了什么。”，验证时看“三段分别回答“发生了什么”“为什么”“接下来怎样”。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“现场发生了什么。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -122,8 +121,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-playhousetheatreinterior" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-playhousetheatreinterior-400.webp 640w, /assets/media/derived/photo-formats-playhousetheatreinterior-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-playhousetheatreinterior-800.webp" alt="新闻模板：现场、背景、影响 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻模板：现场、背景、影响。 <span class="media-credit">摄影：Peripatetic · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -141,5 +138,6 @@ sources:
 
 - [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

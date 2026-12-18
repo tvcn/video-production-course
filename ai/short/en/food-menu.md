@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s.en, ai.short-beauty-product.en, ai.short.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Restaurant Dish Short: Steam, Colour and Menu Consistency"
 summary: "Food videos often look far better than the plate and create a let-down at the table. Use 20 seconds and four shots to make name, portion, key action and true colour clear."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/short/food-menu/"
 legacy_path: "/en/short/food-menu/"
 translation_key: "ai.short-food-menu"
 hero_eyebrow: "Short-form / Category recipe"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 20-second vertical dish short, three dish photos and one post caption.","Time":"2–3 hours","Cost":"0–120 CNY","Level":"Beginner","Not for":"Molecular-cuisine process films or multi-guest brand pieces need a longer brand-film structure."}
-meta: ["Category recipe","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Category recipe","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## 20-second four-shot structure
 
@@ -94,7 +97,7 @@ Copy dish name, key ingredients and price from the menu before shooting and chec
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -115,9 +118,9 @@ Common failures are warped product labels, hands passing through objects and bra
 
 ## Worked example
 
-For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
+For example, for a 15-second noodle-bowl short, plan 3s steam rising, 7s chopsticks lifting noodles and 5s bowl-and-price card; generate 2 steam takes, keep the one with natural motion, and match the bowl colour to the in-store photo.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Adobe](https://www.adobe.com/)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)

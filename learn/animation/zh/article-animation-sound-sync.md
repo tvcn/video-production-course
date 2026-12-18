@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：动画师要在 24fps 的 15 秒短片里对齐口型、动作音和音乐 3 条音轨，需要按帧记录对白起点，并把最终声画误差控制在 1 帧以内。</p>
@@ -71,8 +72,6 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“动画口型与音效同步中第 2 句对白落后 2 帧”，优先动作是“口型关键帧晚设了 1 个”，验证时看“把嘴型张开帧提前 1 帧并复听”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：对白丢字；原因：录音时喷麦；修复：换离嘴 15 厘米并重录该句。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“15 秒、24fps、总帧数 360 帧”作为第一项，配合“录好最终对白，按 24fps 时间线标出每句第一个发音帧和结束帧，抄进同步表。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,8 +97,6 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 | 观测结果 | 15 秒、24fps、总帧数 360 帧 |
 | 失效条件 | 症状：对白丢字；原因：录音时喷麦；修复：换离嘴 15 厘米并重录该句。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-liver-parts" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp" alt="动画口型与音效同步：把 24fps 误差压到 1 帧 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：动画口型与音效同步：把 24fps 误差压到 1 帧。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

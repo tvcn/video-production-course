@@ -35,6 +35,7 @@ related:
 - post.article.post-titlesafe-thumbnail
 - tools.guide.buy-lens-zoom
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 骑行短片既要拍出速度感，又必须让新手看清真实路况；跟拍只能在清晨车流较少时完成。 现场条件写着：只能在清晨封控前跟拍且不能封路；现有资源约 15000 元预算、3 次排期、15 条镜头和 3 个岗位，最终交付是2 分钟品牌短片与 8 条路线攻略短片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-rehearsal-blocking-90/">90 分钟排练安排：读、走、定 3 段怎么分</a>；<a href="https://post.tvcn.org/article/post-titlesafe-thumbnail/">短视频封面：标题安全区与 3 个尺寸裁切</a>；<a href="https://tools.tvcn.org/article/buy-lens-zoom/">购买变焦：齐焦、呼吸与伺服</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -35,6 +35,7 @@ sources:
 - S25
 test_context: "Review method: public camera, SMPTE and BT.709 documentation compared with the workflow; no new window-light field test was performed. Values such as 4:1 are labelled calculation examples, not readings from a camera or location."
 known_failures: "Known failures: window light changes over time; reflectors can create a second catchlight; mixed colour and an uncalibrated monitor cause misreads."
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -189,6 +190,7 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 <figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
 
@@ -199,4 +201,6 @@ No project count, window count or number of test sessions is claimed. Every nume
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and equipment terminology; it is not a one-window lighting tutorial and does not verify the field results here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used to locate standards and production-process context; the portal itself does not provide the camera-exposure or reflector-distance settings in this article. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Used to check HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section; it does not prove 4:1 or a skin result and does not replace HDR testing. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+
 <!-- SOURCES_END -->
+

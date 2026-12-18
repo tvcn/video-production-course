@@ -30,6 +30,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue. Whether a move looks good comes down to its two ends — anyone can push the middle at a steady speed, but a sharp start tips both the frame and the cup. This page uses one cup of water and one playback to check "steady image" and "clean sound" separately.</p>
 <!-- DIAGRAM_START -->
@@ -158,10 +159,13 @@ Experience page. An AI-assisted desk review of the page Slider: Start and Stop Q
 <figcaption>Stock/documentary context photo, not a test of this page: Slider: Start and Stop Quietly. <span class="media-credit">Photo: Dosseman · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed rail and carriage once indoors and once outdoors; it covers the selection and use limits of "Slider: Start and Stop Quietly", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The cup test and headphone playback in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

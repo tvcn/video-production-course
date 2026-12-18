@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 sources: [S127, S141, S142, S115]
 related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.color]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -172,6 +173,7 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 <figcaption>图库/纪实示意，不是本页实测：焦距：先决定观众站多远。 <span class="media-credit">摄影：A. T. Service · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -181,4 +183,6 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 - [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。官方入口登记于 2026-12-16。用于核对核对无人机注册与空域规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

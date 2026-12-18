@@ -33,6 +33,7 @@ sources:
 - S62
 - S12
 - S50
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>定格不是真实快门连续曝光，运动模糊要靠后期或多次曝光模拟。先决定哪些帧需要模糊：快速挥手、转头、掉落；静态帧不要加，否则会糊。</p>
@@ -108,8 +109,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“不是所有定格都需要模糊。逐帧清晰的“定格感”也是一种风格”，优先动作是“每个姿势拍两遍。”，验证时看“每个动作姿势都有两遍曝光，第二遍有 2 到 3 毫米位移”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“每个姿势拍两遍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -122,8 +121,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一段快速横摇的定格素材。动作：逐帧决定模糊，让方向沿运动方向、长度匹配速度。通过信号：模糊方向与摇镜一致，主体仍可辨。失败现象：全画面统一加模糊，看起来像起雾。下一步：删掉统一模糊，按每帧速度重加方向模糊。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-origami-animation-designed-on-apple-mac-pro-rendered" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-400.webp 640w, /assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-800.webp" alt="定格运动模糊：拍两遍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="663" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +140,6 @@ sources:
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格的运动模糊要“每帧决定”」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+
 <!-- SOURCES_END -->
 

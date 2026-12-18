@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Bring one to three films you can show, a real role description for each, one target client type, and your minimum acceptable quote.</p>
@@ -112,8 +113,6 @@ Conditions: From portfolio
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The bio says "I can do everything" and the client cannot name a problem you solved", with "Name one target client: a coffee-shop owner needing three vertical videos a month" as the first action and "The named profile includes industry, cadence and who has no shoot time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Selling "I can do everything," or starting with no deposit and only verbal milestones Target client written as "brands" or "all companies" — a match for nobody Profile the client by industry, budget band and cadence, the". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The client profile names industry, budget range, and cadence." and note the date, conditions and observed result while running "The client profile names industry, budget range, and cadence.". If any of the three items does not match, return to step one and write down why.
@@ -125,8 +124,6 @@ The typical failure on this page is "Selling "I can do everything," or starting 
 ## Reusable output
 
 <a href="../../assets/templates/path-career-record.en.md" download>Download the path career work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- AI_DESK_RECHECK -->
 
@@ -140,6 +137,5 @@ Experience page. An AI-assisted desk review of the page Career & Clients checked
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

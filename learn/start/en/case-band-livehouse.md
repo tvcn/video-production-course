@@ -7,70 +7,93 @@ route_role: core
 translation_key: main.case.case-band-livehouse
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: indie band livehouse multicam"
-summary: "A field review of indie band livehouse multicam with 3 cameras, a 45-minute set and 2 audio recorders: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: indie band livehouse multicam"
+summary: "A teaching exercise, not a real gig record: three cameras, a 45-minute set and two audio recorders — balancing loud sound, low light, stage wides and close-ups."
 slug: case-band-livehouse
 aliases:
 - case-band-livehouse
 canonical_site: main
 canonical_path: /en/article/case-band-livehouse/
 status: published
-difficulty: beginner
-stage: field-note
+difficulty: intermediate
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 10
+related:
+- main.case.case-music-video.en
+- main.case.case-live-concert-budget.en
+- shoot.camera.camera-move.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions.</p>
 
-<p>In this indie band livehouse multicam case, the crew worked with 3 cameras, a 45-minute set and 2 audio recorders. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 3-song multicam set after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-band-livehouse-flow">
+  <img src="/images/diagrams/en/case-band-livehouse.svg" width="1280" height="720" alt="Teaching exercise: indie band livehouse multicam teaching flow diagram">
+  <figcaption>A teaching exercise, not a real gig record: three cameras, a 45-minute set and two audio recorders — balancing loud sound, low light, stage wides and close-ups. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (soundcheck, peak song, encore) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+Multicam is not about owning more angles but assigning each a distinct job: a locked centre wide for safety, stage-left telephoto for the singer, and a roaming handheld for crowd and band interaction. Use the desk feed as the audio base and a room recorder only for live texture.
 
-<figure class="article-diagram" data-media-id="case-case-band-livehouse-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (soundcheck, peak song, encore) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 3-song multicam set with a filename and version log.
+## Steps
 
-## Worked example
+1. Set up 60 minutes before doors: centre 24mm on sticks, stage-left 70–200mm on sticks, roaming 35mm handheld. Match 25p, 1/50s shutter and white balance.
+2. Confirm a desk output with the sound engineer. If only a stereo mix exists, feed recorder A from the desk and place recorder B stage-side for room sound; sync with three claps before the set.
+3. Shoot the first song wide and for cutaways to learn lighting cues. During songs two to four, let the handheld work close to the stage while the other operators hold their lanes.
+4. When the singer speaks in song three, turn to audience reactions. Check storage and batteries every ten minutes and keep a formatted spare card for breaks.
 
-For example, with 3 cameras, a 45-minute set and 2 audio recorders, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for peak song, and exported a 3-song multicam set after 2 checks. The common failure in this case was clipping from the on-camera microphone, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| Camera/Audio | Position | Lens/settings | Primary job |
+| --- | --- | --- | --- |
+| Centre cam | Behind centre audience | 24mm, tripod, f/2.8, ISO for venue | One clean full-stage take per song |
+| Left cam | Stage-left audience | 70–200mm on tripod | Singer/guitar close-ups, avoid lasers |
+| Roaming | Front edge, both sides | 35mm handheld, short bursts | Band interaction, crowd, drummer reactions |
+| Recorder A/B | Desk / stage side | 24-bit WAV, dual backup | Multitrack or mix + room sound, clap sync |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| soundcheck | Wide camera setup, 10 seconds | Use a 6-second backup |
-| peak song | Close shot plus audio check | Switch to backup recorder |
-| encore | Reaction plus detail shot | Reuse the rehearsal take |
+| Time | 45-minute set + 2 hours post | For a 3-minute edit; retries excluded |
+| Audio | Desk multitrack preferred, room backup | If no multitrack, layer stereo mix with room sound |
+| Delivery | 3-minute 1080p + five 15s vertical cuts | Use gig audio; no unlicensed background music |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: clipping from the on-camera microphone, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Cranking ISO into mush: keep f/2.8 and 1/50s first, accept higher ISO and denoise in post rather than lengthening shutter.
+- Desk audio alone sounds sterile: always leave a second recorder stage-side for room and crowd singalongs.
+- All three cameras chase the singer: assign lanes early; the wide stays wide and handheld shoots short 5–10s bursts.
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] All three cameras share frame rate, shutter and white balance.
+- [ ] Both recorders captured sync claps and levels are safe.
+- [ ] Each song gives at least one usable singer close-up and stage wide.
+- [ ] Back up audio before packing cameras after the set.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

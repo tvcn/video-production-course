@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S59
 - S62
+content_type: practical-guide
 ---
 <p>信息动效最常见的失败，是每个元素都在动：标题飞入、图标旋转、数字跳动、背景粒子飘。观众看见很多动作，却不知道先看哪一个。动效不是装饰，是注意力的排序。</p>
 <!-- DIAGRAM_START -->
@@ -135,6 +136,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：动效系统：从一条线到一套语法。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [7 天第一条片](https://tvcn.org/article/first-film/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)。
 
@@ -142,4 +144,6 @@ sources:
 
 - [S59] [Adobe：After Effects 用户指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
+

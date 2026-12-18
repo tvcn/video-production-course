@@ -31,6 +31,7 @@ sources:
 - S84
 source_kind: sourced
 related: [story.directing.directing-debut, story.directing.directing-nonactors, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -216,6 +217,7 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue: Let Them Fight with Words, Not Explain. <span class="media-credit">Photo: Megmegsmegs · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways and [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream.
 
@@ -224,4 +226,6 @@ Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) up
 - [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page offers a reusable writing and rehearsal method and does not claim named clients, real interview subjects or laboratory tests. The office, people, lines, durations and responses are composite demonstrations written by TVCN.
 - Retest the method with the reader's own script, actors and duration. Use specialist material for theatre training, vocal performance or a specific dramatic tradition.
+
 <!-- SOURCES_END -->
+

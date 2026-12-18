@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: when breaking a two-page scene, use one sheet to log action, response and open question across six beats and confirm the last beat brings an observable change.</p>
@@ -77,8 +78,6 @@ Conditions: one two-page scene, six beats, under 70 characters each. Recalc: 6 x
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the scene beat sheet beat 4 has no response", with "Beat 4 is a monologue" as the first action and "Add one action or reaction and keep it under 20 characters" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Header lists scene, characters, location and one change" and note the date, conditions and observed result while running "Fill the header with scene number, characters, location and the one change the scene must produce.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Header lists scene, characters, location and one change |
 | Failure condition | Symptom: Beat order jumps; Cause: Beat 3 jumps to the result; Fix: Add one transition action and renumber. |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-400.webp 640w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-800.webp" alt="Licensed stock context photo related to Scene beat breakdown sheet: 6 beats and a change check (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene beat breakdown sheet: 6 beats and a change check. <span class="media-credit">Photo: Matt Harrop · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

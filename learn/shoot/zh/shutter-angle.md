@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>快门 1/50（25p）或 1/48（24p）对应 180 度，运动模糊接近电影感。想要更“锐”的瞬间，可以提高快门；想要更柔的拖影，可以降低，但要注意频闪和果冻。</p>
 <!-- DIAGRAM_START -->
@@ -145,6 +146,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：快门角度：运动模糊。 <span class="media-credit">摄影：Sebastiaan ter Burg from Utrecht, The Netherlands · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
 
@@ -153,5 +155,7 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「180 度是起点，不是法律」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

@@ -31,6 +31,7 @@ review_due: '2027-05-29'
 sources: [S127, S118, S128]
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>For random access, frequent edits or projects under 10TB, LTO is not economical. Use drives plus cold cloud first; move to tape when the archive really grows. This page treats restore time and cost per TB as two separate jobs: tape is cheap, but one retrieval takes hours — first confirm how fast you can get footage back, then talk about how much it saves. Reading only the per-TB price is how cold storage gets mistaken for a working disk.</p>
 <!-- DIAGRAM_START -->
@@ -144,8 +145,6 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sound-technician-with-mixer-boom-slate-and-multiple" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-400.webp 640w, /assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp" alt="Licensed stock context photo related to LTO Archive: Cold, Cheap, Slow (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: LTO Archive: Cold, Cheap, Slow. <span class="media-credit">Photo: Pattymooney · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -158,5 +157,5 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 - [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

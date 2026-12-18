@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>剪辑软件按项目选：团队协作、代理、调色、字幕、交付，各有所长；别按教程数量选。教程多的软件说明用户多，不等于它能解决你这个项目最缺的那一环。本页用同一段素材在几个软件里各剪一分钟，把"能不能用"变成四项可对比的记录。</p>
 <!-- DIAGRAM_START -->
@@ -151,10 +152,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：剪辑软件怎么选：项目先定。 <span class="media-credit">摄影：Antonio Roberts from Birmingham, Britain · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [项目结构：文件夹比软件重要](https://post.tvcn.org/article/project-structure/)，横向读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列候选软件与同一段素材、室内外各一次；只讨论「剪辑软件怎么选：项目先定」的选型与使用边界，不含外部实验室测试；不适用于未列软件、版本兼容、授权条款与安全认证。文中四项对比与一分钟试剪是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

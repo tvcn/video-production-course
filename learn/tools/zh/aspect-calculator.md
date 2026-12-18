@@ -31,6 +31,7 @@ related: [shoot.camera.composition, formats.drama.vertical-drama, tools.delivery
 source_kind: sourced
 test_context: "文案与几何复算：未导入真实素材、未做平台预览或清晰度实测；3840×2160、9:16、1080×1920 交付假设及主体位置均为教学设定。"
 known_failures: "已知失败：最大内接裁切不考虑主体位置、动作余量、字幕、平台二次裁切、像素比、变形或输出缩放；整数取整也会让保留比例产生小数差异。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -172,6 +173,7 @@ known_failures: "已知失败：最大内接裁切不考虑主体位置、动作
 <figcaption>图库/纪实示意，不是本页实测：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：TurnOnTheNight · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -180,4 +182,6 @@ known_failures: "已知失败：最大内接裁切不考虑主体位置、动作
 - [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

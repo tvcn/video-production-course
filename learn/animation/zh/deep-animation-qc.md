@@ -32,6 +32,7 @@ sources:
 - S63
 - S59
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -219,6 +220,7 @@ source_kind: sourced
 | 变形体积 | 挤压拉伸时体积近似守恒 | 只改宽度不改高度 |
 | 交接记录 | 镜头编号、版本、问题单齐全 | 文件名写成 final 覆盖旧版 |
 
+
 <!-- SOURCES_START -->
 要回到这条 QC 链的上游，读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)；横向对照 [从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)；下游看 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
 
@@ -229,4 +231,6 @@ source_kind: sourced
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe After Effects 官方指南</a>，其中渲染与导出章节用于输出检查。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。支撑输出模块、渲染队列、导出和下游输出检查段落；不支撑本页构造演练的真实运行结果。</li>
 </ul>
 <p>经验说明：六道关口和记录字段是 TVCN 的可复用工作方法，不声称来自某一部客户项目。帧号抽查、相邻帧复测和双人重开是降低遗漏的操作建议，应按镜头风险调整。</p>
+
 <!-- SOURCES_END -->
+

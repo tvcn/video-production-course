@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [post.color.primary-correction, post.assets.project-structure, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -94,7 +95,6 @@ source_kind: sourced
 
 代入本页对象复现一次：母版唯一，平台版可追溯
 
-
 复算：1 个母版派生 2 个平台版，3 种字幕都试播，横版字幕留在 90% 安全区内，上传后前 3 秒要能看出卖什么。
 
 ## 决策表
@@ -122,8 +122,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“横版母版中心裁成竖版，产品只剩一半”，优先动作是“拍摄时留竖版中景，后期重新构图”，验证时看“竖版重新构图，不是中心裁，主体完整。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“横版母版中心裁竖版，产品只剩一半：拍摄时没留竖版中景，后期只能硬裁；修复：拍摄时预留竖版中景，后期按平台重新构图而不是中心裁切。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“母版唯一，平台版可追溯。”作为第一项，配合“保持母版唯一，给每个平台单列画幅、时长、字幕、响度与安全区规格表。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -139,8 +137,6 @@ source_kind: sourced
 <a href="../../assets/templates/platform-deliverables-record.zh.md" download>下载platform deliverables工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-post-elephants-dream-s7-both" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-elephants-dream-s7-both-400.webp 640w, /assets/media/derived/photo-post-elephants-dream-s7-both-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-elephants-dream-s7-both-800.webp" alt="平台多版本交付：一版母版，多版安全区 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,5 +156,6 @@ source_kind: sourced
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「先定母版，再定平台」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「画幅与安全区：不是裁一刀」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「字幕：硬字幕、软字幕、开放字幕」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

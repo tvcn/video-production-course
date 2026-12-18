@@ -31,6 +31,7 @@ related: [main.method.method-portfolio-empty, main.method.method-quote-low, cont
 source_kind: sourced
 test_context: "This page teaches rejection handling. Its platform, rule labels, timecodes, file settings and appeal outcome are teaching assumptions, not universal platform rules, a real rejection or a device test."
 known_failures: "Rules, region, account status and review queues change; a notice may be broad or identify several issues. A fix does not guarantee approval, an appeal may not suspend every action, and a licence does not ensure platform acceptance."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The first response to a rejection is not a recut, but to <strong>preserve the rejection text</strong>: capture or export the notice and record its time, account, region, content link, rejected version and corresponding file. Split each sentence into technical, copyright, community-rule and content issues. Follow explicit wording; mark unstated reasons as unconfirmed. All examples below are teaching assumptions.</p>
@@ -160,5 +161,5 @@ Experience page. An AI-assisted desk review of the page The Platform Rejected It
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

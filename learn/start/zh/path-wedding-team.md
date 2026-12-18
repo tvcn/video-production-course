@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-career, main.path.path-post, main.path.path-producing]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“仪式入场即将开始但副机位还没到中央通道”，优先动作是“主机 A 守正面，副机位 B 退到侧面拍全景”，验证时看“回看 A 的中景是否无遮挡、B 是否收进双方父母”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“套餐范围、小时数与超时单价已书面确认”作为第一项，配合“**套餐边界**：先写清机位数量、服务小时、交付内容、修改次数和超时单价。套餐 A 为 1 机位 8 小时、1 条 3 分钟精剪加完整仪式；套餐 B 为 2 机”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -172,5 +171,6 @@ source_kind: sourced
 - [S98] [StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于StudioBinder 影视制作博客：镜头表、机位与调度图解。不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 方法说明：No Film School 与 StudioBinder 的制作资料用于核对独立制作流程、机位分工与现场检查方法；不替代具体场地与合同条款。 本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果。
+
 <!-- SOURCES_END -->
 

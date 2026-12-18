@@ -32,6 +32,7 @@ sources: [S100, S101, S105]
 source_kind: sourced
 test_context: "This is an original fictional teaching workflow. Scenes, camera settings, gray-card observations and matching results are illustrative; there is no real-client footage, calibrated display, LUT test or audience colour research."
 known_failures: "Different Logs, gamuts, LUTs and displays cannot be compared interchangeably; gray cards are affected by light, exposure, material and lenses. Correcting a global cast does not automatically fix mixed light, skin or local differences between shots."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the scenes and values below explain an investigation order. They are not real-client footage, equipment tests or audience colour research.</p>
@@ -152,8 +153,6 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 
 Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent-Shot Matching checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp" alt="Licensed stock context photo related to Colour Cast and Adjacent-Shot Matching (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Colour Cast and Adjacent-Shot Matching. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -166,5 +165,5 @@ Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

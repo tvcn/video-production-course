@@ -35,6 +35,7 @@ related:
 - post.editing.sound-bridge
 - tools.tutorial.sync-multicam
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 婚礼流程只有一次机会，五天内还要交出快剪和竖版传播片，所有环节必须按阶段产物推进。 现场条件写着：婚礼当天只有 5 小时关键流程且不能重来一次；现有资源约 18800 元预算、5 次排期、22 条镜头和 4 个岗位，最终交付是5 分钟快剪、3 条竖版短视频和 1 份客户交接单。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/notes-to-actor/">给演员的笔记：一句能执行的话</a>；<a href="https://post.tvcn.org/article/sound-bridge/">声音先走：J-cut 与 L-cut</a>；<a href="https://tools.tvcn.org/article/sync-multicam/">多机位同步：时间码与手动</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S100, S104]
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>不看时间轴，完整看一遍，手里只拿一张纸。每次想拿手机或走神，记一个时间点；结束后看这些点之间有没有共同场景。先删这些场景，不要先调速度。</p>
 <!-- DIAGRAM_START -->
@@ -145,6 +146,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：片子太长。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -152,5 +154,7 @@ source_kind: sourced
 - [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+
 

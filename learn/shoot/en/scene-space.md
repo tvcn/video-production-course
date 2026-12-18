@@ -33,6 +33,7 @@ related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color
 test_context: "Layout method reviewed on 2026-11-28 using a five-by-four-metre teaching room to check coordinates, clear paths, person occlusion, eyeline endpoints and camera access. All dimensions are teaching assumptions; no real room, furniture, lens or camera was measured and no on-screen scale is promised."
 known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only \"toward the door\" without start and endpoint; a plan replaces review in the delivery frame."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -152,8 +153,6 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 - A plan cannot show expression, light colour, lens distortion or edit order; those require delivery-frame review and adjacent-shot comparison.
 - Structural, electrical, support and special-effects safety is outside this method and must be confirmed by the appropriate specialists.
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studio-cargo-entrance" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="Licensed stock context photo related to Scene-Space Record: Measure People, Furniture, Entrances and Sightlines (not a test of this page)" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene-Space Record: Measure People, Furniture, Entrances and Sightlines. <span class="media-credit">Photo: Hidalgo944 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -171,5 +170,5 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 - [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

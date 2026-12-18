@@ -33,6 +33,7 @@ sources:
 - S65
 - S29
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别把 ProRes 当平台交付格式；上传一半就会被压回 H.264。</p>
@@ -82,7 +83,6 @@ sources:
 
 代入本页对象复现一次：归档用 ProRes 422 HQ。
 
-
 复算：归档用 ProRes 422 HQ、客户交付用 422，平台上传版另出 H.264，预留 2 倍空间并校验，用 60 秒素材做 10 分钟测试。
 
 ## 决策表
@@ -107,8 +107,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「ProRes 导出：归档与交付」这一个问题”，优先动作是“归档用 ProRes 422 HQ。”，验证时看“归档文件是 ProRes 422 HQ，能再次调色。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“归档用 ProRes 422 HQ。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -123,8 +121,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“归档用 ProRes 422 HQ”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-video-tech-vec1013-video-processor-audio-mixer" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-400.webp 640w, /assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp" alt="ProRes 导出：归档与交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +139,6 @@ sources:
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

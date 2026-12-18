@@ -31,6 +31,7 @@ sources:
 - S27
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>相机自带麦克风只做参考，外接录音机录干净对白。开机前拍手或报镜号，让两条文件有共同同步点；不要只靠相机声对齐。</p>
 <!-- DIAGRAM_START -->
@@ -148,6 +149,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：双系统录音：合板不靠猜。 <span class="media-credit">摄影：Lesless · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [环境音：同条件录音、切点连续与场景转换](https://post.tvcn.org/article/room-tone/)，横向读 [无线领夹：藏麦与备份](https://shoot.tvcn.org/article/wireless-lav/)。
 
@@ -155,5 +157,7 @@ source_kind: sourced
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「双系统先录“参考声”，再录“干净声”」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+
 

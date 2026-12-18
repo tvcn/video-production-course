@@ -35,6 +35,7 @@ sources:
 test_context: "Review method: keyframe, interpolation and curve terminology checked against the Blender manual; spacing and total frames checked with a constructed frame chart. No physical simulation, client shot or audience test is claimed."
 known_failures: "Common failures: treating equal spacing as rhythm, hiding timing errors with a frame-rate change, omitting contact holds, conflicting loop-entry and loop-exit velocities, and adding inbetweens to incorrect key poses."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -203,6 +204,7 @@ Blender documentation checks keyframe, interpolation and curve terminology; Brit
 <figcaption>Stock/documentary context photo, not a test of this page: Timing in Animation: The Weight Lives Between Two Keys. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -210,4 +212,6 @@ Blender documentation checks keyframe, interpolation and curve terminology; Brit
 - [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks keyframe, interpolation, curve and timeline terminology. Default software curves are not treated as material models, and the documentation does not prove the constructed action's aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 Method note: the timing chart and acceptance order are a reusable TVCN constructed exercise. No client-project, audience or test count is claimed. Displacement values demonstrate the relationship between frame intervals and local velocity; recalculate every action for its shot conditions.
+
 <!-- SOURCES_END -->
+

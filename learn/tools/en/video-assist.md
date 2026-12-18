@@ -30,6 +30,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.white-balance-gray, tools.capability.wireless-video, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>Video assist handles playback, marks, and backup; when the director can see the last take immediately, the set moves faster. But the role is not worth measured by "one more person" — it is worth its keep when the director says "play that take" and it appears within seconds. This page splits playback, marking and backup into three verifiable jobs: latency lives in the monitoring chain, marking in retrieval granularity, backup in a verification record.</p>
 <!-- DIAGRAM_START -->
@@ -152,10 +153,13 @@ Experience page. An AI-assisted desk review of the page Video Assist: Playback o
 <figcaption>Stock/documentary context photo, not a test of this page: Video Assist: Playback on Set. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Mirrorless for Video: Heat, Rolling Shutter, Crop](https://tools.tvcn.org/en/article/mirrorless-video/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed monitoring chain and backup flow once indoors and once outdoors; it covers the selection and use limits of "Video Assist: Playback on Set", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency figures and retrieval times in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

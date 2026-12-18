@@ -34,6 +34,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 related: [formats.food.food-video-structure, formats.food.food-video-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -48,8 +49,6 @@ source_kind: sourced
 </figure>
 <!-- DIAGRAM_END -->
 
-
-
 ## Production route
 
 Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
@@ -63,8 +62,6 @@ Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
@@ -73,27 +70,11 @@ Task:Follow the order and keep a checkable record at each step
 
 Conclusion:Composite sample: break food & table into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
-<p><strong>Steps to run</strong></p>
-1. Labeled composite, not a real client
-2. Picture and sound serve the same job per beat
-3. At least one before/after is checkable
-4. Music does not cover key location sound
-5. Ending leaves an action/question, no summary
-6. Structure survives removing any one beat
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: one bowl of beef noodles in a small shop. Not one real project; shop, people, and price are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
 <p><strong>Beat by beat: five columns</strong></p>
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>Ingredient</td><td>Beef texture/noodle close-up</td><td>Knife/water</td><td>Texture first</td></tr><tr><td>00:08–00:20</td><td>Hands</td><td>Salt/noodles into pot</td><td>Hand sounds</td><td>Let hands work</td></tr><tr><td>00:20–00:35</td><td>Heat</td><td>Steam/oil at pan edge</td><td>Boil</td><td>Make heat visible</td></tr><tr><td>00:35–00:50</td><td>Change</td><td>Same angle raw/cooked</td><td>Sound softens</td><td>One change only</td></tr><tr><td>00:50–01:05</td><td>Bite</td><td>Noodles/soup/face</td><td>Chewing</td><td>No exaggeration</td></tr><tr><td>01:05–01:15</td><td>Aftertaste</td><td>Empty bowl/hand down</td><td>Ambience</td><td>No "delicious"</td></tr></tbody></table></div>
-
-<p><strong>Picture and sound: what to copy, what not</strong></p>
-<p><strong>Copy</strong>: before/after of one action, hand close-ups, ambience cuts, locked-off repetition. <strong>Do not copy</strong>: slow motion for emotion, music covering location sound, illustrative numbers as results. Borrow shots, not evidence.</p>
-
-<p><strong>Three reusable moves</strong></p>
-<p>1. Shoot the same action twice—failure and success—and cut them together; the viewer compares. 2. Every 15 seconds, give a hand/object close-up to ground abstract information. 3. Do not summarize at the end; leave an action or a question as a door to the next piece.</p>
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "Food & Table Breakdown: Six Beats in Practice"; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
@@ -145,13 +126,9 @@ This page only covers "Food & Table Breakdown: Six Beats in Practice"
 
 <p>The noodle sample most often loses the heat/time beat: steam on a finished bowl proves nothing about raw to cooked. Ask three questions: are the cross-section and steam in one shot, is there a real hand action, and does the slurp stand alone without music? Two failures mean re-shoot or re-cut.</p>
 
-<ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
-
 ## Reusable output
 
 <a href="../../assets/templates/food-video-breakdown-record.en.md" download>Download the food video breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -165,8 +142,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Sound → steam → texture → first bite.</strong> Let the audience hear the food working, then see steam, then texture, then someone eating. In that order, appetite builds.</p><p>A tutorial replaces the bite with a reproducibility check: the viewer cooks once and reproduces the key signals. A mood film replaces the check with wanting to eat, but the four-step order stays.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-800.webp" alt="Licensed stock context photo related to Food &amp; Table Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -185,5 +160,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

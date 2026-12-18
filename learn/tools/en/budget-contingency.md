@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 sources: [S127, S128, S139, S130]
 related: [tools.producing.budget-map, tools.guide.budget-quote]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -158,8 +159,6 @@ The template covers risk de-duplication, base and authorization, trigger approva
 
 Experience page. An AI-assisted desk review of the page Budget Contingency: Trigger, Approval and Forecast to Finish checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="Licensed stock context photo related to Budget Contingency: Trigger, Approval and Forecast to Finish (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget Contingency: Trigger, Approval and Forecast to Finish. <span class="media-credit">Photo: John Sears · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -178,5 +177,5 @@ Experience page. An AI-assisted desk review of the page Budget Contingency: Trig
 - [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
 - [S130] [SmallRig: SmallRig Support](https://www.smallrig.com/support). Official entry registered on 2026-12-16. Checks Checks rigs, quick release and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S31
 - S23
 
+content_type: practical-guide
 ---
 <p>画面里至少要有一盏可信的实景光源：台灯、窗、电视、走廊灯。人物补光从这盏灯的方向来，不要从摄影机方向打平。曝光保灯罩和窗外，暗部留一点细节。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：夜景内景：一盏 practical 怎么撑。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [灯比记录：把亮度差测清楚，再决定怎么拍](https://shoot.tvcn.org/article/ratio/)。
 
@@ -158,5 +160,7 @@ sources:
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「室内夜景先定“哪盏灯是真的”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+
 

@@ -32,6 +32,7 @@ sources:
 - S42
 - S16
 - S10
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>全景里的小动作观众看不见，近景里的夸张会显得假。先定景别，再定表演幅度：全景用身体和走位，近景用呼吸、眼神和手指。</p>
@@ -103,8 +104,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是““电影化”不是全程收着演。该大的地方要大到全景能看见”，优先动作是“远景排练用大动作，让空间关系成立。”，验证时看“远景和近景的动作幅度明显不同，近景减半。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“远景排练用大动作，让空间关系成立。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -117,8 +116,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“远景排练用大动作，让空间关系成立”和“近景前让演员把动作减半”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-400.webp 640w, /assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp" alt="表演尺度：镜头越近，动作越小 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -137,5 +134,6 @@ sources:
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「景别决定表演大小」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

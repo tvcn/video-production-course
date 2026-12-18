@@ -32,6 +32,7 @@ review_due: '2027-05-29'
 sources: [S127, S142, S123]
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>For wide, light, fast autofocus or clean images, do not use an anamorphic. It is a style choice with a cost. This page treats anamorphic and cropping as two separate jobs: cropping merely cuts top and bottom, while anamorphic squeezes horizontally and restores it — which is why you get oval bokeh and horizontal stretch. Flare is only a by-product; what has to pass is the desqueezed image.</p>
 <!-- DIAGRAM_START -->
@@ -152,8 +153,6 @@ Experience page. An AI-assisted desk review of the page Anamorphic: Wide Screen,
   <figcaption>Three anamorphic test checks: squeeze and framing, backlit streak flare, and edge distortion with focus before committing.</figcaption>
 </figure>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-patten-news-office-lccn2016824479" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-patten-news-office-lccn2016824479-400.webp 640w, /assets/media/derived/photo-tools-patten-news-office-lccn2016824479-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-patten-news-office-lccn2016824479-800.webp" alt="Licensed stock context photo related to Anamorphic: Wide Screen, Not a Crop (not a test of this page)" width="1280" height="978" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Anamorphic: Wide Screen, Not a Crop. <span class="media-credit">Photo: National Photo Company Collection · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -166,5 +165,5 @@ Experience page. An AI-assisted desk review of the page Anamorphic: Wide Screen,
 - [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S123] [DJI: DJI Support](https://www.dji.com/support). Official entry registered on 2026-12-16. Checks Checks drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -33,6 +33,7 @@ sources:
 - S15
 - S29
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -42,8 +43,6 @@ sources:
   <figcaption>图解是入口：先看时间码，再用文末验收表检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -57,8 +56,6 @@ sources:
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -113,8 +110,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
   <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
 </figure>
 
-
-
 条件：按 90 秒旅拍 Vlog 的通用结构
 
 | 步骤 | 操作 | 可观察结果 |
@@ -150,8 +145,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开头先放航拍风景，3 秒内没有动作”，优先动作是“0:00–0:03 ｜画面：一个正在发生的动作：跑”，验证时看“前 3 秒有动作，不是航拍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 3 秒有动作，不是航拍。”作为第一项，配合“0:00–0:03 ｜画面：一个正在发生的动作：跑、开门、上车。声音：环境声。作用：先给动作，不给航拍。可偷：动作开场。不可偷：航拍大景——看到「前 3 秒有动”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -167,8 +160,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
 <a href="../../assets/templates/vlog-breakdown-record.zh.md" download>下载vlog breakdown工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp" alt="Vlog 拉片：90 秒一个发现 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -188,5 +179,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「时间码拆解：8 个节点」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「结构判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

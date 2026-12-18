@@ -35,6 +35,7 @@ sources:
 test_context: "Copy and public-document review only: no real client call sheet was used. Dates, places, times and people in the page are teaching assumptions."
 known_failures: "Known limits: the template does not replace contracts, local labour rules, location permits or a dedicated safety plan; emergency and medical details require on-site confirmation."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -168,6 +169,7 @@ Download and duplicate the [call sheet and change record template](../../../asse
 <figcaption>Stock/documentary context photo, not a test of this page: Call Sheet: One Page, One Plan. <span class="media-credit">Photo: Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Map](https://tools.tvcn.org/en/article/budget-map/) sideways.
 
@@ -178,4 +180,6 @@ Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Set 
 - [OSHA: Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — Accessed 2026-11-28. Supports emergency-plan elements such as reporting, evacuation routes, accountability, rescue duties and contacts. This page borrows field logic and does not claim the rule applies at every shoot location.
 
 Experience note: this is a coordination method, not data extracted from a client call sheet. People, places, dates and times are teaching assumptions. Emergency, contract and privacy requirements must be reviewed against the actual site and applicable rules.
+
 <!-- SOURCES_END -->
+

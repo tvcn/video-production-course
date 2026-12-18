@@ -35,6 +35,7 @@ related:
 - post.editing.proxy-workflow
 - main.case.case-wedding
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 封路拍摄真正的风险不是租金，而是申报时限、消防通道和押金占用现金流。 现场条件写着：封路时段不得超过 4 小时且须提前 10 个工作日申报；现有资源约 0 元预算、1 次排期、4 条镜头和 5 个岗位，最终交付是带时间节点的许可申请单与费用表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/ensemble-scene/">群戏：让每个人都有事做</a>；<a href="https://post.tvcn.org/article/proxy-workflow/">代理流程：先能剪，再谈画质</a>；<a href="https://main.tvcn.org/article/case-wedding/">婚礼案例：誓言不能补拍</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

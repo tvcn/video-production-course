@@ -39,6 +39,7 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
   asset licenses need separate checks.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>The twelve principles are diagnostic tools, not a checklist. Read weight, arc and timing first, then decide whether squash and stretch is needed. Using all of them turns the action into a rubber toy.</p>
 <!-- DIAGRAM_START -->
@@ -124,8 +125,6 @@ Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a
 
 <a href="../../assets/templates/animation-principles-record.en.md" download>Download the animation principles work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> The twelve principles are not twelve boxes to tick. Pick three per shot and make the action clear.</p>
@@ -145,8 +144,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Three principles per shot</li><li>Squash and stretch for material</li><li>Anticipation for intention</li><li>Follow-through for inertia</li><li>Crouch before jump, pull before punch</li><li>Hair and cloth continue after landing</li><li>Anticipation tested at two to four frames</li><li>Normal proportions first</li><li>Push one thing only</li><li>Remove one and test the action</li></ul><p>Right principles show what the character is thinking. Too many show you showing off.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-taller-de-stop-motion" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-taller-de-stop-motion-400.webp 640w, /assets/media/derived/photo-animation-taller-de-stop-motion-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-taller-de-stop-motion-800.webp" alt="Licensed stock context photo related to The Twelve Principles: Use One at a Time (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Twelve Principles: Use One at a Time. <span class="media-credit">Photo: Consultorlab · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -164,5 +161,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use two or three principles at a time" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>When the client says "one more version," ask which problem it solves: pacing, information or emotion. Then offer two options with their costs. Let them choose rather than redefine at the next meeting.</p>
 <!-- DIAGRAM_START -->
@@ -138,8 +139,6 @@ Failure contrast: If step 2 puts pacing and structure in the same 1 round, round
 
 <a href="../../assets/templates/method-client-revision-record.en.md" download>Download the The Client Keeps Revising work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>The brief contains one line: "makes whom do what," confirmed by both sides.</li><li>Notes arrive in rounds, one category per round.</li><li>Extra rounds are quoted; revisions are not unlimited.</li><li>Apply the The Client Keeps Revising check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Client Keeps Revising exercise so another person can repeat it.</li></ul>
@@ -174,5 +173,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Turn revisions into options, not infinity" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
 

@@ -31,6 +31,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>A shotgun is a directional tool; distance gives you room, not dialogue. Get close before denoising. Directionality only makes the sound in front relatively louder — it cannot pull distant dialogue out of the ambience. The farther away the speaker, the more dialogue and room tone fade together; noise reduction can lower the noise floor but cannot rebuild words already buried. This page turns "how close is close enough" into something you can hear, using the same line recorded at three distances, instead of the fantasy of one all-purpose shotgun.</p>
 <!-- DIAGRAM_START -->
@@ -166,10 +167,13 @@ Experience page. An AI-assisted desk review of the page Shotgun Mic: Point It, G
 <figcaption>Stock/documentary context photo, not a test of this page: Shotgun Mic: Point It, Get Close. <span class="media-credit">Photo: Atropos235 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed distances and room types, once indoors and once outdoors; it covers the selection and use limits of "Shotgun Mic: Point It, Get Close", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances are judgement examples, not measured results.
+
 <!-- SOURCES_END -->
+

@@ -28,6 +28,7 @@ sources: [S127, S134, S123]
 depth: deep
 deep_minutes: 9
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -142,8 +143,6 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“实际焦距”，优先动作是“水平视角”，验证时看“现场判断”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”作为第一项，配合“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -170,8 +169,6 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 
 本页为经验型内容。编辑部用 AI 辅助对《镜头视角计算器：焦距、画幅与水平视角》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-agfa-color-multi-coated-28-mm-fs02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-400.webp 640w, /assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp" alt="镜头视角计算器：焦距、画幅与水平视角 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：镜头视角计算器：焦距、画幅与水平视角。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -185,4 +182,6 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 - [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

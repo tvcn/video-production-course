@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-storage-kit, main.tool.tool-card-travel-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>If the stream drops, viewers do not wait; if audio clips, a sharp image does not save it. The order is network, audio, backup recording, cameras, lighting.</p>
@@ -54,8 +55,6 @@ Conclusion:Live kit: camera, capture card, wired network, hotspot backup, local 
 1. Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first
 2. Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping
 3. Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Network and audio before image</strong></p>
 <ul><li><strong>Minimum:</strong> one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first.</li><li><strong>Working:</strong> a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping.</li><li><strong>Insured:</strong> hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched.</li></ul>
@@ -116,11 +115,7 @@ Conditions: Live kit: camera
 
 <a href="../../assets/templates/tool-card-live-kit-record.en.md" download>Download the Live Streaming Kit work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Venue Wi-Fi is the only stream path and one drop erases the whole show", with "Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop" as the first action and "[ ] The stream runs wired and the backup hotspot is speed-tested" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -164,5 +159,6 @@ Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/v
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Live Streaming Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

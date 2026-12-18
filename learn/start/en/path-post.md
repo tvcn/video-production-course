@@ -32,6 +32,7 @@ related: [main.path.path-producing, main.path.path-story, context.history.16mm]
 source_kind: sourced
 test_context: "This page provides a reusable post-production gate workflow. The worked example is a teaching setup with no real project, client review or software-performance test."
 known_failures: "Software versions, proxies, colour management, monitoring conditions and delivery specifications change operations and results. Passing the gates does not guarantee platform approval."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -125,8 +126,6 @@ The decision is to derive the website version only after the master passes, rath
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Media appears online but verification fails", with "Stop proxying and editing; copy and verify again" as the first action and "Compare file counts, sizes and checksums" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Media list and production log correspond item by item; source copies pass verification, and proxies are separate." and note the date, conditions and observed result while running "Ingest and verify: create separate folders for source media, proxies, projects, audio, graphics, references and delivery. Preserve source filenames, then compare file counts, sizes and checksums with the copy tool or verification function. Keep sources read-only and retain at least two independent copies.". If any of the three items does not match, return to step one and write down why.
@@ -173,5 +172,5 @@ After all seven gates pass, move to multi-destination delivery specifications an
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

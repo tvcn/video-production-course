@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.corporate.corporate-video-template, formats.deep.deep-brand-film, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -69,8 +70,6 @@ A concrete problem
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
-
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | A concrete problem | Each of six beats is one clear sentence. |
@@ -98,16 +97,12 @@ Worked example: a 120 seconds corporate film across 6 beats gives 20 seconds per
 
 <a href="../../assets/templates/corporate-video-structure-record.en.md" download>Download the Corporate Video Structure: Six Beats work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-corporate-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-corporate-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Corporate video is not a company profile.", with "A concrete problem" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -116,12 +111,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <p>Plan one shoot day plus two to three post days: capture the person and the failed old way first, pickups second; cut the six beats before sound. Check only three things: each beat is one sentence, beat one is a problem rather than a logo, and the result has a checkable before/after. Do not accept "it feels premium."</p>
-
-<ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-2026-world-club-challenge-sky-sports-broadcasting" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-400.webp 640w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp" alt="Licensed stock context photo related to Corporate Video Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,13 +138,10 @@ Follow these six stages to take "Corporate Video Structure: Six Beats" from idea
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

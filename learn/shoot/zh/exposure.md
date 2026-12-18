@@ -33,6 +33,7 @@ sources:
 test_context: "编辑复核：公开机身资料、菜单说明与曝光算术示例；未在本次改版中进行相机、镜头、灯光或监视器的逐档实测。"
 known_failures: "已知失败：不同机型与固件菜单不同；未校准监视器、LUT 位置错误、灯光频闪和错误测光方式都会造成误判。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -192,6 +193,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：曝光三角：先把高光保住。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [材质：粗糙度与高光](https://animation.tvcn.org/article/materials/)，横向读 [伪色：一眼看高光](https://shoot.tvcn.org/article/false-color/)。
 
@@ -199,4 +201,6 @@ verified: 2026-11-28
 
 - [S53] [Sony：FX6 产品规格](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 复核。用于核对 FX6 机身控制、内置 ND 与感光度等公开规格；具体菜单路径以随机固件说明书为准。该页不验证本页的假设测光数、项目阈值、噪声表现或曝光算术示例。 · 无公开快照（2026-12-16 查询）
 - 参数边界：场景参数表是起始配方，不是品牌推荐值或 TVCN 实测值；使用前需在实际镜头、灯光、录制模式和目标观看链上重测。
+
 <!-- SOURCES_END -->
+

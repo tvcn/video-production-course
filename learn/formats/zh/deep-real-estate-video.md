@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S31
 - S29
+content_type: practical-guide
 ---
 <p>房产片最容易拍成“广角扫全屋”：每个房间都拍到，观众看完还是不知道住进去是什么感觉。问题不是镜头不够广，是没有动线；观众看见的是面积，不是生活。</p>
 <!-- DIAGRAM_START -->
@@ -139,6 +140,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：房产空间：把户型拍成动线。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [采访别问“你有什么感受”：把问题换成动作](https://story.tvcn.org/article/interview-questions/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [房产空间结构：六个拍点](https://formats.tvcn.org/article/real-estate-video-structure/)。
 
@@ -146,4 +148,6 @@ sources:
 
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

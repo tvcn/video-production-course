@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance. This page splits "is the wireless reliable" into three checkable things: scan, hide and back up.</p>
 <!-- DIAGRAM_START -->
@@ -158,10 +159,13 @@ Experience page. An AI-assisted desk review of the page Wireless Lav: Frequency 
 <figcaption>Stock/documentary context photo, not a test of this page: Wireless Lav: Frequency and Backup. <span class="media-credit">Photo: Hannu Makarainen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed wireless system, with one indoor scan and walkthrough; it covers the selection and use limits of "Wireless Lav: Frequency and Backup", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two-minute scan and 32-bit backup are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

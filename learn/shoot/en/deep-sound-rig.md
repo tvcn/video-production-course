@@ -32,8 +32,8 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>For a two-person interview, set the boom as primary and two wireless lavs as backup, and record 30 seconds of room tone before shooting.</p>
 <p>Reliable location sound comes from dual system, wireless backup and boom position, not one expensive mic. This page joins Dual-System Sound: Slate and Timecode, Wireless Lav: Hide It, Back It Up and Boom Operator: Follow the Action, Not the Line into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -66,8 +66,6 @@ Conclusion: set the input with "every take starts with 3 claps visible and audib
 | Hand-off gate of Boom Operator: Follow the Action, Not the Line | Single page and a third review | Do not swing the boom on every line; the tip will enter frame and… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -129,14 +127,6 @@ Failure contrast: if lips drift during full playback in step 5, return to "use c
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an-400.webp 640w, /assets/media/derived/photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an-800.webp" alt="Licensed stock context photo related to Sound rig: dual system, wireless, boom (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sound rig: dual system, wireless, boom. <span class="media-credit">Photo: Harrison Keely · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -155,4 +145,6 @@ Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

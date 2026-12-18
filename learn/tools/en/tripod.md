@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.used-gear-check, tools.capability.video-assist, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For fast movement, tight spaces or low angles, a monopod, tabletop rig or gimbal beats a tripod. Do not trade "can shoot it" for "steady." This page turns "is the tripod steady enough" into two checkable things: weigh it and push it.</p>
 <!-- DIAGRAM_START -->
@@ -154,10 +155,13 @@ Experience page. An AI-assisted desk review of the page Tripod: Load and Head ch
 <figcaption>Stock/documentary context photo, not a test of this page: Tripod: Load and Head. <span class="media-credit">Photo: Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) upstream, [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed tripod, full-rig configuration and one long-exposure test; it covers the selection and use limits of "Tripod: Load and Head", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 30% headroom and 2-second figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

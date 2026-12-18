@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s.en, ai.short-beauty-product.en, ai.short-food-menu.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Short-form AI video: 15s, product and talking-head recipes"
 summary: "Three short formats, three different jobs. Pick one, run three shots, and do not turn a 15-second clip into a ten-shot trailer. Each recipe below is a starting structure, not a model demo."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/short/"
 legacy_path: "/en/short/"
 translation_key: "ai.short"
 hero_eyebrow: "Short-form / Format hub"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One 3-shot plan + three 5s tests + one exportable cut.","Time":"30–90 minutes","Cost":"¥0–50","Level":"Beginner","Not for":"You want to compress a 90-second story into 15 seconds. Pick one selling point or one action."}
-meta: ["Format hub","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Format hub","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Three recipes, one job each
 
@@ -128,7 +131,7 @@ Macro shot of the real product label, label fills half the frame, one hand enter
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -155,7 +158,7 @@ Common failures are warped product labels, hands passing through objects and bra
 
 ## Worked example
 
-For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
+For example, pick a format before generating: a 15-second teaser (3 shots), a 20-second product demo (4 shots) or a 30-second talking head (1 continuous take plus 2 inserts); write the shot count and one acceptance check for each, then choose the one your reference assets can support.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

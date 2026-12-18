@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [post.vfx.cleanup, post.color.color, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>CG-live integration fails at light direction and lens distortion. Record the live key position, color temperature, focal length and aperture, then render CG with the same set. Color can be graded; light position cannot.</p>
@@ -102,11 +103,7 @@ Conditions: CG integration matches light direction
 
 <a href="../../assets/templates/cg-integration-record.en.md" download>Download the CG Integration: Match Light, Shadow, Atmosphere work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "CG cannot save a bad plate.", with "Match the key direction so CG and live plate receive the same light" as the first action and "CG and plate share the key direction and shadows fall on the same side" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -117,7 +114,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> CG and plate share the key direction and shadows fall on the same side.</li><li><strong>2.</strong> Shadow softness and haze match so the layers do not look pasted.</li><li><strong>3.</strong> Grain and distortion align and the CG boundary disappears at delivery size.</li></ul>
 
 <ul><li>CG and plate share the key direction and shadows fall on the same side.</li><li>Shadow softness and haze match so the layers do not look pasted.</li><li>Grain and distortion align and the CG boundary disappears at delivery size.</li></ul>
-
 
 > Intent split: this page covers the practical details of "CG Integration: Match Light, Shadow, Atmosphere"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
@@ -145,8 +141,6 @@ Experience page. An AI-assisted desk review of the page CG Integration: Match Li
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-post-cast-and-crew-of-undertone-at-sundance-film-festival" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp" alt="Licensed stock context photo related to CG Integration: Match Light, Shadow, Atmosphere (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: CG Integration: Match Light, Shadow, Atmosphere. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -163,5 +157,6 @@ Read [VFX History: From Glass Paintings to CG](https://context.tvcn.org/en/artic
 ## Experience note
 
 Experience note:This page draws on 4 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "CG Integration: Match Light, Shadow, Atmosphere", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

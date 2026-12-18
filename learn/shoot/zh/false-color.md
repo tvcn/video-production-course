@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 - S25
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>伪色把亮度分成色块，一眼就能看到脸是不是过曝、天空是不是死了。先看肤色区，再看高光区。</p>
@@ -113,8 +114,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“人脸看着正常，窗户已经一片纯白”，优先动作是“把人脸放进肤色区，不要出现红色警告”，验证时看“人脸在伪色里落在肤色区，没有红色斑块；鼻尖和额头不先爆”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把人脸放进肤色区，不要出现红色警告。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -129,10 +128,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“把人脸放进肤色区，不要出现红色警告”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b-800.webp" alt="伪色：一眼看高光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,5 +147,6 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「曝光验收记录」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "All pages"
 summary: "Every AI video page, grouped by task line."
 lang: en
@@ -13,10 +16,10 @@ source_url: "https://ai.tvcn.org/en/articles/"
 legacy_path: "/en/articles/"
 translation_key: "ai.articles"
 hero_eyebrow: "INDEX / AI"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: editorial
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {}
 meta: []
 ---

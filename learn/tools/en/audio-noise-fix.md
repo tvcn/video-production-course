@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.audio.audio-position, tools.tutorial.backup-3-2-1, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Three kinds: constant floor (AC, fan), intermittent (door, car), voice flaws (sibilance, plosives). Constant floor can be reduced; intermittent must be cut or re-recorded; sibilance uses EQ and de-essing, not global denoise.</p>
@@ -104,11 +105,7 @@ Worked example: lowering a 60 Hz hum by 12 dB and a 3 kHz hiss by 6 dB; keep 2 p
 
 <a href="../../assets/templates/audio-noise-fix-record.en.md" download>Download the Audio Noise Fix: Start With the Room work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Denoise cannot rescue unintelligible dialogue.", with "Turn off AC, fridge, and lights; record thirty seconds of silence" as the first action and "Thirty seconds of silence was recorded with AC, fridge, and lights off" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -119,7 +116,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li><strong>2.</strong> Outlets and cables were changed and gain sits on the recorder.</li><li><strong>3.</strong> The subject is close to the mic and room tone exists.</li></ul>
 
 <ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic and room tone exists.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Audio Noise Fix: Start With the Room"; start with <a href="https://post.tvcn.org/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster-level judgement, then return here.
 
@@ -147,10 +143,6 @@ Experience page. An AI-assisted desk review of the page Audio Noise Fix: Start W
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-audio-mixer-close-up" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-close-up-400.webp 640w, /assets/media/derived/photo-tools-audio-mixer-close-up-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-close-up-800.webp" alt="Licensed stock context photo related to Audio Noise Fix: Start With the Room (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Audio Noise Fix: Start With the Room. <span class="media-credit">Photo: Lchader · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +159,6 @@ Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstre
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Audio Noise Fix: Start With the Room", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

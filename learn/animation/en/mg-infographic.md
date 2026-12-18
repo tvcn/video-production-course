@@ -34,6 +34,7 @@ sources:
 - S59
 - S62
 - S62
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>An infographic is not big numbers plus arrows. Decide the relationship: comparison, trend, proportion, process; each maps to a chart form. Wrong relationship cannot be fixed by animation.</p>
@@ -104,11 +105,7 @@ Recompute: at 24 fps make a still version readable, then add 5 seconds of entran
 
 <a href="../../assets/templates/mg-infographic-record.en.md" download>Download the Infographic Animation: One Line, One Claim work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Decoration cannot replace data.", with "Each line carries one variable only." as the first action and "Each line maps to one variable and its title names it" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -136,5 +133,6 @@ Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) 
 
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Draw the relationship before decoration" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

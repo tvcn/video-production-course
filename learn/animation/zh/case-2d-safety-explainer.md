@@ -35,6 +35,7 @@ related:
 - post.deep-dialogue-edit
 - tools.deep-lighting-safety
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 这门六分钟安全培训要在老投影仪上依然看得清，还得让五个高风险动作的因果一眼成立。 现场条件写着：不得使用真实事故监控素材且需适配 720p 投影；现有资源约 28000 元预算、7 次排期、30 条镜头和 5 个岗位，最终交付是6 分钟培训动画与 1 份分镜检查表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-performance-direction/">表演指导：排练、给笔记、尺度</a>；<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>；<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

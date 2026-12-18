@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>剧本格式的目的，是让导演、摄影、录音、剪辑在同一页上找到场景、动作、对白和时间。场景头写地点与时间，动作段只写镜头能拍到的东西，对白上面标角色名。</p>
 <!-- DIAGRAM_START -->
@@ -147,6 +148,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：剧本格式：让全组读得懂。 <span class="media-credit">摄影：Zalasem1 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [不会写剧本](https://tvcn.org/article/method-no-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)。
 
@@ -154,5 +156,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「剧本是工作文件，不是文学作品」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

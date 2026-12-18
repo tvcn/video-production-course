@@ -32,6 +32,7 @@ sources:
 - S42
 - S43
 
+content_type: practical-guide
 ---
 <p>每行写：镜号、景别、机位、动作、台词、时长、道具、声音。少一项，现场就要停下来问。镜头表不是分镜的替代，而是分镜的可执行版。</p>
 <!-- DIAGRAM_START -->
@@ -144,6 +145,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：镜头表：镜号、景别、动作、时长。 <span class="media-credit">摄影：Eddie Maloney from North Las Vegas, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)。
 
@@ -151,5 +153,7 @@ sources:
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「一张镜头表要能在现场直接执行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+
 <!-- SOURCES_END -->
+
 

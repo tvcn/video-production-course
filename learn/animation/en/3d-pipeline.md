@@ -35,6 +35,7 @@ sources:
 test_context: "Review method: scene, dependency, render and output terminology checked against public Blender and After Effects documentation; a constructed frame chart checks workflow clarity. No client shot, render benchmark or cross-version compatibility test is claimed."
 known_failures: "Common failures: broken dependency paths, unapproved late camera changes, damaged extreme rig poses, mismatched animation caches, different lighting and final-render settings, and incorrect downstream frame interpretation."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -233,6 +234,7 @@ Carry the shot record into production with the animatic and retrospective. Read 
 <figcaption>Stock/documentary context photo, not a test of this page: The 3D Pipeline: Blockout to Render. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 To see why the pipeline is split into these gates, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
@@ -242,4 +244,6 @@ To see why the pipeline is split into these gates, read [Animation History: from
 - [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the five gates, handoffs and record fields are a reusable TVCN constructed exercise. No client-project or render count is claimed. Frame counts come from arithmetic; settings and filenames are examples. Record actual versions, dependencies, problems and retests for each project.
+
 <!-- SOURCES_END -->
+

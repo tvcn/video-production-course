@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：编剧要在 5 天内重写 1 场 2 页戏，让场景结尾发生 1 个明确变化，并按诊断、定变化、重排节拍、朗读验证 4 步留下修改记录。</p>
@@ -76,8 +77,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“5 天一场戏重写第 2 天仍写不出结尾变化”，优先动作是“把变化写得太大”，验证时看“缩小为 1 个动作如交出钥匙，再重排 6 拍”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“5 天按 1/1/2/1 推进并留 v1–v4 四版”作为第一项，配合“第 1 天通读原场并写下 3 个问题：谁想要什么、冲突在哪、结尾有没有变化，只选最关键的 1 个。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 | 观测结果 | 5 天按 1/1/2/1 推进并留 v1–v4 四版 |
 | 失效条件 | 症状：人物说话都一样；原因：每句都是完整陈述；修复：给其中 1 人加入打断和答非所问。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-2012-10-03-132232-desk-typewriter-train-station-ely" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-400.webp 640w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-800.webp" alt="5 天一场戏重写学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：5 天一场戏重写学习路径。 <span class="media-credit">摄影：Hermann Luyken · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

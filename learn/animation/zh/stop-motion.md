@@ -35,6 +35,7 @@ sources:
 test_context: "复核方式：对照公开影像与 Blender 文档核对曝光、序列和逐帧术语，用构造帧表核算曝光数和位移；未声明完成真实布景、相机、灯光或客户镜头测试。"
 known_failures: "常见失败：相机或灯具被碰动、自动设置改变画面、灯闪被误判、每帧位移不可复现、手或支撑入画、接触姿势与声音不同步。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -203,6 +204,7 @@ Kodak 资料用于理解胶片曝光与扫描背景，Blender 手册用于核对
 <figcaption>图库/纪实示意，不是本页实测：定格动画：一张一张拍。 <span class="media-credit">摄影：iNK Stories · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -211,4 +213,6 @@ Kodak 资料用于理解胶片曝光与扫描背景，Blender 手册用于核对
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对定格动画作为逐帧制作技术的背景；不支撑本文设备选择、毫米级位移或验收阈值。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 
 方法说明：本文的锁定顺序、位移核算和记录字段是 TVCN 的可复用构造演练，未统计拍摄天数、镜头数或客户项目。测试结果必须由实际操作填写，不能把文中的判定标准当作已经完成的实测。
+
 <!-- SOURCES_END -->
+

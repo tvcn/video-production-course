@@ -36,6 +36,7 @@ sources:
 - S25
 - S30
 - S30
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A LUT is a starting point, not a finish. After applying it, return to primary correction for blacks and highlights.</p>
@@ -116,11 +117,7 @@ Recompute: separate 3 LUT types, lower strength to 50%, and check 2 shots for 10
 
 <a href="../../assets/templates/lut-record.en.md" download>Download the LUT: A Starting Point, Not a Finish work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "LUT: A Starting Point, Not a Finish"", with "Balance exposure and white balance before the LUT." as the first action and "Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -137,8 +134,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Balance exposure and white balance before the LUT.". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-indomix-sound-engineer" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-indomix-sound-engineer-400.webp 640w, /assets/media/derived/photo-post-indomix-sound-engineer-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-indomix-sound-engineer-800.webp" alt="Licensed stock context photo related to LUT: A Starting Point, Not a Finish (not a test of this page)" width="1280" height="755" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +153,6 @@ Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/ar
 - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210132759/https://acescentral.com/)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Node order" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

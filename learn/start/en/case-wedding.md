@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [main.deep.deep-client-career, main.deep.deep-first-film, context.literacy.media-literacy]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>This is an anonymized composite review. It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client&#x27;s ledger, and no client is named. Use it to test your own project, not as a single job&#x27;s diary.</p>
@@ -118,8 +119,6 @@ Conditions: A six-minute wedding film with two cameras
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This is an anonymized composite review.", with "Thirty seconds before the vows, the lav was knocked off by the dress strap and the signal dropped" as the first action and "Do entrance, rings, and vows each have a safe camera?" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Do entrance, rings, and vows each have a safe camera?" and note the date, conditions and observed result while running "Do entrance, rings, and vows each have a safe camera?". If any of the three items does not match, return to step one and write down why.
@@ -132,15 +131,11 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <a href="../../assets/templates/case-wedding-record.en.md" download>Download the case wedding work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Wedding Case: Vows Cannot Be Reshot checked the conclusion and limits sections, 0 boundary bullets, 11 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-main-francetv-stade-de-france-xl-sport" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-400.webp 640w, /assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-800.webp" alt="Licensed stock context photo related to Wedding Case: Vows Cannot Be Reshot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,6 +154,5 @@ Experience page. An AI-assisted desk review of the page Wedding Case: Vows Canno
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

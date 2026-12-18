@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。图传卖的是便利，不是可靠性——它不会因为标着"低延迟"就真的适合跟焦，也不会因为今天在空场好用就扛得住明天的 Wi-Fi 和人群。本页把"能不能用"拆成三件可测的事：端到端延迟、拍摄点的断点分布、以及断了之后的备份。测完再决定它该交给谁，而不是让整个剧组共用一路信号、一断全停。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：无线图传：延迟与干扰。 <span class="media-credit">摄影：This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.li... · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -159,4 +161,6 @@ source_kind: sourced
 - [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

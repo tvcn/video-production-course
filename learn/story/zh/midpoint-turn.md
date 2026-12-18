@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>中点不是“剧情反转”，而是主角发现旧办法无效，主动换一种做法。目标还在，代价变高，观众才感到他在做选择，而不是编剧在推他。</p>
 <!-- DIAGRAM_START -->
@@ -149,6 +150,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：中点转向：换方法，不换目标。 <span class="media-credit">摄影：Poorlarry · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)，下游读 [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/)，横向读 [障碍升级：同一堵墙越收越紧](https://story.tvcn.org/article/obstacle-escalation/)。
 
@@ -156,5 +158,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

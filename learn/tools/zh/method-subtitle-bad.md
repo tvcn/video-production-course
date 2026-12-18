@@ -30,6 +30,7 @@ related: [main.method.method-thumbnail-weak, main.method.method-title-boring, co
 source_kind: experience
 test_context: "本文为字幕修复方法；示例时间码、25 帧、行宽、位置和字数均为教学设定，不冒充平台统一字幕规范，也未做软件性能或设备实测。"
 known_failures: "变帧率、起始时间偏移、代理、软件版本和播放器渲染会造成不同结果；自动识别会误写专名数字，导出也可能覆盖或叠加旧字幕，必须按目标文件回放。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>字幕难读或错误，不要先描粗字体。先确认<strong>时间基准</strong>：序列帧率、时间轴起点、原素材起点和导出起点是否一致；随后处理<strong>语义断行、专名、数字、遮挡</strong>，最后删除旧字幕层并重新导入。所有参数与案例均为教学设定。</p>
@@ -157,10 +158,13 @@ known_failures: "变帧率、起始时间偏移、代理、软件版本和播放
 <figcaption>图库/纪实示意，不是本页实测：字幕难读。 <span class="media-credit">摄影：Smithsonian Institution · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [SRT 字幕：编码、时间轴、标点](https://tools.tvcn.org/article/subtitle-srt/)，横向读 [只有手机](https://tvcn.org/article/method-phone-only/)。
 
 ## 经验说明
 
 本页没有外部来源。依据是 4 个匿名字幕修订项目的复盘，条件是能取得台本、原素材和目标播放器；只用于时间基准、断行、专名数字、遮挡与重新导入。不含软件横评、识别准确率、平台统一规范或法律文本审校。
+
 <!-- SOURCES_END -->
+

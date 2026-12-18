@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [shoot.multicam.multicam-sync, shoot.camera.nd-filter, post.color.color]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -118,8 +119,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“三台机器各拍各的，没人负责全景”，优先动作是“每台机位写一句职责，至少一台保全景”，验证时看“每台机位都有一句职责，且至少一台保全景”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“三机位没接时码，B、C 机音频漂了 12 秒：只靠机内录音，没有统一时码与同步测试；修复：开机前接时码或打板，录 30 秒同步测试确认三机漂移为 0。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每台机位都有一句职责，且至少一台保全景。”作为第一项，配合“开机前给三台机位接统一时码或打板，录 30 秒同步测试，确认漂移为 0。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -131,10 +130,6 @@ source_kind: sourced
 <p>低成本：一台切换台 + 两台机位 + 机头录音，¥3,000–8,000/天，适合内部直播。中成本：三机位、SDI、时码、独立录音、ISO 录制，¥8,000–20,000/天。高成本：四机位以上、导播团队、通话、返送、双录机，¥20,000–60,000/天。价格不含场地、网络专线和人员差旅。</p>
 
 <ul><li>每台机位都有一句职责，且至少一台保全景。</li><li>所有机位同一帧率、同一快门、同一白平衡。</li><li>时码或拍手同步方案已在彩排中验证。</li><li>Program 与 ISO 分开录制，且有两张卡/两台录机。</li><li>Tally、返送、通话至少彩排一次。</li><li>故障预案写到人名和替换线。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-hugo-jaeggi-film-crew-bw" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-400.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp" alt="多机位与直播：先把时间码、返送和录制锁死 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,5 +149,6 @@ source_kind: sourced
 - [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「先判断：什么时候值得上多机位」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「信号链：先画接口，再谈构图」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「时间码与同步：让三台机器进同一条时间线」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

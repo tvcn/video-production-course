@@ -34,6 +34,7 @@ sources:
 test_context: "Editorial review: public camera documentation, menu guidance and exposure arithmetic examples; no stop-by-stop camera, lens, lighting or monitor measurement was performed for this revision."
 known_failures: "Known failures: menus differ by model and firmware; uncalibrated monitors, the wrong LUT position, flicker and incorrect metering can all cause false decisions."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -195,6 +196,7 @@ The template includes the viewing chain, three metering points, scene settings, 
 <figcaption>Stock/documentary context photo, not a test of this page: The Exposure Triangle: Protect the Highlights First. <span class="media-credit">Photo: IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [False Color: Find the Clip at a Glance](https://shoot.tvcn.org/en/article/false-color/) sideways.
 
@@ -202,4 +204,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 
 - [S53] [Sony: FX6 product specifications](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Reviewed 2026-11-28. Used to check public body controls, built-in ND and sensitivity specifications. Follow the supplied manual for firmware-specific menu paths. The page does not verify the assumed meter values, project threshold, noise behavior or arithmetic example on this page. · No public snapshot (checked 2026-12-16)
 - Parameter boundary: the scene parameter table contains starting recipes, not manufacturer recommendations or TVCN measurements. Retest with the actual lens, lights, recording mode and target viewing chain.
+
 <!-- SOURCES_END -->
+

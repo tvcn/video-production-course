@@ -32,6 +32,7 @@ sources: [S96, S97]
 related: [main.method.method-too-long, main.method.method-transition-jarring, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A title with no information: write "who hits what result." More adjectives means fewer clicks.</p>
@@ -109,11 +110,7 @@ Recheck: three titles, two empty words removed, five readers retelling. If a rea
 
 <a href="../../assets/templates/method-title-boring-record.en.md" download>Download the The Title Says Nothing work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Title Says Nothing"; it does not replace The Film Is Too Long, The Transition Is Jarring, 16mm: Cinema Left the Theater", with "Write three titles using person plus action plus result or cost" is not the main problem, start with "Cut empty words such as "shocking," "premium," and "must-see" as the first action and "The title contains person plus action plus result or cost." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -142,6 +139,5 @@ Experience page. An AI-assisted desk review of the page The Title Says Nothing c
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

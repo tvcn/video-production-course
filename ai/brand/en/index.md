@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Brand / mood film: empty shots, B-roll and one unified grade"
 summary: "No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/brand/"
 legacy_path: "/en/brand/"
 translation_key: "ai.brand"
 hero_eyebrow: "Short video / Extended task"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 30–60s 16:9 or 9:16 film + mood board + music licence record.","Time":"1–2 days","Cost":"$7–30","Level":"Advanced","Not for":"Product selling points or talking-head pieces; use /en/short/product/ or /en/short/talking-head/."}
-meta: ["Extended task","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Extended task","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Start with a mood board, not the word "premium"
 
@@ -123,7 +126,7 @@ Negative: no people, no text, no rolling horizon, no overexposure, no ad gloss.
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.
@@ -145,5 +148,5 @@ Once mood films are stable, go to [/en/music-video/](/en/music-video/) for beat-
 
 **Sources** (prices and availability follow official pages.)
 
-- [Runway Gen-4.5](https://dev.runwayml.com/)
+- [Runway Gen-4.5](https://docs.dev.runwayml.com/)
 - [Veo 3.1](https://fal.ai/veo-3.1)

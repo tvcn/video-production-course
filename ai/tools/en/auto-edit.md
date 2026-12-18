@@ -1,4 +1,7 @@
 ---
+related: [ai.tools-comfyui.en, ai.tools.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI auto-editing: it removes grunt work, not the director"
 summary: "Auto-editors handle transcription, rough cuts, captions, clip splitting and beat sync. They cannot tell which performance is best, build a narrative or mix your sound. The right loop is AI rough cut → human selects → human fine cut."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/tools/auto-edit/"
 legacy_path: "/en/tools/auto-edit/"
 translation_key: "ai.tools-auto-edit"
 hero_eyebrow: "Tools & models / Knowledge"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 30s rough cut + captions + one note on what the AI got wrong and how you fixed it.","Time":"1–2 hours","Cost":"$0–7","Level":"Beginner","Not for":"Anyone hoping for a one-click 90-second drama; it will break."}
-meta: ["Knowledge","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Knowledge","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Capability matrix: how automatic is it really?
 
@@ -131,7 +134,7 @@ Do not select by volume or face size; select by information.
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.
@@ -157,7 +160,7 @@ Common failures are VRAM out-of-memory errors, node-version conflicts and model 
 
 ## Worked example
 
-For example, run a first 5-second 768p sample on an 8GB GPU: install 2 required node packs, generate 1 clip from 1 reference image, and log peak VRAM and runtime; if one run exceeds 10 minutes, cut the shot to 3 seconds before adding batches.
+For example, run auto-editing on 12 minutes of talking-head footage with 8 pauses: let the tool cut silence first, keep a 12-minute timeline backup, review 5 cuts for clipped consonants, and finish by hand on the 3 places where the transcript matters.
 
 **Sources** (prices and availability follow official pages.)
 

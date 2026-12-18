@@ -31,6 +31,7 @@ related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.de
 source_kind: sourced
 test_context: "2026-11-28 做公式、默认值与双语文案复核：10 分钟、十进制 4GB 复算为 53.333…Mbps。未录制或上传真实样片；5%–10%、双副本和 20GB 可用容量均为教学设定，不是平台规则、市场报价或实测。"
 known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平均码率，不识别音频、封装、代理、GiB、VBR 峰值、编码器缓冲、卡速、网络吞吐或平台动态限制；目标大小若包含全部轨道，直接得到的 53.3Mbps 会高估纯视频平均码率。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -166,6 +167,7 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 <figcaption>图库/纪实示意，不是本页实测：码率体积计算器：先定平均码率，再排容量。 <span class="media-credit">摄影：FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -175,4 +177,6 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 - [S140] [Tentacle Sync：Tentacle Sync 支持](https://tentaclesync.com/)。官方入口登记于 2026-12-16。用于核对核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260211130518/https://tentaclesync.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

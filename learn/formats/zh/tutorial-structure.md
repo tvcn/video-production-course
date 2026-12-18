@@ -34,6 +34,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>教程前五秒必须出现“做完是什么样”，否则观众不知道要不要学。接着给起点和前提条件，再进入步骤；每一步只解决一个问题。</p>
 <!-- DIAGRAM_START -->
@@ -115,8 +116,6 @@ source_kind: sourced
 <ul><li>开头十秒展示成品</li><li>一个问题只教一件事</li><li>开头写清验收标准</li><li>每步一个动作一个参数</li><li>近景或屏幕录制清楚</li><li>关键数字停留三秒</li><li>先完整再做拆解</li><li>不剪掉因果关系</li><li>结尾有可自检结果</li><li>提供清单或参数表</li></ul><p>教程的成败不在你讲了多少，在观众关掉视频后能不能做出一个能检查的结果。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp" alt="教程结构：一个问题只教一件事 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：教程结构：一个问题只教一件事。 <span class="media-credit">摄影：CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -143,13 +142,12 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先给成品，再给步骤」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「案例：5 分钟教程，删到 3 步才有人跟着做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

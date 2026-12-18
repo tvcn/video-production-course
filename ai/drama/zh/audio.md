@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-character, ai.drama-continuity-check, ai.drama-edit]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "配音、口型、音效：先对白，后音乐"
 summary: "观众能忍受画面糊，不能忍受声音不对。先做对白轨，再做口型，再加环境声/动作音，最后才加音乐。顺序反了，全部重做。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/drama/audio/"
 legacy_path: "/drama/audio/"
 translation_key: "ai.drama-audio"
 hero_eyebrow: "短剧 / 任务页"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"对白轨 + 口型镜头 + 环境声/音效 + -14 LUFS 混音。","时间":"2–4 小时","花费":"¥30–150","难度":"进阶","不适合":"想用未授权声音克隆/明星配音的人；不做。"}
-meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["任务页","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 任务结论：对白先锁定，其他声音才可混合
 
@@ -224,7 +227,7 @@ S06 | 男主 | &quot;知道又怎样。&quot; | 冷淡 | 正常 | 2.5s
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -248,5 +251,5 @@ S06 | 男主 | &quot;知道又怎样。&quot; | 冷淡 | 正常 | 2.5s
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [ElevenLabs](https://elevenlabs.io/)
+- [ElevenLabs](https://elevenlabs.io/docs)
 - [可灵 API](https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/)

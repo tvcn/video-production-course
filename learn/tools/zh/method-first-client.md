@@ -31,6 +31,7 @@ sources: [S100, S102, S104]
 source_kind: sourced
 test_context: "文案、付款与预算算术复核：未服务真实客户，未核验合同效力或收款结果；项目、金额、时长、修改轮数和交付结果均为教学设定。"
 known_failures: "客户口头需求可能不断变化；不同地区对合同、押金、税务和权利转让要求不同；按时付款不等于授权完整；模板不能替代法律意见。"
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -159,6 +160,7 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
 <figcaption>图库/纪实示意，不是本页实测：第一个客户怎么接。 <span class="media-credit">摄影：Yappmaul · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -167,4 +169,6 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
 - [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

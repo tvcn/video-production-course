@@ -7,8 +7,8 @@ route_role: core
 translation_key: main.case.case-podcast-vertical
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: podcast video and vertical clips"
-summary: "A field review of podcast video and vertical clips with 1 60-minute podcast and 8 vertical clips: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: video podcast and vertical clips"
+summary: "A teaching exercise, not a real episode: turn one 60-minute podcast into eight vertical clips — practising segment selection, separate audio, safe framing and caption checks."
 slug: case-podcast-vertical
 aliases:
 - case-podcast-vertical
@@ -16,61 +16,84 @@ canonical_site: main
 canonical_path: /en/article/case-podcast-vertical/
 status: published
 difficulty: beginner
-stage: field-note
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 9
+related:
+- main.case.case-vertical-series-composite.en
+- main.method.method-subtitle-bad.en
+- post.article.post-export-bitrate-ladder.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions.</p>
 
-<p>In this podcast video and vertical clips case, the crew worked with 1 60-minute podcast and 8 vertical clips. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered 8 vertical clips after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-podcast-vertical-flow">
+  <img src="/images/diagrams/en/case-podcast-vertical.svg" width="1280" height="720" alt="Teaching exercise: video podcast and vertical clips teaching flow diagram">
+  <figcaption>A teaching exercise, not a real episode: turn one 60-minute podcast into eight vertical clips — practising segment selection, separate audio, safe framing and caption checks. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (opening hook, guest answer, payoff line) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+A vertical clip is not a horizontal video cropped tall. Mark eight complete “question–turn–payoff” passages in the transcript first, reframe for 9:16, record clean separate audio and proofread every caption. Better to publish seven than distort one.
 
-<figure class="article-diagram" data-media-id="case-case-podcast-vertical-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (opening hook, guest answer, payoff line) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver 8 vertical clips with a filename and version log.
+## Steps
 
-## Worked example
+1. Record 4K with a protected 9:16 centre zone in the 16:9 master, or add a second vertical phone between the speakers.
+2. Prioritise separate audio: run two dynamic mics into a recorder and send the same feed to camera as a scratch track; align with a clap.
+3. Read the transcript after recording and highlight eight complete clips. At 30–60 seconds each, the opening must set up a question and the ending must resolve it.
+4. Add dynamic captions that never cover mouths, max 14 Chinese characters per line; watch muted to test logic, then listen on speakers for level.
 
-For example, with 1 60-minute podcast and 8 vertical clips, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for guest answer, and exported 8 vertical clips after 2 checks. The common failure in this case was cropping subtitles and chins in the vertical version, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
-
-| Beat | Must-have shot | If it fails |
+| Stage | Spec | Check |
 | --- | --- | --- |
-| opening hook | Wide camera setup, 10 seconds | Use a 6-second backup |
-| guest answer | Close shot plus audio check | Switch to backup recorder |
-| payoff line | Reaction plus detail shot | Reuse the rehearsal take |
+| Master | 60 min, 4K 16:9 + vertical safe zone | Heads remain inside the centre 40% |
+| Clips | 8 clips, 30–60s each | Each keeps a complete exchange, no mismatched splice |
+| Captions | Human proofread line by line | Names, numbers, platform rules and facts correct |
+| Delivery | 9:16 1080×1920 H.264 | Around -16 LUFS; intelligible on phone speakers |
 
-## Common failures and misconceptions
+## Time, budget and delivery assumptions
 
-Common failures: cropping subtitles and chins in the vertical version, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+| Item | Exercise assumption | Note |
+| --- | --- | --- |
+| Time | 60-minute record + 3 hours clipping | Roughly 20 minutes per finished clip with captions |
+| Audio | Two dynamic mics + separate recorder | Do not trust headphones alone; check on phone speakers |
+| Volume | Eight planned, publish six to eight | Drop any clip that fails the logic check |
 
-## Checklist
+## Common failures and fixes
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- Chopping sentences mid-thought creates distortion: every clip keeps the question and answer; captions must not rewrite meaning.
+- Cropping half the face: record with a centre safe zone and keyframe follow the speaker instead of hard-cropping.
+- Caption typos and wrong figures: proofread against audio line by line, especially names, years and prices.
+
+## Acceptance checklist
+
+- [ ] All eight clips preserve a full question-and-answer arc.
+- [ ] Captions proofread line by line; names and numbers correct.
+- [ ] Separate audio recorded; no noticeable lip-sync offset.
+- [ ] Watch each export muted and listen once on speakers.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

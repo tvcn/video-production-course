@@ -31,6 +31,7 @@ sources: [S100, S105, S97]
 source_kind: sourced
 test_context: 'This page is an anonymised composite teaching review, merged and rewritten from several similar vertical-series projects. Equipment, headcount, budget, runtimes and outcomes are teaching settings, not client data, client quotations or performance statistics.'
 known_failures: 'Episode runtime, character state and cross-episode props can each appear correct while the series still breaks. Batching multiplies continuity errors, platform controls can invalidate an old safe area, and a summary cannot substitute for master-version acceptance.'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page was merged and rewritten from several similar vertical-series projects. Its people, location, client and amounts do not describe one real job; there are no client data, client quotations or performance statistics. All equipment, budget, headcount, runtimes and outcomes are teaching settings used to demonstrate actionable decisions.</p>
@@ -168,8 +169,6 @@ Download and duplicate the [vertical-series episode structure, character-continu
 
 Experience page. An AI-assisted desk review of the page Vertical series case: twelve episodes in one room checked the conclusion and limits sections, 4 boundary bullets, 43 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-aerial-view-of-ramanaidu-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-400.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp" alt="Licensed stock context photo related to Vertical series case: twelve episodes in one room (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Vertical series case: twelve episodes in one room. <span class="media-credit">Photo: Saiphani02 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -187,5 +186,5 @@ Experience page. An AI-assisted desk review of the page Vertical series case: tw
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

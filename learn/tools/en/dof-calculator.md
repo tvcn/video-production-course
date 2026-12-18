@@ -32,6 +32,7 @@ related: [tools.tutorial.follow-focus-practice, shoot.camera.composition, tools.
 source_kind: sourced
 test_context: "Copy and formula review only: no camera, lens or distance-measuring test was performed. The 35mm, f/2.8, 3m, CoC 0.03mm and blocking values are teaching assumptions, not a device test or production report."
 known_failures: "Known limits: the simplified geometric model omits lens aberrations, diffraction, recording format, viewing size and subject motion. A wrong circle of confusion, mixed units or measuring from the lens front while modelling the sensor plane will distort the result."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -159,8 +160,6 @@ The template covers parameter sources, distance reference, near/far limits, bloc
 
 Experience page. An AI-assisted desk review of the page Depth of Field Calculator: Plan Blocking Before Aperture checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-400.webp 640w, /assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-800.webp" alt="Licensed stock context photo related to Depth of Field Calculator: Plan Blocking Before Aperture (not a test of this page)" width="1280" height="838" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Depth of Field Calculator: Plan Blocking Before Aperture. <span class="media-credit">Photo: NASA · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -173,5 +172,5 @@ Experience page. An AI-assisted desk review of the page Depth of Field Calculato
 - [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

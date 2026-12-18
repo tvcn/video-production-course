@@ -36,6 +36,7 @@ sources:
 test_context: "Review method: timeline, keyframe, layer and audio-preview terminology checked against public Toon Boom, Blender and After Effects documentation; a constructed 72-frame line checks workflow clarity. No speech-recognition accuracy, performer lip test or client-shot test is claimed."
 known_failures: "Common failures: cutting a shape for every letter, closed consonants placed before or after release, long vowel holds that look like chewing, eyes landing with the mouth, a nod on every word and reused timing after an audio replacement."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -212,6 +213,7 @@ Carry the mouth chart into production with performance principles, action timing
 <figcaption>Stock/documentary context photo, not a test of this page: Lip Sync: Close on Consonants, Open on Vowels. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## References and further reading
 
@@ -220,4 +222,6 @@ Carry the mouth chart into production with performance principles, action timing
 - [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, audio preview and downstream output. It does not support this article's closure frames, expression offsets or language judgements. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the four mouth groups, sound-event chart and expression offsets are a reusable TVCN constructed exercise. No client-line, performer-count or recognition-accuracy claim is made. Frame numbers explain the sequence; actual projects require locked sound and native-language review.
+
 <!-- SOURCES_END -->
+

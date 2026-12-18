@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Camera moves in 2D start with layer layout: foreground, middle and background on separate planes, moving at different speeds to create space. Move them together and the audience sees a sliding drawing.</p>
@@ -117,11 +118,7 @@ Recompute: set 3 layers at far, mid and near with a 1:2:4 speed ratio, and pass 
 
 <a href="../../assets/templates/2d-camera-record.en.md" download>Download the 2D Camera: Pan and Multiplane work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A 2D camera cannot replace perspective.", with "Split the background into far mountain, midground, near trees." as the first action and "Far, mid, and near layers move at different speeds near 1:2:4" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -136,8 +133,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: three layers (leaves, character, wall) in a 2-second push-in. Action: version A moves the 2D camera, version B scales the layer. Pass signal: in A the layers move at different speeds and edges stay sharp. Failure: B looks soft and flat. Next: delete B and redo the 2 seconds with camera movement.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-ever-glory-publishing-booth-information-desk-and-exi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-400.webp 640w, /assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-800.webp" alt="Licensed stock context photo related to 2D Camera: Pan and Multiplane (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,5 +152,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is a stage, not a 3D scene" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is not a zoom; it is layered parallax" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

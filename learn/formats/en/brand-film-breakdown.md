@@ -32,6 +32,7 @@ sources:
 - S16
 - S42
 - S43
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -117,8 +118,6 @@ This page only covers "Brand Film Breakdown: Build a World in Ninety Seconds"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "An aerial establishing shot opens and nobody knows who wants what", with "0:00–0:05" as the first action and "An action is already happening in the first five seconds, not a drone" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "An action is already happening in the first five seconds, not a drone." and note the date, conditions and observed result while running "An action is already happening in the first five seconds, not a drone.". If any of the three items does not match, return to step one and write down why.
@@ -130,10 +129,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/brand-film-breakdown-record.en.md" download>Download the brand film breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-400.webp 640w, /assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp" alt="Licensed stock context photo related to Brand Film Breakdown: Build a World in Ninety Seconds (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,5 +147,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S35
 - S28
+content_type: practical-guide
 ---
 <p>远程审片最消耗人的不是距离，是信息散。客户在三个城市，意见在微信群、邮件、语音、截图里；剪辑师每次打开工程，都要先猜“这条说的是哪一版、哪一分钟”。</p>
 <!-- DIAGRAM_START -->
@@ -137,6 +138,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：远程审片：版本、标注与回批。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [交付风险：从母版到客户回执](https://tvcn.org/article/deep-delivery-risk/)，下游读 [资产交接：命名、版本、缓存](https://animation.tvcn.org/article/asset-handoff/)，横向读 [Conform / Online：套底、回批与母版](https://post.tvcn.org/article/conform-online/)。
 
@@ -144,4 +146,6 @@ sources:
 
 - [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S28] [Netflix 制作与交付帮助：Netflix 制作与交付帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

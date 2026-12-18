@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [main.method.method-no-actor, main.method.method-no-budget, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Music over dialogue: drop the music six dB first, then ask whether the scene needs it at all.</p>
@@ -148,11 +149,7 @@ Play 60 seconds of the scene with subtitles off after the music drop. If any lin
 
 <a href="../../assets/templates/method-music-over-record.en.md" download>Download the Music Covers the Dialogue work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater", with "Solo the dialogue and confirm every word is audible." as the first action and "Soloed dialogue is intelligible word for word." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -182,6 +179,5 @@ Experience page. An AI-assisted desk review of the page Music Covers the Dialogu
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 - [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

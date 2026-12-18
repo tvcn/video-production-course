@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.cob-light, tools.tutorial.color-checker, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>素材小、渲染短、团队在同一城市时，本地机器更快。云渲染适合峰值排队和临时扩容，不适合替代日常剪辑。本页把「上传」「渲染」「下载与重跑」当成三笔独立的账：先测真实上行，再拿一个测试镜头算单价，最后把重跑和出片下载都算进去。三笔账都算清才谈得上省时间——只看每帧单价，最容易被上传和迭代吃掉。</p>
 <!-- DIAGRAM_START -->
@@ -162,10 +163,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：云渲染：成本与传输。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：命名、版本与回执](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列测试样本与平台计价方式、室内外各一次；只讨论「云渲染：成本与传输」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中容量、时长与单价均为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

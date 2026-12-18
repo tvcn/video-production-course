@@ -34,6 +34,7 @@ sources:
 - S41
 - S22
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director&#x27;s statement; those belong to later steps.</p>
@@ -107,11 +108,7 @@ Worked example: a 3 pages treatment with 1 page of references fits a 90 second f
 
 <a href="../../assets/templates/treatment-record.en.md" download>Download the Treatment: Make the Film Visible on Paper work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A treatment is not literature.", with "Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary" as the first action and "Each of twelve pages carries one topic without text piles." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -126,8 +123,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Use twelve pages: one sentence, three reference frames,". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-barrandov-studios-2019" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-400.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-800.webp" alt="Licensed stock context photo related to Treatment: Make the Film Visible on Paper (not a test of this page)" width="1280" height="1008" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +141,6 @@ Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/a
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

@@ -34,6 +34,7 @@ sources:
 test_context: "文案与公开资料复核：未做话筒、录音机或场地实测；文中距离、电平与例子均为教学设定，不是测试报告。"
 known_failures: "已知限制：不同指向、服装和房间会改变结果；32-bit float 不能恢复未录入、模拟过载或无线断频的声音。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -172,6 +173,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [先买录音：麦克风、底噪与增益](https://tools.tvcn.org/article/buy-audio-first/)。
 
@@ -183,4 +185,6 @@ verified: 2026-11-28
 - [ZOOM：F3 操作手册](https://zoomcorp.com/manuals/f3-en/) — 2026-11-28 访问。用于说明 32-bit float WAV 在数字录音层面的低电平分辨率和数字削波恢复优势；不证明所有设备都能避免模拟过载。
 
 经验说明：本页把声学近似、公开文档和现场排障顺序分开。没有设备、客户或场地实测数据；所有距离和例子均为教学设定，须按实际动作、房间与文件重新验收。
+
 <!-- SOURCES_END -->
+

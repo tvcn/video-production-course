@@ -33,6 +33,7 @@ sources:
 - S68
 - S06
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ Download the subtitle production and delivery record. It includes a master card,
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Rob Olivera · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Pacing Is Not Speed; It Is When They Want the Next Line](https://post.tvcn.org/en/article/edit-pacing/) sideways.
 
@@ -161,4 +163,6 @@ Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitl
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check guidance on readability, speakers, sound information and different caption needs; delivery still follows the destination specification. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 - [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-28. Used to check upload-file and encoding delivery boundaries; it does not define universal subtitle line, timing or regional acceptance rules. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

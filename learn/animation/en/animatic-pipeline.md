@@ -36,6 +36,7 @@ sources:
 - S63
 - S59
 
+content_type: practical-guide
 ---
 <p>An animatic uses temporary voice, simple drawings and exact durations to test whether shots connect and pacing works. Mark seconds per shot and record voice first; do not wait for finished animation.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Failure contrast: If step 2 draws all 8 shots before voice, 1 pace change voids 
 
 <a href="../../assets/templates/animatic-pipeline-record.en.md" download>Download the Animatic Pipeline: Voice, Timing, Board work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Voice is recorded at real speed and every shot duration comes from it.</li><li><strong>2.</strong> Total stays within 110 percent of target and timing is locked first.</li><li><strong>3.</strong> Eyes closed, audio tells the story; muted, the picture does.</li></ul>
@@ -144,8 +143,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Seconds marked per board</li><li>Scratch dialogue recorded</li><li>Only key sound effects</li><li>Scratch music with chorus marked</li><li>Total length checked first</li><li>Four seconds without new info gets cut</li><li>Understandable muted</li><li>Understandable eyes closed</li><li>Locked before animation</li><li>Line changes retimed</li></ul><p>The only purpose of an animatic is to discover the film does not work while it is still cheap.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-information-desk-and-ticket-booth-2-taipei-internati" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-400.webp 640w, /assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-800.webp" alt="Licensed stock context photo related to Animatic Pipeline: Voice, Timing, Board (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animatic Pipeline: Voice, Timing, Board. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -164,5 +161,6 @@ Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timing before detail" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock three things in the animatic before animation" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

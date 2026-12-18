@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-camera-budget, tools.guide.buy-camera-cine, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -108,15 +109,11 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（150–400）：认证副厂小电池”，验证时看“按本页检查项实测；注意：通信/寿命有限”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“实测容量达标称 80%。”作为第一项，配合“实测容量达标称 80%。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 <h2>验收</h2><ul><li>实测容量达标称 80%。</li><li>负载下电压不骤跌。</li><li>电量/温度可读。</li><li>充电不异常发热。</li><li>无胀包/漏液。</li><li>日耗 2.5 倍备电。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-lens-ring-gaskets-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-ring-gaskets-01-400.webp 640w, /assets/media/derived/photo-tools-lens-ring-gaskets-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-ring-gaskets-01-800.webp" alt="购买电池：容量、通信与安全 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -135,5 +132,6 @@ source_kind: sourced
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

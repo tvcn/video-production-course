@@ -36,6 +36,7 @@ sources:
 test_context: "Review method: terminology checked against public Toon Boom, Blender and After Effects documentation; the constructed frame chart checks workflow clarity. No software benchmark, client project or live shot test is claimed."
 known_failures: "Common failures: unreadable key poses, breakdowns that fill distance without changing speed, synchronous layers that look like stickers, a loop seam with mismatched velocity, and incorrect sequence frame-rate interpretation."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -195,6 +196,7 @@ Public documentation checks keyframe, drawing, layer and output terminology; it 
 <figcaption>Stock/documentary context photo, not a test of this page: 2D Animation: Keyframes, Breakdowns, Loops. <span class="media-credit">Photo: Apple arts studios-motion capture · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -203,4 +205,6 @@ Public documentation checks keyframe, drawing, layer and output terminology; it 
 - [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks digital keyframes, layer timing and downstream output checks. It does not support hand-drawn breakdown rules or the delay-frame values in this article. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the five-pose workflow, layer delays and record fields are a reusable TVCN constructed exercise. No client-project or shoot count is claimed, and the example is not presented as a real shot. Recalculate frame numbers, coordinates and acceptance conditions for each project.
+
 <!-- SOURCES_END -->
+

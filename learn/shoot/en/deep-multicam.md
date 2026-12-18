@@ -32,6 +32,7 @@ sources:
 - S28
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Multicam is not more cameras; sync, shot-size division and repeatable blocking make it editable. This page joins Multicam Sync: Timecode and a Camera Map, Coverage: Do Not Shoot One Angle and Blocking: Let the Body Tell the Story into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: set the input with "the map shows what A, B and C each cover with no
 | Hand-off gate of Blocking: Let the Body Tell the Story | Single page and a third review | Do not pose people like a poster; a false body makes a false rela… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -125,14 +124,6 @@ Failure contrast: if camera B and A are both wide in step 1, return to "each siz
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-green-screen-studio-25113564876" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-400.webp 640w, /assets/media/derived/photo-shoot-green-screen-studio-25113564876-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-800.webp" alt="Licensed stock context photo related to Multicam: sync, coverage, blocking (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Multicam: sync, coverage, blocking. <span class="media-credit">Photo: Colin and Sarah Northway from Wherever, We find ourselves · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -151,4 +142,6 @@ Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/reh
 - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

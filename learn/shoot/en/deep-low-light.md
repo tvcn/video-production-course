@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S52
 - S53
+content_type: practical-guide
 ---
 <p>Low-light shooting easily becomes a loop: the image is dark, raise ISO; noise appears, denoise; detail disappears, sharpen; the frame ends up dirty and fake. The problem is not the camera; nobody decided before the shot which blacks needed to be visible.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Final decision: shadows at 10-20 IRE, ISO 3200, shutter no slower than 1/40 and 
 
 <a href="../../assets/templates/deep-low-light-record.en.md" download>Download the Low-Light Shooting: Noise, Shutter, Practicals work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Highlights have detail; signs and car windows are not clipped.</li><li>Face noise is acceptable and shadow noise does not pull attention.</li><li>Hands and feet do not smear when people walk.</li><li>At least one practical carries direction; the scene does not depend entirely on an added lamp.</li><li>Apply the Low-Light Shooting: Noise, Shutter, Practicals check to one new case and write down the evidence.</li></ul>
@@ -131,10 +130,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Baseline → practicals → fill → test.</strong> Baseline protects highlights, practicals make the scene believable, fill makes the subject readable, and the test keeps you honest. Do all four before the take, not halfway through.</p><p>Before a night shoot, write three lines: which blacks must be visible, which highlights must hold, and what action must be readable. If you cannot write the three, the night scene has not been designed; it is just dark.</p>
 <!-- DEEP_DIVE_END -->
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-2026-path-full" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2026-path-full-400.webp 640w, /assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp" alt="Licensed stock context photo related to Low-Light Shooting: Noise, Shutter, Practicals (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,4 +148,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

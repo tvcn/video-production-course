@@ -35,6 +35,7 @@ related:
 - post.delivery.mastering
 - main.case.case-documentary-composite
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 单日拍摄最容易在超时后失控，因此报价必须把六项明细和 15% 不可预见费同时摆在客户面前。 现场条件写着：客户要求封顶总价且当天不能追加器材；现有资源约 0 元预算、1 次排期、6 条镜头和 6 个岗位，最终交付是一张可打印的单日拍摄成本表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/casting-callback/">复试：用同一段动作对比</a>；<a href="https://post.tvcn.org/article/mastering/">母版：交付前定一个唯一版本</a>；<a href="https://main.tvcn.org/article/case-documentary-composite/">纪录案例：不可重来的九十分钟</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

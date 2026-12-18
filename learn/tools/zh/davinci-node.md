@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S124, S127, S125]
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。节点的价值不在"加了多少"，而在"关掉哪个能定位问题"。如果问题来自拍摄端的白平衡、曝光或灯光，节点越多只会越脏——先回素材，再谈调色。本页用五个职责清晰的节点做骨架，教你逐个关闭来验证每一步的作用，而不是叠二十个连自己都找不到该关哪个。</p>
 <!-- DIAGRAM_START -->
@@ -157,6 +158,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：达芬奇节点：节点不是滤镜。 <span class="media-credit">摄影：John Clift · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -165,4 +167,6 @@ source_kind: sourced
 - [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

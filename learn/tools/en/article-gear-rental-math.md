@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for a three-day shoot needing one camera and two lenses, use three break-even checks: rental at 15% of price, annual use beyond 20 days and manageable maintenance and depreciation.</p>
@@ -72,8 +73,6 @@ Conditions: camera price CNY 20,000, 3-day rental 1,200, 12 use days a year, ann
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the gear rental math a 3-day quote is 20% of price", with "Rental house quotes peak season" as the first action and "Try an off-peak quote or delay the shoot 1 week" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Rental quote omits insurance; Cause: Only body rental compared; Fix: Add insurance and damage deductible to the 3-day total.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Lists 3-day rental, price, 12-month use days and annual upkeep" and note the date, conditions and observed result while running "List the 3-day rental quote and gear price, compute rental as a share of price, and move on only if it passes 15%.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Rental quote omits insurance; Caus
 | Observed result | Lists 3-day rental, price, 12-month use days and annual upkeep |
 | Failure condition | Symptom: Rental quote omits insurance; Cause: Only body rental compared; Fix: Add insurance and damage deductible to the 3-day total. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-rode-wireless-go-ii-microphones" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-400.webp 640w, /assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-800.webp" alt="Licensed stock context photo related to Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot. <span class="media-credit">Photo: -stk · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Rental quote omits insurance; Caus
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

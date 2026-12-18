@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S28
 - S29
+content_type: practical-guide
 ---
 <p>The team relaxes when the cut is done; risk starts exactly there. Who holds the master, which version the platform wants, and whether "received" means approved — if any one is vague, rework lands in the last hour.</p>
 <!-- DIAGRAM_START -->
@@ -126,6 +127,7 @@ Failure contrast: If step 3 exports 3 versions from the old `final_v4` project, 
 <figcaption>Stock/documentary context photo, not a test of this page: Delivery Risk: From Master to Client Sign-Off. <span class="media-credit">Photo: Le Martel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) sideways.
 
@@ -133,4 +135,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 
 - [S28] [Netflix Partner Help: Netflix Partner Help](https://partnerhelp.netflixstudios.com/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

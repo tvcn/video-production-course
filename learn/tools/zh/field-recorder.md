@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S122, S139, S112]
 related: [tools.workflow.first-shoot-day, tools.capability.fluid-head, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>单机直接进相机且声音可控时，独立录音机是额外同步步骤；先解决麦距和相机话放。不要用设备数量掩盖监听缺失。本页用一次削波和一次风噪，划出 32-bit 浮点真正的边界。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：录音机：32-bit 浮点。 <span class="media-credit">摄影：Loki69 ....... · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -159,4 +161,6 @@ source_kind: sourced
 - [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

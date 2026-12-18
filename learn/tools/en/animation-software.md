@@ -32,6 +32,7 @@ review_due: '2027-05-29'
 sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Choose animation software by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for capture control — no single app covers all. The usual mistake is comparing feature counts: 2D, 3D and stop motion are three different pipelines, and more brushes does not mean it can composite, while good modeling does not guarantee a render handoff. This page takes the same five-second action through each of the three pipelines, sees which reaches a watchable result fastest, and lets your real bottleneck decide. On a small project with a fluent team, switching costs more than it returns — get naming, versions and handoff working in the current pipeline first.</p>
 <!-- DIAGRAM_START -->
@@ -148,10 +149,6 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 
 Experience page. An AI-assisted desk review of the page Animation Software: 2D, 3D, Stop Motion checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-400.webp 640w, /assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp" alt="Licensed stock context photo related to Animation Software: 2D, 3D, Stop Motion (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animation Software: 2D, 3D, Stop Motion. <span class="media-credit">Photo: Amelia Hollis · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -169,5 +166,5 @@ Experience page. An AI-assisted desk review of the page Animation Software: 2D, 
 - [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [post.delivery.conform-online, post.editing.cutting-points, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -119,8 +120,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“三台机器拍同一场访谈，肤色却各不相同”，优先动作是“逐机位写清输入变换再统一工作空间”，验证时看“每台机器的输入变换在节点上有名字，切点不跳色。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“三台机身套同一 LUT，A 机偏绿、B 机灰、C 机暗部发红：没有逐机位写输入变换就叠加风格 LUT；修复：逐机位建立输入变换，统一进同一个工作色彩空间后再加 1 个创意 LUT。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每个素材都有明确的输入变换。”作为第一项，配合“为每个机位单独建立输入变换，把 LogC、S-Log3、Rec.709 统一进同 1 个工作色彩空间。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -136,8 +135,6 @@ source_kind: sourced
 <a href="../../assets/templates/color-management-record.zh.md" download>下载color management工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-post-lrt-broadcast-museum" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-400.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-800.webp" alt="色彩管理：把 LUT 放在正确的位置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,5 +154,6 @@ source_kind: sourced
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「先分清四种空间」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210132759/https://acescentral.com/)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「LUT 放在哪：三个节点，不要乱穿」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「交接：把 LUT、节点和参考帧一起交」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

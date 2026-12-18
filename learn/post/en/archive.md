@@ -36,6 +36,7 @@ sources:
 - S29
 - S13
 - S61
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The package includes final project, originals or proxies, fonts, LUTs, music licenses, captions, delivery files and a one-page note. Missing fonts and LUTs means a wall of errors next time.</p>
@@ -109,11 +110,7 @@ Worked example: 2 TB of footage mirrored on 2 drives uses 4 TB total; verify 1 f
 
 <a href="../../assets/templates/archive-record.en.md" download>Download the Archive: Open It in Three Years work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Archiving is not every version.", with "Archive three things: media, project files, and documentation." as the first action and "Media, project files, and documentation are all present with matching paths" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -128,8 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Archive three things: media, project files, and documentation.". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-recording-sound-am-1965-78-20-3" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-recording-sound-am-1965-78-20-3-400.webp 640w, /assets/media/derived/photo-post-recording-sound-am-1965-78-20-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-recording-sound-am-1965-78-20-3-800.webp" alt="Licensed stock context photo related to Archive: Open It in Three Years (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archiving is not zipping; it is opening next time" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.start-client-brief.en, ai.start-rights-clearance.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Hardware and budget: cloud, local or hybrid"
 summary: "Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/start/budget/"
 legacy_path: "/en/start/budget/"
 translation_key: "ai.start-budget"
 hero_eyebrow: "Start here / Decision page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A budget sheet: cloud spend, hardware, electricity, subscriptions, time, payback period.","Time":"30–60 minutes","Cost":"¥0 (calculation only)","Level":"Beginner","Not for":"You want a GPU to make video free. Hardware swaps per-second billing for electricity and time, not zero cost."}
-meta: ["Decision page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Decision page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Usable-second cost, not generation price
 
@@ -167,7 +170,7 @@ Usable-second cost = total spend / seconds that reach the cut
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

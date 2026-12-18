@@ -33,6 +33,7 @@ sources:
 - S63
 - S59
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -211,6 +212,7 @@ source_kind: sourced
 | Volume | Squash and stretch keep volume roughly constant | Width changes without height |
 | Handoff | Shot ID, version and issue list are complete | Files overwritten as final |
 
+
 <!-- SOURCES_START -->
 For the upstream view, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/); compare [From Blockout to Animatic](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways; then read [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream.
 
@@ -221,4 +223,6 @@ For the upstream view, read [Animation History: from cel to 3D](https://context.
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe After Effects official guide</a>, including its rendering and exporting chapters. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports output module, render queue, export and downstream output checks; it does not verify the constructed exercise as a real run.</li>
 </ul>
 <p>Experience note: the six gates and record fields are a reusable TVCN working method, not a claim drawn from one client project. Sampling frame numbers, retesting adjacent frames and asking a second person to reopen are risk-reduction practices that should be adapted to each shot.</p>
+
 <!-- SOURCES_END -->
+

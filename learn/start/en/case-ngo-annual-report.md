@@ -7,70 +7,95 @@ route_role: core
 translation_key: main.case.case-ngo-annual-report
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: nonprofit annual report film"
-summary: "A field review of nonprofit annual report film with 4 interviews, 2 shoot days and 6 consent items: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: NGO annual-report film (consent and ethics)"
+summary: "A teaching exercise, not a real beneficiary case: four interviews, two shoot days and six consent forms — practising ethical NGO storytelling without poverty spectacle."
 slug: case-ngo-annual-report
 aliases:
 - case-ngo-annual-report
 canonical_site: main
 canonical_path: /en/article/case-ngo-annual-report/
 status: published
-difficulty: beginner
-stage: field-note
+difficulty: intermediate
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 10
+related:
+- main.path.path-documentary.en
+- main.deep-budget-control.en
+- main.case.case-farm-brand-docu.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs.</p>
 
-<p>In this nonprofit annual report film case, the crew worked with 4 interviews, 2 shoot days and 6 consent items. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 5-minute annual report film after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-ngo-annual-report-flow">
+  <img src="/images/diagrams/en/case-ngo-annual-report.svg" width="1280" height="720" alt="Teaching exercise: NGO annual-report film (consent and ethics) teaching flow diagram">
+  <figcaption>A teaching exercise, not a real beneficiary case: four interviews, two shoot days and six consent forms — practising ethical NGO storytelling without poverty spectacle. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (written consent, field work, project result) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+The ethical floor is “consent can be withdrawn; dignity is not for trade.” Sign six clear consent forms before the four interviews, show concrete actions — choosing, reading, returning books — and never use misery music or invented beneficiary numbers to push donations.
 
-<figure class="article-diagram" data-media-id="case-case-ngo-annual-report-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (written consent, field work, project result) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 5-minute annual report film with a filename and version log.
+## Steps
 
-## Worked example
+1. Agree six consent items with the NGO before shooting: appearance, audio, children’s artwork, location, music, distribution channels and how to withdraw. Read each in plain language.
+2. Day one films the project lead and volunteers in a real reading corner; day two films the parent with the child’s hands and books only, with the parent present throughout.
+3. Ask about specific moments — “when did the child first borrow a book on their own?”, “what made you keep coming back?” — never prompt gratitude or hardship.
+4. In the edit, give beneficiaries room to choose their own words, avoid tragic strings, and caption only figures the NGO has verified with the reporting period.
 
-For example, with 4 interviews, 2 shoot days and 6 consent items, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for field work, and exported a 5-minute annual report film after 2 checks. The common failure in this case was missing written release before publish, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
-
-| Beat | Must-have shot | If it fails |
+| Consent item | What it states | Exercise practice |
 | --- | --- | --- |
-| written consent | Wide camera setup, 10 seconds | Use a 6-second backup |
-| field work | Close shot plus audio check | Switch to backup recorder |
-| project result | Reaction plus detail shot | Reuse the rehearsal take |
+| Appearance and voice | Use, platforms, term, withdrawal | Tick before rolling; give interviewee a copy |
+| Minors | Guardian consent plus child assent | Hands/back only; no faces or school names |
+| Artwork and venue | Drawings, classroom, shelves | Mark no-shoot areas on site |
+| Music and archive | Music licence and old footage rights | Use self-made or clearly licensed music only |
+| Distribution | Fundraising and re-editing permissions | Separate clause for secondary use |
+| Withdrawal | Contact and deadline | Reconfirm seven days before release |
 
-## Common failures and misconceptions
+## Time, budget and delivery assumptions
 
-Common failures: missing written release before publish, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+| Item | Exercise assumption | Note |
+| --- | --- | --- |
+| Shoot | 2 days, four interviews, 25–35 minutes each | Reserve 20 minutes to explain use and withdrawal |
+| Consent | Six categories: four interviewees + two guardians | Paper plus photo backup, numbered |
+| Delivery | 3-minute annual film + four 20s profile cards | No child face without guardian consent is published |
 
-## Checklist
+## Common failures and fixes
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- Opening on pity to trigger donations: lead with concrete action and verified results instead.
+- A vague “for publicity” release is not enough: state platforms, term, re-editing and withdrawal process.
+- Treating children’s drawings as free material: artwork carries copyright and needs separate guardian consent.
+
+## Acceptance checklist
+
+- [ ] All six consent categories explained and copied to participants.
+- [ ] Minors appear only as hands/back; no school or address revealed.
+- [ ] Every project figure carries a period and source.
+- [ ] Music and archive footage have usable licences.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

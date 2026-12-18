@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>监听耳机要封闭、贴合、不美化；用消费耳机监听，等于闭眼调色。现场监听的职责是让你听见真实的底噪、齿音和电平，不是让声音更好听——蓝牙降噪和消费耳机的低频加重恰好把这些信息藏起来。本页用一段 30 秒环境声做自检：戴封闭耳机听，如果听见自己的呼吸，说明耳罩漏音或麦克风太近，你听到的"干净"是假的。耳机也不能替代电平表和房间测试，它只是判断链里的一环。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：监听耳机：闭耳与漏音。 <span class="media-credit">摄影：Roland Tanglao · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -159,4 +161,6 @@ source_kind: sourced
 - [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍。没有授权链的镜头不进交付。本页把「能不能生成好看的画面」和「能不能按你的要求稳定复现」当成两件独立的事：样片只证明前者，商单要的是后者。锁角色、锁镜头、锁时长三项都能复现，才谈得上付费。</p>
 <!-- DIAGRAM_START -->
@@ -161,6 +162,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：AI 视频工具：先看可控性。 <span class="media-credit">摄影：Unknown authorUnknown author or not provided · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -169,4 +171,6 @@ source_kind: sourced
 - [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -38,8 +39,6 @@ source_kind: sourced
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -53,10 +52,6 @@ Follow these six stages to take "Interview Breakdown: Make a Person Land in Thre
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 
@@ -110,8 +105,6 @@ Conclusion:A nine-beat breakdown of a three-minute interview: answer hook, perso
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
 Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 
 | Step | Operation | Observable result |
@@ -143,8 +136,6 @@ This page only covers "Interview Breakdown: Make a Person Land in Three Minutes"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A self-introduction opens and no real answer lands in eight seconds", with "0:00–0:08" as the first action and "The first line within eight seconds is an answer/conflict, not an intro" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The first line within eight seconds is an answer/conflict, not an intro." and note the date, conditions and observed result while running "The first line within eight seconds is an answer/conflict, not an intro.". If any of the three items does not match, return to step one and write down why.
@@ -152,7 +143,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>The first line within eight seconds is an answer/conflict, not an intro.</li><li>The person is working within twenty-five seconds.</li><li>Questions are cut; answers remain.</li><li>Every answer has one touchable proof.</li><li>One pause or contradiction is kept.</li><li>Context comes from environmental detail, not narration.</li><li>End returns to the person/work, not a host summary.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Interview Breakdown: Make a Person Land in Three Minutes"; start with <a href="https://formats.tvcn.org/article/interview-structure/">Interview Structure: The Question Matters More</a> for the cluster-level judgement, then return here.
 
@@ -164,15 +154,11 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <a href="../../assets/templates/interview-breakdown-record.en.md" download>Download the interview breakdown work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Interview Breakdown: Make a Person Land in Three Minutes checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 3 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp" alt="Licensed stock context photo related to Interview Breakdown: Make a Person Land in Three Minutes (not a test of this page)" width="640" height="427" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -192,6 +178,5 @@ Experience page. An AI-assisted desk review of the page Interview Breakdown: Mak
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 - [S87] [Criterion Collection: Criterion Essays](https://www.criterion.com/). Official entry registered on 2026-12-16. Checks Checks film history and restoration notes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214010249/https://www.criterion.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

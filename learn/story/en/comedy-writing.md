@@ -36,6 +36,7 @@ sources:
 - S41
 - S42
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Comedy lets the audience predict the next beat, then removes one key condition.</p>
@@ -109,11 +110,7 @@ Worked example: a 30 second comedy bit needs 2 setups and 3 beats; test it at 15
 
 <a href="../../assets/templates/comedy-writing-record.en.md" download>Download the Comedy: Build the Expectation, Then Break It work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Comedy: Build the Expectation, Then Break It"", with "Write the three steps the audience expects." as the first action and "The first two steps set a clear expectation and the third is predictable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -130,8 +127,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Write the three steps the audience expects." and "Replace step two with something logical but wrong.". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-400.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp" alt="Licensed stock context photo related to Comedy: Build the Expectation, Then Break It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,5 +145,6 @@ Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/art
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

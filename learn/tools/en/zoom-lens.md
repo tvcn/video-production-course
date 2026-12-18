@@ -30,6 +30,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.ai-audio-tool, tools.capability.ai-video-tool, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>A zoom saves time but charges you in weight, aperture and image quality; ask which one you can least afford to lose today. The value of a zoom is fewer lens changes and fewer missed angles. Its cost is spread across three places: constant fast apertures are heavier, edges and backlight fail sooner than the center, and the image breathes while focusing. This page does not declare a winner. It gives a set of on-set checks — turn "convenience" into the specific step it saves, measure each cost, and then decide whether the trade is worth it.</p>
 <!-- DIAGRAM_START -->
@@ -162,10 +163,13 @@ Experience page. An AI-assisted desk review of the page Zoom Lens: Convenience H
 <figcaption>Stock/documentary context photo, not a test of this page: Zoom Lens: Convenience Has a Cost. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Prime Lens](https://tools.tvcn.org/en/article/prime-lens/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed focal lengths and camera positions, once indoors and once outdoors; it covers the selection and use limits of "Zoom Lens: Convenience Has a Cost", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and weights are judgement examples, not measured results.
+
 <!-- SOURCES_END -->
+

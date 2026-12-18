@@ -33,6 +33,7 @@ sources:
 - S27
 - S23
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The operator must know where the actor goes next: watch rehearsal, listen for cues, track feet. Keep the tip 40–60 cm above and ahead, out of the shadow; move around outside frame, never across the head.</p>
@@ -105,11 +106,7 @@ Conditions: Follow the chest
 
 <a href="../../assets/templates/boom-swing-record.en.md" download>Download the Boom Swing: Follow the Chest work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Closer is not better.", with "Track the boom head to the chest." as the first action and "The boom follows the chest, not the mouth." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -124,8 +121,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Track the boom head to the chest.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-400.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp" alt="Licensed stock context photo related to Boom Swing: Follow the Chest (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -144,5 +139,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The boom follows action without crossing frame" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.crew-management, tools.capability.davinci-node, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The chart is not an opening ritual; it is an anchor for post. At each scene, lamp change or color-temperature change, fill one third of frame with the chart, sharp and correctly exposed. Do not shoot it only on take one.</p>
@@ -106,11 +107,7 @@ Conditions: Shoot the chart under scene light before the take;
 
 <a href="../../assets/templates/color-checker-record.en.md" download>Download the Color Checker: Shoot It Before the Scene work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A chart cannot fix mixed light.", with "Shoot the chart at the start." as the first action and "The chart is shot at the start under scene light." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The chart is shot at the start under scene light.</li><li><strong>2.</strong> It fills about a third of frame with no glare on patches.</li><li><strong>3.</strong> Post matching uses the chart, not memory.</li></ul>
 
 <ul><li>The chart is shot at the start under scene light.</li><li>It fills about a third of frame with no glare on patches.</li><li>Post matching uses the chart, not memory.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Color Checker: Shoot It Before the Scene"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
@@ -149,8 +145,6 @@ Experience page. An AI-assisted desk review of the page Color Checker: Shoot It 
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-view-from-the-video-camera-13219569093-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-400.webp 640w, /assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-800.webp" alt="Licensed stock context photo related to Color Checker: Shoot It Before the Scene (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Color Checker: Shoot It Before the Scene. <span class="media-credit">Photo: Irish Defence Forces from Ireland · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +161,6 @@ Read [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) ups
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Color Checker: Shoot It Before the Scene", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

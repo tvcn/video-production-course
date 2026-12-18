@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-literacy, main.path.path-live-film, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -111,8 +112,6 @@ The conclusion is that synchronized sound changed how performance and editing we
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The complete work cannot be found", with "Use an archive excerpt and label its range" as the first action and "The source explains the excerpt's relation to the whole" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Four comparisons collapse into four years Dates replaced explanation Add one sentence each for old method, capability and limit". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All four works have a title, version, viewing range and source." and note the date, conditions and observed result while running "**Select four works, not four date labels.** Choose an early photograph, a sound-film excerpt, a television segment and a contemporary gener". If any of the three items does not match, return to step one and write down why.
@@ -160,4 +159,6 @@ Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/articl
 ## Sources / Experience note
 
 This is a TVCN Editorial framework for studying image history, not a claim based on a specific number of clients or teaching projects. Years are navigation cues; work details, production records and archive sources support particular conclusions. No historical material was tested or restored and no global sample was surveyed. Research use requires checking museum, archive and original-work records.
+
 <!-- SOURCES_END -->
+

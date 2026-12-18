@@ -1,4 +1,7 @@
 ---
+related: [ai.models-h3.en, ai.models.en, ai.models-seedance-kling.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Wan, LTX or Hunyuan: choosing local, long-take and 4K models"
 summary: "Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/models/wan-ltx/"
 legacy_path: "/en/models/wan-ltx/"
 translation_key: "ai.models-wan-ltx"
 hero_eyebrow: "Tools & models / Model deep dive"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One local 5s sample + VRAM, runtime and parameter log + a selection verdict.","Time":"4–8 hours","Cost":"electricity","Level":"Advanced","Not for":"Anyone without a 16GB GPU; start on cloud instead of forcing 14B to run."}
-meta: ["Model deep dive","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Model deep dive","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Three local tiers: 5B, 14B and LTX 22B
 
@@ -138,7 +141,7 @@ Result: usable / rejected / failure type: ____
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.
@@ -165,7 +168,7 @@ A common misconception is reading the longest duration and highest resolution as
 
 ## Worked example
 
-For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.
+For example, on an 8GB GPU, render one 5-second 768p shot in Wan locally and one 6-second take in an LTX cloud trial; note VRAM peak, render time and retake count, then pick local only if one usable shot costs less than the cloud fee plus 10 minutes.
 
 **Sources** (prices and availability follow official pages.)
 

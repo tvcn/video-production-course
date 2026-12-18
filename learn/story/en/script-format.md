@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>Format exists so the director, camera, sound and editor can find scene, action, dialogue and time on the same page. The slug line states location and time; action describes only what the camera can see; the character name sits above the line.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 3 complete scene headers, action blocks under 4 lines, 3 markabl
 
 <a href="../../assets/templates/script-format-record.en.md" download>Download the Script Format: Make the Whole Crew Read It the Same Way work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every scene has interior or exterior, location, and time with continuous numbering.</li><li><strong>2.</strong> Action blocks stay under four lines and first character names are capitalized.</li><li><strong>3.</strong> Sound can mark at least three cues to record from the script.</li></ul>
@@ -137,8 +136,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Scene heading names interior or exterior, place, and time</li><li>Action describes only what the camera can see</li><li>Capitalize a character name on first appearance</li><li>Keep each dialogue line under thirty-five characters</li><li>Give each scene one turn, not two</li><li>Delete explanatory adjectives</li><li>Turn inner states into playable action</li><li>Keep scene numbers continuous from first to last</li><li>Mark pickups and flashbacks separately</li><li>Leave a notes column for the script supervisor</li></ul><p>If two of these ten fail, do not start a new scene. Make this page shootable; that is worth more than three more pages.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-400.webp 640w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-800.webp" alt="Licensed stock context photo related to Script Format: Make the Whole Crew Read It the Same Way (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Script Format: Make the Whole Crew Read It the Same Way. <span class="media-credit">Photo: Irmin Wehmeier (iwpfw) · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -156,5 +153,6 @@ Read [You Cannot Write a Script](https://tvcn.org/en/article/method-no-script/) 
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A script is a working document" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

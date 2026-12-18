@@ -32,6 +32,7 @@ sources:
 - S16
 - S42
 
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别用梦想、匠心当主张；没有证据，它们只是词。</p>
@@ -101,8 +102,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「品牌片模板：主张、证据、落点」这一个问题”，优先动作是“写一句能被反对的立场。”，验证时看“立场能被反对，能举出一个反例。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“写一句能被反对的立场。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -111,7 +110,6 @@ sources:
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 立场能被反对，能举出一个反例。</li><li><strong>2.</strong> 证据具体到一个人和一个动作。</li><li><strong>3.</strong> 结尾落在一个动作，没有用口号收尾。</li></ul>
 
 <ul><li>立场能被反对，能举出一个反例。</li><li>证据具体到一个人和一个动作。</li><li>结尾落在一个动作，没有用口号收尾。</li></ul>
-
 
 > 意图分工：本页负责「品牌片模板：主张、证据、落点」的可执行细节；同集群先读 <a href="https://formats.tvcn.org/article/music-video-template/">MV 模板：主歌、副歌、记忆点</a> 建立总判断，再回到本页。
 
@@ -128,10 +126,6 @@ sources:
 <a href="../../assets/templates/brand-film-template-record.zh.md" download>下载brand film template工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-nbc-color-camera-at-the-early-television-museum-june" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-400.webp 640w, /assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-800.webp" alt="品牌片模板：主张、证据、落点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,5 +144,6 @@ sources:
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「可套用的 45 秒分段表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

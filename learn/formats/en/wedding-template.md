@@ -31,6 +31,7 @@ deep_minutes: 9
 sources: [S89, S90, S99]
 related: [formats.brand.brand-film, formats.brand-film.brand-film-breakdown, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A wedding template runs opening, ceremony, blessing; the opening gives the feel of the day, not a dress close-up.</p>
@@ -103,8 +104,6 @@ Recompute: a 60-second wedding film opens with 1 action in the first 10 seconds,
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Wedding Template: Opening, Ceremony, Blessing"; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way", with "Open with an action that sets the day, such as tying a tie in the morning" as the first action and "The opening is an action or sound, not a dress still life" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with an action that sets the day, such as tying a tie in the morning.". If any of the three items does not match, return to step one and write down why.
@@ -114,7 +113,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening is an action or sound, not a dress still life.</li><li><strong>2.</strong> The ceremony stays whole and vows are not chopped.</li><li><strong>3.</strong> The ending holds one specific true sentence, not "happily ever after."</li></ul>
 
 <ul><li>The opening is an action or sound, not a dress still life.</li><li>The ceremony stays whole and vows are not chopped.</li><li>The ending holds one specific true sentence, not "happily ever after."</li></ul>
-
 
 > Intent split: this page covers the practical details of "Wedding Template: Opening, Ceremony, Blessing"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
@@ -130,15 +128,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/wedding-template-record.en.md" download>Download the wedding template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Wedding Template: Opening, Ceremony, Blessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-yakima-capitol-theatre-stage-11-2018" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-400.webp 640w, /assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-800.webp" alt="Licensed stock context photo related to Wedding Template: Opening, Ceremony, Blessing (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,6 +151,5 @@ Experience page. An AI-assisted desk review of the page Wedding Template: Openin
 - [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 - [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -38,8 +39,6 @@ source_kind: sourced
   <figcaption>图解是入口：先看时间码，再用文末验收表检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -53,8 +52,6 @@ source_kind: sourced
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -106,8 +103,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
   <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
 </figure>
 
-
-
 条件：按 3 分钟采访片的通用结构
 
 | 步骤 | 操作 | 可观察结果 |
@@ -143,8 +138,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开头先自我介绍，8 秒内没有一句真答案”，优先动作是“0:00–0:08 ｜画面：人物已经在说”，验证时看“前 8 秒第一句是答案/冲突，不是自我介绍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 8 秒第一句是答案/冲突，不是自我介绍。”作为第一项，配合“前 8 秒第一句是答案/冲突，不是自我介绍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -154,7 +147,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 <p>采访片的骨架是“答案—身体—问题—证据—矛盾—转向—语境—回到人—停留”。问题越少，人物越立得住；每个回答后面都要有一个可看的证据。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，3 分钟的片子就会散。</p>
 
 <ul><li>前 8 秒第一句是答案/冲突，不是自我介绍。</li><li>前 25 秒人物已经在做事。</li><li>问题被删掉，只留回答。</li><li>每个回答后面有一个可触摸的证据。</li><li>保留一次停顿或矛盾。</li><li>语境用环境细节，不用旁白讲课。</li><li>结尾回到人物/工作，不主持人总结。</li></ul>
-
 
 > 意图分工：本页负责「采访拉片：3 分钟怎么让人物成立」的可执行细节；同集群先读 <a href="https://formats.tvcn.org/article/interview-structure/">访谈结构：问题比机位重要</a> 建立总判断，再回到本页。
 
@@ -173,8 +165,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《采访拉片：3 分钟怎么让人物成立》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 0 条、图解 3 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片（非本页实测）" width="640" height="427" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -195,5 +185,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 - [S87] [Criterion Collection：Criterion 影评与修复](https://www.criterion.com/)。官方入口登记于 2026-12-16。用于核对核对电影史与修复版本资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214010249/https://www.criterion.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

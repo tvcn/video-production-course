@@ -35,6 +35,7 @@ sources:
 test_context: "Dimensions, ratios and crop coordinates are calculated for the fictional master in this article; no real platform A/B test, click-rate test or audience measurement is claimed."
 known_failures: "Check desktop-only review, obsolete platform sizes, text obstruction, cross-ratio cropping, promises the film cannot keep, and preference scores presented as traffic data."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -154,8 +155,6 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 <h3>Deep dive: turn preference questions into information questions</h3>
 <p>Do not ask which design feels more sophisticated. Ask who or what the viewer saw, what was happening and what they expected next. Record the nouns, actions and expectation words, then locate the issue in subject, crop or type. Aesthetic preference becomes useful only when the viewer's promise matches the film.</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="Licensed stock context photo related to Does the Cover Still Read at 200 Pixels? (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Does the Cover Still Read at 200 Pixels?. <span class="media-credit">Photo: Dispe · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -182,8 +181,6 @@ Follow these six stages to take "Does the Cover Still Read at 200 Pixels?" from 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
 AI route:[AI route](https://ai.tvcn.org/en/deliver/) — decide what can be generated and label generated shots.
 
 <h2>References and further reading</h2>
@@ -191,4 +188,6 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/) — decide what can be gene
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.</li>
 <li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube Community Guidelines</a> — Accessed 2026-11-28. Used as a reminder to check current publication rules; not a thumbnail design specification or evidence for dimensions, traffic or creative performance.</li>
 </ul>
+
 <!-- SOURCES_END -->
+

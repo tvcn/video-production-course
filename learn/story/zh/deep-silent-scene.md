@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S16
+content_type: practical-guide
 ---
 <p>很多人一写无对白就加旁白，或者让演员用表情“演”情绪。真正的无对白不是没有声音，而是人物不说话也能让观众知道他要什么、谁挡着他、他付出了什么。声音还在，只是不由台词承担信息。</p>
 <!-- DIAGRAM_START -->
@@ -138,6 +139,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：无对白场景：不靠台词讲完一段。 <span class="media-credit">摄影：Ansel Adams · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)，横向读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)。
 
@@ -145,4 +147,6 @@ sources:
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+

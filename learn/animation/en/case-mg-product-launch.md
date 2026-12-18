@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a small team has 5 days to deliver a 30-second motion-graphics product launch film with four layers and three scenes, logging layer durations, entry order and delivery checks in a table.</p>
@@ -72,8 +73,6 @@ Conditions: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 10 seconds x 25fps = 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A scene in the 30-second MG launch film carries 2 selling points", with "Cut to 1 point and move the second number to the next scene" as the first action and "Each scene keeps 1 number and 1 action" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: The number enters too late to read; Cause: It starts at 5 seconds and stays 1 second; Fix: Move it to 4 seconds and hold for 2 seconds.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Film runs 30 seconds in three 10-second scenes, 750 frames total" and note the date, conditions and observed result while running "Split 30 seconds into three 10-second scenes; each scene carries one selling point, one number and one product shot.". If any of the three items does not match, return to step one and write down why.
@@ -99,8 +98,6 @@ The typical failure on this page is "Symptom: The number enters too late to read
 | Observed result | Film runs 30 seconds in three 10-second scenes, 750 frames total |
 | Failure condition | Symptom: The number enters too late to read; Cause: It starts at 5 seconds and stays 1 second; Fix: Move it to 4 seconds and hold for 2 seconds. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-36" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-36-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-36-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-36-800.webp" alt="Licensed stock context photo related to Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Symptom: The number enters too late to read
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

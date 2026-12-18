@@ -32,6 +32,7 @@ sources:
 - S12
 - S62
 - S62
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>动作开始前，先做一个相反的小动作：跳之前先蹲，打之前先收手，跑之前先后仰。这个反向帧让观众预判力量方向，动作才不突然。</p>
@@ -112,8 +113,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“预判不是每个动作都要加。连续快速动作里加反向，会显得拖”，优先动作是“动作前加 4 到 6 帧反向预备。”，验证时看“主动作前有 4 到 6 帧反向动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“动作前加 4 到 6 帧反向预备。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -126,8 +125,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一个向前冲的动作。动作：画 2 帧预备接 3 帧前冲。通过信号：观众在冲出前能预见方向。失败现象：预备 8 帧像犹豫，1 帧又看不见。下一步：把预备帧数改到 2 到 4 帧，再导出 2 秒。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-400.webp 640w, /assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-800.webp" alt="预备动作：让观众先知道 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="882" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +143,6 @@ sources:
 
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「先反向，再正向」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「预备动作只提前 2–4 帧」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

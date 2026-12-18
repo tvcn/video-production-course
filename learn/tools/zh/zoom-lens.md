@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.ai-audio-tool, tools.capability.ai-video-tool, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>变焦镜头省时间，但要在重量、光圈和画质之间付账；先问今天最缺哪一样。变焦的价值是少换镜头、不错过机位，代价则分散在三处：恒定大光圈变焦更重，边缘和逆光比中心更容易露馅，对焦时画面还会呼吸。本页不替你宣布哪支更好，而是给一套现场可做的检查——把"方便"具体化成省了哪一步，再把"代价"逐项量出来，然后你才知道这笔账划不划算。</p>
 <!-- DIAGRAM_START -->
@@ -160,10 +161,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：变焦镜头：方便与画质。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [定焦镜头：先走动，再变焦](https://tools.tvcn.org/article/prime-lens/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列焦段与机位、室内外各一次；只讨论「变焦镜头：方便与画质」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中焦段、重量均为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.sports.sports-video-template, formats.talk.talking-head, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“堆慢动作，没有起跑前的失败”，优先动作是“用鞋、手和呼吸近景建立起跑前”，验证时看“起跑前的紧张在动作里可见”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 慢动作集锦开头：观众不知道目标是什么，动作只是好看。把「起跑前」拍成一个具体目标动作。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六拍每一拍都能用一句话说清。”作为第一项，配合“起跑前——看到「六拍每一拍都能用一句话说清」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -125,10 +124,6 @@ source_kind: sourced
 <p>运动短片结构只回答一个现场问题：身体动作怎么承担目标。能复述「起跑前—第一次失败—重复训练—临界点—结果—余波」并说清目标是赢、复出还是接受失败，才算读懂；说不清目标就先停拍，别堆慢动作。</p><p>适合：有可拍到的失败与重复训练、愿意让身体而不是旁白叙事的项目。不适合：只有赛后采访和慢动作集锦、没有过程可拍的素材；这类项目先换成赛事新闻页的判据。</p>
 
 <p>这类片子通常 1–2 个拍摄日 + 2–3 个后期日：先拍「第一次失败」和「临界点」，这两段一旦错过训练周期就补不回；粗剪先排六个动作节点，配乐最后进。验收只看三件事：目标是否在动作里成立、失败与临界点是否实拍、呼吸与步频声是否保留。不要用「燃」当验收。</p>
-
-<ul><li>六拍每一拍都能用一句话说清。</li><li>第一拍是问题/动作，不是 logo。</li><li>每拍至少一个主镜头。</li><li>结果有前后对比或第三方。</li><li>至少拍到一个不可替代的动作。</li><li>粗剪后六拍仍完整。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-exterior-lighting-tuschinski-theater" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-400.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp" alt="运动短片结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ source_kind: sourced
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

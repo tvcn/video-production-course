@@ -36,6 +36,7 @@ related:
 - tools.guide.buy-monitor
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 For café buyers the film has to prove quality control clearly, without exposing customer labels or proprietary recipes on camera. The field conditions are: no close lighting while the roaster runs and proprietary recipes must stay off camera. Available resources are about 20000 CNY, 4 schedule slots, 16 shots and 4 crew positions, with a three-minute B2B lead film and four credential shorts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 16 shots, 4 checks, 4 positions, a at least 6 per film acceptance l
 
 <a href="../../assets/templates/case-coffee-roastery-b2b-record.en.md" download>Download the Coffee Roastery B2B Lead Film Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-coffee-roastery-b2b-deep-check">
   <img src="/images/diagrams/en/case-coffee-roastery-b2b-check.svg" width="1280" height="720" alt="Coffee Roastery B2B Lead Film Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with batch traceability and cupping actions, and step 3 reaches verifiable quality-control facts at at least 6 per film; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-scene-objective-o
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

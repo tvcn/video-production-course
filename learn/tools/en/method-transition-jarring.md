@@ -32,6 +32,7 @@ sources: [S96, S97]
 related: [main.method.method-wind-noise, main.path.path-career, context.literacy.media-literacy]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A hard transition: find an action, sound, or shape to bridge it. White flashes and whip pans only work once.</p>
@@ -109,11 +110,7 @@ Recheck: 3 seconds on each side of the cut, one shared action, sound 1 second ea
 
 <a href="../../assets/templates/method-transition-jarring-record.en.md" download>Download the The Transition Is Jarring work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Transition Is Jarring"; it does not replace Wind Noise Outside, Career & Clients, Media Literacy: Five Questions for Any Video", with "Leave an action unfinished at the end of one shot and pick it up in the next" is not the main problem, start with "Bring sound in early or let it linger to connect the two spaces"" as the first action and "An unfinished action ends one shot and continues in the next" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -142,6 +139,5 @@ Experience page. An AI-assisted desk review of the page The Transition Is Jarrin
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.start-budget.en, ai.start-client-brief.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Commercial Use and Rights Check for AI Video"
 summary: "A tool can generate a clip, but that does not prove commercial clearance. Tick six items before publishing: account plan, model terms, reference assets, music and voice, likeness and platform rules."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/start/rights-clearance/"
 legacy_path: "/en/start/rights-clearance/"
 translation_key: "ai.start-rights-clearance"
 hero_eyebrow: "Start here / Rights check"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A six-item rights checklist and one asset source and licence list.","Time":"20–40 minutes","Cost":"0–200 CNY per month for plan checks","Level":"Beginner","Not for":"Content involving real news events, medical claims or financial promises needs separate legal review beyond this page."}
-meta: ["Rights check","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Rights check","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Six checks in publishing order
 
@@ -93,7 +96,7 @@ Write “uncertain” as a to-do and never release on a feeling. Replacing an as
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -114,9 +117,9 @@ Common failures are briefs missing delivery ratios or deadlines, and rights gaps
 
 ## Worked example
 
-For example, take a 15-second brand short: write 1 core selling point, 3 must-have shots, 2 delivery ratios and 1 deadline into the brief; clear 6 rights items (footage, font, music, likeness, location, trademark) before publishing.
+For example, clear one 15-second AI-assisted ad by logging 6 items—source prompts and model terms, reference image licence, background music, real person or avatar consent, brand logo use, and platform disclosure; publish only when all 6 rows have a document and date.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Runway official](https://dev.runwayml.com/)
-- [ElevenLabs](https://elevenlabs.io/)
+- [Runway official](https://docs.dev.runwayml.com/)
+- [ElevenLabs](https://elevenlabs.io/docs)

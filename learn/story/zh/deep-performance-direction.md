@@ -30,6 +30,7 @@ related: [story.deep.deep-scene-engine, story.deep.deep-scene-stitch, shoot.came
 sources:
 - S84
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>表演指导的任务不是把“再来一条”喊得更响，而是让下一条发生可辨认的变化。本页把排练、给笔记和镜头尺度接成一条可回放的工作链：先确认人物在这场要得到什么，再用身体完成它，最后用同条件对比决定保留还是撤销。</p>
 <!-- DEEP_DIVE_START -->
@@ -165,6 +166,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [影像前史：条件变成可执行检查](https://context.tvcn.org/article/deep-image-history/)，下游读 [构图：先让观众知道看哪里](https://shoot.tvcn.org/article/composition/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)。
 
@@ -172,4 +174,6 @@ source_kind: sourced
 
 - [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对“动机与目标转化为可见行为”“排练程序不唯一”“分段排练与走位”的说明；不把该教学项目当作电影片场规范，也不用于验证本页复合场景、笔记格式或验收门槛。 · 无公开快照（2026-12-16 查询）
 - 经验边界：本页没有可披露的具名项目或实测样本。场景、动作和回放判据用于演示工作方法，采用前应在自己的演员、剧本、机位和安全条件下重新验证。
+
 <!-- SOURCES_END -->
+

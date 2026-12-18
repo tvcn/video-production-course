@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>Theme is not a voiceover line; it is an action that recurs with a different meaning each time. Someone wipes the table when nervous: first a habit, then a cover, then a goodbye. The audience reads the theme from the change.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repe
 
 <a href="../../assets/templates/theme-through-action-record.en.md" download>Download the Theme Through Action, Not Speeches work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Nobody speaks the theme sentence; the choice carries it.</li><li><strong>2.</strong> The choice has a clear A and B so the audience knows what was given up.</li><li><strong>3.</strong> The last action is a reach or a stop, not an explanatory line.</li></ul>
@@ -151,5 +150,6 @@ Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/a
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Theme lands on a repeated action" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

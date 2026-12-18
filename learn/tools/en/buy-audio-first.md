@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-batteries, tools.guide.buy-camera-budget, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -61,8 +62,6 @@ Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses chec
 
 ## Worked example
 
-Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
-
 | Check | Pass line | Record |
 |---|---|---|
 | Noise floor | No obvious hiss in a quiet room at 50% gain | 30 seconds of room tone |
@@ -70,8 +69,6 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Off-axis | Still intelligible 30 degrees off-axis behind | Speaking sideways |
 | Handheld | No friction or cable noise while walking | Handheld circle walk |
 | Power | Runtime and phantom power are clear | Battery/48V |
-
-Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 <!-- RECALC_CHECK -->
 <p>Recalculation check: substitute the 50, 30, 30, 30, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
@@ -89,18 +86,12 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 <a href="../../../assets/templates/buy-audio-first-record.en.md" download>Download the Buy Audio First: Mic, Noise Floor, and Gain check record (Markdown)</a>
 
-The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
-
 <h2>First decision: which link is missing</h2><p>Decide whether you lack clear speech or clean ambience. For interior interviews, a dynamic/shotgun mic plus recorder is steadier than a lav; for moving exteriors, a lav with wind protection is more useful. Do not buy an expensive mic and feed it through a camera's auto gain.</p><p><strong>Fits:</strong></p><ul><li>Interview/voiceover, clear speech</li><li>Controlled interior, close to talent</li><li>Limited budget, intelligibility first</li></ul><p><strong>Does not fit:</strong></p><ul><li>Distant multi-person events</li><li>Windy exterior without protection</li><li>Multi-channel sync recording</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Record 30 seconds of room tone in a quiet room, then normal speech and a close shout. Listen for noise, clipping, sibilance, and plosives—on headphones and once on a speaker.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Noise floor</td><td>No obvious hiss in a quiet room at 50% gain</td><td>30 seconds of room tone</td></tr><tr><td>Maximum SPL</td><td>Normal speech does not clip</td><td>Close distance 30 cm</td></tr><tr><td>Off-axis</td><td>Still intelligible 30 degrees off-axis behind</td><td>Speaking sideways</td></tr><tr><td>Handheld</td><td>No friction or cable noise while walking</td><td>Handheld circle walk</td></tr><tr><td>Power</td><td>Runtime and phantom power are clear</td><td>Battery/48V</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥800–2,500</td><td>Lav + portable recorder/phone adapter</td><td>Noise and wireless range limited</td></tr><tr><td>Main</td><td>¥2,500–8,000</td><td>Shotgun/dynamic + 2-channel recorder + monitoring</td><td>Wind/line extra</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Multichannel recorder, timecode, pro wireless</td><td>Battery/accessory cost</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Phone + lav first</li><li>Rent a wireless lav kit</li><li>Add a dynamic mic for interiors</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Record room tone</li><li>Test normal/shout clipping</li><li>Test 30° off-axis</li><li>Handheld walk for cable noise</li><li>Confirm power and runtime</li></ol><figure data-media-id="tools-buy-audio-first-deep-check">
   <img src="/images/diagrams/en/tools-buy-audio-first-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "An expensive mic still sounds hollow, with a high floor The in-camera preamp and automatic gain are still doing the work Add a recorder with manual gain; keep camera audio as reference only". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Quiet-room noise is acceptable." and note the date, conditions and observed result while running "Record room tone". If any of the three items does not match, return to step one and write down why.
 
@@ -124,8 +115,6 @@ The typical failure on this page is "An expensive mic still sounds hollow, with 
 <h2>Add: pre-purchase checklist</h2>
 <p>Check these four before recording; if one is missing, the set will rely on luck.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Manual gain</td><td>Exists, locks, and is not changed by auto gain</td><td>Photograph the meter</td></tr><tr><td>Headphone monitoring</td><td>No latency; noise is audible</td><td>Thirty-second test</td></tr><tr><td>Power</td><td>48V/plug-in matches the mic</td><td>Manual/body</td></tr><tr><td>Backup recording</td><td>Camera reference or second recorder</td><td>Enable dual record</td></tr></tbody></table></div>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-camera-lens-industar-26-m-img-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-400.webp 640w, /assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-800.webp" alt="Licensed stock context photo related to Buy Audio First: Mic, Noise Floor, and Gain (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Buy Audio First: Mic, Noise Floor, and Gain. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -143,5 +132,6 @@ Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstre
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continue: audio hub" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

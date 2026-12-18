@@ -33,6 +33,7 @@ sources:
 - S31
 - S16
 
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -153,6 +154,7 @@ Download the [solo-shoot and backup record (Markdown)](../../../assets/templates
 <figcaption>Stock/documentary context photo, not a test of this page: You Are Shooting Alone. <span class="media-credit">Photo: Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Solo shooting still needs a blocking pass: read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) first.
 
@@ -161,4 +163,6 @@ Solo shooting still needs a blocking pass: read [Rehearsal](https://story.tvcn.o
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used as a technical-documentation entry point for cameras, lenses and lighting, reminding readers to confirm recording, focus and exposure operation in the specific device manual. It is not a solo-shooting standard and does not prove performance on any model. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 access attempt failed during retrieval; the 2026-11-26 registration is retained and no same-day review is claimed. Used for privacy, consent and filming-risk principles. It supplies no camera settings and does not replace location permission. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - The workflow, coverage strategy and backup checks are a method synthesis, not a claim about TVCN project counts or client results. The hypothetical example contains no shoot, equipment-performance or audience-test data.
+
 <!-- SOURCES_END -->
+

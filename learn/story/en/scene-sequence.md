@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>Three scenes are not three locations; they are three state changes. Each scene starts with what the character wants on entry and ends with what is different on exit. Between those two lines there must be a playable action.</p>
 <!-- DIAGRAM_START -->
@@ -107,8 +108,6 @@ Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 delet
 
 <a href="../../assets/templates/scene-sequence-record.en.md" download>Download the A Sequence: Three Scenes, One Change work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of the three scenes has one change stated as "from what to what."</li><li><strong>2.</strong> Every scene ending changes the conditions of the next.</li><li><strong>3.</strong> Remove any scene and the sequence breaks, not just loses color.</li></ul>
@@ -134,8 +133,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>One main question per scene</li><li>Situation differs at the end</li><li>Scene one establishes the norm</li><li>Scene two breaks the old method</li><li>Scene three makes a new choice</li><li>Each ending changes the next conditions</li><li>Three different methods</li><li>One new constraint per scene</li><li>Link with a repeated prop or action</li><li>Three lines do not repeat</li></ul><p>A sequence is not three scenes in a row; it is three scenes forcing each other forward.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-400.webp 640w, /assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-800.webp" alt="Licensed stock context photo related to A Sequence: Three Scenes, One Change (not a test of this page)" width="1280" height="590" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: A Sequence: Three Scenes, One Change. <span class="media-credit">Photo: Devftii · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -153,5 +150,6 @@ Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) u
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

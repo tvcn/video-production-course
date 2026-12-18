@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Write a 90-second script that can actually be shot"
 summary: "A script is not finished when the prose is polished. It is finished when one logline, five beats, sixteen shots and every spoken line fit a 90-second timeline without improvisation."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/script/"
 legacy_path: "/en/drama/script/"
 translation_key: "ai.drama-script"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"script-record v1: logline, fixed facts, cast and prop limits, five beats, sixteen shot rows, decisions and fault log.","Time":"1–2 hours","Cost":"¥0 with an existing text tool","Level":"Beginner","Not for":"A series universe, ensemble drama, complex stunt work or a story that needs extensive post-production. The first episode should answer one problem with two characters in one main location."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: approve the script before opening a generator
 
@@ -229,7 +232,7 @@ Preserve the relationship-changing purpose of each line. Delete what the picture
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

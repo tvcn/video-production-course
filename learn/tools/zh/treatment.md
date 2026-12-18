@@ -32,6 +32,7 @@ sources:
 - S41
 - S22
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>一页纸写清：观众跟谁走、遇到什么、最后看到什么变化。不要写镜头清单，也不要写导演阐述；这两样属于后面两步。</p>
@@ -101,8 +102,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“Treatment 不是文学创作”，优先动作是“提案用 12 页：一句话”，验证时看“12 页里每页只有一个主题，没有堆满文字。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“提案用 12 页：一句话、三个参考画面、拍摄方案、交付边界。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -122,8 +121,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-barrandov-studios-2019" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-400.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-800.webp" alt="提案：先让人看见片子 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1008" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：提案：先让人看见片子。 <span class="media-credit">摄影：1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -141,5 +138,6 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一页 treatment 只回答三个问题」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

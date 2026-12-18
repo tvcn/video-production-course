@@ -35,6 +35,7 @@ sources:
 - S42
 - S16
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Callbacks should compare the same action, not new monologues.</p>
@@ -58,8 +59,6 @@ sources:
 
 <a href="../../assets/templates/casting-callback-record.en.md" download>Download the Callback: Compare the Same Action work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <section><h2 id="section-1">Worked example: the same action</h2><p>Callback with the same 30-second action: enter, search, notice something wrong. Use the same camera and lines for both actors, then compare the takes.</p>
 
 <p>Recompute: give both actors the same 30 seconds of action, keep 1 camera position and the same lines, then spend 5 minutes comparing 2 takes on reaction.</p>
@@ -70,10 +69,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure / Why it gets worse / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Apply the Callback: Compare the Same Action check to one new case and write down the evidence." and note the date, conditions and observed result while running "Apply the Callback: Compare the Same Action check to one new case and write down the evidence.". If any of the three items does not match, return to step one and write down why.
 
@@ -89,8 +84,6 @@ The typical failure on this page is "Failure / Why it gets worse / Replace with"
 <h2>Check</h2><ul><li>Both actors perform the same thirty-second task with identical lines.</li><li>Camera, lens, and light match so the takes can play side by side.</li><li>Comparison addresses reaction and action, not likability.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers "Callback: Compare the Same Action"; it does not replace Character Arc: Not Better, Different Choices, Directing Children: Give a Task, Not a Line Reading, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-recording-studio-sundarrajaa-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-400.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp" alt="Licensed stock context photo related to Callback: Compare the Same Action (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -111,5 +104,6 @@ A callback should compare the same action under the same conditions, not ask for
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

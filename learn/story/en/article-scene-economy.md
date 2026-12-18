@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a short-film team with one interior location has 2 days for six scenes, needing three zones, two lighting setups and one schedule to order the shoot.</p>
@@ -77,8 +78,6 @@ Conditions: six scenes, three zones, two days, two lighting setups. Recalc: 6 sc
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In one-space scene economy day 2 misses 1 of 6 scenes", with "Call sheet followed script order" as the first action and "Order by zone and tick all 6 scenes" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Six scenes assigned across 3 zones, 2 each" and note the date, conditions and observed result while running "Draw three zones on the floor plan, window, table and door, each with one fixed main camera.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Six scenes assigned across 3 zones, 2 each |
 | Failure condition | Symptom: Window light changes too much; Cause: Shooting times not logged; Fix: Shoot both window-zone scenes in the same time window. |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-continuing-tradition-of-script-writing-among-the-han" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-400.webp 640w, /assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp" alt="Licensed stock context photo related to Low-budget scene economy: 3 conditions for shooting 6 scenes in one space (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Low-budget scene economy: 3 conditions for shooting 6 scenes in one space. <span class="media-credit">Photo: Gary Todd from Xinzheng, China · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -118,4 +115,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

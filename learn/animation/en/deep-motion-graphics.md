@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S59
 - S62
+content_type: practical-guide
 ---
 <p>The most common failure in information motion is that every element moves: the title flies in, icons rotate, numbers count, background particles drift. The audience sees a lot of motion and does not know where to look first. Motion is not decoration; it is the order of attention.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Failure contrast: If step 3 gives 3 numbers 3 different easings, 3 of 5 viewers 
 
 <a href="../../assets/templates/deep-motion-graphics-record.en.md" download>Download the Motion Graphics Systems: From One Line to a Grammar work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>With sound off, a viewer can name the first, second and third thing they see.</li><li>The film uses no more than three easings and one direction.</li><li>Each number holds at least half a second after landing.</li><li>The final frame, frozen as a still, still communicates the information.</li><li>Apply the Motion Graphics Systems: From One Line to a Grammar check to one new case and write down the evidence.</li></ul>
@@ -127,8 +126,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Hierarchy → path → timing → pause.</strong> Hierarchy decides what the audience sees first; path makes motion believable; timing sets speed; pause lets information be read. Define all four before talking about style; style comes after the fourth layer.</p><p>Build a five-page motion spec: primary and secondary colours, stroke width, corner radius, three easings, two pause lengths. The next frame applies the spec instead of retuning. The simpler the spec, the more stable the system.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-the-last-of-us-part-ii-motion-capture-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-400.webp 640w, /assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-800.webp" alt="Licensed stock context photo related to Motion Graphics Systems: From One Line to a Grammar (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,4 +144,6 @@ Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstre
 
 - [S59] [Adobe: After Effects User Guide](https://helpx.adobe.com/after-effects/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
+

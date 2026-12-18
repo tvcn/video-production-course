@@ -31,6 +31,7 @@ sources:
 - S31
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>一盏灯够不够，不取决于灯，而取决于柔光面积、反光位置和色温是否统一。 本页把「单灯人像：先有方向」「柔光箱：尺寸决定柔度」「反光板：五合一怎么用」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：用一套灯把人像光摆出来，交出一份别人能照着摆出同样影子方向的记录。
 
 结论：输入以「灯在 45 度、距人脸 1 米，有位置记录」锁定；动作以「鼻子影子方向明确，能看出光从哪来」检查；交接以「柔光箱大小是在方向确认后才决定的」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -69,7 +69,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 把灯放在人物 45 度、距脸 1 米处，先在记录里画下灯位，不急着换柔光箱。
 2. 拍一张，看鼻子影子方向是否明确；方向不对就只调灯位，不调箱子大小。
 3. 方向确认后，同一柔光箱在 0.8 米和 1.5 米各拍一张，两张只有距离不同。
@@ -77,7 +76,6 @@ source_kind: sourced
 5. 把灯位角度、距离、柔光箱尺寸与反光面选择存档，让下一个人按记录摆灯。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。灯位固定在 45 度、距脸 1 米；同一柔光箱分别在 0.8 米和 1.5 米各拍一张，反光面先用白面再试金面。
 
@@ -124,16 +122,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-one-light-kit-record.zh.md" download>下载单灯套装：柔光、反光、色温记录模板（Markdown）</a> 模板包含本页专属字段：45 度灯位与 1 米基线、鼻子影子方向描述、0.8 米与 1.5 米两张对比、眼神光大小变化、白面与金面的白平衡记录。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sony-pcm-7030-of-dr-20111102a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-400.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp" alt="单灯套装：柔光、反光、色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +143,6 @@ source_kind: sourced
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

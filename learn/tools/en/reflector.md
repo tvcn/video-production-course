@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.rent-camera, tools.guide.rent-lighting, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 
 <p>Hold a white reflector 1 m below the face, switch to silver for a 1-stop stronger fill, and check the camera monitor before the shot.</p>
@@ -152,10 +153,13 @@ Experience page. An AI-assisted desk review of the page Reflector: Five Surfaces
 <figcaption>Stock/documentary context photo, not a test of this page: Reflector: Five Surfaces, One Job. <span class="media-credit">Photo: GlacierNPS · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed five-in-one reflector once indoors and once outdoors; it covers the selection and use limits of "Reflector: Five Surfaces, One Job", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 45-degree angle and lighting order in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

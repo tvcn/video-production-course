@@ -27,12 +27,11 @@ depth: deep
 deep_minutes: 9
 sources: [S102, S148, S97]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.ad.product-ad, context.law.music-license]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：2 人采访小组、1 天、1 位受访者、1 个安静房间、2 台机位、6 个段落合计 300 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -209,8 +208,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“受访者回答里出现未授权第三方身份”，优先动作是“暂停公开，改写、打码或删掉该段”，验证时看“公证同意范围与最终画面逐项核对”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败现象：S03 两分钟回答都停在态度判断，没有一个具体时间、动作或结果。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 20+80+80+70+40+10 秒相加为 300 秒”作为第一项，配合“第 1 天上午写 6 段结构：20 秒定位、80 秒经历、80 秒冲突、70 秒转折、40 秒现状、10 秒收束，并准备每段 2 个追问。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -247,4 +244,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.
 - [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

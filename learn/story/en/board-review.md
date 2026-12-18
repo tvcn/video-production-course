@@ -35,6 +35,7 @@ sources:
 - S42
 - S43
 - S43
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Go through four columns: who acts, where the camera is, what is needed, and how long. A beautiful panel with no camera position still cannot be shot.</p>
@@ -103,11 +104,7 @@ Worked example: a 24 panels board at 25 fps covers 1 second per panel; 12 panels
 
 <a href="../../assets/templates/board-review-record.en.md" download>Download the Board Review: Let Camera and Edit Find the Gaps work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A review is not a vote.", with "Give the DP a setup question list and the editor a gap list" as the first action and "Camera and edit each arrive with a question list." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -122,8 +119,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give the DP a setup question list and" and "Change only three panels in the meeting; log". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-ingersoll-screenplay-xk6008" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-400.webp 640w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp" alt="Licensed stock context photo related to Board Review: Let Camera and Edit Find the Gaps (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +137,6 @@ Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/articl
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Review the board for shootability, not drawing quality" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+
 <!-- SOURCES_END -->
 

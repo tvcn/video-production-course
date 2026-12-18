@@ -36,6 +36,7 @@ sources:
 - S35
 - S29
 - S61
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A backup is not done until a random file restores. Test recovery, not just copying.</p>
@@ -117,11 +118,7 @@ Conditions: Backup is not finished when the copy ends;
 
 <a href="../../assets/templates/backup-recovery-record.en.md" download>Download the Backup Recovery: Rehearse One Restore work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Backup Recovery: Rehearse One Restore"; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look", with "Follow 3-2-1: three copies, two media types, one off-site." as the first action and "Three copies, two media types and one offsite copy are identifiable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -138,10 +135,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Follow 3-2-1: three copies, two media types, one". Note one timecode and one difference before keeping it.</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-post-seihav-arriving-storeb-03-color-grade" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-seihav-arriving-storeb-03-color-grade-400.webp 640w, /assets/media/derived/photo-post-seihav-arriving-storeb-03-color-grade-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-seihav-arriving-storeb-03-color-grade-800.webp" alt="Licensed stock context photo related to Backup Recovery: Rehearse One Restore (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +154,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fake backups" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

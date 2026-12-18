@@ -32,6 +32,7 @@ sources:
 - S49
 - S44
 - S44
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -56,8 +55,6 @@ Follow these six stages to take "Experimental Breakdown: Rule, Repetition, Break
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
@@ -130,16 +127,12 @@ This page solves one concrete problem and does not replace other pages
 
 <a href="../../assets/templates/experimental-breakdown-record.en.md" download>Download the Experimental Breakdown: Rule, Repetition, Break work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-experimental-breakdown-deep-check">
   <img src="/images/diagrams/en/formats-experimental-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The opening piles on shots with no repeatable rule", with "0:00–0:10" as the first action and "The rule is established in the first twenty seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -148,8 +141,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>The rule is established in the first twenty seconds.</li><li>The first repetition is complete, not fragmented.</li><li>One variable changes per repetition.</li><li>The third repetition brings expectation close to failure.</li><li>The break happens once.</li><li>The consequence holds for at least ten seconds.</li><li>No narration explains.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-armin-on-air-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-400.webp" alt="Licensed stock context photo related to Experimental Breakdown: Rule, Repetition, Break (not a test of this page)" width="640" height="473" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -168,5 +159,6 @@ Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/articl
 
 - [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
 - [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+
 <!-- SOURCES_END -->
 

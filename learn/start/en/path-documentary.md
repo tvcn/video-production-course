@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-story, context.path.path-archive-doc, formats.article.format-mini-doc-5min]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ Conditions: a twelve-minute film, three weeks of shooting, two days per week, 2.
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The subject only speaks in platitudes on camera", with "Stop interviewing and film what they are doing, then ask again after an action" as the first action and "Check whether footage contains a specific time, place and action" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "A conclusion came first and only supporting clips were cut The film plays like a one-sided campaign video Each scene card names evidence that could overturn the judgement". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The open question can be supported or overturned by on-site evidence" and note the date, conditions and observed result while running "**Open question and research**: Rewrite the theme as an open question answerable with yes, no or it depends, for example how delivery riders". If any of the three items does not match, return to step one and write down why.
@@ -164,8 +163,6 @@ The typical failure on this page is "A conclusion came first and only supporting
 
 <a href="../../assets/templates/path-documentary-record.en.md" download>Download the Documentary Filmmaker Path working record template (Markdown)</a>
 
-The template includes conditions, step records, failure causes and acceptance; record observable facts only.
-
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -173,5 +170,6 @@ The template includes conditions, step records, failure causes and acceptance; r
 - [S152] [International Documentary Association](https://www.documentary.org/). Official entry registered on 2026-12-16. Used for international Documentary Association: documentary ethics, production and industry resources. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
 Method note: Public resources from Dangerous Documentaries (CMSI) and the International Documentary Association inform consent, risk and ethical decisions; they do not replace local law or institutional review. Figures, steps and filenames are TVCN teaching scenarios, not claims of external field tests or client results.
+
 <!-- SOURCES_END -->
 

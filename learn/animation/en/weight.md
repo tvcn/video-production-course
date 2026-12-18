@@ -34,6 +34,7 @@ sources:
 - S12
 - S62
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Weight in animation is not a fatter character. Watch three things: feet pressing the ground, knees bending, delay at start and stop. Heavy objects start slow and stop slow; light objects start fast and stop abruptly.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Failure contrast: If step 4 slows both versions by 2 times, weight turns into un
 
 <a href="../../assets/templates/weight-record.en.md" download>Download the Weight: The Acceleration on Landing work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The fall accelerates, then holds and rebounds after contact.</li><li><strong>2.</strong> Heavy objects lag one or two frames longer than light ones.</li><li><strong>3.</strong> Cover the pose and watch only the landing point; weight still reads.</li></ul>
@@ -146,5 +145,6 @@ Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.o
 
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Weight is support and delay" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

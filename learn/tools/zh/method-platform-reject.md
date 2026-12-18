@@ -31,6 +31,7 @@ related: [main.method.method-portfolio-empty, main.method.method-quote-low, cont
 source_kind: sourced
 test_context: "本文是驳回处理方法；示例平台、规则编号、时间码、文件参数和申诉结果均为教学设定，不冒充任何平台统一规则、真实驳回案例或设备实测。"
 known_failures: "规则、地区、账号状态和审核队列会变化，原文可能笼统或指向多项问题；修正不保证通过，申诉不暂停所有处置，授权也不等于平台必然接受。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>收到驳回后的第一件事不是重剪，而是<strong>保存驳回原文</strong>：截图或导出通知，记录时间、账号、地区、内容链接、被拒版本和对应文件。然后把每个句子拆到技术、版权、社区规则、内容问题四类；有原文的按原文处理，没有原文的标为待确认。本文案例均为教学设定。</p>
@@ -154,6 +155,7 @@ known_failures: "规则、地区、账号状态和审核队列会变化，原文
 <figcaption>图库/纪实示意，不是本页实测：平台不过审。 <span class="media-credit">摄影：Flavio~ · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -161,4 +163,6 @@ known_failures: "规则、地区、账号状态和审核队列会变化，原文
 - [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

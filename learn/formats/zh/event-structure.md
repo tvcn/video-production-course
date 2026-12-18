@@ -34,6 +34,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>活动片最常犯的错，是按时间顺序从签到讲到散场。观众要的是“这场活动发生了什么”，所以开场先给最热的一秒或结束后的现场，再回到进场和过程。</p>
 <!-- DIAGRAM_START -->
@@ -148,6 +149,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：活动片结构：先给结果，再给过程。 <span class="media-credit">摄影：Eugène Ciceri · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [活动片模板：开场、现场、收束](https://formats.tvcn.org/article/event-template/)。
 
@@ -155,5 +157,7 @@ source_kind: sourced
 
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「先给结果，再给流程」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「案例：90 秒活动回顾，先给结果再给过程」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+
 

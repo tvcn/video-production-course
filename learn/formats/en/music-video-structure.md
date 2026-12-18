@@ -39,6 +39,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Music-video structure starts from lyrics and sections: verse establishes space, chorus gives a repeatable motif, bridge changes relationship or location. Each section carries one job; do not tell the story and show off in the same section.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 3 marked boundaries, 1 long take in the verse and 1 repeatable a
 
 <a href="../../assets/templates/music-video-structure-record.en.md" download>Download the Music Video Structure: The Song Is the Timeline work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Verse, chorus, and bridge times are marked on the timeline.</li><li><strong>2.</strong> Verse shots run longer and chorus cuts denser.</li><li><strong>3.</strong> The chorus has a repeatable memory action, not lyric subtitles.</li></ul>
@@ -139,8 +138,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Track split into clear sections</li><li>One emotional job per section</li><li>One memory point</li><li>Three visual motifs</li><li>Chorus lifts the same motif</li><li>Verse and chorus differ in scale</li><li>Bridge allowed to go quiet</li><li>Lip-sync line by line</li><li>Inserts stand alone</li><li>Lyrics not illustrated line by line</li></ul><p>The memory point is not the most expensive shot; it is the action the viewer recalls when the chorus hits.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-400.webp 640w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-800.webp" alt="Licensed stock context photo related to Music Video Structure: The Song Is the Timeline (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music Video Structure: The Song Is the Timeline. <span class="media-credit">Photo: Shixart1985 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -158,5 +155,6 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut action to the beat, not cuts to the beat" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

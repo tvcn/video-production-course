@@ -1,4 +1,7 @@
 ---
+related: [ai.knowledge-ai-voice.en, ai.start-route.en, ai.models.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI Subtitles and Translation Delivery: Five Checks After Auto-Generation"
 summary: "Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five steps: transcript, cueing, translation, styling, export."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/knowledge/subtitles/"
 legacy_path: "/en/knowledge/subtitles/"
 translation_key: "ai.knowledge-subtitles"
 hero_eyebrow: "Tools & models / Delivery skill"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"SRT, VTT and one translated terminology sheet.","Time":"30–50 minutes","Cost":"0–60 CNY","Level":"Beginner","Not for":"Live captions or overlapping multi-speaker meeting notes need dedicated live tools and realtime review."}
-meta: ["Delivery skill","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Delivery skill","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Five-step proofing order
 
@@ -92,7 +95,7 @@ On vertical video keep captions above the bottom fifth and clear of platform but
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -113,9 +116,9 @@ Common failures are misheard names, dropped numbers and shifted subtitle timing;
 
 ## Worked example
 
-For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.
+For example, after auto-subtitling a 45-second product voice-over, check 5 items—brand name, price, “two for one” offer, line breaks, and caption-to-speech sync—then fix errors by editing the text file, not by re-timing every cue.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Descript](https://www.descript.com/)
-- [Adobe](https://www.adobe.com/)
+- [Descript](https://help.descript.com/hc/en-us)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)

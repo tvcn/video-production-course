@@ -35,6 +35,7 @@ related:
 - formats.deep.deep-food-tabletop
 - main.playbook.spine-talk-60s
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 两小时访谈里只有少量空调与风噪，但剪辑需要把 12 分钟成片的对白和两套字幕都对齐到可交付标准。 现场条件写着：不能改变受访者原意且只能使用现有素材与授权音乐；现有资源约 14000 元预算、3 次排期、10 条镜头和 3 个岗位，最终交付是12 分钟成片与 SRT、VTT 两套字幕。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-coverage-board/">覆盖与分镜：从 Shot Sheet 到 Animatic</a>；<a href="https://formats.tvcn.org/article/deep-food-tabletop/">美食桌面：模板、结构、拆解</a>；<a href="https://main.tvcn.org/article/spine-talk-60s/">贯通主干：60 秒口播知识短视频</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

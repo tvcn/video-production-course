@@ -36,6 +36,7 @@ related:
 - main.article.main-shoot-day-contingency
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Before a 4K shoot even starts it can fill a drive, so the four numbers for source, proxies, cache and backups must be settled before editing. The field conditions are: proxy long edge stays at or below 1280 and original timecode must be preserved. Available resources are about 0 CNY, 1 schedule slots, 4 shots and 2 crew positions, with a storage plan table covering source, proxy, cache and backups as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 4 shots, 1 checks, 2 positions, a at least 20 percent acceptance li
 
 <a href="../../assets/templates/proxy-media-calculator-record.en.md" download>Download the Proxy Media Size and Storage Calculator: Four Footprints Before Editing work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="tools-proxy-media-calculator-deep-check">
   <img src="/images/diagrams/en/proxy-media-calculator-check.svg" width="1280" height="720" alt="Proxy Media Size and Storage Calculator: Four Footprints Before Editing three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with number of source backups and proxy usability, and step 3 reaches free-drive headroom as a share of total need at at least 20 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/character-arc/">Charact
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

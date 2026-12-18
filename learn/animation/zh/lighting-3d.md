@@ -32,6 +32,7 @@ sources:
 - S62
 - S59
 - S59
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>三维灯光不是把场景照亮。先定一个主光方向，让影子说明空间；再用环境光和补光控制反差。材质再真，光位错了也会像贴图。</p>
@@ -119,8 +120,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“HDRI 不是万能。室内、夜景和强方向光需要手动补灯”，优先动作是“先关 HDRI，只用主光看形体。”，验证时看“关 HDRI 时，主光已经能把形体打出来。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先关 HDRI，只用主光看形体。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -133,8 +132,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一个球和一间空场景。动作：依次加主光、补光、轮廓光，每加一盏问它替代现实里的什么光源。通过信号：三步后球体有明确主光方向和轮廓。失败现象：顺序反了，先铺 HDRI 再补灯，空间会平。下一步：关掉环境光，先定主光方向再加补光。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-16" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-16-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-16-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-16-800.webp" alt="三维灯光：三点与 HDRI 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,5 +150,6 @@ sources:
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「3D 灯光先定“主光方向”，再谈材质」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「三维灯光：先定主光，再谈氛围」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

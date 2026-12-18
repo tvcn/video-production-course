@@ -31,6 +31,7 @@ sources: [S127, S132, S97, S144]
 related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.camera.axis-line]
 source_kind: sourced
 known_failures: "The percentages may not match real quotes; tax, exchange rates, cash flow, deposits and change approval are outside the calculation, and the example is not a market quote or settlement result."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -175,10 +176,6 @@ The template covers the total basis, bucket limits, line items, completion forec
 
 Experience page. An AI-assisted desk review of the page Budget Calculator: Four Buckets checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-open-range-cows-grazing-in-the-ralston-valley-along" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-400.webp 640w, /assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp" alt="Licensed stock context photo related to Budget Calculator: Four Buckets (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget Calculator: Four Buckets. <span class="media-credit">Photo: Amelia Hollis · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -197,5 +194,5 @@ Experience page. An AI-assisted desk review of the page Budget Calculator: Four 
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S144] [Tilta: Tilta Support](https://tilta.com/support/). Official entry registered on 2026-12-16. Checks Checks rigs, power and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

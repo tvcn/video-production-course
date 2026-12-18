@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.subtitles, post.titles.title-design, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -57,8 +58,6 @@ Conclusion:Sound post does not start with music. The order is: dialogue audible,
 4. Music never buries a key line
 5. Loudness matches platform; three devices checked
 6. DX/AMB/SFX/MX delivered as stems
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>First decision: which layer first</strong></p>
 <p>Watch the film without music: is every line clear, is ambience continuous, does a cut drop into silence. If dialogue is unclear, fix dialogue; if ambience breaks, add room tone; if effects fight, lower effects. Music is the last emotional layer, not the first.</p><p>Split everything into DX dialogue, AMB ambience, SFX effects, MX music. Stems are not for a tidy session; they let you replace one layer without touching the rest.</p>
@@ -106,16 +105,12 @@ Recheck: before summing the 4 tracks, read each one: dialogue -12 dBFS, music -2
 
 <a href="../../assets/templates/sound-post-workflow-record.en.md" download>Download the Sound Post: The Order from Dialogue to Final Mix work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="post-sound-post-workflow-deep-check">
   <img src="/images/diagrams/en/post-sound-post-workflow-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Music fills the rough cut and buries dialogue in the final mix", with "Clean dialogue first, then rebuild music in sections" as the first action and "Dialogue is clear without captions." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -126,8 +121,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 <p>Low: dialogue cleanup, ambience, one music track, ¥2,000–6,000. Mid: full stems, effects, final mix, loudness, ¥6,000–20,000. High: 5.1/Atmos, ADR, Foley, multiple versions, ¥20,000–80,000+.</p>
 
 <ul><li>Dialogue is clear without captions.</li><li>Ambience is continuous across every cut.</li><li>Effects match screen direction.</li><li>Music never buries a key line.</li><li>Loudness matches platform; three devices checked.</li><li>DX/AMB/SFX/MX delivered as stems.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-spring-autumn-bronze-lidded-tripod-ding" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-400.webp 640w, /assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-800.webp" alt="Licensed stock context photo related to Sound Post: The Order from Dialogue to Final Mix (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +139,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which layer first" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dialogue: keep breath before denoise" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Generate sixteen usable shots with three passes and a retry cap"
 summary: "Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/shots/"
 legacy_path: "/en/drama/shots/"
 translation_key: "ai.drama-shots"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"Sixteen-row shot record with select/final files, A/B/C take history, failure classes, continuity review and actual or estimated cost.","Time":"1–2 days","Cost":"¥150–400 planning allowance per episode","Level":"Intermediate","Not for":"Expecting one prompt to produce an entire episode. This workflow operates at shot level and requires human selection."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: prove it cuts before raising resolution
 
@@ -197,7 +200,7 @@ Negative: people, text, camera roll, excessive sharpening, background cuts.
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

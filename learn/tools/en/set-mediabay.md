@@ -33,6 +33,7 @@ sources:
 - S57
 - S35
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Offloading is not dragging a folder. Use a checksum tool to compare source card and destination, and write a manifest. Keep three copies: camera, set drive, offline drive. "Copy completed" without a checksum is not a backup.</p>
@@ -99,11 +100,7 @@ Worked example: a 10 TB project drive at 500 MB per second copies 1 TB in about 
 
 <a href="../../assets/templates/set-mediabay-record.en.md" download>Download the Media Bay: Offload and Name on Set work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The media station is not an edit bay.", with "Set a table with card reader, SSD, laptop, and labels." as the first action and "An on-set table has reader, SSD, laptop, and labels." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -120,8 +117,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Set a table with card reader, SSD, laptop,". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-400.webp 640w, /assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-800.webp" alt="Licensed stock context photo related to Media Bay: Offload and Name on Set (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -140,5 +135,6 @@ Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) u
 
 - [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Checksum first, then three copies" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

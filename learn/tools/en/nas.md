@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.nd-calculate, tools.calculator.nd-calculator, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For one person and one project, power and management cost exceed a direct SSD. Do not buy complex storage early for a "team" feeling. This page splits "is sharing safe" into three checkable things: permissions, conflicts and backup.</p>
 <!-- DIAGRAM_START -->
@@ -156,10 +157,13 @@ The template has a permission sheet, conflict and restore logs, failure attribut
 <figcaption>Stock/documentary context photo, not a test of this page: NAS: Shared Storage, Shared Rules. <span class="media-credit">Photo: Le Martel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed NAS configuration, user groups and one restore drill; it covers the selection and use limits of "NAS: Shared Storage, Shared Rules", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 7–30 days and 2.5GbE figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

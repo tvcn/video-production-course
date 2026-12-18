@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-character.en, ai.drama-continuity-check.en, ai.drama-edit.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Build dialogue, lip sync and a four-track mix in the right order"
 summary: "An audience may forgive soft pictures longer than wrong sound. Lock dialogue, repair lip sync, add ambience and effects, then introduce music. Reversing that order makes every line change expensive."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/audio/"
 legacy_path: "/en/drama/audio/"
 translation_key: "ai.drama-audio"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"Dialogue track, lip-sync picture, ambience/effects/music stems, final mix and a measurement and rights log.","Time":"2–4 hours","Cost":"¥30–150 planning allowance","Level":"Intermediate","Not for":"Cloning a voice without consent or imitating a celebrity. This workflow does not support either."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: dialogue is the first lock
 
@@ -216,7 +219,7 @@ Actions: keep / realign and rerender / change picture. Do not call a visual revi
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -239,5 +242,5 @@ With approved stems and measured mix, go to [/drama/edit/](../zh/edit.md) and as
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [ElevenLabs](https://elevenlabs.io/)
+- [ElevenLabs](https://elevenlabs.io/docs)
 - [Kling API reference](https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/)

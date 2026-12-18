@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.scopes, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Rotoscoping is not tracing. Mark joints and motion direction first, then the outline; correct joints give the shape volume. Check every five to ten frames and fix keys on drift.</p>
@@ -101,11 +102,7 @@ Recompute: run a 5-frame test covering each of 3 types (hair, fingers, glass), t
 
 <a href="../../assets/templates/rotoscoping-record.en.md" download>Download the Rotoscoping: One Frame at a Time work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Rotoscoping cannot replace performance.", with "Test five frames: hair, fingers, and a transparent object." as the first action and "In the five-frame test, hair, fingers, and transparent edges are clean" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -116,7 +113,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> In the five-frame test, hair, fingers, and transparent edges are clean.</li><li><strong>2.</strong> The mask neither eats the subject nor leaves background on the edge.</li><li><strong>3.</strong> After covering the shot, three random frames show no sudden warp or drift.</li></ul>
 
 <ul><li>In the five-frame test, hair, fingers, and transparent edges are clean.</li><li>The mask neither eats the subject nor leaves background on the edge.</li><li>After covering the shot, three random frames show no sudden warp or drift.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Rotoscoping: One Frame at a Time"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
@@ -144,8 +140,6 @@ Experience page. An AI-assisted desk review of the page Rotoscoping: One Frame a
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-post-youth-conservation-corps-editing-videos-35797798654" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-400.webp 640w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-800.webp" alt="Licensed stock context photo related to Rotoscoping: One Frame at a Time (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Rotoscoping: One Frame at a Time. <span class="media-credit">Photo: Joshua Tree National Park · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,5 +156,6 @@ Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep
 ## Experience note
 
 Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Rotoscoping: One Frame at a Time", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

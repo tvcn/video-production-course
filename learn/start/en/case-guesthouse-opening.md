@@ -7,8 +7,8 @@ route_role: core
 translation_key: main.case.case-guesthouse-opening
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: guesthouse opening film in two ratios"
-summary: "A field review of guesthouse opening film in two ratios with 2 aspect ratios, 3 rooms and 10 shots: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: guesthouse opening, landscape and vertical at once"
+summary: "A teaching exercise, not a real opening commission: two aspect ratios, three rooms and ten shots to deliver a landscape film and vertical social cut in one visit."
 slug: case-guesthouse-opening
 aliases:
 - case-guesthouse-opening
@@ -16,61 +16,85 @@ canonical_site: main
 canonical_path: /en/article/case-guesthouse-opening/
 status: published
 difficulty: beginner
-stage: field-note
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
 deep_minutes: 8
+related:
+- main.case.case-cycling-route-film.en
+- main.case.case-vertical-series-composite.en
+- shoot.camera.camera-move.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: the day before opening a small guesthouse with three rooms, a lounge and a courtyard. Two people, one 4K camera and one phone. Deliver a 60-second landscape film and a 30-second vertical teaser; prices and occupancy are assumptions.</p>
 
-<p>In this guesthouse opening film in two ratios case, the crew worked with 2 aspect ratios, 3 rooms and 10 shots. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered 1 master plus 2 ratio exports after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-guesthouse-opening-flow">
+  <img src="/images/diagrams/en/case-guesthouse-opening.svg" width="1280" height="720" alt="Teaching exercise: guesthouse opening, landscape and vertical at once teaching flow diagram">
+  <figcaption>A teaching exercise, not a real opening commission: two aspect ratios, three rooms and ten shots to deliver a landscape film and vertical social cut in one visit. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (arrival entrance, room hero view, breakfast detail) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+Shoot landscape for space and vertical for detail: record 4K 16:9 with a protected 9:16 centre zone, while a phone captures vertical close-ups of windows, linen and breakfast across three rooms. Ten shots should follow the guest route, not pile up decor.
 
-<figure class="article-diagram" data-media-id="case-case-guesthouse-opening-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: the day before opening a small guesthouse with three rooms, a lounge and a courtyard. Two people, one 4K camera and one phone. Deliver a 60-second landscape film and a 30-second vertical teaser; prices and occupancy are assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (arrival entrance, room hero view, breakfast detail) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver 1 master plus 2 ratio exports with a filename and version log.
+## Steps
 
-## Worked example
+1. Walk the guest route first — entrance, lounge, room, window view, breakfast area, courtyard — and number the ten shots along that route.
+2. Shoot room wides on the 4K 24mm with the subject or bed centred and crop room on both sides; for vertical phone shots step back and raise the phone to chest height.
+3. In each room capture only three things: window, bed and one use action (opening curtains, setting down a bag, pouring tea). Avoid estate-agent bed shots.
+4. Shoot the courtyard and entrance around late afternoon for raking light, then back up landscape and vertical footage in per-room folders immediately.
 
-For example, with 2 aspect ratios, 3 rooms and 10 shots, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for room hero view, and exported 1 master plus 2 ratio exports after 2 checks. The common failure in this case was shooting only horizontal and cropping everything vertical, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| Shot | Space/action | Landscape | Vertical |
+| --- | --- | --- | --- |
+| 1–2 | Frontage + entry | 24mm wide, slow push | Phone vertical: sign and hand opening door |
+| 3–5 | Lounge + courtyard | Landscape spatial relations | Vertical: tea, light patch, gate |
+| 6–8 | Three rooms: window/bed/use | 4K medium with centre safe zone | Phone vertical: window view and linen |
+| 9 | Breakfast/local produce | Landscape table wide | Vertical: hands and steam |
+| 10 | Courtyard at sunset | 10s landscape empty shot | 3s vertical sky and eaves |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| arrival entrance | Wide camera setup, 10 seconds | Use a 6-second backup |
-| room hero view | Close shot plus audio check | Switch to backup recorder |
-| breakfast detail | Reaction plus detail shot | Reuse the rehearsal take |
+| Kit | One 4K camera + one phone | Camera shoots 4K landscape; phone shoots vertical simultaneously |
+| Time | One day, three rooms, ten shots | Cap each room at 45 minutes |
+| Delivery | 60s landscape + 30s vertical | Do not hard-crop landscape wides; use phone vertical material first |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: shooting only horizontal and cropping everything vertical, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Hard-cropping landscape wides makes rooms feel narrow: shoot dedicated vertical or reframe from 4K with headroom.
+- Every room looks identical: vary lens or foreground across window, bed and use action.
+- Blown windows erase the view: expose for highlights and lift interior one stop with a reflector or diffused phone light; shoot two exposures if needed.
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] Ten shots numbered along the guest route with matching landscape and vertical coverage.
+- [ ] 4K landscape masters keep a protected 9:16 centre zone.
+- [ ] Each room has at least one use-action shot.
+- [ ] Both formats backed up by room and audio sync checked.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

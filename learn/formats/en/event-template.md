@@ -31,6 +31,7 @@ deep_minutes: 9
 sources: [S89, S90, S99]
 related: [formats.experimental.experimental-breakdown, formats.experimental.experimental-structure, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>An event template runs opening, site, close; the site section needs ambient sound, not wall-to-wall music.</p>
@@ -103,8 +104,6 @@ Recompute: split a 60-second event film into 3 parts with the result in the firs
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way", with "Open with the result." as the first action and "The opening gives the result, not an emcee walking on." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with the result.". If any of the three items does not match, return to step one and write down why.
@@ -114,7 +113,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening gives the result, not an emcee walking on.</li><li><strong>2.</strong> The site section has three highlights and audible ambience.</li><li><strong>3.</strong> The close states time, place, and how to join.</li></ul>
 
 <ul><li>The opening gives the result, not an emcee walking on.</li><li>The site section has three highlights and audible ambience.</li><li>The close states time, place, and how to join.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Event Template: Open, Live, Close"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
@@ -130,17 +128,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/event-template-record.en.md" download>Download the event template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Event Template: Open, Live, Close checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-design-for-a-stage-set-met-dp819357" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-400.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp" alt="Licensed stock context photo related to Event Template: Open, Live, Close (not a test of this page)" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,6 +151,5 @@ Experience page. An AI-assisted desk review of the page Event Template: Open, Li
 - [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 - [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>COB 灯是裸光源，必须配柔光箱或灯笼；裸着照人脸，影子会硬得没法看。COB 的价值在于功率和可控的卡口系统，但裸灯本身只是一盏点光源——想让它照人好看，柔光箱、距离和功率三者要一起调。本页用"装 90 厘米柔光箱、灯距人脸 1 米、功率 50%"作为起点，看影子边缘判断柔不柔：还硬就加柔光布或把灯靠近，而不是去加功率。同时记住瓦数不等于亮度、风扇在安静现场会成为录音问题。</p>
 <!-- DIAGRAM_START -->
@@ -158,6 +159,7 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
 <figcaption>图库/纪实示意，不是本页实测：COB 灯：一盏灯加柔光箱。 <span class="media-credit">摄影：KKPCW（Kyu3） · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -166,4 +168,6 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
 - [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

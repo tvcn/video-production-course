@@ -38,6 +38,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>The common event-film mistake is chronological coverage from check-in to load-out. The audience wants "what happened here," so open on the hottest second or the finished room, then return to arrival and process.</p>
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ Failure contrast: if the middle becomes a list of officials in step 4, return to
 <figcaption>Stock/documentary context photo, not a test of this page: Event Film Structure: Result First, Process Second. <span class="media-credit">Photo: Eugène Ciceri · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) sideways.
 
@@ -160,5 +162,7 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Result first, process second" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+
 

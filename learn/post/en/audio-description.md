@@ -35,6 +35,7 @@ sources:
 - S68
 - S06
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Audio description is not narrating every image. Write three kinds: who does what, spatial relations, on-screen text. Do not repeat what characters already say.</p>
@@ -110,11 +111,7 @@ Recompute: leave 1 gap in 30 seconds of dialogue, cover who moves, where and wha
 
 <a href="../../assets/templates/audio-description-record.en.md" download>Download the Audio Description: Say What Matters work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Description is not commentary.", with "Leave a gap every 20 to 30 seconds and never cover dialogue" as the first action and "Description lands in dialogue gaps and never covers a key line" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -129,8 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Leave a gap every 20 to 30 seconds". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-brian-tetsuro-ivie-and-christian-schultz" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-400.webp 640w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-800.webp" alt="Licensed stock context photo related to Audio Description: Say What Matters (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Image History](https://tvcn.org/en/article/path-history/) upstream, [Exper
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Describe what is unseen but necessary" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+
 <!-- SOURCES_END -->
 

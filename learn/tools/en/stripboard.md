@@ -32,6 +32,7 @@ related: [tools.calculator.subtitle-cps, tools.tutorial.subtitle-srt, shoot.came
 sources: [S127, S124, S125]
 test_context: "Copy, duration and budget arithmetic review only: no real crew call sheet or scheduling software. Scenes, cast, amounts, durations and completion outcomes are teaching assumptions."
 known_failures: "Page count and shot time have no fixed ratio; weather, cast performance, venues and lighting change; schedules do not replace labour rules, contracts or safety plans, and rescheduling reopens every dependency."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -151,8 +152,6 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 
 Experience page. An AI-assisted desk review of the page Stripboard: group scenes and define daily completion checked the conclusion and limits sections, 0 boundary bullets, 40 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stripboard: group scenes and define daily completion. <span class="media-credit">Photo: AndyP543 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -170,5 +169,5 @@ Experience page. An AI-assisted desk review of the page Stripboard: group scenes
 - [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

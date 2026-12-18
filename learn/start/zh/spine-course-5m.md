@@ -27,6 +27,7 @@ depth: deep
 deep_minutes: 9
 sources: [S102, S148, S96]
 related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一位教师、一名学生复核、3 天、5 分钟课程视频、4 段（目标 30 秒、演示 150 秒、练习 90 秒、总结 30 秒）、8 个镜头。目标、练习、镜头号、时间码、文件名在每阶段一致；学生做不出 L1 练习就回到演示段重写。</p>
@@ -213,8 +214,6 @@ related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calcul
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“学生做不出 L1 练习”，优先动作是“回到演示段把关键步骤拆成 2 个镜头重录”，验证时看“学生看新演示后能独立做出”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“必读：交付规格、发布与运营。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“4 段秒数 30+150+90+30 相加为 300 秒，8 个镜头相加也为 300 秒”作为第一项，配合“第 1 天上午写清 1 个可测目标，按 30+150+90+30 秒排 4 段与 8 个镜头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -250,4 +249,6 @@ related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calcul
 - [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

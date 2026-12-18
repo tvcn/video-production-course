@@ -32,8 +32,8 @@ source_kind: sourced
 sources:
 - S31
 - S29
+content_type: practical-guide
 ---
-
 <p>Before shooting, build a shot list that walks from the entry to the living room in six camera moves, and time each move to the room’s real walking distance.</p>
 <p>Real estate video easily becomes a wide-angle sweep: every room appears, and after it the viewer still does not know what living there feels like. The problem is not a wide enough lens; there is no route. The viewer sees square metres, not life.</p>
 <!-- DIAGRAM_START -->
@@ -112,8 +112,6 @@ Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scen
 
 <a href="../../assets/templates/deep-real-estate-video-record.en.md" download>Download the Real Estate Video: Turn a Floor Plan into a Route work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li><li>Apply the Real Estate Video: Turn a Floor Plan into a Route check to one new case and write down the evidence.</li></ul>
@@ -130,10 +128,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Entry → route → function → decision.</strong> Entry tells the viewer where they are; route fixes the order; function shows life; decision asks whether they would live here. With all four, the film is not a room slideshow.</p><p>Before shooting, ask the agent to say in one sentence who this property suits. If they cannot, the film becomes generic. Define the person before the route; different buyers should get a different order in the same property.</p>
 <!-- DEEP_DIVE_END -->
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-front-4440" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-800.webp" alt="Licensed stock context photo related to Real Estate Video: Turn a Floor Plan into a Route (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +146,6 @@ Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

@@ -36,6 +36,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>A larger sensor needs a longer lens for the same angle, gives shallower depth and usually better low light. It does not automatically buy better color, codec or latitude. Choose the format from working distance and depth, then look at the processor and recording specs.</p>
 <!-- DIAGRAM_START -->
@@ -108,8 +109,6 @@ Final decision: 1 lens, 3 equivalent focal lengths, 3 matched frames and 1 body 
 
 <a href="../../assets/templates/sensor-size-record.en.md" download>Download the Sensor Size: What the Frame Really Changes work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The three half-body frames match closely enough to compare side by side.</li><li><strong>2.</strong> You can name the difference in compression, depth of field, and shadow noise instead of saying "more cinematic."</li><li><strong>3.</strong> The chosen body covers eighty percent of the project without adapter workarounds.</li></ul>
@@ -135,8 +134,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Calculate equivalent focal length</li><li>Compare depth at the same framing</li><li>Check noise in low light</li><li>Include lens, battery, and ND weight</li><li>Confirm continuous record time</li><li>Test wide-angle edges</li><li>Recalculate ND and shutter</li><li>Check cards and backup</li><li>Shoot one test in three kinds of light</li><li>Ask whether the format is enough last</li></ul><p>Format is a constraint, not a rank. Fit the camera to the day first, then to your taste.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-postbridge-clapper-crop" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-postbridge-clapper-crop-400.webp 640w, /assets/media/derived/photo-shoot-postbridge-clapper-crop-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-postbridge-clapper-crop-800.webp" alt="Licensed stock context photo related to Sensor Size: What the Frame Really Changes (not a test of this page)" width="1280" height="646" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sensor Size: What the Frame Really Changes. <span class="media-credit">Photo: Myself - Herby talk thyme · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -155,5 +152,6 @@ Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "It sets angle, depth and low light, not "image quality"" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

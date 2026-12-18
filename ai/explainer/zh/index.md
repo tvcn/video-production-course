@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route, ai.models, ai.deliver-export]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "教程/解说：录屏 + AI 插入 + 旁白"
 summary: "教程片的主角是信息，不是画面。录屏保证准确，AI 只做插入镜头和比喻画面，旁白和字幕保证可懂。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/explainer/"
 legacy_path: "/explainer/"
 translation_key: "ai.explainer"
 hero_eyebrow: "短视频 / 扩展任务页"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"60–120 秒 16:9 或 9:16 成片 + 脚本 + 字幕 + 录屏素材。","时间":"2–4 小时","花费":"¥20–100","难度":"零基础","不适合":"需要复杂动画演示/三维建模的人；AI 插入镜头不等于技术动画。"}
-meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["扩展任务页","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 先写"可验证"的脚本
 
@@ -131,7 +134,7 @@ meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -153,5 +156,5 @@ meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Descript](https://www.descript.com/)
+- [Descript](https://help.descript.com/hc/en-us)
 - [AIMIX](https://www.aimix.pro/aimix-v1-4-9-ai-editing-update.html)

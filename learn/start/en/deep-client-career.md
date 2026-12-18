@@ -32,8 +32,8 @@ sources:
 - S20
 - S04
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>On your first paid client job, send a 1-page brief with the shot count, delivery date, usage scope, and a 30% deposit before booking the shoot day.</p>
 <p>A client is not won by the lowest quote; scope, delivery and revisions decide whether it is a sustainable business. This page joins Career & Clients, How to Get the First Client and Your Quote Is Too Low into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -66,8 +66,6 @@ Conclusion: set the input with "the client profile names industry, budget range 
 | Hand-off gate of Your Quote Is Too Low | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -126,10 +124,6 @@ Failure contrast: if the quote is still pushed to cost in step 3, return to "rev
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
 <figure class="article-photo" data-media-id="photo-main-ampex-vpr-2b-video-production-recorder-539982402" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-400.webp 640w, /assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-800.webp" alt="Licensed stock context photo related to Client career: career, first client, quote (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Client career: career, first client, quote. <span class="media-credit">Photo: Ethan Long · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -143,4 +137,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
+

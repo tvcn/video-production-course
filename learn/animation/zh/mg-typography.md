@@ -34,6 +34,7 @@ test_context: 复核环境：Windows 11；Blender 4.x / After Effects 2025 公�
 known_failures: 已知失败：插件/版本差异导致绑定或渲染失败；字体授权与素材版权需单独核对。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>文字动画最容易犯的错，是每个字飞入、旋转、变形，观众读不完。先保一行字停留足够时间，再做入场；入场不超过 0.3 秒，停留至少 1.5 秒。</p>
@@ -120,8 +121,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“字体不是装饰画。可读性优先：对比、字号、行距”，优先动作是“先做静止版，手机宽度下读清。”，验证时看“静止版在手机宽度下能读清，最长一行不出画。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先做静止版，手机宽度下读清。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -147,5 +146,6 @@ source_kind: sourced
 
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「MG 字体：先定网格，再做动画」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「字体动画先保“可读”，再保“好看”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

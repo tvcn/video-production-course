@@ -36,6 +36,7 @@ related:
 - tools.workflow.storage
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A weekly podcast cannot survive on overtime: the four-day workflow must reliably turn a 45-minute interview into an episode, three cuts and a transcript. The field conditions are: only two cameras and three microphones are available and the show ships weekly. Available resources are about 4200 CNY, 4 schedule slots, 12 shots and 3 crew positions, with a 25-minute video podcast, three vertical cuts and one transcript as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 12 shots, 4 checks, 3 positions, a sync within 1 frame and all 3 cu
 
 <a href="../../assets/templates/spine-podcast-video-4days-record.en.md" download>Download the Project Spine: Four-Day Podcast Video Episode work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-spine-podcast-video-4days-deep-check">
   <img src="/images/diagrams/en/spine-podcast-video-4days-check.svg" width="1280" height="720" alt="Project Spine: Four-Day Podcast Video Episode three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear dialogue, lip sync and strong vertical hook moments, and step 3 reaches lip-sync offset and hook coverage of the three cuts at sync within 1 frame and all 3 cuts present; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/performance-scale/">Per
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

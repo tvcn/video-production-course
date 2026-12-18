@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-post, post.article.post-archive-lto-verify, post.article.post-proxy-crash-recovery]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -143,8 +144,6 @@ Conditions: two cameras with 128 GB each at 200 Mbps, proxies at quarter resolut
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Lip sync is still half a frame off after sync", with "Nudge line by line and log offsets rather than moving the whole clip" as the first action and "Spot-check three talking shots and keep every offset within one frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "The proxy folder moved without relinking or filenames were changed The editor opens the project to a wall of offline media Offline list is empty and spot playback works". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Folder tree and README state frame rate, resolution and colour space" and note the date, conditions and observed result while running "**Project structure and naming**: Before opening the edit software, build folders by project_date_camera_card_reel and place originals in 01". If any of the three items does not match, return to step one and write down why.
@@ -165,8 +164,6 @@ The typical failure on this page is "The proxy folder moved without relinking or
 
 <a href="../../assets/templates/path-post-assistant-record.en.md" download>Download the Post-Production Assistant Path working record template (Markdown)</a>
 
-The template includes conditions, step records, failure causes and acceptance; record observable facts only.
-
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -174,5 +171,6 @@ The template includes conditions, step records, failure causes and acceptance; r
 - [S111] [DaVinci Resolve training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Used for daVinci Resolve training: editing, grading, audio and delivery workflow. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 Method note: Frame.io blog and DaVinci Resolve training resources inform proxy, collaboration, delivery and archive workflow; software behaviour follows the installed version documentation. Figures, steps and filenames are TVCN teaching scenarios, not claims of external field tests or client results.
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.tools-comfyui.en, ai.tools-auto-edit.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "21 AI video tools: what each one is actually for"
 summary: "Tools are not a personality. Use the smallest set that gets your deliverable out: one generator, one editor, one audio tool. Add ComfyUI only when you need local control."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/tools/"
 legacy_path: "/en/tools/"
 translation_key: "ai.tools"
 hero_eyebrow: "Tools & models / Tool hub"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A named tool stack + one backup per category.","Time":"20 minutes","Cost":"¥0–100/month","Level":"Beginner","Not for":"You want to install all 21. You will not finish a video."}
-meta: ["Tool hub","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Tool hub","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Six categories, not 21 equals
 
@@ -107,7 +110,7 @@ Read the 30-second single run, up to 50 references (30 images / 10 videos / 10 a
 
 Read Free / Creator $29 / Pro $49 monthly and their credits. The Pro card mentions Seedance 2.5 access. Prices move; recheck the page before buying.
 
-[Open official page ↗](https://www.heygen.com/pricing)
+[Open official page ↗](https://docs.heygen.com/pricing)
 
 ![Official Runway pricing page screenshot showing four plans and credits](../../assets/evidence/runway.png)
 
@@ -202,7 +205,7 @@ Do not buy an annual plan before you have exported five videos with the free tie
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

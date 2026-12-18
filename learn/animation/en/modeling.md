@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
@@ -118,11 +119,7 @@ Recompute: build 3 primary forms at 24 fps, rotate 1 full turn to check the silh
 
 <a href="../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Polygon count is not precision.", with "Render the model black and check the silhouette." as the first action and "The black silhouette identifies the character without color or texture." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -150,5 +147,6 @@ Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/arti
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Modeling protects silhouette and thickness" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

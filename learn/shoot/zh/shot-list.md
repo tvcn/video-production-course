@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -120,7 +121,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-
 第一次写清单，很容易按剧本页数排：第 1 场、第 2 场。到了现场才发现，灯要重新架、衣服要换、太阳已经走了。
 
 <figure data-media-id="shoot-shot-list-deep-check">
@@ -129,8 +129,6 @@ sources:
 </figure>
 
 ## 深读：边界条件与复核
-
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
 
 决策表第一行给的情形是“清单按剧本页码排，摄影和灯光拿到无法直接执行”，优先动作是“按机位和光线分组，每组写清镜头、景别、时长”，验证时看“换一个灯光师能按清单顺序布光，不必问导演”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
@@ -144,8 +142,6 @@ sources:
 - 清单按机位和光线分组，不是按剧本页码。
 - 每个必拍镜头后面都写了替代方案。
 - 收工前能对照清单说清楚哪几行还没拿到。
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-7" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -165,5 +161,6 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「按机位和光线排」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「每一行都留一个替代」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「收工前对照清单」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

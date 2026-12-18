@@ -33,6 +33,7 @@ related: [shoot.camera.shutter-angle, shoot.production.slate-continuity, post.co
 test_context: "Shot-size method reviewed on 2026-11-28 using subject-height occupancy, aspect ratio, subtitle safety and viewing angle to check five sizes. All dimensions, percentages and viewing distances are teaching assumptions; no named camera, lens or display was tested and cross-medium appearance is not claimed."
 known_failures: "Known failures: the size is named before its task; focal length is mistaken for shot size; vertical or widescreen crop is ignored; a large monitor substitutes for a phone; subtitles cover action; old framing survives a frame change; an excessively close shot removes action or environmental reference."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -164,8 +165,6 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 
 Experience page. An AI-assisted desk review of the page Shot-Size Record: Match Information, Frame Crop and Viewing Distance checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp" alt="Licensed stock context photo related to Shot-Size Record: Match Information, Frame Crop and Viewing Distance (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Shot-Size Record: Match Information, Frame Crop and Viewing Distance. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -184,5 +183,5 @@ Experience page. An AI-assisted desk review of the page Shot-Size Record: Match 
 - [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
 - [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Official entry registered on 2026-12-16. Checks Checks UK drone flight and privacy limits; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

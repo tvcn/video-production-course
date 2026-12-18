@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>AI 音频工具先查授权和音质，再看功能；克隆声音的授权范围比音色重要。工具能读出以假乱真的声音，不等于你有权把它用在交付里——新闻、纪录片、证词和真实人物代言尤其不能用克隆声替代原声。本页把"能不能用"拆成两道必须各自通过的关：一是用自己的稿子实测音质（齿音、断句、尾音），二是把授权条款读到克隆范围和输出归属那一层。只听 demo、只看"可商用"三个字，都会在交付时出问题。</p>
 <!-- DIAGRAM_START -->
@@ -158,6 +159,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：AI 音频工具：授权与音质。 <span class="media-credit">摄影：Blackholeratvoyager1 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -166,4 +168,6 @@ source_kind: sourced
 - [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

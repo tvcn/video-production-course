@@ -32,6 +32,7 @@ deep_minutes: 9
 sources: [S89, S90]
 related: [formats.real-estate.real-estate-video-breakdown, formats.real-estate.real-estate-video-structure, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A product-ad template gives the problem in three seconds, proof in ten, and one action in the last five.</p>
@@ -104,8 +105,6 @@ Recompute: split an 18-second ad into 3 segments (0-3, 3-13, 13-18 seconds) with
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"", with "0–3 seconds: the problem appears." as the first action and "The cut follows 0–3, 3–13, 13–18 timing." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "0–3 seconds: the problem appears.". If any of the three items does not match, return to step one and write down why.
@@ -115,7 +114,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The cut follows 0–3, 3–13, 13–18 timing.</li><li><strong>2.</strong> All three evidence beats are visible without voiceover filling gaps.</li><li><strong>3.</strong> The last five seconds carry one action and no second slogan.</li></ul>
 
 <ul><li>The cut follows 0–3, 3–13, 13–18 timing.</li><li>All three evidence beats are visible without voiceover filling gaps.</li><li>The last five seconds carry one action and no second slogan.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Product Ad Template: Three Seconds of Problem, Ten of Proof"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
@@ -131,15 +129,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/product-ad-template-record.en.md" download>Download the product ad template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Product Ad Template: Three Seconds of Problem, Ten of Proof checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-the-museum-of-moving-image-49399929613" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-400.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp" alt="Licensed stock context photo related to Product Ad Template: Three Seconds of Problem, Ten of Proof (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,6 +151,5 @@ Experience page. An AI-assisted desk review of the page Product Ad Template: Thr
 - [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Official entry registered on 2026-12-16. Checks Checks ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
 - [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>The midpoint is not a plot twist; it is the hero discovering that the old method fails and choosing a different approach. The goal remains, the cost rises, and the audience sees a choice rather than a writer pushing.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help 
 
 <a href="../../assets/templates/midpoint-turn-record.en.md" download>Download the Midpoint Turn: Change the Method, Not the Goal work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The goal line is identical before and after midpoint; it is not swapped.</li><li><strong>2.</strong> Each column has three filmable actions and the methods look different.</li><li><strong>3.</strong> Without dialogue, the audience can name what method changed.</li></ul>
@@ -139,8 +138,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Method changes, not goal</li><li>The old method worked first</li><li>The midpoint proves it fails</li><li>The new method has a learning cost</li><li>The cost is filmable</li><li>An ally or resource is lost</li><li>The old method cannot return</li><li>The new method grows from the old goal</li><li>Pace changes after the midpoint</li><li>No missing line in the four-line sheet</li></ul><p>The midpoint is not there to complicate the story; it closes the road the character was using.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-middle-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-400.webp 640w, /assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-800.webp" alt="Licensed stock context photo related to Midpoint Turn: Change the Method, Not the Goal (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Midpoint Turn: Change the Method, Not the Goal. <span class="media-credit">Photo: Gary Todd · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -158,5 +155,6 @@ Read [First film: first film, first idea, career](https://tvcn.org/en/article/de
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Change the method, not the goal" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

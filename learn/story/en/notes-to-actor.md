@@ -32,6 +32,7 @@ sources: [S146, S95, S96, S83]
 related: [story.story.obstacle-escalation, story.directing.performance-scale, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>One executable note is enough; three suggestions equal none.</p>
@@ -105,11 +106,7 @@ Recompute: give 1 note for the next take, walk half a beat slower, run 30 second
 
 <a href="../../assets/templates/notes-to-actor-record.en.md" download>Download the Notes to Actors: One Executable Sentence work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Notes to Actors: One Executable Sentence", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets", with "Write the next take as one change: walk half a beat slower" as the first action and "Each note contains one executable action." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -122,7 +119,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each note contains one executable action.</li><li><strong>2.</strong> The actor can do it immediately without asking "how exactly."</li><li><strong>3.</strong> The next take changes only that one thing and holds the rest.</li></ul>
 
 <ul><li>Each note contains one executable action.</li><li>The actor can do it immediately without asking "how exactly."</li><li>The next take changes only that one thing and holds the rest.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Notes to Actors: One Executable Sentence"; start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level judgement, then return here.
 
@@ -153,6 +149,5 @@ Experience page. An AI-assisted desk review of the page Notes to Actors: One Exe
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S83] [Poynter: Poynter Institute](https://www.poynter.org/). Official entry registered on 2026-12-16. Checks Checks journalism ethics and verification practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

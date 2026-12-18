@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>项目帧率决定声音、字幕和平台兼容；慢动作只是拍摄帧率。24/25/30 是叙事基准，60/120 用于后期放慢。不要在同一个项目里混用多个基准帧率。</p>
 <!-- DIAGRAM_START -->
@@ -154,6 +155,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：帧率：动作与慢动作。 <span class="media-credit">摄影：Alexander Dummer 4dgraphic · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [改稿：先删解释，再补动作](https://story.tvcn.org/article/rewrite-pass/)，下游读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)，横向读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)。
 
@@ -162,5 +164,7 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先定项目帧率，再谈慢动作」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

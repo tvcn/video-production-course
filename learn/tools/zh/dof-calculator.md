@@ -31,6 +31,7 @@ related: [tools.tutorial.follow-focus-practice, shoot.camera.composition, tools.
 source_kind: sourced
 test_context: "文案与公式复算：未使用相机、镜头或测距仪实测；35mm、f/2.8、3m、CoC 0.03mm 及走位范围均为教学假设，不是设备测试或拍摄报告。"
 known_failures: "已知失败：简化几何模型不包含镜头像差、衍射、拍摄格式、观看尺寸与主体运动；CoC 选错、单位混用或把传感器平面距离当作镜头前端距离都会使结果失真。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -165,6 +166,7 @@ known_failures: "已知失败：简化几何模型不包含镜头像差、衍射
 <figcaption>图库/纪实示意，不是本页实测：景深计算器：先定走位，再收光圈。 <span class="media-credit">摄影：NASA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -173,4 +175,6 @@ known_failures: "已知失败：简化几何模型不包含镜头像差、衍射
 - [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s.en, ai.short-beauty-product.en, ai.short-food-menu.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Product ad: preserve the bottle, label and material"
 summary: "Release criterion: viewers must still recognize the same product. Build a verifiable product reference first; if generated package lettering fails, composite approved artwork onto a clean plate instead of hiding corrupt text with subtitles."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/short/product/"
 legacy_path: "/en/short/product/"
 translation_key: "ai.short-product"
 hero_eyebrow: "Short-form / Task guide"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"15-second 9:16 video, product reference pack, clean package-artwork plates, reference-versus-final comparison strip and rights/claims check.","Time":"2–5 hours","Cost":"¥20–150 (planning range)","Level":"Intermediate","Not for":"Do not generate a real branded bottle for commercial use without the owner's permission. Use your own product or a properly licensed fictional one."}
-meta: ["Task guide","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task guide","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: pass product identity before polishing the look
 
@@ -261,7 +264,7 @@ If package text is wrong, first decide whether the product plane is stable. If n
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

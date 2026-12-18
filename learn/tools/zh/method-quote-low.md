@@ -33,6 +33,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>把报价拆成四块：人天、器材、后期、授权。低价往往只算了拍摄当天，漏掉前期、修改、交付和素材归档；也漏掉设备折旧和软件订阅。</p>
 <!-- DIAGRAM_START -->
@@ -160,6 +161,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：报价太低。 <span class="media-credit">摄影：NJM2010 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [跨境制作发票与税务：合同、发票、代扣代缴](https://context.tvcn.org/article/invoice-tax-cross-border/)，下游读 [预算与报价：把风险写进数字](https://tools.tvcn.org/article/budget-quote/)，横向读 [客户反复改](https://tvcn.org/article/method-client-revision/)。
 
@@ -168,5 +170,7 @@ sources:
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「低价报价通常漏了三项成本」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「报价不是数字，是三档风险」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
+
 

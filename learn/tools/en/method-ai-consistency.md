@@ -32,6 +32,7 @@ sources: [S98, S96]
 source_kind: sourced
 test_context: "This is an original fictional teaching workflow. The character, project, settings and results are illustrative; no specific model was run or benchmarked, and there is no audience research, real client or performance statistic."
 known_failures: "Tools differ in support for image, character and video references; identical seeds do not guarantee consistency across versions. Close-up identity, complex occlusion and continuous action may still require manual repair, live action or shorter shots."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the character, shots and values below demonstrate a recording method. They are not model tests, audience tests or a real client case.</p>
@@ -149,8 +150,6 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 > Intent split: this page covers reference locking and regression checks for character, scene, prop, lighting and camera. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge whether the workflow is traceable, then return here for shot and sequence consistency.
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-17" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-17-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-17-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-17-800.webp" alt="Licensed stock context photo related to AI Character and Shot Consistency (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI Character and Shot Consistency. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,5 +161,5 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

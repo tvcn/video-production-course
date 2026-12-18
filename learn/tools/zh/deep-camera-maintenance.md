@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S32
 - S33
+content_type: practical-guide
 ---
 <p>相机在开机时突然报错，通常不是那一刻坏的。卡口松了几个月、传感器沾了灰、电池长期满电、海边拍完没有擦盐雾，问题一直在，只是开机才发现。维护不是维修，是让故障提前出现。</p>
 <!-- DIAGRAM_START -->
@@ -132,6 +133,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：MMuzammils · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [存储链：卡、SSD、NAS 与 LTO](https://tools.tvcn.org/article/deep-storage-chain/)。
 
@@ -139,4 +141,6 @@ sources:
 
 - [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 - [S33] [Canon 支持：Canon 支持](https://www.usa.canon.com/support) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
+
 <!-- SOURCES_END -->
+

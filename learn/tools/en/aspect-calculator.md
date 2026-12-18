@@ -32,6 +32,7 @@ related: [shoot.camera.composition, formats.drama.vertical-drama, tools.delivery
 source_kind: sourced
 test_context: "Copy and geometry review only: no real footage, platform preview or sharpness test was used. The 3840×2160 source, 9:16 target, 1080×1920 delivery size and subject positions are teaching assumptions."
 known_failures: "Known limits: maximum inscribed crop ignores subject position, action margin, subtitles, secondary platform crop, pixel aspect ratio, anamorphic processing and output scaling. Integer rounding can also create small differences in retained proportions."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -159,10 +160,6 @@ The template covers effective source size, target ratio, retained pixels, crop p
 
 Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-five-d-mount-cinema-camera-lenses-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp" alt="Licensed stock context photo related to Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition. <span class="media-credit">Photo: JosephCoston · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -180,5 +177,5 @@ Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator:
 - [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

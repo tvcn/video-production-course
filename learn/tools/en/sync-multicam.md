@@ -33,6 +33,7 @@ sources:
 - S23
 - S67
 - S67
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Without timecode, use a clap, a line or a flash seen by every camera. Align by audio waveform in the edit; do not drag by "looks close."</p>
@@ -108,11 +109,7 @@ Recompute: sync timecode to 1 frame, clap a backup take, build 1 clip, and switc
 
 <a href="../../assets/templates/sync-multicam-record.en.md" download>Download the Multicam Sync: Timecode and Clap work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Syncing once is not syncing forever.", with "Sync timecode, then clap once more." as the first action and "All cameras share timecode with a clap backup." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -127,8 +124,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Sync timecode, then clap once more.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-cement-mixer-trucks-in-bulgaria" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-400.webp 640w, /assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-800.webp" alt="Licensed stock context photo related to Multicam Sync: Timecode and Clap (not a test of this page)" width="1280" height="840" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, 
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Multi-camera sync: timecode first, clap as backup" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give multicam one shared event" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.start-budget.en, ai.start-client-brief.en, ai.start-rights-clearance.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Pick your first AI video route in 10 minutes"
 summary: "Four questions decide your route: what you want to make, who appears, how long, and whether you will pay. Do not start with a model; start with a deliverable."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/start/route/"
 legacy_path: "/en/start/route/"
 translation_key: "ai.start-route"
 hero_eyebrow: "Start here / Starter path"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One route card: deliverable, length, tools, budget, deadline, kill criteria.","Time":"10 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want to test five models at once. Pick one route first."}
-meta: ["Starter path","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Starter path","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Four questions, in order
 
@@ -111,7 +114,7 @@ Kill criteria: ____
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

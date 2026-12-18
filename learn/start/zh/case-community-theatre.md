@@ -35,6 +35,7 @@ related:
 - post.article.post-dolby-atmos-stereo
 - tools.deep.deep-storage-chain
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 剧院只有彩排和首演两次拍摄机会，必须用有限灯光素材让观众分清三台戏的气质。 现场条件写着：只能在彩排和首演当晚拍摄且舞台照度低；现有资源约 12000 元预算、3 次排期、12 条镜头和 4 个岗位，最终交付是90 秒演出季宣传片与 3 条剧目切片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-beat-sheet-10min/">10 分钟短片节拍表：8 个节拍各占多少秒</a>；<a href="https://post.tvcn.org/article/post-dolby-atmos-stereo/">沉浸声混音：5.1 总线降到立体声不塌的 3 步</a>；<a href="https://tools.tvcn.org/article/deep-storage-chain/">存储链：卡、SSD、NAS 与 LTO</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S16
 - S42
 - S43
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -120,8 +121,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开场先给地点航拍，观众不知道谁要什么”，优先动作是“0:00–0:05 ｜画面：一个正在运转的世界”，验证时看“前 5 秒有一个正在发生的动作，不是航拍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 5 秒有一个正在发生的动作，不是航拍。”作为第一项，配合“0:00–0:05 ｜画面：一个正在运转的世界，不解释地点。声音：环境声，先不给音乐。作用：让观众先进入，不先被告知。可偷：用一个动作建立世界。不可偷：用航拍大”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -137,8 +136,6 @@ sources:
 <a href="../../assets/templates/brand-film-breakdown-record.zh.md" download>下载brand film breakdown工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-400.webp 640w, /assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp" alt="品牌片拉片：90 秒怎么建立世界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,5 +154,6 @@ sources:
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

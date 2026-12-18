@@ -31,6 +31,7 @@ related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.de
 source_kind: sourced
 test_context: "Formula, defaults and bilingual wording reviewed on 2026-11-28: 10 minutes and decimal 4GB recalculate to 53.333…Mbps. No real clips were recorded or uploaded; 5%–10%, two copies and 20GB free space are teaching assumptions, not platform rules, market quotes or measurements."
 known_failures: "Known failures: the calculator derives only average bitrate from decimal GB and total seconds; it does not identify audio, containers, proxies, GiB, VBR peaks, encoder buffers, card speed, network throughput or changing platform limits. If target size includes every track, 53.3Mbps overstates the pure-video average."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -159,8 +160,6 @@ The template covers budget boundaries, default formula checks, average and peak,
 
 Experience page. An AI-assisted desk review of the page Bitrate Calculator: Set the Average, Then Plan Capacity checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-400.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp" alt="Licensed stock context photo related to Bitrate Calculator: Set the Average, Then Plan Capacity (not a test of this page)" width="1280" height="970" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Bitrate Calculator: Set the Average, Then Plan Capacity. <span class="media-credit">Photo: FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -174,5 +173,5 @@ Experience page. An AI-assisted desk review of the page Bitrate Calculator: Set 
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 - [S140] [Tentacle Sync: Tentacle Sync Support](https://tentaclesync.com/). Official entry registered on 2026-12-16. Checks Checks timecode sync and Bluetooth setup; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260211130518/https://tentaclesync.com/support)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

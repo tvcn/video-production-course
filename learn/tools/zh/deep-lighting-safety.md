@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S31
 - S52
+content_type: practical-guide
 ---
 <p>小成本现场最容易省掉安全：一个插排串三盏灯、灯架不挂沙袋、线缆横在过道。片子拍完没事，不代表做法对；只是这一次没有倒。安全不是运气，是把概率降下来。</p>
 <!-- DIAGRAM_START -->
@@ -134,6 +135,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：灯光安全：电、热、坠与承重。 <span class="media-credit">摄影：MMuzammils · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
 
@@ -141,4 +143,6 @@ sources:
 
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
+

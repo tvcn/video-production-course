@@ -32,6 +32,7 @@ sources:
 - S31
 - S23
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别为了晃而晃；没有理由的抖动会抢走表演。</p>
@@ -108,8 +109,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“走动时画面像地震，没有呼吸感”，优先动作是“双脚与肩同宽，手肘贴住肋骨，两条之间换气”，验证时看“24mm 和 50mm 各拍 10 秒三步，地平线漂移不超过画面高度 2%”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“双脚与肩同宽，手肘贴住肋骨，两条之间换气。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -124,10 +123,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“双脚与肩同宽，手肘贴住肋骨，两条之间换气”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-salve-studio-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-salve-studio-1-400.webp 640w, /assets/media/derived/photo-shoot-salve-studio-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-salve-studio-1-800.webp" alt="手持：让呼吸进画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +141,6 @@ sources:
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

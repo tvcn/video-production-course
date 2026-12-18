@@ -36,6 +36,7 @@ sources:
 - S60
 - S30
 - S60
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Two lines intercut because they share a question: the same time, the same money, the same person. Every return must tighten the question, not just change location.</p>
@@ -109,11 +110,7 @@ Worked example: splitting a 10 minute cut between 2 editors saves 3 hours; each 
 
 <a href="../../assets/templates/parallel-editing-record.en.md" download>Download the Parallel Editing: When Do Two Lines Meet? work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "More intercutting is not more tension.", with "Give each line a countdown: A has ten minutes, B has three" as the first action and "Each line has a readable countdown so the audience can calculate who arrives first" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -128,8 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Give each line a countdown: A has ten". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-cinelab-mixing-theater" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cinelab-mixing-theater-400.webp 640w, /assets/media/derived/photo-post-cinelab-mixing-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cinelab-mixing-theater-800.webp" alt="Licensed stock context photo related to Parallel Editing: When Do Two Lines Meet? (not a test of this page)" width="1280" height="550" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/art
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Parallel editing needs a shared problem, not constant switching" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

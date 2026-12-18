@@ -31,6 +31,7 @@ sources: [S102, S148, S97]
 source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型美食短片项目合并改写；时长、食材批次、设备、预算和结果均为教学设定，没有真实客户数据、口感测试或效果统计。"
 known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位都会改变结果；画面通过不等于食品安全，模板中的时限与参考方法不能替代当地食品规范。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有时间、批次和参数只用于演示制作决策。</p>
@@ -171,6 +172,7 @@ known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位
 <figcaption>图库/纪实示意，不是本页实测：美食案例：色彩、时效与三十秒。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -179,4 +181,6 @@ known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位
 - [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

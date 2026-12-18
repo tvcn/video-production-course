@@ -30,6 +30,7 @@ review_due: '2027-05-29'
 sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats "can it make a nice frame" and "can it reliably produce what I ask" as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
 <!-- DIAGRAM_START -->
@@ -154,10 +155,6 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 
 Experience page. An AI-assisted desk review of the page AI Video Tool: Controllability First checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-zeiss-batis-sonnar-f1-8-85" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-zeiss-batis-sonnar-f1-8-85-400.webp 640w, /assets/media/derived/photo-tools-zeiss-batis-sonnar-f1-8-85-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-zeiss-batis-sonnar-f1-8-85-800.webp" alt="Licensed stock context photo related to AI Video Tool: Controllability First (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI Video Tool: Controllability First. <span class="media-credit">Photo: Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,5 +172,5 @@ Experience page. An AI-assisted desk review of the page AI Video Tool: Controlla
 - [S154] [Videomaker: Videomaker](https://www.videomaker.com/). Official entry registered on 2026-12-16. Checks Checks video production and gear tutorials; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261202081938/https://www.videomaker.com/)
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

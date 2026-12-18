@@ -33,6 +33,7 @@ sources:
 - S31
 - S52
 - S53
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -165,6 +166,7 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 <figcaption>Stock/documentary context photo, not a test of this page: The Camera-Height Record: Measure Eye Level Before Offsetting. <span class="media-credit">Photo: ŠJů · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
 
@@ -175,4 +177,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene. · No public snapshot (checked 2026-12-16)
 
 This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
+
 <!-- SOURCES_END -->
+

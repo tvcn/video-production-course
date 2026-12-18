@@ -35,6 +35,7 @@ related:
 - formats.deep.deep-short-drama
 - tools.audio.audio-position
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 四路机位来自不同设备，后期要在四天内让十八分钟成片的切换、对白和响度全部落到交付标准。 现场条件写着：后期只有 4 个工作日且不能再补拍；现有资源约 22000 元预算、4 次排期、24 条镜头和 4 个岗位，最终交付是18 分钟音乐会成片与 1 份分轨混音工程。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-dialogue-subtext/">对白潜台词：一个人也能演</a>；<a href="https://formats.tvcn.org/article/deep-short-drama/">短剧：模板、拆解、剧本</a>；<a href="https://tools.tvcn.org/article/audio-position/">录音入门：话筒位置比设备贵更重要</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ related: [post.color.color-management, post.delivery.conform-online, shoot.camer
 test_context: "例子中的 ROI 数值、人物与镜头均为虚构教学设定，采用同一 Rec.709 显示变换进行相对比较；未声称客户项目、实验室测量或特定软件实机复跑。"
 known_failures: "需主动检查：输入变换错误、双重显示 LUT、灰卡受环境光污染、白平衡与曝光混淆、逐镜风格漂移、暗部与高光裁切。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -185,6 +186,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Clive Varley from Blackpool, Britain · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -193,4 +195,6 @@ verified: 2026-11-28
 - [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Multicam sync: three steps to align four clips with one clap, Three multicam sync steps: unify frame rate and sample rate, align audio at the clap frame and spot-check 30 seconds for error within one frame across four feeds. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: four cameras, 25fps, 48kHz, 20-minute event. Recalc: at 25fps one fr
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Multicam sync: three steps to align four clips with one clap step 1: Unify specs: confirm all four cameras share frame rate and audio sampl drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Unify specs: confirm all four cameras share frame rate and audio sample rate, such as 25fps and 48kHz, transcoding or resetting before sync." and note the date, conditions and observed result while running "Unify specs: confirm all four cameras share frame rate and audio sample rate, such as 25fps and 48kHz, transcoding or resetting before sync.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

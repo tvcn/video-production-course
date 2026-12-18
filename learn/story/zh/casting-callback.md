@@ -33,6 +33,7 @@ sources:
 - S42
 - S16
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别让每个人演不同片段；片段不同，比较就不成立。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「复试：用同一段动作对比」这一个问题”，优先动作是“给同一段 30 秒动作：进门、找东西、发现不对。”，验证时看“两位演员做的是同一段 30 秒动作，台词相同。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 只做到“两位演员做的是同一段 30 秒动作，台词相同”的形式，换一个机位或场景就重现不了。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“1. 两位演员做的是同一段 30 秒动作，台词相同。”作为第一项，配合“给同一段 30 秒动作：进门、找东西、发现不对。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -141,8 +140,6 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给同一段 30 秒动作：进门、找东西、发现不对”和“两个人用同一机位、同一台词”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-story-recording-studio-sundarrajaa-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-400.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp" alt="复试：用同一段动作对比 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：复试：用同一段动作对比。 <span class="media-credit">摄影：ஆதேஷ் · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -160,5 +157,6 @@ sources:
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

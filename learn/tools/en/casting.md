@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 sources: [S127, S128, S135, S121]
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -165,8 +166,6 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 
 Experience page. An AI-assisted desk review of the page Casting Handbook: Consent, Auditions, Chemistry and Alternatives checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-camera-battery-pack-33834965383" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp" alt="Licensed stock context photo related to Casting Handbook: Consent, Auditions, Chemistry and Alternatives (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Casting Handbook: Consent, Auditions, Chemistry and Alternatives. <span class="media-credit">Photo: Tinh tế Photo · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -185,5 +184,5 @@ Experience page. An AI-assisted desk review of the page Casting Handbook: Consen
 - [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S121] [RØDE: RØDE Support](https://rode.com/). Official entry registered on 2026-12-16. Checks Checks microphone settings, firmware and guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

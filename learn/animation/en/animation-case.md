@@ -36,6 +36,7 @@ sources:
 - S63
 - S59
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>When studying an animation case, note three limits first: budget, schedule, team size. Style is the result of those limits, not the starting point. Translate "beautiful" into trade-offs: fewer characters, fewer sets, repeated shots, limited frame rate.</p>
@@ -90,11 +91,7 @@ Worked example: a 180 second animation at 24 fps runs 4320 frames; across 5 shot
 
 <a href="../../assets/templates/animation-case-record.en.md" download>Download the Animation Case: From Board to Final work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not just save the image.", with "Compare three board panels, animatic timing, layout camera, keyframes, light, comp" as the first action and "All six stages are compared, not just final stills." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -109,8 +106,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: a 30-second reference animation. Action: grab one frame from each of the six stages: boards, animatic, layout, animation, lighting, compositing. Pass signal: each frame maps to one concrete decision at that stage. Failure: you can only praise the final film and cannot place any decision. Next: go back to the board stage and add one decision note per stage.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-kyoto-animation-studio-1a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-400.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp" alt="Licensed stock context photo related to Animation Case: From Board to Final (not a test of this page)" width="1280" height="1070" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -130,5 +125,6 @@ Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read constraints before style in a case study" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

@@ -34,6 +34,7 @@ sources:
 - S18
 - S36
 - S23
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Permits have three layers: private property needs the owner; public space may need city or police permission; special areas—airport, subway, park, historic building—have their own authority. Call first; do not gamble on the day.</p>
@@ -107,11 +108,7 @@ Worked example: a 6 hours street shoot with 4 crew at 200 yuan per hour totals 4
 
 <a href="../../assets/templates/permit-record.en.md" download>Download the Permits: Parks, Transit, Shops work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A small crew is not a waiver.", with "Ask: can we set a light, can we block the pavement, can we show the storefront" as the first action and "Lighting, pavement, and storefront questions all have clear answers." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -126,8 +123,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Ask: can we set a light, can we". Compare highlights, skin and background; keep the one that is editable.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-2020-track" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2020-track-400.webp 640w, /assets/media/derived/photo-shoot-dolly-2020-track-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2020-track-800.webp" alt="Licensed stock context photo related to Permits: Parks, Transit, Shops (not a test of this page)" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +141,6 @@ Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whose ground, road and air first" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

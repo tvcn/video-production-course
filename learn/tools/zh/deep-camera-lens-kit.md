@@ -32,6 +32,7 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>机身决定下限，镜头决定你能拍到什么；一机三镜比一机十镜更容易拍完。 本页把「微单拍视频：过热、果冻、裁切」「定焦镜头：先走动，再变焦」「变焦镜头：方便与画质」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -45,7 +46,6 @@ source_kind: sourced
 <!-- DIAGRAM_END -->
 
 ## 先看结论
-
 
 任务：在开拍前把机身和镜头组合试出来，交出一份别人能照着配出同样构图的记录。
 
@@ -65,7 +65,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 按项目格式连录 30 分钟 4K 25p，每 5 分钟看一次温度或警告记录。
 2. 横摇栏杆一次，把果冻程度写成可观察的话，例如「竖线在中段变斜」，不要写「有点晃」。
 3. 同一机位先录 10 秒 4K 25p，再录 10 秒 4K 60p，对比左右边缘各少了什么。
@@ -74,7 +73,6 @@ source_kind: sourced
 6. 把机身、镜头、格式、裁切和过热时间存档，让下一个人按记录配出同样组合。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是一台机身、一支定焦与一支变焦；录制格式为 4K 25p 与 4K 60p，连续录制 30 分钟，走位相差 2 米。
 
@@ -122,21 +120,14 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-camera-lens-kit-record.zh.md" download>下载机身与镜头：一机三镜的现实组合记录模板（Markdown）</a> 模板包含本页专属字段：30 分钟录制温度与警告时间、横摇栏杆的现象描述、25p 与 60p 的边缘对比、前后相差 2 米的两张走位、广端与逆光的边缘检查、机身镜头格式配置。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <figure data-media-id="deep-camera-lens-kit-checks">
   <img src="/images/diagrams/zh/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="相机镜头套装核对示意图：卡口像场、焦段分配与重量备份。">
   <figcaption>相机镜头套装的三项核对：卡口与像场、焦段任务分配、整套重量与备份，避免到了现场才发现不匹配。</figcaption>
 </figure>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-400.webp 640w, /assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp" alt="机身与镜头：一机三镜的现实组合 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,4 +147,6 @@ source_kind: sourced
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

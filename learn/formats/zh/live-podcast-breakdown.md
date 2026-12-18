@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.live-podcast.live-podcast-structure, formats.live-podcast.live-podcast-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -44,8 +45,6 @@ source_kind: sourced
   <figcaption>示意：时间、段落、画面、声音、作用，五列对齐看。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -60,8 +59,6 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
@@ -70,14 +67,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 结论：综合样例：把直播播客拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。
 
-<p><strong>执行步骤</strong></p>
-1. 已标注“综合样例”，不冒充真实客户
-2. 每段画面与声音服务同一作用
-3. 至少一个前后对比可核对
-4. 没有用音乐盖住关键现场声
-5. 结尾没有总结，留了动作/问题
-6. 删掉任意一段，结构仍成立
-
 按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
 
 <p><strong>样本说明：先别把它当真实客户</strong></p>
@@ -85,12 +74,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 <p><strong>逐段拆解：五列对齐</strong></p>
 <p>先看时间，再看段落，最后看画面和声音是否服务同一个作用。任何一列对不上，这一段就会变成“好看但没用”。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>时间</th><th>段落</th><th>画面</th><th>声音</th><th>作用</th></tr></thead><tbody><tr><td>00:00–00:10</td><td>开场</td><td>直接抛问题</td><td>现场声</td><td>不念片头</td></tr><tr><td>00:10–03:00</td><td>一个问题</td><td>双人中景</td><td>对白</td><td>保留反应</td></tr><tr><td>03:00–06:00</td><td>一个故事</td><td>手部/物件</td><td>环境</td><td>故事完整</td></tr><tr><td>06:00–09:00</td><td>一个反例</td><td>换机位</td><td>对白</td><td>观点对抗</td></tr><tr><td>09:00–11:00</td><td>一个结论</td><td>近景</td><td>安静</td><td>只说一句</td></tr><tr><td>11:00–11:30</td><td>下一集</td><td>全景</td><td>环境</td><td>留问题</td></tr></tbody></table></div>
-
-<p><strong>镜头与声音：哪些能学，哪些别学</strong></p>
-<p><strong>能学</strong>：同一动作的前后对比、手部近景、环境声转场、固定机位拍重复。<strong>别学</strong>：为了煽情加慢动作、用音乐盖住现场声、把示例数字当成果。镜头可以借，证据不能借。</p>
-
-<p><strong>三个可复用动作</strong></p>
-<p>1. 用同一个动作拍两次：一次失败、一次成功，剪在一起，观众自己会比较。2. 每 15 秒给一个手部/物件近景，让抽象 information 落地。3. 结尾不总结，留一个动作或一个问题，让下一集有入口。</p>
 
 ## 适用条件
 
@@ -145,8 +128,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把直播播客当长视频切片，只放开场寒暄”，优先动作是“已标注“综合样例”，不冒充真实客户”，验证时看“已标注“综合样例”，不冒充真实客户。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 反例被剪掉：播客样片只剩一方观点，截断后像宣传。把反对意见讲完并回应。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“已标注“综合样例”，不冒充真实客户。”作为第一项，配合“开场钩子——看到「前 15 秒就抛出「每周更新是不是必需」」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -155,15 +136,11 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 <p>播客样片里最容易漏掉的是「一个反例」：只有一方观点，截断后就成了宣传。验收时问三句：把「一个问题」单独截出还能听懂吗？反方意见有没有讲完并被回应？两人收音是否平衡、停顿是否保留？两句答不上就重录或重剪。</p>
 
-<ul><li>已标注“综合样例”，不冒充真实客户。</li><li>每段画面与声音服务同一作用。</li><li>至少一个前后对比可核对。</li><li>没有用音乐盖住关键现场声。</li><li>结尾没有总结，留了动作/问题。</li><li>删掉任意一段，结构仍成立。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/live-podcast-breakdown-record.zh.md" download>下载live podcast breakdown工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-800.webp" alt="直播播客拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -183,5 +160,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「镜头与声音：哪些能学，哪些别学」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

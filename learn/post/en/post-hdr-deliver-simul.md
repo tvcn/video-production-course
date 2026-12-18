@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Simultaneous HDR and SDR delivery: four checks from one timeline, Master HDR first: grade in HDR, render SDR through colour management, then check highlights, skin, subtitle brightness and peak nits in both versions. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: HDR master peak 1,000 nits, SDR target peak 100 nits, 60-second runt
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Simultaneous HDR and SDR delivery: four checks from one timeline step 1: Lock the master: finish grading in the HDR timeline, check scopes and drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Lock the master: finish grading in the HDR timeline, check scopes and confirm highlight peaks stay within the delivery cap, such as a 1,000-nit master limit." and note the date, conditions and observed result while running "Lock the master: finish grading in the HDR timeline, check scopes and confirm highlight peaks stay within the delivery cap, such as a 1,000-". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

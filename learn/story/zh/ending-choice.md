@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>结尾不是把选择解释清楚，而是让观众看到选择带来的第一个后果。她留下，就拍她放下行李；她走，就拍门在身后关上。停在动作之后，观众自己补那句话。</p>
 <!-- DIAGRAM_START -->
@@ -154,6 +155,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：结尾：停在选择之后。 <span class="media-credit">摄影：Daniel Schwen · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)。
 
@@ -161,5 +163,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

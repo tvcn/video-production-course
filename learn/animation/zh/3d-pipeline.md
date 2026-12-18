@@ -34,6 +34,7 @@ sources:
 test_context: "复核方式：对照 Blender 与 After Effects 公开文档核对场景、依赖、渲染和输出术语，并用构造帧表检查流程可执行性；未声明完成真实客户镜头、渲染性能或跨版本兼容性实测。"
 known_failures: "常见失败：依赖路径失效、机位在后期被偷偷修改、绑定极限姿势损坏、动画缓存版本错配、灯光预览与最终渲染设置不一致、合成端帧解释错误。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -232,6 +233,7 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 <figcaption>图库/纪实示意，不是本页实测：3D 动画管线：从 blockout 到渲染。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 要知道管线为什么按这几道门拆，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
@@ -241,4 +243,6 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：五道门、交接物和记录字段是 TVCN 的可复用构造演练，未统计客户项目或渲染次数。帧数由算术得出，设置与文件名仅作示例；实际项目必须重新记录版本、依赖、问题和复测结果。
+
 <!-- SOURCES_END -->
+

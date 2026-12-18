@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: an archviz team has 3 days to deliver a 45-second 3D architecture walkthrough using one virtual camera, three materials and one path, logging camera speed, samples and export settings.</p>
@@ -72,8 +73,6 @@ Conditions: 45 seconds, 24fps, 3 path segments, 3 materials. Recalc: 45 seconds 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The 45-second 3D architecture walkthrough camera clips a wall", with "Tighten the bend radius and slow that segment" as the first action and "Preview 12 frames around the bend with no clipping" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Floor reflection looks like a mirror; Cause: Roughness was left at 0; Fix: Set roughness to 0.25 and re-render the segment.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Film runs 45 seconds at 24fps, 1080 frames total" and note the date, conditions and observed result while running "Split the 45-second path into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; mark three key camera positions on the plan.". If any of the three items does not match, return to step one and write down why.
@@ -99,8 +98,6 @@ The typical failure on this page is "Symptom: Floor reflection looks like a mirr
 | Observed result | Film runs 45 seconds at 24fps, 1080 frames total |
 | Failure condition | Symptom: Floor reflection looks like a mirror; Cause: Roughness was left at 0; Fix: Set roughness to 0.25 and re-render the segment. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp" alt="Licensed stock context photo related to Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Symptom: Floor reflection looks like a mirr
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

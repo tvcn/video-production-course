@@ -32,6 +32,7 @@ sources:
 - S83
 - S16
 - S81
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>图解是入口：先看时间码，再用文末验收表检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -56,8 +55,6 @@ sources:
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -143,8 +140,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开头先放片头包装，5 秒内没有一个已核实事实”，优先动作是“0:00–0:05 ｜画面：一个已核实的事实/地点”，验证时看“前 5 秒是一个已核实事实。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 5 秒是一个已核实事实。”作为第一项，配合“0:00–0:05 ｜画面：一个已核实的事实/地点，不给情绪判断。声音：现场声。作用：先给确定。可偷：用一个事实开场。不可偷：用网传画面开场——看到「前 5 秒”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -154,8 +149,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 <p>新闻片的骨架是“事实—地点—人—资料—背景—已知/未知—未解—下一步”。它不需要讲一个完整故事，它需要让观众知道“什么确定、什么还不确定”。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，90 秒的片子就会散。</p>
 
 <ul><li>前 5 秒是一个已核实事实。</li><li>地点有三个地理细节，不是摆拍。</li><li>目击者原声，没有替他们下结论。</li><li>每条资料有日期与来源。</li><li>背景用时间线，不用长旁白。</li><li>已知/未知两列图出现。</li><li>结尾明确说不知道什么/下一步。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-film-screen-in-the-jeu-de-paume" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-400.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -174,5 +167,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 - [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「时间码拆解：8 个节点」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

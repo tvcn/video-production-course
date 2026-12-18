@@ -31,6 +31,7 @@ related: [tools.capability.lto-archive, tools.capability.matte-box, shoot.camera
 sources: [S127, S139, S97]
 test_context: "文案、算术与记录结构复核：未进入真实客户场地，未做电路、声级或天气仪器实测；文中项目、金额、时长、负载和测试结果均为教学设定。"
 known_failures: "口头授权可能没有权限；标称电路容量不等于实际可用负载；短时噪声样本可能漏掉间歇声；天气和场地状态会在拍摄日变化，替代场地也必须重新核验。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -156,6 +157,7 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
 <figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -164,4 +166,6 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
 - [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

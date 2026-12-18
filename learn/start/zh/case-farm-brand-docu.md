@@ -35,6 +35,7 @@ related:
 - post.accessibility.sdh
 - tools.deep-camera-maintenance
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 合作社需要在七天展销会前拿出一条可信的品牌片，但农户的劳作时间不能为拍摄让路。 现场条件写着：农户只在清晨和傍晚各有一小时可拍；现有资源约 18000 元预算、5 次排期、14 条镜头和 4 个岗位，最终交付是4 分钟品牌纪录短片与 9 条素材卡。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/article-subtext-action/">把潜台词落成动作：3 个改写步骤</a>；<a href="https://post.tvcn.org/article/sdh/">听障字幕：不只写对白</a>；<a href="https://tools.tvcn.org/article/deep-camera-maintenance/">器材维护：开机前、收工后与存放</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

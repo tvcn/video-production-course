@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-one-location, main.method.method-overexposed, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>把这三行写成开头、冲突、结尾三个 beat，每个 beat 只写一个动作。读给一个没看过的人，问他能不能复述。不能复述，不是演员问题，是结构还没写清。</p>
@@ -113,8 +114,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“写了十页对白，读给外人听，对方复述不出谁要什么”，优先动作是“八格分别写“谁做什么”，不写情绪和解释。”，验证时看“八格每格只有一个动作，没有情绪形容词。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“八格分别写“谁做什么”，不写情绪和解释。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -140,8 +139,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-israeli-educational-television-a-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-israeli-educational-television-a-studio-400.webp 640w, /assets/media/derived/photo-main-israeli-educational-television-a-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-israeli-educational-television-a-studio-800.webp" alt="不会写剧本 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：不会写剧本。 <span class="media-credit">摄影：Danny-w · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -153,5 +150,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「不会写剧本」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
 

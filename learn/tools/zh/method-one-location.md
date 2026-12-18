@@ -31,6 +31,7 @@ related: [main.method.method-no-coverage, main.method.method-scene-boring, main.
 source_kind: sourced
 test_context: "本页采用原创虚构教学场景；房间尺寸、坐标、人物、时刻、道具状态、镜头安排和声音结果均为教学设定，没有真实项目、场地许可或观众测试。"
 known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人物目标相关；画外声会扩展叙事空间，但也可能造成连续性或定位错误。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -157,6 +158,7 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 <figcaption>图库/纪实示意，不是本页实测：只有一个房间。 <span class="media-credit">摄影：RegionalQueenslander · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -164,4 +166,6 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 - [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

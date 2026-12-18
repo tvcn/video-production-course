@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 sources: [S104, S97, S98]
 related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One data set runs through the whole piece: Lin, a first-timer alone with a phone, seven days, two locations at home (a window and a desk), a 75-second cut in eight shots. People, runtime, shot numbers, timecodes and filenames stay identical at every stage so you can line each artifact up against the same film.</p>
@@ -44,7 +45,6 @@ Conclusion: the 8 shots total 75 seconds (8+9+10+10+12+10+9+7), 3 takes each for
 - For a complete beginner with one phone, 7 days and two home setups making a 75-second film.
 - You need natural window light, a stable place for the phone and three backup copies; add a second storage medium first if missing.
 - Not for multicam, actors or paid client delivery; the 8 shot lengths and filenames are fixed teaching data, not platform rules.
-
 
 ## Diagram: see the six stages and artifacts first
 
@@ -214,8 +214,6 @@ The template holds fixed data, the 8 shot lengths, a 24-take backup log and 5 ac
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The 8 shot lengths do not add up to 75 seconds", with "Change single shot lengths in the shot list, not the total" as the first action and "The sum equals 75 seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Shot IDs S01-S08 are continuous and the seconds add up to 75" and note the date, conditions and observed result while running "Day 1: write the brief and shot list; the 8 shots must total 75 seconds with continuous IDs S01-S08.". If any of the three items does not match, return to step one and write down why.
@@ -256,5 +254,5 @@ Experience page. An AI-assisted desk review of the page Project spine: make a 75
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

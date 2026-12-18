@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: in a 30-minute scout, log six items for one location, light, power, noise, access, wrap and nearest hospital, then give one can-shoot or cannot-shoot verdict.</p>
@@ -77,8 +78,6 @@ Conditions: one location, six checks, 30 minutes. Recalc: 6 x 5 minutes = 30 min
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the scout tool one location reads 60 dB", with "Street-facing with no soundproof windows" as the first action and "Shoot at night or switch to an interior location" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Six checks completed within 30 minutes" and note the date, conditions and observed result while running "Walk the outside of the location and note access route, parking and nearest hospital as items 4, 5 and 6.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Six checks completed within 30 minutes |
 | Failure condition | Symptom: Phone noise readings vary; Cause: Only sampled 1 second; Fix: Average 30 seconds before logging. |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-800.webp" alt="Licensed stock context photo related to Location scout tool: 6 checks in 30 minutes per location (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Location scout tool: 6 checks in 30 minutes per location. <span class="media-credit">Photo: dobroide · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S32
 - S33
+content_type: practical-guide
 ---
 <p>A camera that fails at call time usually did not break at that moment. The mount has been loose for months, the sensor has dust, the battery sits full, salt mist was never wiped after a beach shoot. The fault was there; the call only revealed it. Maintenance is not repair; it is making faults show up early.</p>
 <!-- DIAGRAM_START -->
@@ -106,8 +107,6 @@ Conditions: Most gear failures are not sudden.
 
 <a href="../../assets/templates/deep-camera-maintenance-record.en.md" download>Download the Gear Maintenance: Before Call, After Wrap, In Storage work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>The ten pre-call checks fit on one sheet and take under five minutes.</li><li>The sensor dust test is logged, with the last cleaning date.</li><li>Batteries are stored at 40–60%, with health recorded.</li><li>Body, lens and cards have unique IDs that match the maintenance log.</li><li>Apply the Gear Maintenance: Before Call, After Wrap, In Storage check to one new case and write down the evidence.</li></ul>
@@ -124,8 +123,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Inspect → clean → store → log.</strong> Inspection makes faults appear early; cleaning stops accumulation; storage keeps gear from failing while idle; the log gives the next inspection a baseline. None of the four needs deep expertise; all four need repetition.</p><p>Put maintenance on a five-minute card inside the case; follow it before every call instead of trusting memory. The card is more reliable than experience, especially when you are in a hurry.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-400.webp 640w, /assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp" alt="Licensed stock context photo related to Gear Maintenance: Before Call, After Wrap, In Storage (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -144,4 +141,6 @@ Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) 
 
 - [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 - [S33] [Canon Support: Canon Support](https://www.usa.canon.com/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
+
 <!-- SOURCES_END -->
+

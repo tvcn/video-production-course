@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.used-gear-check, tools.capability.video-assist, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>需要快速移动、狭窄空间或低角度时，三脚架不如独脚架、桌面架或稳定器。不要为了「稳」牺牲拍得到。本页把「脚架够不够稳」变成称重量和轻推两件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -154,10 +155,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：三脚架：云台与承重。 <span class="media-credit">摄影：Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [最低设备组合](https://tvcn.org/article/tool-card-basic-kit/)，下游读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列脚架、整机配置与一次长曝测试；只讨论「三脚架：云台与承重」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 30% 与 2 秒为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

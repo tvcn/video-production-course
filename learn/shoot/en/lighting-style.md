@@ -39,6 +39,7 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
   cause misreads.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Lighting style is not a preset. Set the ratio—how many stops between face highlight and shadow; then direction—where the key comes from; then color—warm, cool or mixed. With those three, the style repeats.</p>
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 r
 
 <a href="../../assets/templates/lighting-style-record.en.md" download>Download the Lighting Style: Soft, Hard, Natural work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three stills share one key direction; three styles are not mixed on one face.</li><li><strong>2.</strong> You can name the intensity with the clearest facial structure and say why.</li><li><strong>3.</strong> Shadows keep detail without being flattened by fill.</li></ul>
@@ -143,10 +142,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Decide how long the shadow should be</li><li>Judge softness by relative source size</li><li>Move the softbox closer for softer light</li><li>Control the nose shadow with hard light</li><li>Bounce into the dark side</li><li>Find the window and shade first</li><li>Turn off unneeded mixed sources</li><li>Shoot one frame before and after</li><li>Check skin against background</li><li>Avoid half-hard light</li></ul><p>Decide how long the shadow should be before deciding which lamp to buy.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-abc-crane-paleo02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-abc-crane-paleo02-400.webp 640w, /assets/media/derived/photo-shoot-abc-crane-paleo02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-abc-crane-paleo02-800.webp" alt="Licensed stock context photo related to Lighting Style: Soft, Hard, Natural (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lighting Style: Soft, Hard, Natural. <span class="media-credit">Photo: Manuguf · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -164,5 +159,6 @@ Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/ar
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Style starts with ratio, then color" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

@@ -33,6 +33,7 @@ sources: [S127, S134, S123]
 depth: deep
 deep_minutes: 9
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -154,8 +155,6 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 
 Experience page. An AI-assisted desk review of the page Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-agfa-color-multi-coated-28-mm-fs02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-400.webp 640w, /assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp" alt="Licensed stock context photo related to Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle. <span class="media-credit">Photo: Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -168,8 +167,6 @@ Experience page. An AI-assisted desk review of the page Lens Field-of-View Calcu
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Actual focal length", with "Horizontal field of view" as the first action and "On-set reading" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "The calculation says it cannot fit, but the photographed frame does Sensor width was still entered as full frame despite active crop Check recording or teleconverter mode and recalculate with the real width". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle" and note the date, conditions and observed result while running "Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle". If any of the three items does not match, return to step one and write down why.
@@ -181,5 +178,5 @@ The typical failure on this page is "The calculation says it cannot fit, but the
 - [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
 - [S123] [DJI: DJI Support](https://www.dji.com/support). Official entry registered on 2026-12-16. Checks Checks drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

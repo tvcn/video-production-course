@@ -36,6 +36,7 @@ sources:
 test_context: "Copy and public-specification review only: no candidate camera was purchased, rented or physically tested. Candidates, costs and test outcomes are teaching assumptions."
 known_failures: "Known limits: firmware, lenses, temperature, codec and media change recording behaviour; published runtime, thermal performance and body weight do not describe a complete working system."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -177,6 +178,7 @@ Download and duplicate the [camera selection and test template](../../../assets/
 <figcaption>Stock/documentary context photo, not a test of this page: How to Choose a Camera: Constraints Before Brands. <span class="media-credit">Photo: F123 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Camera-Lens Kit](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) sideways.
 
@@ -188,4 +190,6 @@ Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Foca
 - [ARRI: AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — Accessed 2026-11-28. Used to distinguish sensor mode, recording format and distribution format, and to explain how sensor mode affects lens coverage and recording data rate.
 
 Experience note: public specifications screen candidates, while teaching examples demonstrate calculations and elimination. This page contains no candidate-camera tests, client cases or real prices. Actual files, a complete shooting day and project delivery specifications govern.
+
 <!-- SOURCES_END -->
+

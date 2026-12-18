@@ -36,6 +36,7 @@ related:
 - tools.deep.deep-location-sound-chain
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Without moving any object, the museum needs a five-minute guide whose labels and route match the gallery floor exactly. The field conditions are: display glass reflects light and neither objects nor labels may move. Available resources are about 26000 CNY, 6 schedule slots, 22 shots and 5 crew positions, with a five-minute guide film and three object shorts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 22 shots, 6 checks, 5 positions, a at least 95 percent acceptance l
 
 <a href="../../assets/templates/case-museum-exhibit-film-record.en.md" download>Download the County Museum Permanent Exhibition Guide: Five-Minute Film Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-museum-exhibit-film-deep-check">
   <img src="/images/diagrams/en/case-museum-exhibit-film-check.svg" width="1280" height="720" alt="County Museum Permanent Exhibition Guide: Five-Minute Film Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with accurate artefact colour and faithful visitor circulation, and step 3 reaches match between artefact colour and labels at at least 95 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-adaptation-true-e
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

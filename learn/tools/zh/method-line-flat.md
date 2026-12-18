@@ -30,6 +30,7 @@ deep_minutes: 9
 related: [main.method.method-music-over, main.method.method-no-actor, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>针对“台词像念稿”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p>
@@ -82,8 +83,6 @@ source_kind: sourced
 
 <section><h2 id="section-1">现场</h2><p>删解释，加动作，让演员看着一个人说；不要加形容词。</p></section><section><h2 id="section-2">怎么做</h2><ol><li>把解释性台词删掉，只留欲望和阻力。</li><li>给每句台词配一个动作或对象：看谁、拿什么、走到哪。</li><li>让演员对着一个真人说，不要对空气或镜头说。</li></ol></section><section><h2 id="section-3">别踩</h2><p>别用提高音量或哭腔代替潜台词。</p></section><section><h2 id="section-4">三种原因</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>台词是书面语</td><td>句子完整、信息太满，听起来像念文章</td><td>改成短句和口语，允许说半句</td></tr><tr><td>演员不知道意图</td><td>每个字都对，但不知道这句话想改变对方什么</td><td>给一句潜台词：他想让对方留下/走/承认</td></tr><tr><td>没有障碍</td><td>对方马上同意，台词没有用力点</td><td>让对方拒绝、沉默或反问</td></tr></tbody></table></div></section><section><h2 id="section-5">现场诊断</h2><ol><li>让演员用自己的话说一遍台词，看意思是否还在。</li><li>问演员“这句话你想让对方做什么”，如果答不出，意图没建立。</li><li>把台词去掉，只演动作；如果动作成立，再把台词接回来。</li></ol></section><section><h2 id="section-6">修法</h2><p>台词像念稿，通常不是发音问题，是台词没有任务。先让每句话想改变对方，再处理节奏和重音。</p><ol><li>把长句拆成短句，删掉解释性的从句。</li><li>给每句台词一个动作：请求、试探、威胁、掩饰。</li><li>让对手戏演员给出真实阻力，不要提前接台词。</li><li>允许停顿和抢话；不要每句都等对方说完。</li></ol></section><section><h2 id="section-7">失败案例</h2><p>处理“台词像念稿”时，下面三种做法会更糟；先选一个替换动作，别同时改三个变量。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>为什么会更糟</th><th>替换动作</th></tr></thead><tbody><tr><td>加更多语气</td><td>每句都用力，听起来更假</td><td>先给意图，再决定语气</td></tr><tr><td>让演员“自然”</td><td>演员不知道自然是对谁自然</td><td>给动作和对象</td></tr><tr><td>逐字改稿</td><td>句子顺了，意图还是空的</td><td>先写每句想改变什么</td></tr></tbody></table></div></section><section>## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“长句完整、像书面语”，优先动作是“拆成短句，允许说半句”，验证时看“演员能一口气说顺，不像背文章”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败做法 / 为什么会更糟 / 替换动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“让演员对着一个真人说，不要对空气或镜头说。”作为第一项，配合“把解释性台词删掉，只留欲望和阻力。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -109,5 +108,6 @@ source_kind: sourced
 - [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

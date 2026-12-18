@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S31
 - S52
+content_type: practical-guide
 ---
 <p>The most common interview lighting mistake is two lamps hitting the face from both sides. The face is bright, but flat, the eyes have no catchlight, and the edit has no reactions. An interview is not a portrait; the subject has to talk, and the light has to let them.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Final decision: 1 stable catchlight, a face 1.5-2 stops above background, 0 stop
 
 <a href="../../assets/templates/deep-interview-light-record.en.md" download>Download the Interview Lighting: Window, Single Lamp, Mixed Light work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>There is a stable catchlight in the eyes that does not disappear over ninety minutes.</li><li>The face is 1.5–2 stops above the background, and the background still has detail.</li><li>Skin highlights are not clipped; forehead and nose are not pure white.</li><li>The subject says they look like themselves, not like someone on television.</li><li>Apply the Interview Lighting: Window, Single Lamp, Mixed Light check to one new case and write down the evidence.</li></ul>
@@ -131,10 +130,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Direction → ratio → fill → background.</strong> Direction gives the face dimension; ratio separates the person from the wall; fill keeps shadow detail; background keeps attention on the subject. Do them in order and do not start by buying a lamp.</p><p>Change one variable at a time and review ten seconds. Direction first, then ratio, then fill. Change three at once and the review cannot tell which one worked. The goal is not a beautiful frame; it is a subject who keeps talking.</p>
 <!-- DEEP_DIVE_END -->
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-400.webp 640w, /assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-800.webp" alt="Licensed stock context photo related to Interview Lighting: Window, Single Lamp, Mixed Light (not a test of this page)" width="1280" height="915" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,4 +148,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
+

@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：围绕“5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表”，5 分钟微纪录只跟 1 个人物，用 2 个地点和 3 个时间点搭骨架：30 秒当下困境 + 3×70 秒时间点 + 60 秒回到起点。 读完能按 4 步执行并用一个数值算例复算结果。</p>
@@ -75,8 +76,6 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表第1步：选人物与困境出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“选人物与困境”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：选人物与困境：只选 1 位能在镜头前说清处境的人，写 1 句 30 秒内能呈现的当下问题。”作为第一项，配合“选人物与困境：只选 1 位能在镜头前说清处境的人，写 1 句 30 秒内能呈现的当下问题。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,4 +97,6 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

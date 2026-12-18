@@ -35,6 +35,7 @@ sources:
 - S65
 - S29
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>ProRes is for archive and regrading, not direct upload to every platform; files are large but re-editable.</p>
@@ -86,7 +87,6 @@ Conclusion:ProRes is for archive and regrading, not direct upload everywhere; bi
 
 Reproduce once with this page's object: Archive in ProRes 422 HQ.
 
-
 Recompute: archive in ProRes 422 HQ, deliver 422, export a separate H.264 for the platform, reserve 2 times the space, and verify 60 seconds of footage over 10 minutes.
 
 ## Decision table
@@ -109,11 +109,7 @@ Recompute: archive in ProRes 422 HQ, deliver 422, export a separate H.264 for th
 
 <a href="../../assets/templates/export-prores-record.en.md" download>Download the ProRes Export: Archive and Delivery work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look", with "Archive in ProRes 422 HQ." as the first action and "Archive is ProRes 422 HQ and regradable." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -130,8 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Archive in ProRes 422 HQ.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-video-tech-vec1013-video-processor-audio-mixer" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-400.webp 640w, /assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp" alt="Licensed stock context photo related to ProRes Export: Archive and Delivery (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,5 +144,6 @@ Read [Delivery Risk: From Master to Client Sign-Off](https://tvcn.org/en/article
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

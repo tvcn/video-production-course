@@ -34,6 +34,7 @@ sources:
 - S65
 - S29
 
+content_type: practical-guide
 ---
 <p>Check in order: bad frames or offline media, disk space, codec support, special characters in the filename, hardware acceleration. Change one variable and log the result.</p>
 <!-- DIAGRAM_START -->
@@ -106,8 +107,6 @@ Final decision: a successful export is not a correct file; exclude the 5 types o
 
 <a href="../../assets/templates/export-fail-fix-record.en.md" download>Download the Export Failure Fix: Codec, Disk, Permission work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The exact error and failure point are recorded.</li><li><strong>2.</strong> Codec, path, permissions, media, and fonts were checked as categories.</li><li><strong>3.</strong> A short English path, twice the space, and sectioned export were tested.</li></ul>
@@ -142,8 +141,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-susana-crew-at-the-2025-sundance-film-festival" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp" alt="Licensed stock context photo related to Export Failure Fix: Codec, Disk, Permission (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Export Failure Fix: Codec, Disk, Permission. <span class="media-credit">Photo: Everwest · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,5 +158,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the failing step before reinstalling" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

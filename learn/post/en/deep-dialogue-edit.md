@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S35
 - S34
+content_type: practical-guide
 ---
 <p>The easiest way to cut dialogue is to remove every breath and make the lines bounce like a ping-pong ball. It sounds "smooth", but there is no reaction and no time for thought. The audience hears a relay race of lines, not a conversation.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath an
 
 <a href="../../assets/templates/deep-dialogue-edit-record.en.md" download>Download the Dialogue Editing: Let the Pause Speak work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>At least one overlap remains, and the audience can hear who interrupts whom.</li><li>Each exchange has a reaction shot, not only the speaker.</li><li>The pause changes the character, not just the timing.</li><li>With music off, the dialogue still works.</li><li>Apply the Dialogue Editing: Let the Pause Speak check to one new case and write down the evidence.</li></ul>
@@ -128,10 +127,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Information → reaction → breath → overlap.</strong> First make sure each line gives new information, then that the listener reacts, then decide where breath sits, and only then allow interruption. The order cannot reverse: designing overlap first hides information; adding music first hides reaction.</p><p>After the rough cut, watch with sound off: if the faces alone tell who has the upper hand, the cut works. If you need the lines to know, go back and shoot or find reactions.</p>
 <!-- DEEP_DIVE_END -->
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-400.webp 640w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp" alt="Licensed stock context photo related to Dialogue Editing: Let the Pause Speak (not a test of this page)" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,4 +145,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 
 - [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+
 <!-- SOURCES_END -->
+

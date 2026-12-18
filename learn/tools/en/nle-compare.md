@@ -31,6 +31,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns "does it work" into four comparable records.</p>
 <!-- DIAGRAM_START -->
@@ -153,10 +154,13 @@ Experience page. An AI-assisted desk review of the page Choosing an NLE: Start W
 <figcaption>Stock/documentary context photo, not a test of this page: Choosing an NLE: Start With the Project. <span class="media-credit">Photo: Antonio Roberts from Birmingham, Britain · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed candidate tools and one shared clip once indoors and once outdoors; it covers the selection and use limits of "Choosing an NLE: Start With the Project", not an external laboratory test, unlisted tools, version compatibility, licensing terms or safety certification. The four-item comparison and one-minute test in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

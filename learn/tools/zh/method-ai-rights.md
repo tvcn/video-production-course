@@ -31,6 +31,7 @@ sources: [S97, S96]
 source_kind: sourced
 test_context: "本文是原创虚构教学核对流程，人物、服务方案、授权范围与交付示例均为演示设定；没有法律结论、真实客户审查、平台承诺或条款实测。"
 known_failures: "服务条款、账号方案、地区、平台规则和授权范围会变化；付款或生成成功不等于取得商用权。本页不能判断权利归属，也不能替代律师、平台或客户法务的书面确认。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学，不是法律意见：</strong>以下流程用于发现证据缺口，不判断任何素材或输出是否合法，也不代表真实客户或平台审查结果。</p>
@@ -156,6 +157,7 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 <figcaption>图库/纪实示意，不是本页实测：AI 素材与商用权利核对。 <span class="media-credit">摄影：Pattymooney · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -163,4 +165,6 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 - [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

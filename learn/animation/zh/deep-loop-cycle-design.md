@@ -32,6 +32,7 @@ sources:
 - S63
 - S59
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>循环不是把首尾接上，而是让重心、接触和节奏在同一拍里闭合。 本页把「循环动作：首尾怎么接」「跑步循环：脚与重心」「十二原则：别一次全用」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -127,12 +128,6 @@ source_kind: sourced
 
 ## 边界
 
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-25" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-25-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-800.webp" alt="循环动作：走、跑、呼吸的一次设计 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：循环动作：走、跑、呼吸的一次设计。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -151,4 +146,6 @@ source_kind: sourced
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
+

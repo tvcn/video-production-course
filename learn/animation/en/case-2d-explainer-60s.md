@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a two-person team has 4 days to make a 60-second 2D explainer in four 15-second sections, keeping the film to eight layers or fewer and delivering an editable layered project.</p>
@@ -77,8 +78,6 @@ Conditions: 60 seconds, 4 sections, 24fps, 8 layers max. Recalc: 4 sections x 15
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A section of the 60-second 2D explainer introduces 2 new terms", with "Cut one term and move the next to the following section" as the first action and "Each section keeps 1 action and 1 number" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Film runs 60 seconds in four 15-second sections, 1440 frames total" and note the date, conditions and observed result while running "Split 60 seconds into four 15-second sections; each states one action and one number, with only four keywords in the whole film.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Film runs 60 seconds in four 15-second sections, 1440 frames total |
 | Failure condition | Symptom: Arrow points at the wrong prop; Cause: Keyframes are off by 3 frames; Fix: Shift the arrow in-point 3 frames later and recheck. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-800.webp" alt="Licensed stock context photo related to Case breakdown: 8-layer structure of a 60-second 2D explainer animation (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 8-layer structure of a 60-second 2D explainer animation. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -118,4 +115,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

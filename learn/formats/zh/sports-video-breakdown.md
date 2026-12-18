@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.sports.sports-video-structure, formats.sports.sports-video-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -43,8 +44,6 @@ source_kind: sourced
   <figcaption>示意：时间、段落、画面、声音、作用，五列对齐看。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -59,8 +58,6 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
@@ -69,14 +66,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 结论：综合样例：把运动短片拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。
 
-<p><strong>执行步骤</strong></p>
-1. 已标注“综合样例”，不冒充真实客户
-2. 每段画面与声音服务同一作用
-3. 至少一个前后对比可核对
-4. 没有用音乐盖住关键现场声
-5. 结尾没有总结，留了动作/问题
-6. 删掉任意一段，结构仍成立
-
 按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
 
 <p><strong>样本说明：先别把它当真实客户</strong></p>
@@ -84,12 +73,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 <p><strong>逐段拆解：五列对齐</strong></p>
 <p>先看时间，再看段落，最后看画面和声音是否服务同一个作用。任何一列对不上，这一段就会变成“好看但没用”。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>时间</th><th>段落</th><th>画面</th><th>声音</th><th>作用</th></tr></thead><tbody><tr><td>00:00–00:10</td><td>起跑前</td><td>鞋带、呼吸、起跑线</td><td>心跳/环境声</td><td>先给身体，不给口号</td></tr><tr><td>00:10–00:30</td><td>失败</td><td>起跑摔倒/配速崩</td><td>鞋底摩擦</td><td>让失败具体</td></tr><tr><td>00:30–00:55</td><td>训练</td><td>同一段路重复三次</td><td>呼吸/脚步</td><td>让重复可见</td></tr><tr><td>00:55–01:15</td><td>临界点</td><td>停下扶膝，抬头</td><td>环境声变小</td><td>不急着给答案</td></tr><tr><td>01:15–01:35</td><td>结果</td><td>冲线/计时牌</td><td>人群声</td><td>只给一个数字</td></tr><tr><td>01:35–01:45</td><td>余波</td><td>坐在地上，脱鞋</td><td>呼吸</td><td>不总结</td></tr></tbody></table></div>
-
-<p><strong>镜头与声音：哪些能学，哪些别学</strong></p>
-<p><strong>能学</strong>：同一动作的前后对比、手部近景、环境声转场、固定机位拍重复。<strong>别学</strong>：为了煽情加慢动作、用音乐盖住现场声、把示例数字当成果。镜头可以借，证据不能借。</p>
-
-<p><strong>三个可复用动作</strong></p>
-<p>1. 用同一个动作拍两次：一次失败、一次成功，剪在一起，观众自己会比较。2. 每 15 秒给一个手部/物件近景，让抽象 information 落地。3. 结尾不总结，留一个动作或一个问题，让下一集有入口。</p>
 
 ## 适用条件
 
@@ -144,8 +127,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把运动片当慢动作集锦，先放口号”，优先动作是“已标注“综合样例”，不冒充真实客户”，验证时看“已标注“综合样例”，不冒充真实客户。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 只拍冲线：半马样片丢了第一次失败，身体叙事断掉。补一条真实跑崩或退赛的素材。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“已标注“综合样例”，不冒充真实客户。”作为第一项，配合“起跑前——看到「一个具体目标动作，不是训练场空镜」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -154,15 +135,11 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 <p>半马样片里最容易漏掉的是「第一次失败」：只拍冲线，身体叙事就断了。验收时问三句：目标是不是在动作里而不是旁白里？跑崩那一段是不是实拍？去掉音乐后呼吸和步频还能不能成立？两句答不上就重拍或重剪。</p>
 
-<ul><li>已标注“综合样例”，不冒充真实客户。</li><li>每段画面与声音服务同一作用。</li><li>至少一个前后对比可核对。</li><li>没有用音乐盖住关键现场声。</li><li>结尾没有总结，留了动作/问题。</li><li>删掉任意一段，结构仍成立。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/sports-video-breakdown-record.zh.md" download>下载sports video breakdown工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -181,5 +158,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

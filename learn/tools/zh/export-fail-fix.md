@@ -32,6 +32,7 @@ sources:
 - S65
 - S29
 
+content_type: practical-guide
 ---
 <p>按顺序排查：时间线是否有坏帧/离线素材、磁盘是否满、编码器是否支持、文件名是否有特殊字符、是否开了硬件加速。每次只改一项，记录结果。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Oleg Yunakov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)。
 
@@ -158,5 +160,7 @@ sources:
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「导出失败先看“哪一步”，不要重装软件」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+
 

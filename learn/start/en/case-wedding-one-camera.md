@@ -7,8 +7,8 @@ route_role: core
 translation_key: main.case.case-wedding-one-camera
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: neighbourhood wedding film"
-summary: "A field review of neighbourhood wedding film with 1 camera, 3 hours and 12 must-have shots: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: community wedding short documentary (one camera)"
+summary: "A teaching exercise, not a real client case: plan a 4-minute community wedding film with one camera, three hours and twelve shots — practising shot priority, back-up audio and backlight focus."
 slug: case-wedding-one-camera
 aliases:
 - case-wedding-one-camera
@@ -16,61 +16,83 @@ canonical_site: main
 canonical_path: /en/article/case-wedding-one-camera/
 status: published
 difficulty: beginner
-stage: field-note
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 9
+related:
+- main.path.path-wedding-team.en
+- main.tool.tool-card-interview-kit.en
+- main.deep-budget-control.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements.</p>
 
-<p>In this neighbourhood wedding film case, the crew worked with 1 camera, 3 hours and 12 must-have shots. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 4-minute film after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-wedding-one-camera-flow">
+  <img src="/images/diagrams/en/case-wedding-one-camera.svg" width="1280" height="720" alt="Teaching exercise: community wedding short documentary (one camera) teaching flow diagram">
+  <figcaption>A teaching exercise, not a real client case: plan a 4-minute community wedding film with one camera, three hours and twelve shots — practising shot priority, back-up audio and backlight focus. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (entry, vows, first dance) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+One camera does not mean filming a little of everything. Compress twelve shots into three protected beats — entrance, vows and first dance. Secure clean vow audio and reliable focus first; reaction shots and details are expendable.
 
-<figure class="article-diagram" data-media-id="case-case-wedding-one-camera-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (entry, vows, first dance) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 4-minute film with a filename and version log.
+## Steps
 
-## Worked example
+1. Before leaving, write a 12-row shot list naming three protected beats and one main setup plus one expendable shot for each.
+2. For the vows, clip a lavalier near the officiant and start a phone backup recorder; record ten seconds of room tone before the ceremony.
+3. Lock the entrance and vows on the tripod, focus on the eyes, and turn subjects toward the window or doorway when backlit; check highlights before rolling.
+4. Switch to handheld only for the first dance, stay outside the circle, and keep full-body framing plus guest reactions instead of pushing into the dance floor.
 
-For example, with 1 camera, 3 hours and 12 must-have shots, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for vows, and exported a 4-minute film after 2 checks. The common failure in this case was autofocus hunting during the vows, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| Beat | Window | Main setup | Fallback if it fails |
+| --- | --- | --- | --- |
+| Entrance | 10:05–10:15 | Side aisle, 35mm medium, locked 10s | Cut to pre-shot details of venue and rings |
+| Vows | 10:30–10:45 | Front-right close-up with lav mic | Switch audio to phone backup, hold medium shot |
+| First dance | 11:20–11:30 | Handheld 24mm full body plus guests | Bridge with a 3s rehearsal cutaway |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| entry | Wide camera setup, 10 seconds | Use a 6-second backup |
-| vows | Close shot plus audio check | Switch to backup recorder |
-| first dance | Reaction plus detail shot | Reuse the rehearsal take |
+| Time | 3 hours shooting + 3 hours editing | 1:3 editing ratio assumed, not measured hours |
+| Delivery | 4-minute landscape cut + one 30s vertical clip | Reframe vertical from landscape safe area, no reshoot |
+| Audio | Lav primary plus phone backup | No rented recorder; practise the backup chain instead |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: autofocus hunting during the vows, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Autofocus hunts against backlit vows: switch to single-point focus, lock on the eyes, then reframe slightly wider.
+- Only the on-camera mic captures vows buried in room noise: place a lav close to the speaker and keep the backup recorder running before the ceremony starts.
+- Chasing detail shots misses the entrance: pin the three protected beats to your lock screen and never let inserts displace them.
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] Confirm lav, backup recorder and 12-row shot list before leaving.
+- [ ] Record ten seconds of room tone and check peaks stay below clipping.
+- [ ] Before each protected beat, confirm focus lock and remaining battery.
+- [ ] Watch the export on both phone and computer; check vow audio never drops.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

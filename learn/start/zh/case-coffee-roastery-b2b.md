@@ -35,6 +35,7 @@ related:
 - post.assets.backup-recovery
 - tools.guide.buy-monitor
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 面向咖啡馆采购的 B2B 片子需要把品控讲清楚，同时不能在镜头里泄露客户标签或配方细节。 现场条件写着：烘焙机运行时不能近距离补光且需避开商业机密配方；现有资源约 20000 元预算、4 次排期、16 条镜头和 4 个岗位，最终交付是3 分钟 B2B 询盘片与 4 条资质短片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-scene-objective-obstacle/">场景目标与障碍：每场写 2 行让对白自然</a>；<a href="https://post.tvcn.org/article/backup-recovery/">备份恢复：演一次恢复</a>；<a href="https://tools.tvcn.org/article/buy-monitor/">购买监视器：亮度、色域与延迟</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

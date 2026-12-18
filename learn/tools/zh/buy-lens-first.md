@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-lens-zoom, tools.guide.buy-light-kit, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -109,15 +110,11 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（1,500–4,000）：一支国产/二手大光圈定焦”，验证时看“按本页检查项实测；注意：呼吸与边缘需实测”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第一支覆盖 70% 场景。”作为第一项，配合“第一支覆盖 70% 场景。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 <h2>验收</h2><ul><li>第一支覆盖 70% 场景。</li><li>暗光下 ISO 可接受。</li><li>呼吸不影响视频对焦。</li><li>最近对焦满足产品/手部。</li><li>滤镜口径与现有通用。</li><li>预算留 40% 给第二支/灯。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-red-nintendo-switch" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-red-nintendo-switch-400.webp 640w, /assets/media/derived/photo-tools-red-nintendo-switch-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-red-nintendo-switch-800.webp" alt="先买镜头：焦段、光圈与呼吸 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -137,5 +134,6 @@ source_kind: sourced
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「价格带：先看总拥有成本」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

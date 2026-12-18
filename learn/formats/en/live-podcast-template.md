@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.music-video.music-video-breakdown, formats.music-video.music-video-structure, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -64,10 +65,6 @@ source_kind: sourced
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
 The typical failure on this page is "The episode opens with a logo sting and the question arrives late The Opening beat was filled with branding instead of the question Start on the question straight, live; pass only if "No intro" holds in the first ten sec". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Live & Podcast Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Live & Podcast Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
 
 <h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the counter-example has at least two takes, and both hosts with their pauses have separate backups. Anything missing is a next-day pickup, not something editing can invent.</p></p><h2>Check</h2><ul><li>One row per beat; question and counter-example stay separate.</li><li>Picture names who speaks and to which line, not "insightful."</li><li>Sound names both hosts and pauses with separate backups.</li><li>Pass line is judgeable, e.g. "this unit stands alone when cut."</li><li>Record rows needing both hosts first.</li><li>Archive the sheet, unit footage and audio backups at wrap.</li></ul>
@@ -76,10 +73,6 @@ The typical failure on this page is "The episode opens with a logo sting and the
 ## Reusable output
 
 <a href="../../assets/templates/live-podcast-template-record.en.md" download>Download the live podcast template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-studio-fonologia-musicale-rai" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-400.webp 640w, /assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp" alt="Licensed stock context photo related to Live &amp; Podcast Template: One Sheet to Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -105,5 +98,6 @@ Read [Live Streaming Kit](https://tvcn.org/en/article/tool-card-live-kit/) upstr
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Filling example: hardest first" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ related:
 - post.sound.music-editing
 - tools.calculator.storage-calculator
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 峰会只有一天拍摄，次日中午前必须交付回顾片和五条金句，议程还可能临场调整。 现场条件写着：议程当天可能调整且主会场不能架设轨道；现有资源约 26000 元预算、2 次排期、16 条镜头和 5 个岗位，最终交付是2 分钟回顾片、5 条金句短视频与 1 份全景图集。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/interview-questions/">采访别问“你有什么感受”：把问题换成动作</a>；<a href="https://post.tvcn.org/article/music-editing/">配乐剪辑：让音乐跟着动作</a>；<a href="https://tools.tvcn.org/article/storage-calculator/">存储时长计算器：先分清 GB，再排卡</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

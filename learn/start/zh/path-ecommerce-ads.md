@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-distribution, formats.ad.product-ad, formats.product-ad.product-ad-breakdown]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“产品有强卖点但画面说不清”，优先动作是“把卖点改成可观察对比镜头，例如上秤、计时或倒水”，验证时看“让没看过产品的人看 3 秒后复述卖点”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“brief 写清人群、场景、主卖点与唯一 KPI”作为第一项，配合“**Brief 与单一 KPI**：把 brief 压缩成一页：目标人群、使用场景、主卖点 1 个、次卖点 2 个、禁止宣称、投放版位、成片时长和唯一 KPI（”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -173,5 +172,6 @@ source_kind: sourced
 - [S93] [Think with Google](https://thinkwithgoogle.com/)。官方入口登记于 2026-12-16。用于Think with Google：消费者决策、创意与投放测量方法。不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：Google Ads 创意帮助与 Think with Google 的公开资料用于核对广告钩子、版位规格与测试口径；广告合规要求以投放平台和当地法规现行文本为准。 本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果。
+
 <!-- SOURCES_END -->
 

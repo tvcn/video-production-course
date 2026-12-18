@@ -32,6 +32,7 @@ sources:
 - S60
 - S30
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>节奏不是切得快，而是精剪、并行场景和音乐在同一拍上推进。 本页把「细剪：把粗剪的毛边修掉」「平行剪辑：两条线什么时候交叉」「配乐剪辑：让音乐跟着动作」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -127,14 +128,6 @@ source_kind: sourced
 
 ## 边界
 
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-35mm-film-on-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-35mm-film-on-edit-400.webp 640w, /assets/media/derived/photo-post-35mm-film-on-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-35mm-film-on-edit-800.webp" alt="剪辑节奏：精剪、并行、音乐 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：剪辑节奏：精剪、并行、音乐。 <span class="media-credit">摄影：DurbeK82 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -153,4 +146,6 @@ source_kind: sourced
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
+

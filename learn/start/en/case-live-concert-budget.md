@@ -36,6 +36,7 @@ related:
 - tools.article.article-gear-rental-math
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 With only two load-in days, the crew has to protect the live show while delivering both a horizontal recap and vertical social cuts. The field conditions are: load-in is limited to two days with no large crane. Available resources are about 48000 CNY, 2 schedule slots, 18 shots and 8 crew positions, with a three-minute recap and six vertical cuts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 18 shots, 2 checks, 8 positions, a within 2 frames acceptance line 
 
 <a href="../../assets/templates/case-live-concert-budget-record.en.md" download>Download the Livehouse Concert Budget Review: 450 Guests, Three Cameras work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-live-concert-budget-deep-check">
   <img src="/images/diagrams/en/case-live-concert-budget-check.svg" width="1280" height="720" alt="Livehouse Concert Budget Review: 450 Guests, Three Cameras three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with sync between the main stage wide shot and the singer close-up, and step 3 reaches audio-video sync offset at within 2 frames; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/article-scene-economy/"
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

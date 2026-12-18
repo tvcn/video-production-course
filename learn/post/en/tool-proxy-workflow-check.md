@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: before turning 4K footage into 1080p proxies, run five checks that filename, frame rate, timecode, color space and original relink stay intact so the final conform works.</p>
@@ -77,8 +78,6 @@ Conditions: 100 GB of 4K originals, proxies at about one quarter, five checks. R
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the proxy workflow check proxy names gained a suffix", with "Transcoder renamed automatically" as the first action and "Disable auto rename and rebuild proxies with original names" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Two backups of originals exist before proxies" and note the date, conditions and observed result while running "After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Two backups of originals exist before proxies |
 | Failure condition | Symptom: Proxies stutter; Cause: Bitrate set too low; Fix: Raise proxy bitrate to one quarter of source. |
 
-
-
 <figure class="article-photo" data-media-id="photo-post-a-fabulous-birthday-23491654620" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-400.webp 640w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-800.webp" alt="Licensed stock context photo related to Proxy workflow check tool: 5 items to keep media linked (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Proxy workflow check tool: 5 items to keep media linked. <span class="media-credit">Photo: Fabrice Florin from Mill Valley, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

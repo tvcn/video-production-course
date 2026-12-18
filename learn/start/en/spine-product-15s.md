@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 sources: [S98, S101, S102]
 related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: a small shop, one to three people, two days, one folding table, a 15-second vertical cut in six shots (3 seconds problem, 7 demonstration, 3 result, 2 action). Claim, shot numbers, timecodes and filenames stay identical at every stage; every claim needs one shootable piece of evidence.</p>
@@ -44,7 +45,6 @@ Conclusion: the 6 shots total 15 seconds (3-second problem, 7-second demo, 3-sec
 - For a 1-3 person shop team with 2 days, one product and a 15-second vertical ad.
 - The product needs one demo action the camera can see; every selling point must land in a specific shot.
 - Not for products needing efficacy certification, medical or financial claims; 15 seconds, 6 shots and filenames are fixed teaching data, not platform ad specs.
-
 
 ## Diagram: see the six stages and artifacts first
 
@@ -216,8 +216,6 @@ The template holds shot seconds, claim-to-proof mapping, the 12-take backup log 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Claim says durable for ten years with no shootable proof", with "Change it to opens in one second and show it on camera" as the first action and "Every claim points to one shot" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Read: Delivery specifications and Cover.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "6 shots 3+5+2+3+1+1 add up to 15 seconds and demo S02-S03 is 7 seconds" and note the date, conditions and observed result while running "Day 1 morning: rewrite each claim as a shootable action and lay out 3+7+3+2 seconds across the shots.". If any of the three items does not match, return to step one and write down why.
@@ -253,5 +251,5 @@ Experience page. An AI-assisted desk review of the page Project spine: a 15-seco
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

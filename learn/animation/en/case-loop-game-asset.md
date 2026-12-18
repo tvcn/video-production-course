@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: one animator has 1 day to deliver an 8-frame looping game prop on a 128x128 canvas with a 3-second loop, exporting a sprite sheet and two sizes plus a loop-check record.</p>
@@ -77,8 +78,6 @@ Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3f
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The 8-frame game prop jumps on loop", with "Frame 8 center is 3 pixels from frame 1" as the first action and "Use onion-skin and adjust frame 8 within 1 pixel" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Eight-frame loop finishes under 3 seconds, measured near 2.67" and note the date, conditions and observed result while running "Draw eight key poses on a 128x128 canvas and mark the prop center and rotation axis.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Eight-frame loop finishes under 3 seconds, measured near 2.67 |
 | Failure condition | Symptom: Loop pauses for 2 frames; Cause: The last frame was held longer; Fix: Restore the last frame to 1/3 second and re-export. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp" alt="Licensed stock context photo related to Case breakdown: delivering an 8-frame looping game prop at 24fps (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: delivering an 8-frame looping game prop at 24fps. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -118,4 +115,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

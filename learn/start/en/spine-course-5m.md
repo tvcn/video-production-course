@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 sources: [S102, S148, S96]
 related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one teacher, one student reviewer, three days, a five-minute course video in four parts (goal 30 seconds, demo 150, exercise 90, summary 30) and eight shots. Goal, exercise, shot numbers, timecodes and filenames stay identical at every stage; if the student cannot do the L1 exercise, go back and re-shoot the demo.</p>
@@ -44,7 +45,6 @@ Conclusion: the 4 sections total 300 seconds (goal 30 + demo 150 + practice 90 +
 - For one teacher plus one student reviewer finishing a 5-minute single-topic course video in 3 days.
 - Needs the 4-section structure (goal, demo, practice, summary) and a student who can do L1 on the spot; no student review means no pass.
 - Not for multiple teachers, course series or commercial platform delivery; 5 minutes, 4 sections, 8 shots and filenames are fixed teaching data.
-
 
 ## Diagram: see the six stages and artifacts first
 
@@ -215,8 +215,6 @@ The template holds section and shot timings, the 16-take backup log, student rev
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Student cannot do the L1 exercise", with "Split the key step in the demo into 2 shots and reshoot" as the first action and "Student can do it alone after the new demo" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Read: Delivery specifications and Release & distribution.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four sections 30+150+90+30 add up to 300 seconds and the 8 shots also total 300" and note the date, conditions and observed result while running "Day 1 morning: write one measurable goal and lay out 4 sections and 8 shots at 30+150+90+30 seconds.". If any of the three items does not match, return to step one and write down why.
@@ -252,5 +250,5 @@ Experience page. An AI-assisted desk review of the page Project spine: a 5-minut
 - [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -31,6 +31,7 @@ sources: [S98, S96]
 source_kind: sourced
 test_context: "本文是原创虚构教学诊断流程，片段、人物、时间码与判断均为演示设定；没有模型实测、观众研究、心理测量或真实客户反馈。"
 known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，不能换算成统一分数。局部修补可能制造新的边缘、口型或运动问题；静帧通过也不代表连续动作通过。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下片段与判断只演示如何记录现象，不是模型评测、观众调查或真实客户反馈。</p>
@@ -156,6 +157,7 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 <figcaption>图库/纪实示意，不是本页实测：AI 不自然感诊断。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -163,4 +165,6 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 - [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

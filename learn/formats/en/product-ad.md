@@ -36,6 +36,7 @@ sources:
 test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, conversion test, client result or product-performance test was conducted."
 known_failures: "Known risks: treating a demonstration as performance proof, comparing mismatched conditions, and expiring promotions or platform rules."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 
@@ -52,7 +53,6 @@ verified: 2026-11-28
 </figure>
 <!-- DIAGRAM_END -->
 
-
 ## Production route
 
 Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proof and One Action" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
@@ -65,8 +65,6 @@ Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proo
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
@@ -178,8 +176,6 @@ Download the [15-second product-ad evidence and acceptance record](../../../asse
 - Medical, food, beauty, financial and cross-border advertising have additional compliance requirements by territory and category.
 - Final acceptance uses normal-speed footage, evidence sources, target-phone preview and approved copy. Platform rules do not replace advertising-compliance review.
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-400.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp" alt="Licensed stock context photo related to Product Ad: Build 15 Seconds from Problem, Proof and One Action (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Product Ad: Build 15 Seconds from Problem, Proof and One Action. <span class="media-credit">Photo: Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -199,4 +195,6 @@ Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace claim substantiation, evidence or regional compliance review. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - The evidence chain, boards and folding-table example are teaching illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size, conversion or performance data.
+
 <!-- SOURCES_END -->
+

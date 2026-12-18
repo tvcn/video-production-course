@@ -31,6 +31,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.mirrorless-video, tools.capability.nas, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>A matte box cuts stray light before holding filters; a cheap one can leak and ruin the frame. This page treats blocking light and holding filters as two separate jobs: first prove the box itself does not leak, then talk about filter stages. The two have different tests and different failure signals; adjusting them together only makes the problem harder to read.</p>
 <!-- DIAGRAM_START -->
@@ -161,10 +162,13 @@ The template carries a condition sheet, logs for both tests, failure attribution
 <figcaption>Stock/documentary context photo, not a test of this page: Matte Box: Filters and Stray Light. <span class="media-credit">Photo: Zzubnik · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed focal lengths and filter combinations once in backlight and once in soft light; it covers the selection and use limits of "Matte Box: Filters and Stray Light", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and filter counts in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

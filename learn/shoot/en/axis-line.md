@@ -33,6 +33,7 @@ sources:
 - S31
 - S52
 - S53
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -170,6 +171,7 @@ It includes a blank top-view area, screen direction, camera side, bridge method,
 <figcaption>Stock/documentary context photo, not a test of this page: The Axis Record: Lock Left and Right Before Crossing. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) downstream and [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) sideways.
 
@@ -180,4 +182,6 @@ Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision]
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the performance of the example setups. · No public snapshot (checked 2026-12-16)
 
 This page claims no client project, audience test or measured crossing effect. Examples are calculation conditions that require review with the actual footage and edit.
+
 <!-- SOURCES_END -->
+

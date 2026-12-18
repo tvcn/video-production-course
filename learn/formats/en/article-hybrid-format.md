@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: in a 3-minute hybrid, the talking-head argument and documentary segments must sit on one spine instead of splitting into talk then footage, with transitions capped at two.</p>
@@ -72,8 +73,6 @@ Conditions: 3 minutes or 180 seconds, four parts 30/120/20/10, 2 transitions. Re
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The hybrid splits into talk first, documentary second", with "The halves answer different questions" as the first action and "Write one spine line tying claim and evidence to one question" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Narrator sounds like reading; Cause: One sentence runs past 40 characters; Fix: Rewrite under 25 characters with one pause.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four parts run 30/120/20/10 seconds for 180 total" and note the date, conditions and observed result while running "Write one spine line, pairing the claim the narrator must prove with the fact the documentary scene must show, so both answer the same question.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Narrator sounds like reading; Caus
 | Observed result | Four parts run 30/120/20/10 seconds for 180 total |
 | Failure condition | Symptom: Narrator sounds like reading; Cause: One sentence runs past 40 characters; Fix: Rewrite under 25 characters with one pause. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-home-theater-projection-and-film-editing-room-los-an" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-400.webp 640w, /assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-800.webp" alt="Licensed stock context photo related to Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent. <span class="media-credit">Photo: Jengod · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Narrator sounds like reading; Caus
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

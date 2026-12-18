@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Ten-minute short film beat sheet: how many seconds each of eight beats takes, Ten minutes equals 600 seconds across eight beats: opening 60, setup 90, trigger 60, first attempt 90, midpoint 60, low point 90, climax 90 and ending 60 seconds. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: 600 seconds across eight beats at 60/90/60/90/60/90/90/60. Recalc: 6
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Ten-minute short film beat sheet: how many seconds each of eight beats takes step 1: Draft the sheet: list eight beats in an eight-row table with one event drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Draft the sheet: list eight beats in an eight-row table with one event and one target duration in seconds per row, without dialogue." and note the date, conditions and observed result while running "Draft the sheet: list eight beats in an eight-row table with one event and one target duration in seconds per row, without dialogue.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

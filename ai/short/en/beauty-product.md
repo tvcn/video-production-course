@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s.en, ai.short-food-menu.en, ai.short.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Beauty Product Short: Texture, Hands and Compliant Claims"
 summary: "A beauty film is not about a pretty model; it is about showing texture, dose and visible change. Use three texture shots and two hand actions in 15 seconds while avoiding absolute efficacy claims."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/short/beauty-product/"
 legacy_path: "/en/short/beauty-product/"
 translation_key: "ai.short-beauty-product"
 hero_eyebrow: "Short-form / Category recipe"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 15-second vertical film, three texture stills and one claim review sheet.","Time":"1–2 days","Cost":"80–300 CNY","Level":"Beginner","Not for":"Clinical before-after or medical efficacy claims need separate compliance and lab evidence; this page does not replace them."}
-meta: ["Category recipe","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Category recipe","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## 15-second shot table
 
@@ -92,7 +95,7 @@ Side-back light shows cream structure better than flat front light; a solid card
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -113,9 +116,9 @@ Common failures are warped product labels, hands passing through objects and bra
 
 ## Worked example
 
-For example, plan a 15-second product short as 3 shots of 5 seconds each (full product, hand action, brand close); generate 2 options per shot and keep 1, then check 3 things before export: label text, hand motion and brand colour.
+For example, for a 15-second serum short, use a 4s texture pour, a 6s hand-spread close-up and a 5s bottle-and-label end card; generate 2 options for the pour, keep the one with no hand distortion, and check the claim wording against the approved list.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Runway official](https://dev.runwayml.com/)
-- [Adobe](https://www.adobe.com/)
+- [Runway official](https://docs.dev.runwayml.com/)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)

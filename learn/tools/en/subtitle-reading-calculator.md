@@ -36,6 +36,7 @@ related:
 - main.case.case-music-video
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Subtitles are not a transcript cut evenly by character count: viewers must finish reading and understanding each line before the shot changes. The field conditions are: a line stays under 16 Chinese characters and dwell is never below 1.2 seconds. Available resources are about 0 CNY, 1 schedule slots, 10 shots and 1 crew positions, with an SRT subtitle sheet that passes reading-speed checks as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 10 shots, 1 checks, 1 positions, a CPS at or below 6.5 and dwell at
 
 <a href="../../assets/templates/subtitle-reading-calculator-record.en.md" download>Download the Subtitle Reading Speed and Dwell Time Calculator work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="tools-subtitle-reading-calculator-deep-check">
   <img src="/images/diagrams/en/subtitle-reading-calculator-check.svg" width="1280" height="720" alt="Subtitle Reading Speed and Dwell Time Calculator three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with reading speed, complete meaning and alignment with cuts, and step 3 reaches characters per second and dwell time per subtitle at CPS at or below 6.5 and dwell at least 1.2 seconds; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/directing-debut/">Direc
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

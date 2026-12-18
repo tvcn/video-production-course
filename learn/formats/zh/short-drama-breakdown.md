@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -38,8 +39,6 @@ source_kind: sourced
   <figcaption>图解是入口：先看时间码，再用文末验收表检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -53,8 +52,6 @@ source_kind: sourced
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -130,8 +127,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开头先铺世界观，2 秒内没有一个反常动作”，优先动作是“0:00–0:02 ｜画面：一个异常画面/动作”，验证时看“前 2 秒有异常动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 2 秒有异常动作。”作为第一项，配合“前 2 秒有异常动作。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -141,7 +136,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 <p>短剧的骨架是“异常—假答案—日常—升级—确认—线索—反转—反应”。前 25 秒只服务一个假答案；线索必须在画面里出现两次，反转才不赖皮。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，30 秒的片子就会散。</p>
 
 <ul><li>前 2 秒有异常动作。</li><li>前 25 秒只服务一个假答案。</li><li>设定只用三个信息。</li><li>升级是一个错误动作，不是新角色。</li><li>线索在画面里出现两次。</li><li>反转靠动作，不靠台词解释。</li><li>结尾停在反应，没有旁白复盘。</li></ul>
-
 
 > 意图分工：本页负责「短剧拉片：30 秒一个反转」的可执行细节；同集群先读 <a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：前三秒先让人物要东西</a> 建立总判断，再回到本页。
 
@@ -160,8 +154,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《短剧拉片：30 秒一个反转》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-400.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp" alt="短剧拉片：30 秒一个反转 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -182,5 +174,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 - [S92] [Vimeo：Vimeo Handbook](https://vimeo.com/handbook)。官方入口登记于 2026-12-16。用于核对核对视频发布与压缩设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

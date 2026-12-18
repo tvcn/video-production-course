@@ -33,6 +33,7 @@ sources:
 - S60
 - S30
 - S30
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>一个好标题让目标观众在 0.5 秒内知道“这条片讲什么、对我有什么用”。先写一个“内容型标题”，再写一个“钩子型标题”，最后合并；不要一上来就追热点词。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“不要用标题党替代内容。夸张可以，虚假不行”，优先动作是“片名每行 2 到 3 个字，按手机宽度测最长一行。”，验证时看“手机竖屏不放大也能读清片名，最长一行没有出画。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“片名每行 2 到 3 个字，按手机宽度测最长一行。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“片名每行 2 到 3 个字，按手机宽度测最长一行”；记下一个时间码和一处差异，再决定是否保留。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-photographer-and-video-shooter-at-work" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-photographer-and-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-800.webp" alt="片头字：先读清，再谈酷 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +139,6 @@ sources:
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「标题先说清内容，再谈吸引」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

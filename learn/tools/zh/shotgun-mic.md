@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>枪麦是指向性工具，离得远就只能收环境；先靠近，再谈降噪。指向性只让正前方的声音相对更响，不会把远处的对白从环境里"拉"出来——距离一远，对白和环境一起衰减，后期降噪能压噪底，却救不回已经被盖住的字。本页用三个距离的同台词录音，把"多近才够"变成一个可听见的判断，而不是一支万能枪麦的幻想。</p>
 <!-- DIAGRAM_START -->
@@ -164,10 +165,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：枪麦：指向性与离轴。 <span class="media-credit">摄影：Atropos235 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列距离与房间类型、室内外各一次；只讨论「枪麦：指向性与离轴」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中距离均为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

@@ -30,8 +30,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.tutorial.lighting-window, tools.producing.location-scout, shoot.lighting.lighting-style]
 source_kind: experience
+content_type: practical-guide
 ---
-
 <p>Place one light 45 degrees off the subject nose, flag the spill, and record a 10-second camera test before the interview.</p>
 <!-- DEEP_DIVE_START -->
 <p>With one lamp, decide where it comes from: side-back for a rim, side-front for the face, top for pressure. Wrong direction cannot be saved by ten more lamps. Fill with a white wall, foam board or reflector, not a second lamp from the same side.</p>
@@ -104,11 +104,7 @@ Conditions: Set direction first: 45 degrees
 
 <a href="../../assets/templates/lighting-one-light-record.en.md" download>Download the One-Light Portrait: Direction First work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "One light is not flat.", with "Place the light at 45 degrees, one meter from the face" as the first action and "The light sits at 45 degrees, one meter away, with position logged" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -119,7 +115,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The light sits at 45 degrees, one meter away, with position logged.</li><li><strong>2.</strong> The nose shadow clearly shows light direction.</li><li><strong>3.</strong> Softbox size is chosen after direction is confirmed.</li></ul>
 
 <ul><li>The light sits at 45 degrees, one meter away, with position logged.</li><li>The nose shadow clearly shows light direction.</li><li>Softbox size is chosen after direction is confirmed.</li></ul>
-
 
 > Intent split: this page covers the practical details of "One-Light Portrait: Direction First"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
@@ -147,8 +142,6 @@ Experience page. An AI-assisted desk review of the page One-Light Portrait: Dire
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8615" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-800.webp" alt="Licensed stock context photo related to One-Light Portrait: Direction First (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: One-Light Portrait: Direction First. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -165,5 +158,6 @@ Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstre
 ## Experience note
 
 Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "One-Light Portrait: Direction First", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

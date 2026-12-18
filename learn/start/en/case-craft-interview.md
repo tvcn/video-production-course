@@ -7,8 +7,8 @@ route_role: core
 translation_key: main.case.case-craft-interview
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: craftsperson interview"
-summary: "A field review of craftsperson interview with 2 cameras, 90 minutes and 8 questions: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: craft artisan interview (two cameras)"
+summary: "A teaching exercise, not a real interviewee record: two cameras, 90 minutes and eight questions — keeping audio, hand craft and dignity intact in a noisy workshop."
 slug: case-craft-interview
 aliases:
 - case-craft-interview
@@ -16,61 +16,84 @@ canonical_site: main
 canonical_path: /en/article/case-craft-interview/
 status: published
 difficulty: beginner
-stage: field-note
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 9
+related:
+- main.tool.tool-card-interview-kit.en
+- main.tool.tool-card-lighting-kit.en
+- main.case.case-heritage-craft-series.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise.</p>
 
-<p>In this craftsperson interview case, the crew worked with 2 cameras, 90 minutes and 8 questions. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 6-minute portrait interview after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-craft-interview-flow">
+  <img src="/images/diagrams/en/case-craft-interview.svg" width="1280" height="720" alt="Teaching exercise: craft artisan interview (two cameras) teaching flow diagram">
+  <figcaption>A teaching exercise, not a real interviewee record: two cameras, 90 minutes and eight questions — keeping audio, hand craft and dignity intact in a noisy workshop. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (hand action, tool close-up, inheritance answer) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+Protect sound and hands before talking about “craftsmanship”. Camera A holds a 50mm medium shot; camera B covers hands and eyes on a 90mm. Order the eight questions from process to choice to difficulty to change — do not open with grand meaning.
 
-<figure class="article-diagram" data-media-id="case-case-craft-interview-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (hand action, tool close-up, inheritance answer) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 6-minute portrait interview with a filename and version log.
+## Steps
 
-## Worked example
+1. Turn off the fan 20 minutes early or record during tasks that need it off; hide the lav inside a collar and aim the shotgun from off-camera for room sound.
+2. Shoot a five-minute process block first — carving, inking, laying paper, pulling the print — and get two hand close-ups per step while the maker works at natural pace.
+3. For the seated interview, set A at 45° medium and B at 90° front-side close-up. Start with “what was the first step you did today?” then follow the eight questions.
+4. Every two answers, pause 30 seconds to check waveforms and storage; finish with three empty shots of tools and prints to avoid jump cuts.
 
-For example, with 2 cameras, 90 minutes and 8 questions, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for tool close-up, and exported a 6-minute portrait interview after 2 checks. The common failure in this case was mismatched white balance between the two cameras, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| Block | Goal | Sample question | Follow-up |
+| --- | --- | --- | --- |
+| Process | Get concrete actions | How long did today’s first block take? | Which cut goes wrong most easily? |
+| Choice | Reveal judgement | Why not use a press? | Where exactly do hand and machine differ? |
+| Difficulty | Find real conflict | What weather or paper problem worries you? | When did the last failure happen? |
+| Change | Talk continuity without sentimentality | Where do young learners get stuck first? | Which step would you teach first? |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| hand action | Wide camera setup, 10 seconds | Use a 6-second backup |
-| tool close-up | Close shot plus audio check | Switch to backup recorder |
-| inheritance answer | Reaction plus detail shot | Reuse the rehearsal take |
+| Cameras | A: 50mm medium; B: 90mm hands/close-ups | Match frame rate and white balance for sync |
+| Sound | Lav primary + shotgun room backup | Record 10s workshop tone before each answer block |
+| Edit | 90 minutes into a 4-minute film | Keep two full process-sound passages; avoid wall-to-wall music |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: mismatched white balance between the two cameras, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Fan noise buries answers: record with and without the fan, then use only the fan-off interview audio.
+- Faces without hands turns into generic oral history: keep two hand close-ups per process and never stage fake actions.
+- Big questions produce vague answers: replace “what is the future of heritage?” with “which step will you teach first this year?”
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] Confirm both cameras share frame rate and white balance and are synced.
+- [ ] Lav is secure inside the collar with no clothing rustle.
+- [ ] Each of the eight questions yields at least one concrete detail or date.
+- [ ] Obtain consent for the interviewee and works, and state the intended use.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

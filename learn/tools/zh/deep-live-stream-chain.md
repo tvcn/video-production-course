@@ -31,6 +31,7 @@ sources:
 - S23
 - S29
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>直播不是把相机接上电脑；无线、监看、时码和备份任何一环断了，现场就停。 本页把「无线图传：延迟与干扰」「视频助理：现场回放」「时间码：多机同步」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：把图传、监看和时码接成一条现场能用的直播链，交出一份别人能照着搭起来的记录。
 
 结论：输入以「走遍拍摄点，延迟和断点有记录」锁定；动作以「导演监看和跟焦监看是两路独立信号」检查；交接以「断点位置有应对，比如加天线或换频段」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -69,7 +69,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 走遍拍摄点，每点试一段时间，把延迟秒数和断点位置写进记录。
 2. 把导演监看和跟焦监看拆成两路独立信号；断一路时另一路仍能看。
 3. 在记录下的断点位置逐处加天线或换频段，每处只改一个变量，再走一遍拍摄点。
@@ -78,7 +77,6 @@ source_kind: sourced
 6. 把图传、监看、时码与备份设置存档，让下一个人按记录搭出同样链路。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是同一场拍摄的多个机位与拍摄点；导演点 1 条素材要在 30 秒内放到，时间码在中午和下午各复核 1 次。
 
@@ -126,16 +124,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-live-stream-chain-record.zh.md" download>下载直播链：无线、监看、时码记录模板（Markdown）</a> 模板包含本页专属字段：每个拍摄点的延迟秒数与断点位置、两路独立监看的确认、断点处加天线或换频段的记录、素材标记与 30 秒回放计时、中午与下午两次时码复核。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-pioneer-digital-audio-tape-deck-d-07" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-400.webp 640w, /assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-800.webp" alt="直播链：无线、监看、时码 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,4 +145,6 @@ source_kind: sourced
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

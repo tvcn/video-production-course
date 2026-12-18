@@ -36,6 +36,7 @@ related:
 - tools.calculator.storage-calculator
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A summit offers one shooting day and needs the recap plus five quote cuts by noon the next day, even if the agenda changes on site. The field conditions are: the agenda may shift on the day and no track may be laid in the main hall. Available resources are about 26000 CNY, 2 schedule slots, 16 shots and 5 crew positions, with a two-minute recap, five quote shorts and one full event photo set as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 16 shots, 2 checks, 5 positions, a 24 hours or less with zero agend
 
 <a href="../../assets/templates/spine-event-recap-2days-record.en.md" download>Download the Project Spine: Two-Day Summit Recap Delivery work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-spine-event-recap-2days-deep-check">
   <img src="/images/diagrams/en/spine-event-recap-2days-check.svg" width="1280" height="720" alt="Project Spine: Two-Day Summit Recap Delivery three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with main-stage speakers, audience reactions and clear quote audio, and step 3 reaches delivery time and agenda-change accuracy at 24 hours or less with zero agenda errors; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/interview-questions/">S
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S127, S142, S123]
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>需要广角、轻便、快速自动对焦或干净画面时，不要用变形镜头。它是有代价的风格选择。本页把「变形」和「裁切」当成两件独立的事：裁切只是切掉上下，变形是横向压缩再还原，所以才有椭圆光斑和横向拉伸。炫光只是副产品，真正要验收的是去挤压后的画面还能不能用。</p>
 <!-- DIAGRAM_START -->
@@ -156,6 +157,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：变形宽银幕：炫光与畸变。 <span class="media-credit">摄影：National Photo Company Collection · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -164,4 +166,6 @@ source_kind: sourced
 - [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

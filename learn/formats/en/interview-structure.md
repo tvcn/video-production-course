@@ -35,6 +35,7 @@ test_context: 'Review setup: public editorial guidance, interview structure and 
 known_failures: 'Known failures: vague questions, single-camera pickups edited as simultaneous coverage, and omitted consent scope. AI imagery, screenshots and staged action must be labelled.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -181,8 +182,6 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp" alt="Licensed stock context photo related to Interview Structure: The Question Matters More (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview Structure: The Question Matters More. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -192,7 +191,6 @@ source_kind: sourced
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-400.webp 640w, /assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp" alt="Licensed stock context photo related to Interview Structure: The Question Matters More (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview Structure: The Question Matters More. <span class="media-credit">Photo: William Murphy · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
-
 
 ## Decision table
 
@@ -218,14 +216,12 @@ Follow these six stages to take "Interview Structure: The Question Matters More"
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
-
 <h2>Sources and method notes</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.</li>
 <li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube Community Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports only the pre-publication platform risk check, not interview craft, camera choices or the composite case.</li>
 </ul>
 <p>Experience note: question rewrites, camera decisions, field records and acceptance recall are reusable TVCN production methods, not claims from one real client. The anonymised composite demonstrates structure only and supplies no identifiable client facts.</p>
+
 <!-- SOURCES_END -->
+

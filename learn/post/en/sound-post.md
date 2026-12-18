@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "Checked through delivery-brief fields, BS.1770 terminology, fictional arithmetic and receiving-chain fault isolation. No client-file measurement, specific software rerun, platform-transcode pass or broadcast certification is claimed."
 known_failures: "Check deliberately for final mixing before premix lock, duplicated bus gain, compliant loudness with excessive true peak, stereo cancellation or swapped channels, master/encode confusion, clipping after platform transcoding, receiver decoding or routing faults, and listening values substituted for written targets."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -164,6 +165,7 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 <figcaption>Stock/documentary context photo, not a test of this page: Sound Post: Final Mix, Masters and the Receiving Chain. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
 
@@ -171,4 +173,6 @@ Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tv
 
 - [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export; not used to confirm version-specific channel behavior, encoder results, loudness compliance or receiver performance. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
+

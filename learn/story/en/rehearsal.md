@@ -35,6 +35,7 @@ sources:
 - S42
 - S16
 
+content_type: practical-guide
 ---
 <p>On-set rehearsal does three things: blocking, prop handoffs, cue points. Do not perform the scene start to finish and spend the emotion; save it for the take.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 join
 
 <a href="../../assets/templates/rehearsal-record.en.md" download>Download the Rehearsal: Block First, Lines Later work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first two passes have no lines, only positions and actions.</li><li><strong>2.</strong> On the third pass, pauses still land on actions.</li><li><strong>3.</strong> The actor can state what they want throughout the scene.</li></ul>
@@ -151,5 +150,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rehearse blocking, not the whole performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

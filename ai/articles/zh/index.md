@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route, ai.models, ai.deliver-export]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "全部页面"
 summary: "按任务线分组的全部 AI 视频页面。"
 lang: zh
@@ -13,10 +16,10 @@ source_url: "https://ai.tvcn.org/articles/"
 legacy_path: "/articles/"
 translation_key: "ai.articles"
 hero_eyebrow: "索引 / AI"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: editorial
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {}
 meta: []
 ---

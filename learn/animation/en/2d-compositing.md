@@ -33,6 +33,7 @@ sources:
 - S62
 - S59
 
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The giveaway is inconsistent line weight and color. Unify stroke width, anti-aliasing and value range before lighting; adjust each layer separately, not with a global filter.</p>
@@ -116,11 +117,7 @@ Recompute: split background, character, foreground and light into 4 layers with 
 
 <a href="../../assets/templates/2d-compositing-record.en.md" download>Download the 2D Compositing: Separate Background, Character, Light work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Compositing is not adding effects.", with "Use four layers: background, character, foreground, light effect." as the first action and "Background, character, foreground, and light are separate layers with clear structure" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -135,8 +132,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: one character layer with a shadow and one background layer. Action: align line and colour, move the shadow from the character layer to the background. Pass signal: blacks match across layers and the seam shows no colour jump. Failure: the shadow stays on the character layer and one action change forces a full redraw. Next: grade each layer separately and re-check the black level.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-corona-virus-fa" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-800.webp" alt="Licensed stock context photo related to 2D Compositing: Separate Background, Character, Light (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,5 +151,6 @@ Read [The Opening Is Too Slow](https://tvcn.org/en/article/method-story-slow/) u
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing aligns line and color first" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing: fix edges, then color, then light" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

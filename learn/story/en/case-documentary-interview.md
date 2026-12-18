@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a two-person team has one day with a community watch repairer to cut a 5-minute documentary using three question sections and two silent sequences to show why he keeps the craft.</p>
@@ -77,8 +78,6 @@ Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second si
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "An interviewee in the 5-minute documentary answers 3 questions at once", with "The answer never lands" as the first action and "Cut the 90 seconds most tied to the current question and keep the rest as backup" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close" and note the date, conditions and observed result while running "Prepare three concrete experience questions: why start, which moment almost made him quit and how he keeps going now, with no leading answer". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close |
 | Failure condition | Symptom: Answers are hard to hear; Cause: Clocks tick inside the shop; Fix: Stop nearby clocks or move to a quiet corner and rerecord. |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-800.webp" alt="Licensed stock context photo related to Case breakdown: a 5-minute documentary built around one interviewee (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 5-minute documentary built around one interviewee. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -118,4 +115,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

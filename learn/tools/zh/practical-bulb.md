@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.prime-lens, tools.tutorial.proxy-create, shoot.lighting.practical-light]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>需要精确重复、长时间拍摄或与影视灯混用时，不要用不可控的家用灯泡。它适合做画面里的实用光源，不适合当主光。本页把「这盏灯能不能用」变成调光、色温、显色三件可观察的事。</p>
 <!-- DIAGRAM_START -->
@@ -157,10 +158,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：实用灯泡：色温与调光。 <span class="media-credit">摄影：Leon Brooks · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列灯泡、调光器与一次室内台灯场景；只讨论「实用灯泡：色温与调光」的选型与使用边界，不含外部实验室测试；不适用于未列品牌、个体品控、保修/租赁合同与安全认证。文中 3200K、30% 与半档为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

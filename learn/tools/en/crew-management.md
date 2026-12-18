@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.davinci-node, tools.deep.deep-ai-toolchain, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -57,8 +58,6 @@ Conclusion:Crew management is not sending a call sheet. It makes everyone know t
 4. Sign-in records insurance status
 5. Change form names affected shots and approver
 6. Two backups and a gear count on wrap day
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Call sheet: one page decides the day</strong></p>
 <p>A call sheet includes call time, address, contact, parking, meals, nearest hospital, weather backup, and each department's call time. Do not write "everyone at 8"; camera, lighting, and makeup need different calls, and one time makes everyone wait.</p><p>Send it 24 hours ahead. Changes go out as a new version at least an hour ahead with "this version governs" in the message. Verbal changes do not count; the set runs on the latest sheet.</p>
@@ -109,16 +108,12 @@ Recompute: send the call sheet 24 hours ahead, log 7:30 call, 8:30 roll and 10:4
 
 <a href="../../assets/templates/crew-management-record.en.md" download>Download the Crew Management: Call Sheet, Sign-In, Wrap, and Ownership work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="tools-crew-management-deep-check">
   <img src="/images/diagrams/en/tools-crew-management-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The call sheet just says "all at 8" and everyone waits on each other", with "Write a separate call time per role and send it 24 hours ahead" as the first action and "Camera, lighting, makeup and talent arrive at their own times with no idle waiting" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -129,8 +124,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 <p>Crew management usually sits in the producer fee: small ¥1,000–3,000/day, mid ¥3,000–8,000/day, large ¥8,000–20,000/day. Skipping production usually doubles the shoot day.</p>
 
 <ul><li>Call sheet 24 hours ahead with address, contact, hospital, weather backup.</li><li>Every risk has a name and backup.</li><li>Key roles have backups.</li><li>Sign-in records insurance status.</li><li>Change form names affected shots and approver.</li><li>Two backups and a gear count on wrap day.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp" alt="Licensed stock context photo related to Crew Management: Call Sheet, Sign-In, Wrap, and Ownership (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +142,6 @@ Read [Producing & Management](https://tvcn.org/en/article/path-producing/) upstr
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Call sheet: one page decides the day" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Roles and ownership: every risk gets a person" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

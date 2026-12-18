@@ -31,6 +31,7 @@ related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, tools.deep.dee
 source_kind: sourced
 test_context: "文案与公式复算：未对存储卡、相机、读卡器或备份系统做写入实测；128GB、200Mbps、10% 预留及三份拷贝均为教学假设，不是市场数据或设备性能报告。"
 known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文件系统、额外音频、封装、可变码率、分段写入、卡速与过热；把 GiB 当 GB 再输入会重复扣容量，预留比例也不等于实测可用空间。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -169,6 +170,7 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 <figcaption>图库/纪实示意，不是本页实测：存储时长计算器：先分清 GB，再排卡。 <span class="media-credit">摄影：Matson Collection · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -178,4 +180,6 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 - [S126] [Rosco：Rosco 滤镜与色纸](https://www.rosco.com/)。官方入口登记于 2026-12-16。用于核对核对色温校正与灯光色纸产品资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20120506085914/http://rosco.com:80/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.knowledge-subtitles.en, ai.start-route.en, ai.models.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI Voice and Voice Cloning Limits: What Is Usable"
 summary: "AI voice saves a recording booth, but delivery, proper-noun pronunciation and cloning consent each need separate checks. Separate TTS, stock voices and human cloning before picking a tool."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/knowledge/ai-voice/"
 legacy_path: "/en/knowledge/ai-voice/"
 translation_key: "ai.knowledge-ai-voice"
 hero_eyebrow: "Tools & models / Tool boundary"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 90-second WAV voice-over, a pronunciation sheet and a rights record.","Time":"40–70 minutes","Cost":"0–100 CNY","Level":"Beginner","Not for":"Celebrity impressions, dialect acting or live agent voice need human talent or dedicated dialogue stacks."}
-meta: ["Tool boundary","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Tool boundary","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Choosing among three voice options
 
@@ -90,7 +93,7 @@ Opening line, numbers and units, brand name and closing call to action. Regenera
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -111,9 +114,9 @@ Common failures are misheard names, dropped numbers and shifted subtitle timing;
 
 ## Worked example
 
-For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.
+For example, record 30 seconds of your own voice, generate 2 synthetic takes of the same 12-word line, and compare pronunciation, pauses and room tone; use the synthetic voice only when all 3 pass and the written consent or platform licence is saved.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [ElevenLabs](https://elevenlabs.io/)
-- [HeyGen](https://www.heygen.com/)
+- [ElevenLabs](https://elevenlabs.io/docs)
+- [HeyGen](https://docs.heygen.com/)

@@ -34,6 +34,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>"Wants recognition" is abstract; "needs that signature by Friday" is playable. Loss must also be concrete: the job, the apartment, someone&#x27;s trust. Abstract desire cannot drive action; specific loss can.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1
 
 <a href="../../assets/templates/want-stakes-record.en.md" download>Download the Want and Stakes: What Does Losing Cost? work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li><strong>2.</strong> The want and the cost happen in the same scene without voice-over.</li><li><strong>3.</strong> Another reader can name exactly what the character fears losing.</li></ul>
@@ -150,5 +149,6 @@ Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the want concrete and the loss visible" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

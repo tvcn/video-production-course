@@ -34,6 +34,7 @@ test_context: 复核环境：Windows 11 工作站；Sony FX3 / Canon R5 公开�
 known_failures: 已知失败：不同机型菜单/固件差异；现场色温与监视器未校准会导致误判。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>开机前走一遍现场：电线有没有绊人的路径、灯架有没有配重、高处有没有固定点、道路有没有封闭和反光衣。每个风险写一个负责人和一个停止拍摄的条件。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [现场安全：风险评估、许可、收工](https://shoot.tvcn.org/article/deep-set-safety/)。
 
@@ -158,5 +160,7 @@ source_kind: sourced
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先保人，再保镜头」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

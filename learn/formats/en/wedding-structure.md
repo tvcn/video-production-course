@@ -39,6 +39,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A wedding film starts from what happened today: one morning action, two separate preparations, the ceremony whole, the first embrace after. One action per section, not equal coverage of every ritual.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: two-camera coverage with 0 gaps, 40 seconds of audible vows and 
 
 <a href="../../assets/templates/wedding-structure-record.en.md" download>Download the Wedding Film Structure: Ceremony Before Style work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A wide master covers the ceremony without gaps.</li><li><strong>2.</strong> Vows run complete without slow motion or music cuts.</li><li><strong>3.</strong> At least one quiet reaction shot exists, not a posed smile.</li></ul>
@@ -139,8 +138,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Vows recorded complete</li><li>Ring exchange covered</li><li>Parents' reactions captured</li><li>Camera not blocking the aisle</li><li>One lav per partner</li><li>Independent recorder at the front</li><li>One quiet moment found</li><li>That moment has action and relationship</li><li>Preparation under one third</li><li>Music never covers vows</li></ul><p>A wedding film does not prove how much you covered; it proves you saw how two people care for each other.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-bbc-radio-outside-broadcasts-4979728292" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-400.webp 640w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-800.webp" alt="Licensed stock context photo related to Wedding Film Structure: Ceremony Before Style (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Wedding Film Structure: Ceremony Before Style. <span class="media-credit">Photo: Amanda Slater from Coventry, West Midlands, UK · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,13 +164,10 @@ Follow these six stages to take "Wedding Film Structure: Ceremony Before Style" 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
-
 ## References and further reading
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use the actions of the day, not dress still lifes" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

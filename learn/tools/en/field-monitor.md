@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.field-recorder, tools.workflow.first-shoot-day, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>If the delivery only needs the camera screen, do not add a monitor for "professional look." It adds weight, cables and another power failure point. This page turns "does the screen look right" into three checkable things: standard brightness, the waveform, and a monitoring LUT.</p>
 <!-- DIAGRAM_START -->
@@ -154,10 +155,13 @@ The template has a condition sheet, brightness/waveform/LUT calibration log, fai
 <figcaption>Stock/documentary context photo, not a test of this page: Field Monitor: Brightness, Scopes, LUT. <span class="media-credit">Photo: Joe Haupt from USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Waveform: Exposure You Can Measure](https://shoot.tvcn.org/en/article/waveform/) downstream and [LED Panel: CRI and Brightness](https://tools.tvcn.org/en/article/led-panel/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed brightness, grey card and monitoring LUT, once outdoors; it covers the selection and use limits of "Field Monitor: Brightness, Scopes, LUT", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Brightness and nits values are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

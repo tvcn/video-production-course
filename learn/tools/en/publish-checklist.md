@@ -38,6 +38,7 @@ sources:
 - S29
 - S28
 
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -190,6 +191,7 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 <figcaption>Stock/documentary context photo, not a test of this page: Twelve Checks Before Publishing: Do Not Lose the Last Hour. <span class="media-credit">Photo: W.carter · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Delivery Specs](https://tools.tvcn.org/en/article/delivery-specs/) sideways.
 
@@ -202,4 +204,6 @@ Read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Source-registry access date 2026-11-27. Used to check loudness and true-peak measurement terminology in "Then check the file"; the client or platform must supply the target value. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check picture, frame-rate, bitrate and audio-codec items; it is not a universal specification for every platform. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Source-registry access date 2026-11-26. Supports the instruction to verify QC and delivery requirements for the actual destination; Netflix specifications do not directly apply to ordinary online releases. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

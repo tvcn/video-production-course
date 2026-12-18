@@ -30,6 +30,7 @@ related: [main.path.path-career, main.path.path-distribution, context.literacy.m
 source_kind: "experience"
 test_context: "This page teaches outdoor recording. Wind descriptions, distances, test durations, gain settings and listening outcomes are teaching assumptions, with no device measurements or uniform wind-protection standard."
 known_failures: "Gusts, capsule direction, clothing rub, wireless interference and handling noise change results. Denoise cannot guarantee recovery of masked speech; unintelligible key words require pickups or revised content."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Wind noise is not one "rushing" sound. Identify whether <strong>wind hits the microphone</strong>, or whether <strong>clothing, supports and wireless links</strong> create noise. Make one change at a time through <strong>wind protection, position and clothing isolation</strong>. Monitor on <strong>headphones</strong> and retain test files. Post may treat usable audio only; dialogue swallowed by wind needs a pickup or rewrite, not music or denoise as cover.</p>
@@ -162,10 +163,13 @@ Experience page. An AI-assisted desk review of the page Wind Noise Outside check
 <figcaption>Stock/documentary context photo, not a test of this page: Wind Noise Outside. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Field Recorder: 32-Bit Is Not Magic](https://tools.tvcn.org/en/article/field-recorder/) downstream and [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) sideways.
 
 ## Experience note
 
 There are no external sources. The method draws on four anonymous exterior interview and talking-head reviews using lav or shotgun microphones with on-set monitoring. It covers microphones, wind protection, position, clothing and pickup decisions only, excluding wind-speed measurements, equipment comparisons, post-recovery guarantees and high-risk environment work.
+
 <!-- SOURCES_END -->
+

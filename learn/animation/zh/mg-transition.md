@@ -32,6 +32,7 @@ sources:
 - S59
 - S62
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>动态图形转场不是加一个花哨划像。它要把上一段的信息带到下一段：一个圆变成图表、一条线变成时间轴、一个词拆成新词。转场结束，观众应该多知道一件事。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“转场不能掩盖结构问题”，优先动作是“选一个形状：圆变方、线变箭头。”，验证时看“转场前后是同一个形状在变形，不是硬切。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“选一个形状：圆变方、线变箭头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一个圆和一个方块。动作：先写一句从圆变到方，再用一个形状补间实现。通过信号：转场过程能看出圆如何变成方，带出信息。失败现象：用白闪或预设推拉遮过去，转场不说明任何关系。下一步：删掉白闪，重写从什么变到什么，再做补间。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-800.webp" alt="图形转场：形状接形状 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -141,5 +138,6 @@ sources:
 
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「转场要“带信息”，不是遮丑」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

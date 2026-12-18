@@ -35,6 +35,7 @@ sources:
 - S42
 - S16
 - S10
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A group scene is chaotic not because there are many people but because power is unclear. Draw a gaze map: who wants to speak, who blocks, who watches. Every position and look answers those three questions.</p>
@@ -108,11 +109,7 @@ Worked example: a 4 minute scene with 5 characters averages 48 seconds each; blo
 
 <a href="../../assets/templates/ensemble-scene-record.en.md" download>Download the Ensemble Scene: Give Everyone a Task work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Ensemble is not equal dialogue.", with "Give each person an action and a goal: find keys, avoid a call, wait for someone" as the first action and "Everyone in frame has an action and a goal; nobody stands empty" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -127,8 +124,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give each person an action and a goal:" and "Fill one page before rolling so nobody stands". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-nightschool-films-production-still" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nightschool-films-production-still-400.webp 640w, /assets/media/derived/photo-story-nightschool-films-production-still-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nightschool-films-production-still-800.webp" alt="Licensed stock context photo related to Ensemble Scene: Give Everyone a Task (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/artic
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ensemble scenes start with who watches whom" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

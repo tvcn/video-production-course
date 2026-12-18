@@ -36,6 +36,7 @@ sources:
 - S41
 - S42
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Rewrite by deleting explanation first, then adding one visible action; often they are the same fix.</p>
@@ -109,11 +110,7 @@ Worked example: a 4 minute draft cut to 3 minutes removes 25% of runtime; a 90 p
 
 <a href="../../assets/templates/rewrite-pass-record.en.md" download>Download the Rewrite: Delete the Explanation, Add the Action work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Rewrite: Delete the Explanation, Add the Action"", with "Search for "because," "so," and "feels"; delete every hit." as the first action and "The page has no "because," "so," or "feels" explaining the action" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -143,5 +140,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

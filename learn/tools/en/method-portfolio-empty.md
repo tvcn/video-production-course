@@ -35,6 +35,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>Do not wait for a big project. Choose three films you can actually finish: a 60-second portrait, a 30-second product, a 15-second event. For each, state your role, gear and deliverable.</p>
 <!-- DIAGRAM_START -->
@@ -136,8 +137,6 @@ Failure contrast: If step 2 uses a different parameter set for each film, qualit
 
 <a href="../../assets/templates/method-portfolio-empty-record.en.md" download>Download the You Have No Portfolio work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li><li>Apply the You Have No Portfolio check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Have No Portfolio exercise so another person can repeat it.</li></ul>
@@ -159,8 +158,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Three complete films, not a reel</li><li>One ability per film</li><li>All three point at one niche</li><li>One page, five items per case</li><li>Brief and constraint written</li><li>Key decision written</li><li>Result written</li><li>One mistake written</li><li>Two comparison images</li><li>Three formats per case</li></ul><p>A portfolio does not prove how much you shot; it proves you can finish three films inside constraints.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-400.webp 640w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-800.webp" alt="Licensed stock context photo related to You Have No Portfolio (not a test of this page)" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Have No Portfolio. <span class="media-credit">Photo: Tom Page · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -174,5 +171,6 @@ Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no portfolio, make three small signed deliverables" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
 

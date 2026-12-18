@@ -32,6 +32,7 @@ related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color
 test_context: "2026-11-28 布局方法复核：用五米乘四米教学房间检查坐标、净通道、人物遮挡、视线落点和机位可达性。全部尺寸为教学设定；没有对真实房间、家具、镜头或摄影机进行实测，也不据此承诺画面尺度。"
 known_failures: "已知失败：只记道具不记位置；家具移动后沿用旧机位；把门宽当净通道；人物站起来后遮挡关系改变；机位或灯具侵入通道；视线只写‘看门口’而没有起点和落点；用俯视图代替目标画幅回放。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -169,6 +170,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -177,4 +179,6 @@ verified: 2026-11-28
 - [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -31,8 +31,8 @@ review_due: '2027-05-29'
 sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>Place the COB light 1.5 m from the subject, add a 90 cm soft box, and check the face at 50% brightness on the camera monitor before shooting.</p>
 <p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from "90 cm softbox, one meter from the face, 50% power" and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
 <!-- DIAGRAM_START -->
@@ -155,8 +155,6 @@ Experience page. An AI-assisted desk review of the page COB Light: One Source, O
   <figcaption>Three COB light checks: power and dimming, colour temperature and rendering, and the hot spot after adding a modifier.</figcaption>
 </figure>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-pocket-cinema-camera-4k-3" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-800.webp" alt="Licensed stock context photo related to COB Light: One Source, One Soft Box (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: COB Light: One Source, One Soft Box. <span class="media-credit">Photo: Wikimedia Commons contributor · CC-BY-SA-4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -169,5 +167,5 @@ Experience page. An AI-assisted desk review of the page COB Light: One Source, O
 - [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

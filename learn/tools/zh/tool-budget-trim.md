@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：短片预算从 10 万元被砍到 9 万元时，需要在 30 分钟内列出减 1 万元的 3 项优先削减项，并保证安全、保险和后期费用不被砍。</p>
@@ -76,8 +77,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“预算削减工具中削减额加总超出 10,000 元”，优先动作是“第 3 档又加 1 笔”，验证时看“退回第 3 档把削减额降到累计 10,000 元”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“目标削减额 10,000 元、新预算 90,000 元”作为第一项，配合“先在预算表标出 4 类保护项：安全、保险、后期、应急，锁定合计金额不参与削减。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 目标削减额 10,000 元、新预算 90,000 元 |
 | 失效条件 | 症状：削减额算错；原因：3 项相加写成 9,500；修复：逐项重加并核对到 10,000 元。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-400.webp 640w, /assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-800.webp" alt="预算削减工具：砍 10% 时先动哪 3 项 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：预算削减工具：砍 10% 时先动哪 3 项。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

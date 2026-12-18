@@ -34,6 +34,7 @@ test_context: 复核环境：Windows 11 工作站；Sony FX3 / Canon R5 公开�
 known_failures: 已知失败：不同机型菜单/固件差异；现场色温与监视器未校准会导致误判。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>灯光风格不是套预设。先定光比：人脸亮部与暗部差几档；再定方向：主光从哪来；最后定颜色：暖、冷还是混合。三项定下来，风格才可复制。</p>
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：灯光风格：柔、硬、自然。 <span class="media-credit">摄影：AiClassEland at English Wikibooks · CC BY SA 2.5 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [调色：先统一，再风格](https://post.tvcn.org/article/color/)，横向读 [访谈布光：窗光、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)。
 
@@ -160,5 +162,7 @@ source_kind: sourced
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「风格先写“光比”，再写“颜色”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+
 

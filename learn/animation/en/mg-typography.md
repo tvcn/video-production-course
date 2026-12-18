@@ -39,6 +39,7 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
   asset licenses need separate checks.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The usual mistake is every letter flying, spinning and morphing while nobody finishes reading. Give the line enough hold time, then animate the entrance: under 0.3 seconds in, at least 1.5 seconds hold.</p>
@@ -122,11 +123,7 @@ Recompute: make a still version readable at phone width, then add 6 frames of en
 
 <a href="../../assets/templates/mg-typography-record.en.md" download>Download the Motion Typography: Read, Then Move work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Type is not decoration.", with "Make a static version and check it at phone width." as the first action and "The static version reads at phone width and the longest line stays in frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -154,5 +151,6 @@ Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/
 
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "MG typography: grid first, animation second" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Type animation is readable before beautiful" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

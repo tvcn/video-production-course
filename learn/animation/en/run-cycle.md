@@ -36,6 +36,7 @@ sources:
 - S62
 - S59
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The key is not how high the leg lifts but when the foot lands and when the body is lowest. Mark contact and airborne frames, then in-between; a wrong contact makes the whole cycle slide.</p>
@@ -106,11 +107,7 @@ Recompute: draw 4 frames, keep the centre of gravity within 1 head height, and p
 
 <a href="../../assets/templates/run-cycle-record.en.md" download>Download the Run Cycle: Feet and Center of Gravity work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Running is not fast walking.", with "Draw four key poses: contact, down, passing, airborne." as the first action and "All four key poses read: contact, down, passing, airborne." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,5 +136,6 @@ Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tv
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Run cycles start at the contact frame" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

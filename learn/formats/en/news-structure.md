@@ -37,6 +37,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A news open shows what happened, then verification: who confirmed it, when, and what is still unknown. End with impact and next step. Keep only background needed to explain this event; do not start with a history lecture.</p>
 <!-- DIAGRAM_START -->
@@ -108,8 +109,6 @@ Final decision: 3 beats each answering 1 question, 1 checkable source in verific
 
 <a href="../../assets/templates/news-structure-record.en.md" download>Download the News Structure: Scene First, Verification Second work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first five seconds are scene footage or sound, not an anchor talking.</li><li><strong>2.</strong> Verification names a source, time, and checkable record.</li><li><strong>3.</strong> Secondhand footage is corner-labeled so viewers can tell.</li></ul>
@@ -137,8 +136,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Time, place, people within ten seconds</li><li>One verifiable detail</li><li>First-hand material first</li><li>Second-hand images labeled</li><li>Screenshots keep publish time</li><li>At least two independent sources</li><li>Anonymous source explained</li><li>Fact separated from judgment</li><li>No sentimental music judging</li><li>Correction path before publishing</li></ul><p>News is not about who shoots harder; it is about who puts what they can verify first.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-400.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-800.webp" alt="Licensed stock context photo related to News Structure: Scene First, Verification Second (not a test of this page)" width="1280" height="859" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: News Structure: Scene First, Verification Second. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -156,5 +153,6 @@ Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.o
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scene, verification, impact: one question per section" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

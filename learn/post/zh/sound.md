@@ -34,6 +34,7 @@ sources:
 test_context: "复核方式为逐层检查操作条件与验收动作；例子采用虚构 45 秒片段、24 fps 和 48 kHz 演算，未声称客户试映、观众数据或特定软件实机复跑。"
 known_failures: "需主动检查：音乐掩盖辅音、降噪后人声金属化、环境声在切点归零、房间声音色不一致、无音乐版结构散、仅声音顺序混乱。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -158,6 +159,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：声音：先对白，再音乐。 <span class="media-credit">摄影：bekassine... · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)，横向读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)。
 
@@ -165,4 +167,6 @@ verified: 2026-11-28
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度、真峰值与对白可懂度；不用于证明音乐平衡、降噪强度或本例的创意决定。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段、自动化和混音操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
+

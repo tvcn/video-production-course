@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-continuity-check.en, ai.drama-edit.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Build a character reference pack that survives sixteen shots"
 summary: "Generating many faces is easy. Making the last face resemble the first is the job. Replace a vague description with visible anchors, a master reference and a repeatable consistency test."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/character/"
 legacy_path: "/en/drama/character/"
 translation_key: "ai.drama-character"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"Per character: 6–10 selected references, one versioned character card, a 3×3 consistency test and a rights record.","Time":"2–4 hours","Cost":"¥0–80 planning allowance","Level":"Beginner; patience required","Not for":"Using a celebrity or an unauthorised real person's likeness for commercial work. This workflow does not provide that method."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: lock identity before producing shots
 
@@ -201,7 +204,7 @@ Using the same approved master reference and character card, create a labeled 3�
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

@@ -33,6 +33,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>不要等大项目。选三个你真正能完成的小片：一个 60 秒人物、一个 30 秒产品、一个 15 秒活动。每个都写清你负责什么、用什么拍、交付了什么。</p>
 <!-- DIAGRAM_START -->
@@ -166,6 +167,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：没有作品集。 <span class="media-credit">摄影：Tom Page · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [示波器：黑位、白位、肤色](https://post.tvcn.org/article/scopes/)，横向读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)。
 
@@ -174,5 +176,7 @@ sources:
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没有作品，就先做“可署名的三个小交付”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「没有客户，也能做出可被信任的作品集」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
+
 

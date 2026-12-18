@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.nd-calculate, tools.calculator.nd-calculator, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了「团队感」提前上复杂存储。本页把「共享是否安全」拆成权限、冲突和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -156,10 +157,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：NAS：团队共享。 <span class="media-credit">摄影：Le Martel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [项目结构：文件夹比软件重要](https://post.tvcn.org/article/project-structure/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列 NAS 配置、用户组与一次恢复演练；只讨论「NAS：团队共享」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 7–30 天与 2.5GbE 为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

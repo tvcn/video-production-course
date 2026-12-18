@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.davinci-node, tools.deep.deep-ai-toolchain, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -126,8 +127,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“通告只写「全体 8 点」，各岗位互相等”，优先动作是“按岗位写不同到场时间，提前 24 小时发”，验证时看“摄影、灯光、化妆、演员按各自时间到场，不空等”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“通告写全体 8 点，摄影到场灯没架、演员没到：所有人同一集合时间，没有分工种错峰；修复：按工种重排通告：摄影灯光 7:30、化妆 8:30、演员 9:00、开机 9:30。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“通告单提前 24 小时，含地址/联系人/医院/天气备用。”作为第一项，配合“开机前按工种错峰排通告：摄影/灯光先到、化妆与演员随后、场地开门时间提前确认。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -137,8 +136,6 @@ source_kind: sourced
 <p>剧组管理成本通常含在制片费里：小微项目 ¥1,000–3,000/天，中型 ¥3,000–8,000/天，大型 ¥8,000–20,000/天。省掉制片的结果，通常是拍摄日多花一倍。</p>
 
 <ul><li>通告单提前 24 小时，含地址/联系人/医院/天气备用。</li><li>每个风险有名字和备选。</li><li>关键岗位有备份。</li><li>签到表含保险状态。</li><li>变更表写影响镜头和批准人。</li><li>收工当天有两份备份和清点报告。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp" alt="剧组管理：通告、签到、收工与责任 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,5 +154,6 @@ source_kind: sourced
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「通告单：一张纸决定当天」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「角色与责任：每个风险都要有人」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-post, post.article.post-archive-lto-verify, post.article.post-proxy-crash-recovery]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -143,8 +144,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“同步后口型仍差半帧”，优先动作是“手动逐句对齐并记录偏移，不整体移动整条素材”，验证时看“抽查 3 个说话镜头，偏移都在 1 帧内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“目录树与 README 写清帧率、分辨率与色彩空间”作为第一项，配合“**建项目与命名规范**：拿到卡后先不打开剪辑软件，按“项目_日期_机位_卡号_卷号”建文件夹，原始素材放 01_RAW 并设为只读；工作文件、代理、音频、图形”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -174,5 +173,6 @@ source_kind: sourced
 - [S111] [DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于DaVinci Resolve 培训：剪辑、调色、音频与交付流程。不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 方法说明：Frame.io 博客与 DaVinci Resolve 培训资料用于核对代理、协作、交付与归档流程；软件版本和功能以当前安装版本说明为准。 本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果。
+
 <!-- SOURCES_END -->
 

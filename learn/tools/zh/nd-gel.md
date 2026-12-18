@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.night-practical, tools.capability.nle-compare, shoot.camera.nd-filter]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>需要精确、可重复的减光时，用镜头 ND 或电子 ND，不要靠灯前色纸猜档位。色纸适合调色温和氛围，不适合当计量工具。本页把「贴哪张、贴哪里」变成三件可观察的事。</p>
 <!-- DIAGRAM_START -->
@@ -151,10 +152,13 @@ CTO/CTB 是校色温的，ND 是减亮度的，两者作用在不同维度。色
 <figcaption>图库/纪实示意，不是本页实测：灯光色纸：CTO、CTB、ND。 <span class="media-credit">摄影：Kreuzschnabel · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [旅拍轻装](https://tvcn.org/article/tool-card-travel-kit/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列色纸、灯具与一次窗光混合场景；只讨论「灯光色纸：CTO、CTB、ND」的选型与使用边界，不含外部实验室测试；不适用于未列品牌、个体品控、保修/租赁合同与安全认证。文中 1/4、两片等为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

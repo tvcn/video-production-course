@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.nas, tools.tutorial.nd-calculate, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For long interviews, extreme low light or professional audio, a mirrorless body is a compromise; use an actively cooled camera or camcorder. Do not hide overheating behind "cinematic." This page splits mirrorless video into three independent self-tests, each with its own verdict.</p>
 <!-- DIAGRAM_START -->
@@ -159,10 +160,13 @@ Experience page. An AI-assisted desk review of the page Mirrorless for Video: He
 <figcaption>Stock/documentary context photo, not a test of this page: Mirrorless for Video: Heat, Rolling Shutter, Crop. <span class="media-credit">Photo: AnonymousUnknown author · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Video Assist: Playback on Set](https://tools.tvcn.org/en/article/video-assist/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mirrorless body, 4K 25p/60p and one indoor and one outdoor session; it covers the selection and use limits of "Mirrorless for Video: Heat, Rolling Shutter, Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The thirty minutes and minute twenty figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S57
 - S35
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>拷卡不是拖进文件夹就完。用校验和工具核对源卡与目标盘，生成一份清单；三份副本分别放在机身、现场盘和离线盘。没有校验和的“拷贝完成”不算备份。</p>
@@ -97,8 +98,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“素材站不是剪辑台。不要在现场盘上直接剪”，优先动作是“现场设一张桌子：读卡器、SSD、笔记本、标签。”，验证时看“现场有读卡器、SSD、笔记本和标签的工作台。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“现场设一张桌子：读卡器、SSD、笔记本、标签。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -118,8 +117,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-400.webp 640w, /assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios-800.webp" alt="素材车：现场拷卡与命名 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：素材车：现场拷卡与命名。 <span class="media-credit">摄影：Josephenus P. Riley · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -137,5 +134,6 @@ sources:
 
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「素材站先做“校验和”，再做“三份”」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

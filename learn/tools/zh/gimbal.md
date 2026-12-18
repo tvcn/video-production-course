@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>稳定器先调平再开机；电机一直在救不平衡，画面就会抖，电池也撑不住。稳定器不是拿来"抵消"一台没调好的机器——电机越用力，画面越抖、电掉得越快。本页用开机听电机和走十米直线两个动作，把"调平"和"步伐"分开验收。</p>
 <!-- DIAGRAM_START -->
@@ -157,10 +158,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：稳定器：平衡与步伐。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [旅拍轻装](https://tvcn.org/article/tool-card-travel-kit/)，下游读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列稳定器与完整配置、室内外各一次；只讨论「稳定器：平衡与步伐」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中十米直线与电机嗡鸣是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

@@ -38,6 +38,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>The first five seconds must show what "finished" looks like, or the viewer cannot decide whether to learn. Then state the starting point and prerequisites before step one; each step solves one problem.</p>
 <!-- DIAGRAM_START -->
@@ -173,8 +174,6 @@ Say the one action out loud, show the final file in ten seconds, then name the p
 <ul><li>Finished result in ten seconds</li><li>One problem, one lesson</li><li>Pass condition stated up front</li><li>One action and one setting per step</li><li>Clear close-up or screen capture</li><li>Key number held for three seconds</li><li>Complete run before breakdown</li><li>Cause and effect never cut</li><li>Self-check at the end</li><li>Checklist or settings sheet provided</li></ul><p>A tutorial succeeds when the viewer can produce a checkable result after the video ends.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp" alt="Licensed stock context photo related to Tutorial Structure: One Problem, One Skill (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Tutorial Structure: One Problem, One Skill. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -201,13 +200,10 @@ Follow these six stages to take "Tutorial Structure: One Problem, One Skill" fro
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/explainer/) — decide what can be generated and label generated shots.
-
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Show the result before the steps" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

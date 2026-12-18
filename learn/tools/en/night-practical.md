@@ -34,6 +34,7 @@ sources:
 - S23
 - S29
 - S25
+content_type: practical-guide
 ---
 <p>In a practical-lit night scene, keep lamps and windows colored, not blown to white. Lift the face half a stop with a small fill or wall bounce and leave the rest to post; control noise on set rather than fixing it later.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: the practical holds 30 percent without clipping, 10 seconds of p
 
 <a href="../../assets/templates/night-practical-record.en.md" download>Download the Night Practical: Balance the Lamp work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The practical in frame sits near 30 percent without blowing out.</li><li><strong>2.</strong> The face is filled from the side, not flat frontal light.</li><li><strong>3.</strong> The background stays dark and does not become daytime.</li></ul>
@@ -135,8 +134,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Practical → baseline → fill → separation.</strong> Find the location light, set exposure baseline, fill face or action, then separate the outline. Follow the order; do not rig a big lamp first.</p><p>Draw a light plot for every night scene: where the practical is, where the person is, where fill is, where separation is. The drawing outlasts memory when the camera moves.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-filming-at-the-caff-florian-venice-231397094" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-400.webp 640w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp" alt="Licensed stock context photo related to Night Practical: Balance the Lamp (not a test of this page)" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Night Practical: Balance the Lamp. <span class="media-credit">Photo: KlipschFan · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -154,5 +151,6 @@ Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect highlights, then lift the shadows" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

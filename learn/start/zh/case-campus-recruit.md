@@ -35,6 +35,7 @@ related:
 - post.article.post-roughcut-notes-batch
 - tools.guide.buy-camera-cine
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 招生片要经得起考生和家长对照真实课堂的检验，所以拍摄必须服从实训室的安全规程。 现场条件写着：拍摄不能影响正常教学且实训设备须按规程操作；现有资源约 22000 元预算、5 次排期、20 条镜头和 5 个岗位，最终交付是3 分钟招生片与 6 条专业介绍短片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-opening-5pages/">短片开场前 5 页：让观众 90 秒内知道跟谁走</a>；<a href="https://post.tvcn.org/article/post-roughcut-notes-batch/">粗剪反馈整理：把 50 条意见合并成 10 个决策</a>；<a href="https://tools.tvcn.org/article/buy-camera-cine/">购买电影机：别把“能拍”当成“能交”</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

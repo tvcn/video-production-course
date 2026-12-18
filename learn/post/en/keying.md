@@ -32,6 +32,7 @@ deep_minutes: 9
 sources: [S106, S110, S111]
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Keying starts with the edge, then color. If the edge is mushy, grading cannot save it.</p>
@@ -107,11 +108,7 @@ Recompute: key in 2 passes and add 1 to 2 pixels of feather; all 3 edge types (h
 
 <a href="../../assets/templates/keying-record.en.md" download>Download the Keying: Edge First, Color Second work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Hair turns into a hard block and fine strands disappear", with "Raise matte detail and roto fine strands separately" as the first action and "At delivery size hair edges have no hard cut or jagged line." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -124,7 +121,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Hair, fingers, and transparent edges show no hard cut or jagged line.</li><li><strong>2.</strong> The edge tracks through motion without jitter or drift.</li><li><strong>3.</strong> At delivery size there is no green spill or black fringe.</li></ul>
 
 <ul><li>Hair, fingers, and transparent edges show no hard cut or jagged line.</li><li>The edge tracks through motion without jitter or drift.</li><li>At delivery size there is no green spill or black fringe.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Keying: Edge First, Color Second"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
@@ -141,8 +137,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Keying: Edge First, Color Second checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-post-cmx-img-9561" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cmx-img-9561-400.webp 640w, /assets/media/derived/photo-post-cmx-img-9561-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cmx-img-9561-800.webp" alt="Licensed stock context photo related to Keying: Edge First, Color Second (not a test of this page)" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,6 +155,5 @@ Experience page. An AI-assisted desk review of the page Keying: Edge First, Colo
 - [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
 - [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

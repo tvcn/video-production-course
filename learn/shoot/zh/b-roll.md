@@ -34,6 +34,7 @@ sources:
 - S53
 test_context: "复核方式：公开设备资料与本页拍摄流程对照；未新增客户素材或现场实测。原话、镜头数量和时间预算均为明确标注的流程演算示例。"
 known_failures: "已知失败：动作不可重演；焦点或遮挡使细节不可用；环境声含突发噪声；镜头可能暗示未经证实的事实。"
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -211,6 +212,7 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 <figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [剪辑节奏：毛边与共同倒计时](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [拍摄清单：写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)。
 
@@ -221,4 +223,6 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及制作术语；不是 B-roll 清单教程，不验证本文时间预算。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景；不是独立素材测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

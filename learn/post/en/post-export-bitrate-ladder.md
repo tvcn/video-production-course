@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Export bitrate ladder: keeping three versions of one film sharp, Export ladder: one master plus three platform versions, bitrate set at 80% of platform ceiling, and vertical reframed deliberately instead of center-cropped. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: 1080p ceiling 15Mbps, 720p ceiling 8Mbps, 60-second 50Mbps master. R
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Export bitrate ladder: keeping three versions of one film sharp step 1: Make the master: export a ProRes 422 or 50Mbps-plus H.264 master with drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Make the master: export a ProRes 422 or 50Mbps-plus H.264 master with one frame of silent head, the source for every platform version." and note the date, conditions and observed result while running "Make the master: export a ProRes 422 or 50Mbps-plus H.264 master with one frame of silent head, the source for every platform version.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

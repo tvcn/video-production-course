@@ -36,6 +36,7 @@ related:
 - main.case.case-food-composite
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The most common delivery rejection is loudness rather than picture, so target, measurement and gain offset must be calculated together. The field conditions are: dialogue clarity cannot change and only linear gain plus light limiting are allowed. Available resources are about 0 CNY, 1 schedule slots, 8 shots and 2 crew positions, with a platform master with a loudness report as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 8 shots, 1 checks, 2 positions, a target within 1 LUFS and peak at 
 
 <a href="../../assets/templates/loudness-delivery-calculator-record.en.md" download>Download the Platform Loudness and True-Peak Calculator work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="tools-loudness-delivery-calculator-deep-check">
   <img src="/images/diagrams/en/loudness-delivery-calculator-check.svg" width="1280" height="720" alt="Platform Loudness and True-Peak Calculator three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with meeting integrated loudness and staying below true-peak ceiling, and step 3 reaches integrated loudness and true-peak offset at target within 1 LUFS and peak at or below -1 dBTP; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/child-actors/">Directin
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

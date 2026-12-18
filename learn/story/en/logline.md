@@ -35,6 +35,7 @@ sources:
 test_context: "Review setup: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing."
 known_failures: "Known failures: public case data is incomplete; platform specs and length limits change; re-verify per project."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -105,8 +106,6 @@ Write five "who wants what" lines
 
 ## Worked example
 
-Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
-
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Write five "who wants what" lines | The sentence has a specific person, a specific want, and a specific obstacle |
@@ -135,16 +134,12 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 <a href="../../assets/templates/logline-record.en.md" download>Download the The One-Line Story: Who Wants What, and What Stands in the Way work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="story-logline-deep-check">
   <img src="/images/diagrams/en/story-logline-check-en.svg" width="1280" height="720" alt="The One-Line Story: Who Wants What, and What Stands in the Way — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The One-Line Story: Who Wants What, and What Stands in the Way"", with "Write five "who wants what" lines" as the first action and "The sentence has a specific person, a specific want, and a specific obstacle" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -155,8 +150,6 @@ The typical failure on this page is "State without a want.** "A girl is lonely" 
 - The sentence has a specific person, a specific want, and a specific obstacle.
 - A stranger can repeat it after hearing it once.
 - The sentence suggests at least three concrete images.
-
-
 
 <figure class="article-photo" data-media-id="photo-story-screenwriting" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-400.webp 640w, /assets/media/derived/photo-story-screenwriting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-800.webp" alt="Licensed stock context photo related to The One-Line Story: Who Wants What, and What Stands in the Way (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -178,5 +171,6 @@ Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstr
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Why this sentence comes first" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three parts" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

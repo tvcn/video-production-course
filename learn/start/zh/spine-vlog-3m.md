@@ -27,12 +27,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S102, S98]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.playbook.spine-product-15s, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 个人、3 天、1 台手机/相机、180 秒旅行 Vlog、6 段结构 10+30+40+45+35+20 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -209,8 +208,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.pla
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“相机与手机日期设置不同”，优先动作是“每天拍 3 秒屏幕日期作参照，剪辑时以参照为准”，验证时看“每段素材能查到拍摄日期与地点”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败现象：同一段 S04 的相机文件比手机文件早 47 分钟，场记日期无法对应。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 10+30+40+45+35+20 秒相加为 180 秒”作为第一项，配合“出发前写清 6 段结构：10 秒出发、30 秒路上、40 秒到达、45 秒夜行、35 秒清晨、20 秒回程，每天只安排 2 段拍摄。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -247,4 +244,6 @@ related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.pla
 - [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

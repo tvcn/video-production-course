@@ -30,6 +30,7 @@ related: [tools.guide.audio-noise-fix, tools.audio.audio-position, shoot.camera.
 sources:
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>只需一支领夹进相机时，接口盒是多余环节；先解决麦距和增益。不要用设备数量替代录音基本功。本页把「增益够不够」和「底噪能不能接受」当成两件独立的事：增益不够，小声对白推不上去；增益够了但底噪大，推上去全是嘶声。两项要一起看，才知道这支接口能不能录你要的声音。</p>
 <!-- DIAGRAM_START -->
@@ -166,10 +167,13 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：音频接口：输入与增益。 <span class="media-credit">摄影：Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)。
 
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「选型先看什么」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

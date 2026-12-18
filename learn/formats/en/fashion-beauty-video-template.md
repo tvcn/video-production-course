@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.food.food-video-breakdown, formats.food.food-video-structure, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -63,10 +64,6 @@ source_kind: sourced
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
 The typical failure on this page is "The product appears before any texture or body action, so the film opens on a pack shot The Material and Movement beats were swapped for the Product beat Shoot the six rows in order; hold the product until the Product ro". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Fashion & Beauty Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Fashion & Beauty Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
 
 <h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the light change has at least two takes, and raw lip or fabric texture is preserved. Anything missing is a next-day pickup, not a job for the beauty filter.</p></p><h2>Check</h2><ul><li>One row per beat; material and attitude stay separate.</li><li>Picture names lip texture, fabric and light direction, not "premium."</li><li>Sound names application and ambience with a separate backup.</li><li>Pass line is judgeable, e.g. "lip texture visible in close-up."</li><li>Shoot the light-dependent row first.</li><li>Archive the sheet with raw texture footage at wrap.</li></ul>
@@ -75,10 +72,6 @@ The typical failure on this page is "The product appears before any texture or b
 ## Reusable output
 
 <a href="../../assets/templates/fashion-beauty-video-template-record.en.md" download>Download the fashion beauty video template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-800.webp" alt="Licensed stock context photo related to Fashion &amp; Beauty Template: One Sheet to Shoot (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -103,5 +96,6 @@ Read [Likeness, Location, and Minors: What a Release Must Say](https://context.t
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

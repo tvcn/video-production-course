@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.corporate.corporate-video-structure, formats.corporate.corporate-video-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -43,8 +44,6 @@ source_kind: sourced
   <figcaption>Diagram: time, beat, picture, sound, and job aligned in five columns.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -59,37 +58,17 @@ Follow these six stages to take "Corporate Video Breakdown: Six Beats in Practic
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
-
 ## Start with the answer
 
 Task:Follow the order and keep a checkable record at each step
 
 Conclusion:Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
-<p><strong>Steps to run</strong></p>
-1. Labeled composite, not a real client
-2. Picture and sound serve the same job per beat
-3. At least one before/after is checkable
-4. Music does not cover key location sound
-5. Ending leaves an action/question, no summary
-6. Structure survives removing any one beat
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: a cold-chain warehouse company. Not one real project; people, numbers, and locations are illustrative.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
 <p><strong>Beat by beat: five columns</strong></p>
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>Problem</td><td>Warehouse door, thermometer</td><td>Ambience + one line</td><td>Show the loss</td></tr><tr><td>00:08–00:25</td><td>Person</td><td>Night supervisor checks shelves</td><td>Live sound</td><td>One person owns it</td></tr><tr><td>00:25–00:45</td><td>Old way</td><td>Paper log, repeated calls</td><td>Keyboard/phone</td><td>Feel the cost</td></tr><tr><td>00:45–01:10</td><td>Intervention</td><td>System screen + one action</td><td>Notification</td><td>Show one change</td></tr><tr><td>01:10–01:35</td><td>Result</td><td>Temperature curve, signature</td><td>Quiet</td><td>Close on evidence</td></tr><tr><td>01:35–01:45</td><td>Next</td><td>Supervisor leaves</td><td>Ambience</td><td>No slogan</td></tr></tbody></table></div>
-
-<p><strong>Picture and sound: what to copy, what not</strong></p>
-<p><strong>Copy</strong>: before/after of one action, hand close-ups, ambience cuts, locked-off repetition. <strong>Do not copy</strong>: slow motion for emotion, music covering location sound, illustrative numbers as results. Borrow shots, not evidence.</p>
-
-<p><strong>Three reusable moves</strong></p>
-<p>1. Shoot the same action twice—failure and success—and cut them together; the viewer compares. 2. Every 15 seconds, give a hand/object close-up to ground abstract information. 3. Do not summarize at the end; leave an action or a question as a door to the next piece.</p>
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "Corporate Video Breakdown: Six Beats in Practice"; it does not replace Corporate Video Structure: Six Beats, Corporate Video Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
@@ -138,27 +117,15 @@ This page only covers "Corporate Video Breakdown: Six Beats in Practice"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The video opens on the logo and factory instead of a person", with "Labeled composite, not a real client" as the first action and "Labeled composite, not a real client." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Labeled composite, not a real client." and note the date, conditions and observed result while running "Labeled composite, not a real client.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
 <p>The easiest beat to fake in this sample is the result: a temperature log shot as a pickup is not proof. Ask three questions: is beat one a problem rather than a company name, is the cold-store sound recorded separately, and does the result still stand if the intervention beat is removed? Two failures mean re-shoot or re-cut.</p>
 
-<ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
-
 ## Reusable output
 
 <a href="../../assets/templates/corporate-video-breakdown-record.en.md" download>Download the corporate video breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-tlos-theatre-stage-building-4275" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-400.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp" alt="Licensed stock context photo related to Corporate Video Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -177,5 +144,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

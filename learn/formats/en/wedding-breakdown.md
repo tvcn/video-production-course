@@ -32,6 +32,7 @@ sources:
 - S43
 - S16
 - S43
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -56,10 +55,6 @@ Follow these six stages to take "Wedding Breakdown: Six Minutes Without a Checkl
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 
@@ -136,8 +131,6 @@ This page only covers "Wedding Breakdown: Six Minutes Without a Checklist"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The film becomes a checklist and misses the small preparatory gestures", with "0:00–0:10" as the first action and "Entrance, rings, and vows each have a safe camera." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Entrance, rings, and vows each have a safe camera." and note the date, conditions and observed result while running "Entrance, rings, and vows each have a safe camera.". If any of the three items does not match, return to step one and write down why.
@@ -149,10 +142,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/wedding-breakdown-record.en.md" download>Download the wedding breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-tv-compound-2472287409" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-400.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-800.webp" alt="Licensed stock context photo related to Wedding Breakdown: Six Minutes Without a Checklist (not a test of this page)" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -171,5 +160,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 11 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

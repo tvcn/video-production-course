@@ -34,6 +34,7 @@ sources:
 - S29
 test_context: "编辑复核：文章结构、中英对应、下载物和SVG；未进行实拍、设备性能、客户或观众测试。"
 known_failures: "已知风险：把纸面计时当真实语速、把字幕当口播稿、用未授权平台规则代替当前发布规范。"
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -49,8 +50,6 @@ known_failures: "已知风险：把纸面计时当真实语速、把字幕当口
 </figure>
 <!-- DIAGRAM_END -->
 
-
-
 ## 制作路线
 
 按下面 6 个阶段走完，就能把「口播：把60秒做成可验收的单观点视频」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
@@ -63,8 +62,6 @@ known_failures: "已知风险：把纸面计时当真实语速、把字幕当口
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -176,8 +173,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 - 最终以目标手机上的画面、耳机中的人声和项目批准的发布规格验收。
 - 平台上传与社区规则只约束发布行为，不证明本页的创意结构有效。
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-400.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -197,4 +192,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不是收音、构图或观众测试规范。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - 本页流程与60秒例子是方法示例，不是TVCN客户复盘；没有实拍、预算、样本量或效果数据。
+
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Tutorial / explainer: screen capture + AI inserts + voice-over"
 summary: "An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/explainer/"
 legacy_path: "/en/explainer/"
 translation_key: "ai.explainer"
 hero_eyebrow: "Short video / Extended task"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 60–120s 16:9 or 9:16 film + script + captions + screen recordings.","Time":"2–4 hours","Cost":"$3–15","Level":"Beginner","Not for":"Complex motion graphics or 3D animation; an AI insert is not a technical animation."}
-meta: ["Extended task","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Extended task","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Write a verifiable script first
 
@@ -131,7 +134,7 @@ Negative: no fake interface, no brand logo, no text.
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.
@@ -153,5 +156,5 @@ Once explainers are stable, go to [/en/tools/auto-edit/](/en/tools/auto-edit/) t
 
 **Sources** (prices and availability follow official pages.)
 
-- [Descript](https://www.descript.com/)
+- [Descript](https://help.descript.com/hc/en-us)
 - [AIMIX](https://www.aimix.pro/aimix-v1-4-9-ai-editing-update.html)

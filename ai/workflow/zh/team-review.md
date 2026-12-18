@@ -1,4 +1,7 @@
 ---
+related: [ai.workflow, ai.start-route, ai.models]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "小团队审片与版本命名：30 分钟改完一轮"
 summary: "审片最怕“我觉得差点意思”。给每轮审片设 3 个固定问题、时间码批注和唯一版本号，让修改意见能落到具体镜头，而不是重新讨论一遍方向。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/workflow/team-review/"
 legacy_path: "/workflow/team-review/"
 translation_key: "ai.workflow-team-review"
 hero_eyebrow: "排障交付 / 协作流程"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"1 份带时间码的修改单 + 1 个新版本号文件。","时间":"30 分钟/轮","花费":"¥0","难度":"入门","不适合":"需要客户高层现场决策或法务审稿的正式广告片，应按合同约定单独设审批会。"}
-meta: ["协作流程","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["协作流程","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 每轮只问 3 个问题
 
@@ -95,7 +98,7 @@ meta: ["协作流程","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -112,5 +115,5 @@ meta: ["协作流程","TVCN AI Desk","编辑 2026-11-28"]
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Adobe](https://www.adobe.com/)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [Blackmagic Design](https://www.blackmagicdesign.com/products/davinciresolve)

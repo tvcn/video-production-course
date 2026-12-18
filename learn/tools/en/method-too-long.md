@@ -31,6 +31,7 @@ review_due: '2027-05-29'
 sources: [S100, S104]
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Watch the whole cut without looking at the timeline, holding only a sheet of paper. Every time you reach for your phone or drift, note the time. See which scene those points share; cut that scene before changing speed.</p>
 <!-- DIAGRAM_START -->
@@ -120,8 +121,6 @@ Failure contrast: If step 1 deletes the 1 scene carrying motivation, the charact
 
 <a href="../../assets/templates/method-too-long-record.en.md" download>Download the The Film Is Too Long work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Every scene is labeled with its new information; scenes without any are cut.</li><li>Characters and locations that do the same job are merged.</li><li>Thirty more seconds came out after the test-screening attention dip.</li><li>Apply the The Film Is Too Long check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Film Is Too Long exercise so another person can repeat it.</li></ul>
@@ -156,6 +155,5 @@ Experience page. An AI-assisted desk review of the page The Film Is Too Long che
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

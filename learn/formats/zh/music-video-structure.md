@@ -34,6 +34,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>音乐片的结构先从歌词和段落来：主歌建立空间，副歌给一个可重复的记忆动作，桥段换关系或空间。每个段落只承担一个功能，不要在一段里既讲故事又炫技。</p>
 <!-- DIAGRAM_START -->
@@ -147,6 +148,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：MV 结构：歌是时间轴。 <span class="media-credit">摄影：Colin Smith · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [MV 模板：主歌、副歌、记忆点](https://formats.tvcn.org/article/music-video-template/)。
 
@@ -154,5 +156,7 @@ source_kind: sourced
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
+
 

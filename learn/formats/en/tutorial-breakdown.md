@@ -32,6 +32,7 @@ sources:
 - S42
 - S29
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -56,10 +55,6 @@ Follow these six stages to take "Tutorial Breakdown: Teach in Five Minutes" from
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
-AI route:[AI route](https://ai.tvcn.org/en/explainer/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 
@@ -136,8 +131,6 @@ This page only covers "Tutorial Breakdown: Teach in Five Minutes"; use the match
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A table of contents opens and the finished result is absent for ten seconds", with "0:00–0:10" as the first action and "Finished result in the first ten seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Finished result in the first ten seconds." and note the date, conditions and observed result while running "Finished result in the first ten seconds.". If any of the three items does not match, return to step one and write down why.
@@ -149,10 +142,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/tutorial-breakdown-record.en.md" download>Download the tutorial breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-disney-animation-building-entrance-51010919125" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-400.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp" alt="Licensed stock context photo related to Tutorial Breakdown: Teach in Five Minutes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -171,5 +160,6 @@ Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/them
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 10 Beats" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

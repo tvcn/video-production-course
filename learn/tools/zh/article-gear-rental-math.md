@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：3 天拍摄需要 1 台相机和 2 支镜头时，要用 3 个临界点判断租还是买：租金是否超过售价 15%、年使用是否超过 20 天、维护与折旧是否可控。</p>
@@ -71,8 +72,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“器材租赁算账中 3 天租金占售价 20%”，优先动作是“租赁商按高峰季报价”，验证时看“换 1 家非旺季报价或延后 1 周拍摄”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：租金报价漏算保险；原因：只比了机身租金；修复：把保险和损坏免赔加进 3 天总租金。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“列出 3 天租金、售价、12 个月使用天数和年维护费”作为第一项，配合“先列 3 天租金报价和器材售价，算出租金占售价比例，超过 15% 就进入下一项判断。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,10 +97,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 列出 3 天租金、售价、12 个月使用天数和年维护费 |
 | 失效条件 | 症状：租金报价漏算保险；原因：只比了机身租金；修复：把保险和损坏免赔加进 3 天总租金。 |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-rode-wireless-go-ii-microphones" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-400.webp 640w, /assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphones-800.webp" alt="器材租赁算账：3 天拍摄租还是买的 3 个临界点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：器材租赁算账：3 天拍摄租还是买的 3 个临界点。 <span class="media-credit">摄影：-stk · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -114,4 +109,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

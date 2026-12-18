@@ -32,6 +32,7 @@ sources: [S96, S97]
 related: [main.method.method-first-client, main.method.method-first-idea, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A weak ending usually means the character paid no price. Make them choose, then stop.</p>
@@ -109,11 +110,7 @@ Recheck: 10 seconds at the end, two choices, and a 2-second stop after the choic
 
 <a href="../../assets/templates/method-ending-weak-record.en.md" download>Download the The Ending Has No Force work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Ending Has No Force"; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater", with "Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice" as the first action and "The ending is a choice where both options cost something." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -142,6 +139,5 @@ Experience page. An AI-assisted desk review of the page The Ending Has No Force 
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

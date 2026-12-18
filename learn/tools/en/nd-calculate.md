@@ -35,6 +35,7 @@ sources:
 - S23
 - S29
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>ND calculation fixes shutter and aperture first, then counts stops; guessing the filter is dark nine times out of ten.</p>
@@ -86,7 +87,6 @@ Conclusion:Set shutter and aperture, then calculate stops; guessing the filter l
 
 Reproduce once with this page's object: Set 1/50 and f/2.8.
 
-
 Recompute: lock 1/50 at f/2.8, measure each ND with 5 minutes of testing, record 30 seconds per filter, and spend 10 minutes logging the needed and measured stops.
 
 ## Decision table
@@ -109,11 +109,7 @@ Recompute: lock 1/50 at f/2.8, measure each ND with 5 minutes of testing, record
 
 <a href="../../assets/templates/nd-calculate-record.en.md" download>Download the ND Calculation: Wide Open in Daylight work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "ND Calculation: Wide Open in Daylight", these three moves make it worse", with "Set 1/50 and f/2.8." as the first action and "Shutter 1/50 and aperture f/2.8 are locked first." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -130,8 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Set 1/50 and f/2.8.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-post-production-equipments-1-due-process-production" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-400.webp 640w, /assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-800.webp" alt="Licensed stock context photo related to ND Calculation: Wide Open in Daylight (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,5 +144,6 @@ Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

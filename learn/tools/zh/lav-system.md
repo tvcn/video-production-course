@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。本页把「无线稳不稳」拆成扫频、藏麦和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -157,10 +158,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：无线领夹系统：频段与备份。 <span class="media-credit">摄影：Hannu Makarainen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [无线领夹：藏麦与备份](https://shoot.tvcn.org/article/wireless-lav/)，横向读 [无线图传：延迟与干扰](https://tools.tvcn.org/article/wireless-video/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列无线系统、一次室内扫频与走场；只讨论「无线领夹系统：频段与备份」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 2 分钟与 32-bit 为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

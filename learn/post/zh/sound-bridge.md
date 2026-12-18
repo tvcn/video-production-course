@@ -34,6 +34,7 @@ sources:
 test_context: "例子采用 24 fps 非丢帧时间码，人物、台词与时间线均为虚构教学设定；未声称完成客户试映、响度认证或特定软件实机复跑。"
 known_failures: "需主动检查：辅音截断、双人对白意外重叠、环境声突然中断、桥长遮挡叙事揭示、静音画面不成立。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -178,6 +179,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Eric Hordes · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
 
@@ -185,4 +187,6 @@ verified: 2026-11-28
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接；不用于证明桥长、淡入淡出或 J/L 的创意效果。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段和编辑操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources: [S127, S128, S129]
 related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>With one array and no offline backup, do not make it the only media library. RAID solves speed or a single-drive failure, not "the whole project disappeared."</p>
@@ -106,11 +107,7 @@ Recompute: build RAID 0 for working media only, move 30 seconds of footage, run 
 
 <a href="../../assets/templates/ssd-raid-record.en.md" download>Download the SSD RAID: Edit Array, Not Archive work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "RAID 0 is the only array and one drive failure takes everything", with "Keep working media only on RAID 0; back up to RAID 1 or NAS" as the first action and "Pull one drive and originals still open from backup" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Sustained write</td><td>Thirty minutes at twice the project bitrate</td><td>Speed log</td></tr><tr><td>Backup</td><td>At least one independent copy</td><td>Backup list</td></tr><tr><td>Restore</td><td>A random file restores</td><td>Drill log</td></tr><tr><td>Temperature</td><td>No thermal throttling under sustained write</td><td>Touch/sensor</td></tr></tbody></table></div>
 
 <ul><li>RAID 0 holds working media only and originals are backed up elsewhere.</li><li>A RAID 1 or NAS backup job runs.</li><li>A full-drive test logs the write-speed drop.</li><li>Apply the SSD RAID: Edit Array, Not Archive check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the SSD RAID: Edit Array, Not Archive exercise so another person can repeat it.</li></ul>
-
 
 > Intent split: this page covers the practical details of "SSD RAID: Edit Array, Not Archive"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
@@ -135,8 +131,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 Experience page. An AI-assisted desk review of the page SSD RAID: Edit Array, Not Archive checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-400.webp 640w, /assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-800.webp" alt="Licensed stock context photo related to SSD RAID: Edit Array, Not Archive (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: SSD RAID: Edit Array, Not Archive. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -149,6 +143,5 @@ Experience page. An AI-assisted desk review of the page SSD RAID: Edit Array, No
 - [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 - [S129] [Manfrotto: Manfrotto Support](https://www.manfrotto.com/global-en/). Official entry registered on 2026-12-16. Checks Checks tripod, head and payload guidance; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

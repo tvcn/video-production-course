@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人播客团队要在 1 小时内直播 60 分钟视频节目，预算只够 3 机位和 2 路麦克风，需要把机位分工、声音备份和切换节奏写成表。</p>
@@ -71,8 +72,6 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“60 分钟直播播客视频化试录发现 1 路麦克风没声”，优先动作是“电池未开”，验证时看“换电池并回放 30 秒确认波形有跳动”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“3 机位分工明确：1 全景加 2 特写，全部 25fps”作为第一项，配合“机位 1 拍双人全景，机位 2 拍主持人 A 中近景，机位 3 拍主持人 B 中近景，三机统一 25fps。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,10 +97,6 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 | 观测结果 | 3 机位分工明确：1 全景加 2 特写，全部 25fps |
 | 失效条件 | 症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。 |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-400.webp 640w, /assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp" alt="案例拆解：60 分钟直播播客视频化的 3 机位方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：案例拆解：60 分钟直播播客视频化的 3 机位方案。 <span class="media-credit">摄影：Frans Berkelaar · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -114,4 +109,6 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

@@ -30,6 +30,7 @@ sources: [S127, S128, S129]
 related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>只有一块阵列、没有离线备份时，不要把它当唯一素材库。RAID 解决速度或单盘故障，不解决“整个项目消失”。</p>
@@ -100,8 +101,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“只有一块 RAID 0，一块盘坏全部素材没”，优先动作是“RAID 0 只放工作素材，另设 RAID 1 或 NAS 备份”，验证时看“拔掉一块盘，原始素材仍能从备份打开”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“建 RAID 0 只放工作素材。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -110,7 +109,6 @@ source_kind: sourced
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>持续写入</td><td>30 分钟不低于项目码率 2 倍</td><td>测速记录</td></tr><tr><td>备份</td><td>至少一份独立副本</td><td>备份清单</td></tr><tr><td>恢复</td><td>随机文件能恢复</td><td>演练记录</td></tr><tr><td>温度</td><td>持续写入不过热降速</td><td>手感/传感器</td></tr></tbody></table></div>
 
 <ul><li>RAID 0 只存工作素材，原始素材另有备份。</li><li>RAID 1 或 NAS 的备份任务在运行。</li><li>满盘测试记录了写入降速幅度。</li><li>能用「SSD RAID：剪辑阵列」的判断处理一个新案例，并写下依据。</li><li>在「SSD RAID：剪辑阵列」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
-
 
 > 意图分工：本页负责「SSD RAID：剪辑阵列」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
 
@@ -130,8 +128,6 @@ source_kind: sourced
 
 本页为经验型内容。编辑部用 AI 辅助对《SSD RAID：剪辑阵列》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 10 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-400.webp 640w, /assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102-800.webp" alt="SSD RAID：剪辑阵列 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：SSD RAID：剪辑阵列。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -145,5 +141,6 @@ source_kind: sourced
 - [S129] [Manfrotto：Manfrotto 支持](https://www.manfrotto.com/global-en/)。官方入口登记于 2026-12-16。用于核对核对三脚架、云台与承重说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

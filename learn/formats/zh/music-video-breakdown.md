@@ -32,6 +32,7 @@ sources:
 - S42
 - S14
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>图解是入口：先看时间码，再用文末验收表检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## 制作路线
 
@@ -56,8 +55,6 @@ sources:
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -110,8 +107,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
   <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
 </figure>
 
-
-
 条件：按 3 分半 MV 的通用结构
 
 | 步骤 | 操作 | 可观察结果 |
@@ -153,8 +148,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开头堆镜头，10 秒内没有一个可复现的母题”，优先动作是“0:00–0:10 ｜画面：前奏给一个视觉母题”，验证时看“前 10 秒有一个可重复的母题。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 10 秒有一个可重复的母题。”作为第一项，配合“0:00–0:10 ｜画面：前奏给一个视觉母题，不解释剧情。声音：歌的前奏/环境。作用：建立规则。可偷：一个可重复的动作。不可偷：用大航拍介绍地点——看到「前 ”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -164,8 +157,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 <p>MV 的骨架是“母题—空间—收窄—升级—新信息—呼吸—最大升级—回到母题—停留”。画面不是歌词的插图，它要和歌一样有段落和峰值。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，3–4 分钟的片子就会散。</p>
 
 <ul><li>前 10 秒有一个可重复的母题。</li><li>主歌给空间，不是每句换地点。</li><li>预副歌用景别/空间收窄。</li><li>第一次副歌有动作升级。</li><li>桥段有一个长镜头/静止。</li><li>最终副歌三个母题同框。</li><li>尾奏回到第一个母题，变一点。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-400.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp" alt="MV 拉片：歌的结构怎么变成画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -184,5 +175,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

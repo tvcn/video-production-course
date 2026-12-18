@@ -36,6 +36,7 @@ sources:
 - S29
 - S13
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>QC runs a checklist: black frames, freeze, audio dropout, subtitle overflow, channel swap.</p>
@@ -114,8 +115,6 @@ Recompute: log 6 checks with timecodes, watch the full cut at 1x, pause every 10
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "QC: Black Frames, Frozen Frames, Dead Audio"", with "Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels" as the first action and "Black frames and freezes: watch from head to tail at 1x and log timecode" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels.". If any of the three items does not match, return to step one and write down why.
@@ -136,10 +135,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/qc-record.en.md" download>Download the qc work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
 <figure class="article-photo" data-media-id="photo-post-bikram-sikhar-roy-during-obhyesh-dubbing" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-400.webp 640w, /assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-800.webp" alt="Licensed stock context photo related to QC: Black Frames, Frozen Frames, Dead Audio (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: QC: Black Frames, Frozen Frames, Dead Audio. <span class="media-credit">Photo: The contributer77 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -158,5 +153,6 @@ Read [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Delivery log" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：竖屏短剧要交 2 分钟后期成片，平台只收 9:16 的 1080×1920，后期需一次交齐母版、字幕、封面、竖屏版和无字版 5 件并逐项验收。</p>
@@ -71,8 +72,6 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“2 分钟竖屏短剧后期竖屏版字幕被裁”，优先动作是“字幕放在画面下方 3% 处”，验证时看“移到下方 10% 安全区并重新导出”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“母版与竖屏版均 3000 帧、25fps、时长 120 秒”作为第一项，配合“先按 25fps 核对时间线总长 3000 帧，清理空轨和重复素材，再锁定画面不再改剪辑。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,10 +97,6 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 | 观测结果 | 母版与竖屏版均 3000 帧、25fps、时长 120 秒 |
 | 失效条件 | 症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。 |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-sdi-in" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sdi-in-400.webp 640w, /assets/media/derived/photo-post-sdi-in-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sdi-in-800.webp" alt="案例拆解：2 分钟竖屏短剧的后期交付包 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧的后期交付包。 <span class="media-credit">摄影：Timothée Cognard · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -114,4 +109,6 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

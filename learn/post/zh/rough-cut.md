@@ -35,6 +35,7 @@ sources:
 test_context: "示例采用 25 fps、00:00:00:00 起点的非丢帧时间码演算；文中未声称在特定电脑或软件上实机复跑。不同软件版本的时间线与代理行为仍需单独复核。"
 known_failures: "需主动检查：旧版时间线兼容、不同 Log 素材映射、代理丢失后的回套，以及波纹删除后的时间码漂移。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -126,8 +127,6 @@ verified: 2026-11-28
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“”，优先动作是“”，验证时看“”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状 / 真正原因 / 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“[ ] 一句话故事只有一位主角、一个主要目标和一个核心阻力。”作为第一项，配合“写一句话故事。用“谁想要什么，但因为什么阻力，必须做什么”描述全片；出现第二个主角目标时先合并或删减，不急着摆镜头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -160,8 +159,6 @@ verified: 2026-11-28
 <p>同集群可先读<a href="https://post.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a>建立精修判断，再回到本页处理结构。</p>
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -171,7 +168,6 @@ verified: 2026-11-28
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
-
 
 ## 决策表
 
@@ -190,4 +186,6 @@ verified: 2026-11-28
 <li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac">Apple：Final Cut Pro 官方指南</a> — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的菜单和联动行为需单独复核。</li>
 <li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve：官方文档</a> — 2026-11-28 访问。用于核对剪辑页、代理与时间线功能术语；不把软件功能说明当作观众判断证据。</li>
 </ul>
+
 <!-- SOURCES_END -->
+

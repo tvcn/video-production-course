@@ -32,6 +32,7 @@ sources:
 - S68
 - S06
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -152,6 +153,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：字幕：让观众读完，不是逐字抄。 <span class="media-credit">摄影：Rob Olivera · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [字幕难读](https://tvcn.org/article/method-subtitle-bad/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [节奏不是快，是观众什么时候想听下一句](https://post.tvcn.org/article/edit-pacing/)。
 
@@ -160,4 +162,6 @@ sources:
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。用于核对 WebVTT 的 cue 时间、文件结构与格式边界；不用于证明本例的字数、速度或平台审核结果。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-28 访问。用于核对可读性、说话人、声音信息与不同字幕需求的指导原则；具体交付仍按目标平台规格。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 - [S29] [YouTube：上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 访问。用于核对上传文件与编码交付边界；不用于定义通用字幕行长、定时或地区审核规则。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

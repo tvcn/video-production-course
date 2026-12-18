@@ -34,6 +34,7 @@ sources:
 test_context: "文案与公开资料复核：未使用真实客户通告单；页面中的日期、地点、时间和人员均为教学设定。"
 known_failures: "已知限制：模板不替代合同、当地劳动规则、场地许可或专项安全计划；紧急信息和医疗资源必须由项目现场确认。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -170,6 +171,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：通告单：一张纸，把今天说清。 <span class="media-credit">摄影：Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [现场安全：风险、沙袋与复核](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算分配图：四块比例与每天对账](https://tools.tvcn.org/article/budget-map/)。
 
@@ -180,4 +182,6 @@ verified: 2026-11-28
 - [OSHA：Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — 2026-11-28 访问。用于支持应急计划可包含报告方式、疏散路线、人员清点、救援职责和联系人；本页只借用字段思路，不声称该规则适用于每个拍摄地。
 
 经验说明：本页给出的是制作协调方法，不是从真实客户通告单提取的数据。所有人员、地点、日期与时间均为教学设定；应急、合同和隐私要求须由项目现场与适用规则复核。
+
 <!-- SOURCES_END -->
+

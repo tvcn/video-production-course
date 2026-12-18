@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>旅拍轻装：一机一镜、小型稳定器、两电池、一块 ND、一个腰包；先能走一天。 本页把「轻装」「完整」「不要带」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
@@ -123,10 +124,6 @@ source_kind: experience
 
 ## 边界
 
-- 本页只处理这一套检查顺序，不替代专业检测。
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；结果都是判据，不是测量数据。
-- 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
 <!-- AI_DESK_RECHECK -->
 
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
@@ -154,4 +151,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「旅拍轻装」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
+

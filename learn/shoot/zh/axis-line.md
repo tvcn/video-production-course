@@ -32,6 +32,7 @@ sources:
 - S31
 - S52
 - S53
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -169,6 +170,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)，横向读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/)。
 
@@ -179,4 +181,6 @@ sources:
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断本页示例的现场表现。 · 无公开快照（2026-12-16 查询）
 
 本页没有声称客户项目、观众测试或跨轴效果实测；示例为演算条件，最终需在实际镜头与剪辑中复核。
+
 <!-- SOURCES_END -->
+

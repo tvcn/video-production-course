@@ -31,6 +31,7 @@ deep_minutes: 9
 related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "复核方式为交付 brief 字段核对、BS.1770 术语检查、虚构数值演算和接收链路故障分段；未声称客户文件实测、特定软件复跑、平台转码通过或广播认证。"
 known_failures: "需主动检查：预混未锁定即终混、总线增益重复计入、响度达标却真峰值超限、立体声缺相或左右反转、母版与编码文件混淆、平台转码后削顶、接收端解码或播放路由错误、用试听参数代替书面目标。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -163,6 +164,7 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
 <figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)。
 
@@ -170,4 +172,6 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 项目登记日期 2026-11-27。用于核对积分响度、节目响度与真峰值的测量术语；不用于给本例或接收方指定目标数字，也不证明任何文件已经通过测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 项目登记日期 2026-11-26。用于核对时间线路由、自动化、混音与导出的操作入口；不用于确认特定版本的声道行为、编码器结果、响度合规或接收设备表现。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
+

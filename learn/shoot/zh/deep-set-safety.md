@@ -31,6 +31,7 @@ sources:
 - S18
 - S36
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>现场安全不是一张签字表；风险评估、许可和收工检查要落到每一个会动的人。 本页把「现场安全：电线、高处、道路」「风险评估：开机前填一张表」「拍摄许可：公园、地铁、商铺」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -121,18 +122,10 @@ source_kind: sourced
 
 ## 边界
 
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
 <figure data-media-id="deep-set-safety-checks">
   <img src="/images/diagrams/zh/deep-set-safety-checks.svg" width="1280" height="720" alt="片场安全检查示意图：勘景固定、用电保护、应急处理三步。">
   <figcaption>片场安全的三项开工检查：固定与配重、用电保护、应急断电与联系人；任一不过就先停拍。</figcaption>
 </figure>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-400.webp 640w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp" alt="现场安全：风险评估、许可、收工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -151,4 +144,6 @@ source_kind: sourced
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Five-minute mini documentary: one character, two locations, three time points, A five-minute mini documentary follows one character across two locations and three time points: 30 seconds of present trouble, three 70-second beats and 60 seconds back at the start. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: 300 seconds total, 30-second open, three 70-second beats and a 60-se
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Five-minute mini documentary: one character, two locations, three time points step 1: Pick character and trouble: cast one person who can explain their situ drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds." and note the date, conditions and observed result while running "Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 sec". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

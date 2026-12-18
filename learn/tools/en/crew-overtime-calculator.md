@@ -36,6 +36,7 @@ related:
 - main.case.case-sports-composite
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Three extra hours sounds small until twelve crew, day rates and the late-night multiplier are calculated together. The field conditions are: the standard day is 10 hours with a 30-minute break after 6 continuous hours. Available resources are about 0 CNY, 2 schedule slots, 8 shots and 12 crew positions, with a role-by-role overtime cost sheet and next-day call sheet as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 8 shots, 2 checks, 12 positions, a within 10 percent of budget acce
 
 <a href="../../assets/templates/crew-overtime-calculator-record.en.md" download>Download the Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="tools-crew-overtime-calculator-deep-check">
   <img src="/images/diagrams/en/crew-overtime-calculator-check.svg" width="1280" height="720" alt="Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with overtime cap and rest for key roles, and step 3 reaches gap between overtime cost and capped budget at within 10 percent of budget; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/directing-nonactors/">D
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

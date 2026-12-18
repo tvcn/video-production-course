@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>柔光箱越大、越近，光越柔；换灯不如先把柔光箱靠近人物。柔度由发光面积和距离决定，不由品牌或标称功率决定。本页把「距离」和「面积」当成两个可以分别调整的变量：先用同一盏灯换距离，看影子边缘和眼神光怎么变；再在空间允许时换更大的箱，确认柔度提升是否来自面积。混着调，就不知道是哪一步起了作用。</p>
 <!-- DIAGRAM_START -->
@@ -161,6 +162,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：柔光箱：尺寸决定柔度。 <span class="media-credit">摄影：Solomon203 · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -169,4 +171,6 @@ source_kind: sourced
 - [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S127, S118, S128]
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>需要随机访问、频繁修改或小于 10TB 的项目，LTO 不划算。先用硬盘加云冷备，等归档规模真的上来再上磁带。本页把「恢复时间」和「每 TB 成本」当成两件独立的事：磁带便宜，但取回一次要几小时；先确认能用多快拿回素材，再谈它省了多少钱。只看每 TB 单价，最容易把冷备当工作盘。</p>
 <!-- DIAGRAM_START -->
@@ -149,6 +150,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：LTO 归档：长期冷备。 <span class="media-credit">摄影：Pattymooney · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -157,4 +159,6 @@ source_kind: sourced
 - [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

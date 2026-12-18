@@ -33,6 +33,7 @@ sources:
 - S29
 - S57
 
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -184,6 +185,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：TCExplorer · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [3-2-1 备份：从卡到异地](https://tools.tvcn.org/article/deep-backup-321/)。
 
@@ -192,4 +194,6 @@ sources:
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 来源库访问日期 2026-11-26。用于核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语；不构成备份规范，也不证明本页任何硬盘或复制速度。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。用于核对“项目归档”中输出文件的编码与播放术语；不负责命名规则、备份份数或现场放行决策。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 来源库访问日期 2026-11-26。用于说明码率与录制模式必须从具体设备规格取得；本页示例不声称来自该机实测。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+
 <!-- SOURCES_END -->
+

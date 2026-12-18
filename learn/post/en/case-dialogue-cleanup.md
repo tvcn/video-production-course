@@ -36,6 +36,7 @@ related:
 - main.playbook.spine-talk-60s
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 With two hours of interview carrying air-conditioning and wind noise, the finished twelve-minute cut and both subtitle formats still have to meet delivery tolerance. The field conditions are: meaning cannot change and only existing footage and cleared music may be used. Available resources are about 14000 CNY, 3 schedule slots, 10 shots and 3 crew positions, with a 12-minute cut with SRT and VTT subtitle sets as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 10 shots, 3 checks, 3 positions, a within 80 milliseconds acceptanc
 
 <a href="../../assets/templates/case-dialogue-cleanup-record.en.md" download>Download the Documentary Interview Dialogue Cleanup and Subtitle Delivery Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="post-case-dialogue-cleanup-deep-check">
   <img src="/images/diagrams/en/case-dialogue-cleanup-check.svg" width="1280" height="720" alt="Documentary Interview Dialogue Cleanup and Subtitle Delivery Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with dialogue intelligibility and subtitle timing accuracy, and step 3 reaches subtitle timing offset at within 80 milliseconds; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-coverage-board/">C
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

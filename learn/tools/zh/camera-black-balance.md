@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.camera.camera-choice, tools.producing.casting, shoot.production.camera-height]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>盖住镜头、关掉所有光，用拍摄时的同一帧率、快门和增益做黑平衡；不同设置做的黑平衡不能通用。做完拍一条纯黑，放大看有没有固定亮点或色斑。</p>
@@ -99,8 +100,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“黑平衡不能修坏点。固定亮点是传感器问题，黑平衡只压暗电流”，优先动作是“盖镜头盖，按机器菜单做黑平衡。”，验证时看“按机器菜单完成黑平衡，镜头盖已盖。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“盖镜头盖，按机器菜单做黑平衡。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -109,7 +108,6 @@ source_kind: experience
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 按机器菜单完成黑平衡，镜头盖已盖。</li><li><strong>2.</strong> 前后各拍一段暗部，噪点有对比。</li><li><strong>3.</strong> 暗部噪点明显减少，不是把噪点当风格保留。</li></ul>
 
 <ul><li>按机器菜单完成黑平衡，镜头盖已盖。</li><li>前后各拍一段暗部，噪点有对比。</li><li>暗部噪点明显减少，不是把噪点当风格保留。</li></ul>
-
 
 > 意图分工：本页负责「相机黑平衡：别把噪点当风格」的可执行细节；同集群先读 <a href="https://post.tvcn.org/article/lut/">LUT：起点不是终点</a> 建立总判断，再回到本页。
 
@@ -137,8 +135,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-400.webp 640w, /assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp" alt="相机黑平衡：别把噪点当风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：相机黑平衡：别把噪点当风格。 <span class="media-credit">摄影：This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below. I would appr... · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -155,5 +151,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 6 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「相机黑平衡：别把噪点当风格」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。
+
 <!-- SOURCES_END -->
 

@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 - S50
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Log 不是“越亮越好”。曝光时让高光留 1–1.5 档余量，中间调落在波形中段；暗部可以欠，但不要死黑。用假色或斑马确认，不要靠监视器 LUT 判断。</p>
@@ -108,8 +109,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“Log 不是免费宽容度。高 ISO 下暗部噪声照样存在”，优先动作是“让人脸曝光略高于中灰，用波形确认。”，验证时看“人脸略高于中灰，暗部没有死黑，高光没有贴顶。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“让人脸曝光略高于中灰，用波形确认。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -122,10 +121,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“让人脸曝光略高于中灰，用波形确认”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-400.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-800.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -145,5 +140,6 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「Log 先保高光，再保中间调」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

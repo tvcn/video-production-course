@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.composition]
 test_context: "Editorial review: checked act functions, turn triggers, method change, causal chain and final cost item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or frame-by-frame film analysis was performed."
 known_failures: "Known limits: three acts are not the only structure and set no minute ratio; genre and nonlinear form change functional order; the course does not validate the fictional case; runtime, resources and platform limits require separate checks."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ Download the three-act function and causality record. Fill "start—trigger—pr
 <figcaption>Stock/documentary context photo, not a test of this page: Three Acts: Put the Character Against a Wall. <span class="media-credit">Photo: FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) sideways.
 
@@ -160,4 +162,6 @@ Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) 
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: the three-act function cards and because-therefore chain are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates structural causality only.
+
 <!-- SOURCES_END -->
+

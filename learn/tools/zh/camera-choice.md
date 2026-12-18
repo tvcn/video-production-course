@@ -35,6 +35,7 @@ sources:
 test_context: "文案与公开规格复核：未购买、租用或实测任何候选相机；候选机、成本和测试结果均为教学设定。"
 known_failures: "已知限制：固件、镜头、环境温度、编码和媒体会改变录制表现；公开规格中的续航、散热和重量不等于整套拍摄系统的现场结果。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -176,6 +177,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：F123 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)。
 
@@ -187,4 +189,6 @@ verified: 2026-11-28
 - [ARRI：AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — 2026-11-28 访问。用于区分传感器模式、录制格式与发行格式，并说明传感器模式会影响镜头覆盖和记录数据率。
 
 经验说明：本页使用公开规格作为筛选依据，用教学例子演示计算和淘汰流程。没有候选机实测、客户案例或真实价格；最终以实际录制文件、完整拍摄日和项目交付规范为准。
+
 <!-- SOURCES_END -->
+

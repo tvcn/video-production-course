@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：4 人小团队要在 1 天内拍完 6 场戏，需要用 1 张表给每人分配 3 件事、1 个备份人和 1 个交接时间，并确认没有空缺职责。</p>
@@ -76,8 +77,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“小团队分工检查工具录音备份没人负责”，优先动作是“4 人各 3 件之外多了 1 件”，验证时看“把该件交给场记兼任并补 1 名备份”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“12 件事全部列出并覆盖 6 场拍摄关键环节”作为第一项，配合“把 1 天要做的 12 件事列出来，从导演、摄影、录音、场记到安全、备份、收尾各写 1 行。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 12 件事全部列出并覆盖 6 场拍摄关键环节 |
 | 失效条件 | 症状：签名格有空白；原因：开拍前有人没到；修复：开工前补齐签名，缺签的职责临时改派。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-400.webp 640w, /assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-800.webp" alt="小团队分工检查工具：4 人拍 1 天各担 3 件事 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：小团队分工检查工具：4 人拍 1 天各担 3 件事。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

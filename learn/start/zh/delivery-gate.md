@@ -28,6 +28,7 @@ related: [main.method.role-handoff, post.delivery.mastering, tools.delivery.deli
 verified: 2026-12-01
 source_kind: experience
 sources: []
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 ## 先看结论
@@ -100,8 +101,6 @@ sources: []
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“客户催着要竖版，时间线还没锁”，优先动作是“先锁 v2 母版，再从母版派生竖版”，验证时看“直接另起竖版项目改内容”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六份交付物齐全”作为第一项，配合“锁定母版时间线并命名版本号，先导出未压缩或高码率母版。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -137,8 +136,6 @@ sources: []
 | 观测结果 | 六份交付物齐全 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-30" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-30-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-30-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-30-800.webp" alt="交付工厂：一条素材交出六种文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：交付工厂：一条素材交出六种文件。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -151,4 +148,6 @@ sources: []
 
 <!-- SOURCES_START -->
 经验说明：六种交付物与验收动作组合自站内交付风险、字幕与无障碍方法，用于把「导出一次」拆成可检查的文件包；文件名、版本号与回执字段是教学设定，不对应单一客户流程，也不声称平台规格。
+
 <!-- SOURCES_END -->
+

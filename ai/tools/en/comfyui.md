@@ -1,4 +1,7 @@
 ---
+related: [ai.tools.en, ai.tools-auto-edit.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "ComfyUI for video: install order, first 5s, and when to stop"
 summary: "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/tools/comfyui/"
 legacy_path: "/en/tools/comfyui/"
 translation_key: "ai.tools-comfyui"
 hero_eyebrow: "Tools & models / Tool guide"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One local 5s clip + a hardware limit note + a decision: local or cloud.","Time":"2–4 hours","Cost":"¥0 + electricity","Level":"Intermediate","Not for":"8GB laptop, no NVIDIA GPU, or a deadline today."}
-meta: ["Tool guide","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Tool guide","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Install order
 
@@ -113,7 +116,7 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -138,7 +141,7 @@ Common failures are VRAM out-of-memory errors, node-version conflicts and model 
 
 ## Worked example
 
-For example, run a first 5-second 768p sample on an 8GB GPU: install 2 required node packs, generate 1 clip from 1 reference image, and log peak VRAM and runtime; if one run exceeds 10 minutes, cut the shot to 3 seconds before adding batches.
+For example, on an 8GB laptop install ComfyUI plus one video node pack, render one 3-second 768p clip from a still image, and watch VRAM peak and runtime; if peak exceeds 7GB or runtime passes 12 minutes, reduce to 2 seconds or switch to a cloud run before building a batch.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

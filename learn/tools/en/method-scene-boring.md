@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-shoot-alone, main.method.method-story-slow, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Write three sentences: what they want at the start, what blocks them, what they do by the end. If the third sentence does not exist, the scene has no event. Do not rescue it with more angles and music.</p>
@@ -115,11 +116,7 @@ Conditions: If a scene changes nothing
 
 <a href="../../assets/templates/method-scene-boring-record.en.md" download>Download the A Scene Has No Change work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A scene ran three pages but the character ends exactly where they began", with "Write the state at the start and the state at the end" as the first action and "The start and end states are written down and they differ" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -156,5 +153,6 @@ Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/sc
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "A Scene Has No Change", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

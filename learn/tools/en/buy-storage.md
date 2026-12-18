@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-storage-cards, tools.guide.buy-timecode, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -62,8 +63,6 @@ Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses chec
 
 ## Worked example
 
-Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
-
 | Check | Pass line | Record |
 |---|---|---|
 | Continuous write | At least twice the project bitrate with no drop for 30 minutes | Full disk or large files |
@@ -71,8 +70,6 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Interface | Actual copy speed meets the target | 100GB Timing |
 | Heat dissipation | Continuous work without overheating or throttling | 30 minutes |
 | Warranty | 3–5 Years; drive replaceable and recoverable | Invoice/serial number |
-
-Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 Recompute: sustained write stays at 2 times the project bitrate for 30 minutes, capacity covers 2 copies of the worst shoot day, and both a 100GB timing and a 3 to 5 year warranty are logged before purchase.
 
@@ -89,18 +86,12 @@ Recompute: sustained write stays at 2 times the project bitrate for 30 minutes, 
 
 <a href="../../../assets/templates/buy-storage-record.en.md" download>Download the Buying Project Storage: Speed, Capacity, and Backup check record (Markdown)</a>
 
-The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
-
 <h2>First decision: which link is missing</h2><p>Calculate a shoot day: camera bitrate × hours × cameras × copies. 4K 10-bit 422 is roughly 100–200 GB/hour; three cameras for eight hours is 2.4–4.8 TB before copies. Size for the worst day, not "enough this year."</p><p><strong>Fits:</strong></p><ul><li>Multicam/high-bitrate projects</li><li>On-set offload and backup</li><li>Long-term project archive</li></ul><p><strong>Does not fit:</strong></p><ul><li>Single-camera 1080p lightweight work</li><li>One drive for everything</li><li>Using NAS as an on-set drive</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Record 30 minutes at the project bitrate or copy a 100GB file and log real write speed and throttling. Do not trust the interface label: USB-C is not Thunderbolt, and a spinning drive cannot saturate 10GbE.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Continuous write</td><td>At least twice the project bitrate with no drop for 30 minutes</td><td>Full disk or large files</td></tr><tr><td>Capacity</td><td>Two copies still leave headroom on the worst shoot day</td><td>Project-day calculation</td></tr><tr><td>Interface</td><td>Actual copy speed meets the target</td><td>100GB Timing</td></tr><tr><td>Heat dissipation</td><td>Continuous work without overheating or throttling</td><td>30 minutes</td></tr><tr><td>Warranty</td><td>3–5 Years; drive replaceable and recoverable</td><td>Invoice/serial number</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>2–4TB portable SSD + backup drive</td><td>Limited capacity/sustained write</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>4–8TB fast SSD + two backups</td><td>Interface and heat</td></tr><tr><td>Advanced</td><td>¥8,000–25,000</td><td>NAS/array + 10GbE + offsite</td><td>Ops and power</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Two ordinary SSDs for double backup</li><li>Rent an on-set DIT</li><li>Existing drives + cloud backup</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Calculate worst shoot day</li><li>Record 30 min at project bitrate</li><li>Time a 100GB copy</li><li>Confirm interface and power</li><li>Check warranty/data recovery</li></ol><figure data-media-id="tools-buy-storage-deep-check">
   <img src="/images/diagrams/en/tools-buy-storage-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Copying footage is far slower than the rated speed Real interface throughput is insufficient; only drive capacity was read Measure actual copy speed; if short, change the interface or use a faster drive". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Two copies of the worst day fit." and note the date, conditions and observed result while running "Calculate worst shoot day". If any of the three items does not match, return to step one and write down why.
 
@@ -127,8 +118,6 @@ The typical failure on this page is "Copying footage is far slower than the rate
 <h2>One line for the set</h2>
 <p>The working disk may fail; the backup must not fail with it. That is the whole point of three layers.</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo-400.webp 640w, /assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo-800.webp" alt="Licensed stock context photo related to Buying Project Storage: Speed, Capacity, and Backup (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Buying Project Storage: Speed, Capacity, and Backup. <span class="media-credit">Photo: Deni Williams from São Paulo, Brasil / Brazil · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -147,5 +136,6 @@ Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Decision tree: working disk, backup, archive" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Buying steps: bring footage, not spec sheets" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+
 <!-- SOURCES_END -->
 

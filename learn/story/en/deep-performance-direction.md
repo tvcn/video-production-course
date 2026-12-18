@@ -31,6 +31,7 @@ related: [story.deep.deep-scene-engine, story.deep.deep-scene-stitch, shoot.came
 sources:
 - S84
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>The task in performance direction is not to shout "one more" louder. It is to make the next take visibly different. This page connects rehearsal, notes and shot scale in one replayable chain: establish what each character wants, express it through behavior, then use a matched comparison to keep or reject the change.</p>
 <!-- DEEP_DIVE_START -->
@@ -166,6 +167,7 @@ The template contains an objective table, silent blocking marks, a one-note log,
 <figcaption>Stock/documentary context photo, not a test of this page: Performance direction: rehearsal, notes, scale. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Composition](https://shoot.tvcn.org/en/article/composition/) downstream and [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
 
@@ -173,4 +175,6 @@ Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) up
 
 - [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Used to check the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging. It is not treated as a film-set standard and does not verify the composite scenes, note formula or acceptance thresholds on this page. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page discloses no named projects or measured samples. The scenes, actions and playback criteria demonstrate a working method and must be retested with the reader's own actors, script, camera positions and safety conditions.
+
 <!-- SOURCES_END -->
+

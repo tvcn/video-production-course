@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.fashion.fashion-beauty-video-template, formats.food.food-video-breakdown, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“先拍模特走秀，看不到布料和皮肤纹理”，优先动作是“材质微距开场，保留布纹和皮肤质感”，验证时看“近景能看出纹理，不靠滤镜磨皮”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 先拍模特走秀：六拍退化成姿态集锦，材质近景没有证据。先把「材质近景」拍成可观察的纹理。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六拍每一拍都能用一句话说清。”作为第一项，配合“材质近景——看到「六拍每一拍都能用一句话说清」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -125,10 +124,6 @@ source_kind: sourced
 <p>时尚美妆结构只回答一个现场问题：六拍里质感靠什么证明。能复述「材质—动作—产品—光线—细节—态度」并要求每一拍给出可见证据，才算读懂；说不出证据就先定光和材质，不要先摆姿势。</p><p>适合：有真实材质、可近景拍到皮肤/布料变化、并且能控制光线的项目。不适合：只靠滤镜磨皮、没有可拍材质的硬广；这类项目先换掉「美」这种无法验收的 brief。</p>
 
 <p>这类片子通常 1 个拍摄日 + 2–3 个后期日：先拍「材质近景」和「光线变化」，这两行一旦错过时段或角度，后期补不回；粗剪先排六拍，调色最后进。验收只看三件事：近景是否真能看见布料/皮肤纹理、光线变化是否实拍、产品介入是否靠动作而不是滤镜。不要用「高级感」当验收。</p>
-
-<ul><li>六拍每一拍都能用一句话说清。</li><li>第一拍是问题/动作，不是 logo。</li><li>每拍至少一个主镜头。</li><li>结果有前后对比或第三方。</li><li>至少拍到一个不可替代的动作。</li><li>粗剪后六拍仍完整。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6-800.webp" alt="时尚美妆结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ source_kind: sourced
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

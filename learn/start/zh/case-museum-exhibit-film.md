@@ -35,6 +35,7 @@ related:
 - post.article.post-color-management-aces
 - tools.deep.deep-location-sound-chain
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 博物馆要在不移动文物的前提下拍一条 5 分钟导览片，画面里的展签和路线必须与现场完全一致。 现场条件写着：展柜玻璃反光且不能移动文物与展签；现有资源约 26000 元预算、6 次排期、22 条镜头和 5 个岗位，最终交付是5 分钟导览片与 3 条展品短视频。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-adaptation-true-event/">真实事件改编：从 3000 字报道到 1 场戏的取舍</a>；<a href="https://post.tvcn.org/article/post-color-management-aces/">多机位色彩管理：3 台不同相机进 1 条时间线怎么统一</a>；<a href="https://tools.tvcn.org/article/deep-location-sound-chain/">现场声音链：从麦克风到备份</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

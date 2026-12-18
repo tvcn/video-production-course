@@ -35,6 +35,7 @@ sources:
 test_context: "复核方式：公开设备资料与构图方法对照；未新增现场实测。本文例子是演算与流程示例，不声称来自客户项目或样片测试。"
 known_failures: "已知失败：镜头透视与机位距离改变视觉重心；竖屏裁切和未校准监视器会改变判断。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -205,6 +206,7 @@ verified: 2026-11-22
 <figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)。
 
@@ -215,4 +217,6 @@ verified: 2026-11-22
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头和灯光资料入口及本页相关设备术语；不是通用构图教程，也不验证本文的观看顺序结论。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景；不是独立构图测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

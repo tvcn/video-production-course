@@ -34,6 +34,7 @@ sources:
 - S42
 - S29
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A tutorial template uses goal, steps, acceptance; every step has an observable result.</p>
@@ -106,8 +107,6 @@ Recompute: a 60-second tutorial states its goal in the first 5 seconds, breaks i
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Tutorial Template: Goal, Steps, Check"; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way", with "State the goal: what the viewer will have at the end" as the first action and "The opening states what the viewer will have." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "State the goal: what the viewer will have at the end.". If any of the three items does not match, return to step one and write down why.
@@ -126,10 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/tutorial-template-record.en.md" download>Download the tutorial template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2-400.webp 640w, /assets/media/derived/photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2-800.webp" alt="Licensed stock context photo related to Tutorial Template: Goal, Steps, Check (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Tutorial Template: Goal, Steps, Check. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -147,5 +142,6 @@ Read [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

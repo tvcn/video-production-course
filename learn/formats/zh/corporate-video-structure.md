@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.corporate.corporate-video-template, formats.deep.deep-brand-film, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“开场先给地点航拍，观众不知道谁要什么”，优先动作是“首拍用一个具体问题：手部或桌面近景，不出现 logo”，验证时看“第一拍能说出观众此刻知道什么”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 先拍 logo/航拍：第一拍没有问题和人，观众不知道为谁停留。把「一个具体问题」换成手部或桌面的动作。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六拍每一拍都能用一句话说清。”作为第一项，配合“一个具体问题——看到「六拍每一拍都能用一句话说清」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -124,12 +123,6 @@ source_kind: sourced
 <p>企业宣传结构只回答一个现场问题：六拍里每一拍观众知道什么。能复述「问题—人物—旧办法—介入—结果—下一步」才算读懂；复述不出来，先回到 brief 写清楚对象和动作。</p><p>适合：有一个能被拍到的问题、一位真实使用者、以及一处前后可核对的变化。不适合：只有品牌口号、没有人物、也没有过程可拍；这类 brief 先补对象和动作，不要开机。</p>
 
 <p>这类片子通常 1 个拍摄日 + 2–3 个后期日：先拍「一个人出场」和「旧办法失败」这两个不可替代动作，再补空镜；粗剪先排六拍顺序，声音最后进。验收只看三件事：六拍是否各有一句话、第一拍是不是问题而不是 logo、结果有没有可核对的前后对比。不要用「感觉高级」当验收。</p>
-
-<ul><li>六拍每一拍都能用一句话说清。</li><li>第一拍是问题/动作，不是 logo。</li><li>每拍至少一个主镜头。</li><li>结果有前后对比或第三方。</li><li>至少拍到一个不可替代的动作。</li><li>粗剪后六拍仍完整。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-2026-world-club-challenge-sky-sports-broadcasting" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-400.webp 640w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,13 +150,12 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

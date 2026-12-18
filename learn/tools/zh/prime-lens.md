@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.proxy-create, tools.delivery.publish-checklist, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>需要快速覆盖多景别、空间狭小时，变焦更实用；定焦不是「更专业」，只是更受限制。本页把定焦的价值落到一件可验证的事上：逼你换机位，而换机位往往比拧变焦环更有用。</p>
 <!-- DIAGRAM_START -->
@@ -160,10 +161,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：定焦镜头：先走动，再变焦。 <span class="media-credit">摄影：Runner1616 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列定焦、一次室内走位与三个机位；只讨论「定焦镜头：先走动，再变焦」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 2 米与 35mm 为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

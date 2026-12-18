@@ -35,6 +35,7 @@ sources:
 test_context: "编辑复核：文章结构、中英对应、下载物和SVG；未进行实拍、观众测试或平台设备实测。"
 known_failures: "已知风险：横屏裁切损失人物与手部、伏笔在翻转后才出现、平台界面变化使旧安全区失效。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -161,8 +162,6 @@ verified: 2026-11-28
 - 竖屏构图不能替代演员调度、证据安排和连续性管理。
 - 最终以目标手机上的可读性、完整30秒素材和项目授权清单验收；平台规则只约束发布，不证明剧情有效。
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-800.webp" alt="竖屏短剧：把30秒双人戏做成一次关系翻转 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：竖屏短剧：把30秒双人戏做成一次关系翻转。 <span class="media-credit">摄影：Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -189,8 +188,6 @@ verified: 2026-11-28
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 参考与延伸阅读 / 经验说明
@@ -199,4 +196,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明30秒节奏、台词长度或翻转方法。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代目标平台的安全区预览。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - 本页场景、时间分配和验收提问都是教学示例，不是TVCN项目复盘；没有客户、预算、样本量或效果数据。
+
 <!-- SOURCES_END -->
+

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: before animating a 15-second scene, use one sheet to check that each of six shots shows one visible change within 2.5 seconds and to mark voice cues and pauses.</p>
@@ -77,8 +78,6 @@ Conditions: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A shot in the animatic sheet shows no visible change", with "Add a start and end state to the action" as the first action and "A silent viewer can state the difference" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Header states 15 seconds, 6 shots, 24fps" and note the date, conditions and observed result while running "Fill the header with title, 15-second total, 6 shots and 24fps, confirming a 60-frame target per shot.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Header states 15 seconds, 6 shots, 24fps |
 | Failure condition | Symptom: Animatic and sheet disagree; Cause: Frame numbers were entered at 25fps; Fix: Switch every row to 24fps and 60-frame shots. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-storyboarding-template-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboarding-template-02-400.webp 640w, /assets/media/derived/photo-animation-storyboarding-template-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboarding-template-02-800.webp" alt="Licensed stock context photo related to Animatic sheet: a 6-shot rhythm check template (not a test of this page)" width="1280" height="905" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animatic sheet: a 6-shot rhythm check template. <span class="media-credit">Photo: Tomas Mitkus · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

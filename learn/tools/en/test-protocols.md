@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.</p>
@@ -131,8 +132,6 @@ These ten protocols are for people with gear, not a lab score sheet
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Reproducible steps", with "These ten protocols are for people with gear, not a lab score sheet" as the first action and "[ ] Test Protocol Library: Ten Reproducible On-Set Tests" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Test Protocol Library: Ten Reproducible On-Set Tests" and note the date, conditions and observed result while running "Test Protocol Library: Ten Reproducible On-Set Tests". If any of the three items does not match, return to step one and write down why.
@@ -152,10 +151,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <a href="../../assets/templates/test-protocols-record.en.md" download>Download the test protocols work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-redonecamera" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-redonecamera-400.webp 640w, /assets/media/derived/photo-tools-redonecamera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-redonecamera-800.webp" alt="Licensed stock context photo related to Test Protocol Library: Ten Reproducible On-Set Tests (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Test Protocol Library: Ten Reproducible On-Set Tests. <span class="media-credit">Photo: Non-dropframe (talk) / Non-dropframe at en.wikipedia · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -173,5 +168,6 @@ Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) u
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use: say "not measured" when it is not measured" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "02 Low-light noise and dual native ISO" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+
 <!-- SOURCES_END -->
 

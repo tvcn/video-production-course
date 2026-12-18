@@ -36,6 +36,7 @@ related:
 - main.playbook.spine-phone-75s
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The episode has to follow a real bakery night shift, collecting forty key scenes across eighteen days while keeping the rough cut on pace. The field conditions are: filming happens only during real night shifts with no reenactments. Available resources are about 120000 CNY, 18 schedule slots, 40 shots and 9 crew positions, with a 45-minute episode and one footage consent ledger as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 40 shots, 18 checks, 9 positions, a within 3 minutes acceptance lin
 
 <a href="../../assets/templates/case-documentary-episode-record.en.md" download>Download the 45-Minute Documentary Episode Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="formats-case-documentary-episode-deep-check">
   <img src="/images/diagrams/en/case-documentary-episode-check.svg" width="1280" height="720" alt="45-Minute Documentary Episode Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real moments in relationships and process changes, and step 3 reaches gap between rough-cut length and target duration at within 3 minutes; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-silent-scene/">The
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

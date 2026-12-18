@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [main.case.case-short-drama-composite, main.case.case-sports-composite, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>This is an anonymized composite review. It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client&#x27;s ledger, and no client is named. Use it to test your own project, not as a single job&#x27;s diary.</p>
@@ -115,16 +116,12 @@ Conditions: A ninety-second news feature made in a six-hour window: verify sourc
 
 <a href="../../assets/templates/case-news-record.en.md" download>Download the News Case: Verify Before You Roll work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="main-case-news-deep-check">
   <img src="/images/diagrams/en/main-case-news-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This is an anonymized composite review.", with "Forty minutes in, the witness took a call and had to leave" as the first action and "Does every key fact carry a source?" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,8 +136,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page News Case: Verify Before You Roll checked the conclusion and limits sections, 0 boundary bullets, 11 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-14" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-800.webp" alt="Licensed stock context photo related to News Case: Verify Before You Roll (not a test of this page)" width="1280" height="986" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,6 +154,5 @@ Experience page. An AI-assisted desk review of the page News Case: Verify Before
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

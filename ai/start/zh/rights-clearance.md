@@ -1,4 +1,7 @@
 ---
+related: [ai.start-budget, ai.start-client-brief, ai.start-route]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI 视频商用与授权核对：发布前先过 6 项"
 summary: "工具能生成，不等于能商用。发布前把账号套餐、模型条款、参考素材、音乐配音、人物肖像和平台规则 6 项逐一打勾，任何一项写“不确定”都先停。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/start/rights-clearance/"
 legacy_path: "/start/rights-clearance/"
 translation_key: "ai.start-rights-clearance"
 hero_eyebrow: "开始 / 合规前置"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"6 项授权检查单 + 1 份素材来源与许可清单。","时间":"20–40 分钟","花费":"¥0–200/月（套餐核对）","难度":"入门","不适合":"涉及真实新闻事件、医疗功效或金融承诺的内容，需要法务单独审核，不能只靠本页。"}
-meta: ["合规前置","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["合规前置","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 6 项检查按发布顺序排
 
@@ -105,7 +108,7 @@ meta: ["合规前置","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -126,9 +129,9 @@ meta: ["合规前置","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 具体算例
 
-例如接一条 15 秒品牌短片：Brief 写清 1 个核心卖点、3 个必拍镜头、2 个交付比例和 1 个截止日期；授权表核对 6 项（素材、字体、音乐、肖像、场地、商标）后再发布。
+例如一条 15 秒 AI 辅助广告发布前登记 6 项：提示词与模型条款、参考图授权、背景音乐、真人/数字人肖像同意、品牌商标、平台 AI 标识；6 行都有文件和日期才点发布。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Runway official](https://dev.runwayml.com/)
-- [ElevenLabs](https://elevenlabs.io/)
+- [Runway official](https://docs.dev.runwayml.com/)
+- [ElevenLabs](https://elevenlabs.io/docs)

@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S28
 - S29
+content_type: practical-guide
 ---
 <p>片子做完，团队最容易松一口气；风险恰好从这一刻开始。母版在谁手上、平台要哪一版、客户说的“收到”算不算确认，三件事只要有一件含糊，返工就会在最后一小时发生。</p>
 <!-- DIAGRAM_START -->
@@ -127,6 +128,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：交付风险：从母版到客户回执。 <span class="media-credit">摄影：Le Martel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)。
 
@@ -134,4 +136,6 @@ sources:
 
 - [S28] [Netflix 制作与交付帮助：Netflix 制作与交付帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 - [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

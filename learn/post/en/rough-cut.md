@@ -36,6 +36,7 @@ sources:
 test_context: "The example uses 25 fps non-drop-frame timecodes starting at 00:00:00:00; the article does not claim an on-machine rerun on any specified computer or editing system. Timeline and proxy behavior still require version-specific review."
 known_failures: "Check proactively for old-version timeline compatibility, camera Log remapping, proxy relinking, and timecode drift after ripple deletions."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -125,8 +126,6 @@ verified: 2026-11-28
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Situation", with "First action" as the first action and "How to verify" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "[ ]The one-sentence story has one protagonist, one main goal and one core obstacle." and note the date, conditions and observed result while running "Write the one-sentence story. State who wants what, what obstacle stands in the way and what they must do. Merge or remove competing goals b". If any of the three items does not match, return to step one and write down why.
@@ -159,8 +158,6 @@ The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as 
 <p>For the cluster-level fine-cut judgement, read <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a>, then return here for structure.</p>
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -170,7 +167,6 @@ The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as 
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
-
 
 ## Decision table
 
@@ -189,4 +185,6 @@ Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tv
 <li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac">Apple: Final Cut Pro user guide</a> — Accessed 2026-11-28. Used to check project timeline and editing entry points; menus and linked-clip behavior still require version-specific review.</li>
 <li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: official documentation</a> — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response.</li>
 </ul>
+
 <!-- SOURCES_END -->
+

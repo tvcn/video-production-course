@@ -31,6 +31,7 @@ sources:
 - S16
 - S42
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. This page joins Brand Film Template: Stance, Evidence, Landing, Brand Film Breakdown: Build a World in Ninety Seconds and Corporate Video Structure: Six Beats into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -63,8 +64,6 @@ Conclusion: set the input with "the claim can be opposed and 1 counterexample ex
 | Hand-off gate of Corporate Video Structure: Six Beats | Single page and a third review | A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -123,12 +122,6 @@ Failure contrast: if the ending relies on a slogan in step 4, return to "the end
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-wikinews-broadcast-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp" alt="Licensed stock context photo related to Brand film: template, breakdown, corporate structure (not a test of this page)" width="1280" height="966" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Brand film: template, breakdown, corporate structure. <span class="media-credit">Photo: Wikimedia Commons contributor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -146,4 +139,6 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

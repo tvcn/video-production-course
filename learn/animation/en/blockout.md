@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 
+content_type: practical-guide
 ---
 <p>A blockout solves three things: character-to-set scale, camera placement and how long the action takes. Use spheres, boxes and simple props; do not add detail yet.</p>
 <!-- DIAGRAM_START -->
@@ -115,8 +116,6 @@ Failure contrast: If step 2 animates before the camera is locked, both the 10-se
 
 <a href="../../assets/templates/blockout-record.en.md" download>Download the Blockout: Proportions and Camera First work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The box figure reads head, chest, and pelvis proportions.</li><li><strong>2.</strong> Camera and ten-second duration are locked with screenshots and settings.</li><li><strong>3.</strong> The final shot matches the blockout camera without a composition change.</li></ul>
@@ -144,8 +143,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Boxes set person and door height</li><li>Distance relationship first</li><li>Composition at real focal length</li><li>Main, reverse, detail cameras</li><li>Proxy walks the shot</li><li>Start, turn, end marked</li><li>One action per beat</li><li>Phone live-action comparison</li><li>No material or light in gray box</li><li>Muted, viewer knows who, where, wants what</li></ul><p>The only job of blockout is to stop everyone downstream from guessing the space.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-8" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-8-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-8-800.webp" alt="Licensed stock context photo related to Blockout: Proportions and Camera First (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Blockout: Proportions and Camera First. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -163,5 +160,6 @@ Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/art
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock scale, camera and timing first" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

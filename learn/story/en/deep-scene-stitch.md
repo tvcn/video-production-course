@@ -31,6 +31,7 @@ sources:
 - S42
 - S43
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Scenes connect through an unfinished action and the next scene's first information, not a transition effect. This page joins Scene Transitions: Carry an Action Across the Cut, Insert Shot: One Detail Beats One Line and Board Review: Let Camera and Edit Find the Gaps into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -63,8 +64,6 @@ Conclusion: 2 adjacent scenes share at least 1 action, object or sound; the time
 | Hand-off gate of Board Review: Let Camera and Edit Find the Gaps | Single page and a third review | Do not redraw the whole board in review; three panels per round is enough. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -126,12 +125,6 @@ Failure contrast: if viewers are lost once the card is removed in step 2, return
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
 <figure class="article-photo" data-media-id="photo-story-screenplay-manuscripts-of-in-time-with-you-20150912" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp" alt="Licensed stock context photo related to Scene stitch: transition, insert, board (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene stitch: transition, insert, board. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -149,4 +142,6 @@ Read [The Transition Is Jarring](https://tvcn.org/en/article/method-transition-j
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+
 <!-- SOURCES_END -->
+

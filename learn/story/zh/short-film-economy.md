@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 - S10
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>每增加一个场景、一个演员、一个特效镜头，都增加一次协调、一次搬运、一次失败可能。把剧本压到一个主场景、两个演员、一个时间段，省下的钱放进声音和排练。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“省钱不是把片子拍短。该有的变化不能删”，优先动作是“把剧本里最贵的三个场面划掉：人群、夜景、车辆。”，验证时看“三个最贵场面已经删掉，剧本不靠它们成立。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把剧本里最贵的三个场面划掉：人群、夜景、车辆。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“把剧本里最贵的三个场面划掉：人群、夜景、车辆”和“用一间房、两个人、一个道具重写”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-charmian-london-s-typewriter-desk" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-charmian-london-s-typewriter-desk-400.webp 640w, /assets/media/derived/photo-story-charmian-london-s-typewriter-desk-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-charmian-london-s-typewriter-desk-800.webp" alt="短片经济：删掉拍不起的东西 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -141,5 +138,6 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「短片省钱，省在“减少变量”」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

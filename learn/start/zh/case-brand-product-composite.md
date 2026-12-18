@@ -29,6 +29,7 @@ deep_minutes: 9
 related: [main.case.case-corporate-composite, main.case.case-documentary-composite, context.history.16mm]
 sources: [S97, S100, S103]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -147,6 +148,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：产品案例：一句卖点与六个镜头。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -155,4 +157,6 @@ source_kind: sourced
 - [S103] [IndieWire：IndieWire](https://www.indiewire.com/)。官方入口登记于 2026-12-16。用于核对核对影视行业与电影节公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261216082239/https://www.indiewire.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

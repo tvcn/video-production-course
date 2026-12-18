@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.sports.sports-video-structure, formats.sports.sports-video-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -43,8 +44,6 @@ source_kind: sourced
   <figcaption>Diagram: time, beat, picture, sound, and job aligned in five columns.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -59,8 +58,6 @@ Follow these six stages to take "Sports Film Breakdown: Six Beats in Practice" f
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
 AI route:[AI route](https://ai.tvcn.org/en/short/15s/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
@@ -69,27 +66,11 @@ Task:Follow the order and keep a checkable record at each step
 
 Conclusion:Composite sample: break sports film into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
-<p><strong>Steps to run</strong></p>
-1. Labeled composite, not a real client
-2. Picture and sound serve the same job per beat
-3. At least one before/after is checkable
-4. Music does not cover key location sound
-5. Ending leaves an action/question, no summary
-6. Structure survives removing any one beat
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: an amateur runner preparing for a city half-marathon. Not one real project; data, locations, and people are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
 <p><strong>Beat by beat: five columns</strong></p>
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:10</td><td>Before</td><td>Laces, breath, start line</td><td>Heartbeat/ambience</td><td>Body first, no slogan</td></tr><tr><td>00:10–00:30</td><td>Failure</td><td>Stumble/pacing collapse</td><td>Shoe friction</td><td>Make failure concrete</td></tr><tr><td>00:30–00:55</td><td>Training</td><td>Same road three times</td><td>Breath/footsteps</td><td>Make repetition visible</td></tr><tr><td>00:55–01:15</td><td>Breaking point</td><td>Stop, hands on knees</td><td>Ambience drops</td><td>Do not rush the answer</td></tr><tr><td>01:15–01:35</td><td>Result</td><td>Finish/timer</td><td>Crowd</td><td>One number only</td></tr><tr><td>01:35–01:45</td><td>Aftermath</td><td>Sit, take off shoes</td><td>Breath</td><td>No summary</td></tr></tbody></table></div>
-
-<p><strong>Picture and sound: what to copy, what not</strong></p>
-<p><strong>Copy</strong>: before/after of one action, hand close-ups, ambience cuts, locked-off repetition. <strong>Do not copy</strong>: slow motion for emotion, music covering location sound, illustrative numbers as results. Borrow shots, not evidence.</p>
-
-<p><strong>Three reusable moves</strong></p>
-<p>1. Shoot the same action twice—failure and success—and cut them together; the viewer compares. 2. Every 15 seconds, give a hand/object close-up to ground abstract information. 3. Do not summarize at the end; leave an action or a question as a door to the next piece.</p>
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "Sports Film Breakdown: Six Beats in Practice"; it does not replace Sports Film Structure: Six Beats, Sports Film Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
@@ -138,25 +119,15 @@ This page only covers "Sports Film Breakdown: Six Beats in Practice"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The film opens on a slogan instead of a training action", with "Labeled composite, not a real client" as the first action and "Labeled composite, not a real client." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Labeled composite, not a real client." and note the date, conditions and observed result while running "Labeled composite, not a real client.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
 <p>In the half-marathon sample the first failure is easiest to lose: a finish line alone breaks the physical story. Ask three questions: is the goal in the action rather than the narration, was the bonk really shot, and do breathing and footfall stand alone without music? Two failures mean re-shoot or re-cut.</p>
 
-<ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
-
 ## Reusable output
 
 <a href="../../assets/templates/sports-video-breakdown-record.en.md" download>Download the sports video breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="Licensed stock context photo related to Sports Film Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -175,5 +146,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

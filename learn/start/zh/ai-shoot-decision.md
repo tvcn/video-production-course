@@ -28,6 +28,7 @@ related: [main.method.method-ai-rights, context.law.ai-label-law, main.method.de
 verified: 2026-12-01
 source_kind: experience
 sources: []
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 ## 先看结论
@@ -93,8 +94,6 @@ sources: []
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“问”，优先动作是“答“是”走”，验证时看“验证方法”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“三问逐项回答并有纸面记录”作为第一项，配合“写下可拍对象或现场，以及能拍到的时间地点；写不出来就进入第二问。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -128,8 +127,6 @@ sources: []
 | 观测结果 | 三问逐项回答并有纸面记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-video-production-class-50551734163" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-class-50551734163-400.webp 640w, /assets/media/derived/photo-main-video-production-class-50551734163-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-class-50551734163-800.webp" alt="实拍、生成还是混合：先做这道判断门 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：实拍、生成还是混合：先做这道判断门。 <span class="media-credit">摄影：Jorge Franganillo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -142,4 +139,6 @@ sources: []
 
 <!-- SOURCES_START -->
 经验说明：路线由三问与可观察证据推导，组合自站内既有的授权、证据与交付判据；三问顺序、分支页面与「工具排在路线之后」为教学设定，不是平台规则或客户项目统计。本页不新增未经核实的生成内容披露要求。
+
 <!-- SOURCES_END -->
+

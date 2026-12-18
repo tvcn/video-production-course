@@ -32,6 +32,7 @@ related: [shoot.camera.shutter-angle, shoot.production.slate-continuity, post.co
 test_context: "2026-11-28 景别方法复核：用人物高度占比、画幅纵横比、字幕安全区和观看张角检查五种景别。所有尺寸、占比和观看距离均为教学设定；没有指定摄影机、镜头或显示设备实测，不声称不同媒介的观感一致。"
 known_failures: "已知失败：先报景别名称再补任务；把焦距当景别；忽略竖屏或宽银幕裁切；按监视器大字判断手机端表情；字幕压住关键动作；改变画幅后沿用旧构图；近景过近导致动作或环境失去参照。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -175,6 +176,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Martin Kraft · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -184,4 +186,6 @@ verified: 2026-11-28
 - [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。官方入口登记于 2026-12-16。用于核对核对英国无人机飞行与隐私边界；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

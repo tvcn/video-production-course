@@ -30,8 +30,8 @@ review_due: '2027-05-29'
 sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>Test the wireless video link at 10 m, note the latency on a clap, and pick a 5 GHz channel before shooting.</p>
 <p>Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Wireless video sells convenience, not reliability — it will not suit follow focus just because the box says "low latency," and working in an empty room today says nothing about tomorrow's Wi-Fi and crowds. This page breaks "can I use it" into three measurable things: end-to-end latency, where the dropouts fall across the set, and what happens when signal is lost. Measure before you decide who gets the feed, instead of putting the whole crew on one link that stops everyone at once.</p>
 <!-- DIAGRAM_START -->
@@ -140,8 +140,6 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 - Latency and dropout thresholds change with environment, distance and band; this page offers a measurement method, not universal numbers.
 - Verify against the actual walk-test on the target set and the delivery standard.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-boat-crane-near-savudrija" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-boat-crane-near-savudrija-400.webp 640w, /assets/media/derived/photo-tools-boat-crane-near-savudrija-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-boat-crane-near-savudrija-800.webp" alt="Licensed stock context photo related to Wireless Video: Latency and Interference (not a test of this page)" width="1280" height="846" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Wireless Video: Latency and Interference. <span class="media-credit">Photo: This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.li... · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -154,5 +152,5 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 - [S145] [Accsoon: Accsoon Support](https://accsoon.com/). Official entry registered on 2026-12-16. Checks Checks wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20230925033918/https://accsoon.com/support/)
 - [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

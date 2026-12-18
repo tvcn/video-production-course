@@ -28,12 +28,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S102, S98]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.playbook.spine-product-15s, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one person, three days, one phone/camera, a 180-second travel vlog, 6 segments at 10+30+40+45+35+20 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -210,8 +209,6 @@ The template carries 6 segment durations, date-location mapping, the 12-clip bac
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Camera and phone clocks disagree", with "Film 3 seconds of the screen date each day and sync to that reference" as the first action and "Every segment traces to a shooting date and location" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure signal: S04 camera files sit 47 minutes earlier than phone files, and the logged date cannot be matched.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The 6 segments 10+30+40+45+35+20 seconds total 180 seconds" and note the date, conditions and observed result while running "Before departure write the 6-part structure: 10-second departure, 30 journey, 40 arrival, 45 night walk, 35 dawn, 20 return; schedule only 2 segments per day.". If any of the three items does not match, return to step one and write down why.
@@ -248,5 +245,5 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

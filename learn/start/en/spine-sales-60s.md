@@ -28,12 +28,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S100, S102]
 related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, formats.ad.product-ad, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one host plus one editor, one insulated bottle, one day of live replay, a 60-second vertical sales clip, 6 segments at 5+10+15+15+10+5 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -210,8 +209,6 @@ The template carries 6 segment durations, original live-timecode tracing, price-
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The live stream says "today price" with no end date", with "Add checkable day-page terms in subtitles or drop the price segment" as the first action and "Price and terms appear together and point to the day page" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure signal: the S05 price line has no deadline or quantity condition and reads as permanently valid.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The 6 segments 5+10+15+15+10+5 seconds total 60 seconds" and note the date, conditions and observed result while running "Day 1 morning: review the live replay, mark the "stays hot for 6 hours" demo and its original timecodes, and list 12 candidate clips.". If any of the three items does not match, return to step one and write down why.
@@ -248,5 +245,5 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

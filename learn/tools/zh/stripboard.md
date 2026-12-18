@@ -31,6 +31,7 @@ related: [tools.calculator.subtitle-cps, tools.tutorial.subtitle-srt, shoot.came
 sources: [S127, S124, S125]
 test_context: "文案、时长与预算算术复核：未使用真实剧组通告单或排期软件；场景、演员、金额、时长和完成结果均为教学设定。"
 known_failures: "页数与镜头耗时不是固定比例；天气、演员状态、场地和灯光会变化；日程不能替代劳动规则、合同或安全计划，改期必须重新确认全部依赖项。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -165,6 +166,7 @@ known_failures: "页数与镜头耗时不是固定比例；天气、演员状态
 <figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -173,4 +175,6 @@ known_failures: "页数与镜头耗时不是固定比例；天气、演员状态
 - [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

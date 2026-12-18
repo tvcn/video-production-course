@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [shoot.virtual-production.led-volume, shoot.camera.lens-distance, post.color.color]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -84,7 +85,6 @@ source_kind: sourced
 3. 正式条前录 30 秒测试，确认跟踪延迟、快门与色温一致，再按镜头表拍主镜与安全条。
 4. 收工前回放高光与肤色，把亮度差、跟踪误差与现场设置写进记录并备份。
 
-
 ## 完整例子
 
 条件：汽车广告 1 天棚拍，LED 墙亮度按背景调低 2 档，演员脸部补光与墙面色温对齐 5600K；相机跟踪同时记录焦距与镜头畸变，推近 1 次检查背景边缘是否像贴纸；墙的刷新与摄影机快门同步，现场在 3 台监视器上确认车窗反光与演员肤色一致。
@@ -121,8 +121,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“背景全靠后期合成，演员没有可看的东西”，优先动作是“只有演员必须看到的背景才值得搭墙”，验证时看“演员需要看见的背景确实由墙提供，画面边缘没有穿帮”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“墙很亮、演员脸暗三档，提亮后噪点和肤色崩：墙亮度按背景调，没有先服务人脸；修复：先把墙降两档给演员补柔光，按人脸曝光锁定后再调背景亮度。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“演员需要看见的背景，确实值得搭墙。”作为第一项，配合“先量人脸与 LED 墙的亮度关系：以人脸曝光为准，把墙的亮度调低并给演员补柔光。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -134,10 +132,6 @@ source_kind: sourced
 <p>低成本：小间距 LED 墙 + 固定机位 + 2D 背景，¥15,000–40,000/天。中成本：跟踪、实时引擎、同步、色彩管理，¥40,000–100,000/天。高成本：多机位、复杂交互、现场合成团队，¥100,000–300,000/天。价格不含内容制作、演员和场地。</p>
 
 <ul><li>演员需要看见的背景，确实值得搭墙。</li><li>跟踪同时记录相机、焦距、畸变。</li><li>延迟已用移动物体和口型测试。</li><li>墙刷新与快门匹配，无扫描线。</li><li>墙的色温和亮度先服务人脸。</li><li>色彩管线每段有转换，并有灰卡/肤色参考。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-on-location-spring-street-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-400.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,5 +150,6 @@ source_kind: sourced
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：什么时候用墙，什么时候用绿幕」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「墙与跟踪：先把“看见”变成坐标」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
 

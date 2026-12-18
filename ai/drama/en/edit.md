@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Cut sixteen clips into a 90-second episode that survives delivery"
 summary: "Editing is not dragging sixteen clips into order. Lock information and rhythm in the rough cut, refine reactions and pauses, then finish subtitles, mix, colour and export. Hard cuts should not need decoration."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/edit/"
 legacy_path: "/en/drama/edit/"
 translation_key: "ai.drama-edit"
 hero_eyebrow: "Drama / Task page"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"1080×1920 MP4, SRT, cover frame, EDL, editable project, export preset, QC record and rights notes.","Time":"3–5 hours","Cost":"¥0–50 planning allowance","Level":"Beginner; basic Jianying or DaVinci helpful","Not for":"Expecting automatic editing to replace story judgment. Automation can save mechanical work, not direct the episode."}
-meta: ["Task page","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task page","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: it must cut, sound right and export
 
@@ -258,7 +261,7 @@ Reviewer/date: ____
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

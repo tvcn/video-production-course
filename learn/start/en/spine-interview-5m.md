@@ -28,12 +28,11 @@ depth: deep
 deep_minutes: 9
 sources: [S102, S148, S97]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.ad.product-ad, context.law.music-license]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: two-person crew, one day, one interviewee, one quiet room, two cameras, 6 segments totalling 300 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -210,8 +209,6 @@ The template carries 6 segment durations, 12 questions, the two-camera clip log 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "An answer mentions an unconsented third party", with "Pause release, rewrite, blur or cut that segment" as the first action and "Consent scope and final frames checked item by item" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure signal: both S03 answers stay on attitude and contain no time, action or result.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The 6 segments 20+80+80+70+40+10 seconds total 300 seconds" and note the date, conditions and observed result while running "Day 1 morning: write the 6-part structure (20-second setup, 80 experience, 80 conflict, 70 turn, 40 present, 10 close) and 2 follow-ups per segment.". If any of the three items does not match, return to step one and write down why.
@@ -248,5 +245,5 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 - [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

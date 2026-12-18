@@ -32,6 +32,7 @@ sources:
 - S68
 - S06
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>音频描述不是把画面全念一遍。只写三类：谁在做什么、空间关系、屏幕上出现的文字。人物已经说出的内容，不要重复。</p>
@@ -111,8 +112,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“描述不是评论。不要写“她很悲伤””，优先动作是“每 20 到 30 秒留一个空，不要盖对白。”，验证时看“描述只落在对白空隙，没有盖住关键台词。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“每 20 到 30 秒留一个空，不要盖对白。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -125,8 +124,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“每 20 到 30 秒留一个空，不要盖对白”；记下一个时间码和一处差异，再决定是否保留。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-brian-tetsuro-ivie-and-christian-schultz" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-400.webp 640w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-800.webp" alt="口述影像：把画面说给人听 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -145,5 +142,6 @@ sources:
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「描述“看不见但必须知道”的信息」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「口述影像：先说“谁在哪”，再说“发生了什么”」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+
 <!-- SOURCES_END -->
 

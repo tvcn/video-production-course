@@ -32,6 +32,7 @@ sources:
 - S83
 - S16
 - S81
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -41,8 +42,6 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -56,8 +55,6 @@ Follow these six stages to take "News Breakdown: Keep the Unknown in Ninety Seco
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/15s/) — decide what can be generated and label generated shots.
 
@@ -130,16 +127,12 @@ This page solves one concrete problem and does not replace other pages
 
 <a href="../../assets/templates/news-breakdown-record.en.md" download>Download the News Breakdown: Keep the Unknown in Ninety Seconds work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-news-breakdown-deep-check">
   <img src="/images/diagrams/en/formats-news-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A title package opens and no verified fact lands in five seconds", with "0:00–0:05" as the first action and "The first five seconds are a verified fact." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -148,8 +141,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>The first five seconds are a verified fact.</li><li>The place has three geographic details, not staging.</li><li>Witness is in sync, not concluded for.</li><li>Every archive shot has date and source.</li><li>Context is a timeline, not long narration.</li><li>Known/unknown two-column card appears.</li><li>The end names what is unknown and the next step.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-film-screen-in-the-jeu-de-paume" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-400.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp" alt="Licensed stock context photo related to News Breakdown: Keep the Unknown in Ninety Seconds (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -168,5 +159,6 @@ Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/)
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

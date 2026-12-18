@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>三场戏不是三个场景，而是三次状态改变。每场开始写“人物进场时想要什么”，结束写“离场时什么已经不一样”；两行之间必须能画出一个动作。</p>
 <!-- DIAGRAM_START -->
@@ -147,6 +148,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：场景序列：三场戏推一个变化。 <span class="media-credit">摄影：Mtaylor848 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)。
 
@@ -154,5 +156,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一场只推一个变化」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s, ai.short-beauty-product, ai.short-food-menu]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "口播数字人：先授权，再像；先写稿，再做脸"
 summary: "任务结论：口播片不是\"换一张会动的脸\"。授权、稿长、声音、口型、字幕和平台声明六项全部通过，才算完成；形象相似不能替代任何一项。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/short/talking-head/"
 legacy_path: "/short/talking-head/"
 translation_key: "ai.short-talking-head"
 hero_eyebrow: "短视频 / 任务页"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"30–60 秒 9:16 口播片 + 分句录音/计时表 + 授权记录 + 字幕 + 封面 + 平台点击路径。","时间":"1–2 小时","花费":"¥20–100","难度":"零基础","不适合":"想冒充真人/明星/专家的人；不做。"}
-meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["任务页","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 任务结论：六项放行，缺一项就回上一步
 
@@ -285,7 +288,7 @@ meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -309,5 +312,5 @@ meta: ["任务页","TVCN AI Desk","编辑 2026-11-28"]
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [HeyGen](https://www.heygen.com/)
-- [Hedra](https://www.hedra.com/)
+- [HeyGen](https://docs.heygen.com/)
+- [Hedra](https://docs.hedra.com/)

@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 - S59
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>3D lighting is not filling a scene with light. Set one key direction so shadows explain space; use ambient and fill to control contrast. Even a realistic material looks like a texture map when the key is wrong.</p>
@@ -119,11 +120,7 @@ Conditions: Use key
 
 <a href="../../assets/templates/lighting-3d-record.en.md" download>Download the 3D Lighting: Three Points and HDRI work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "HDRI is not universal.", with "Turn off HDRI and shape with the key only." as the first action and "With HDRI off, the key already defines form." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -138,8 +135,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: a sphere in an empty scene. Action: add key, fill and rim light in order, asking which real source each one replaces. Pass signal: after three steps the sphere has a clear key direction and rim. Failure: starting with HDRI and adding lamps later flattens the space. Next: turn off ambient light, set the key direction first, then add fill.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-16" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-16-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-16-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-16-800.webp" alt="Licensed stock context photo related to 3D Lighting: Three Points and HDRI (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +153,6 @@ Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "3D lighting starts with key direction, then materials" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

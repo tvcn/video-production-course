@@ -36,6 +36,7 @@ related:
 - tools.tutorial.sync-multicam
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A wedding gives only one chance at the ceremony, and the five-day deadline still includes a highlight plus vertical cuts, so each day must end with a checkable deliverable. The field conditions are: the wedding has only five hours of key events and cannot be reshot. Available resources are about 18800 CNY, 5 schedule slots, 22 shots and 4 crew positions, with a five-minute highlight, three vertical shorts and one client handoff sheet as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 22 shots, 5 checks, 4 positions, a at least 95 percent acceptance l
 
 <a href="../../assets/templates/spine-wedding-highlight-5days-record.en.md" download>Download the Project Spine: Five-Day Wedding Highlight Delivery work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-spine-wedding-highlight-5days-deep-check">
   <img src="/images/diagrams/en/spine-wedding-highlight-5days-check.svg" width="1280" height="720" alt="Project Spine: Five-Day Wedding Highlight Delivery three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with complete key moments and clear original vows, and step 3 reaches coverage of key ceremony moments at at least 95 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/notes-to-actor/">Notes 
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

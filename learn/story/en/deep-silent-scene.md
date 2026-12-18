@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S16
+content_type: practical-guide
 ---
 <p>When asked to write without dialogue, many writers add voice-over or ask the actor to "act" the feeling with the face. A silent scene is not an absence of sound; it is a scene where the audience knows what the character wants, who blocks it and what it costs without a line. Sound remains; it just is not carried by dialogue.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Final decision: 0 lines, 1 filmable want, 1 visible obstacle, 4 sound types and 
 
 <a href="../../assets/templates/deep-silent-scene-record.en.md" download>Download the The Silent Scene: Tell It Without Dialogue work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>A stranger can say what the character wants after one viewing.</li><li>At least one visible obstacle exists, and the character tries twice.</li><li>The ending has a change in action, not an emotional summary.</li><li>The information still works with sound off; with sound on, room tone completes the space.</li><li>Apply the The Silent Scene: Tell It Without Dialogue check to one new case and write down the evidence.</li></ul>
@@ -131,8 +130,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Want → action → obstacle → cost.</strong> All four must happen in the image, not only in the director's statement. Run a sound-off test: if a viewer cannot name the four from the picture alone, change the action instead of adding voice-over.</p><p>Silence does not mean no lines; it means the function of lines has been taken over by action. Information that action cannot carry goes to sound: steps tell who is coming, a doorbell tells who is outside, breath tells who is holding something in.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-400.webp 640w, /assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp" alt="Licensed stock context photo related to The Silent Scene: Tell It Without Dialogue (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -151,4 +148,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+

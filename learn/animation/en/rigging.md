@@ -39,6 +39,7 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
   asset licenses need separate checks.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A rig must first do three things: elbows and knees bend one way, shoulders lift, head turns. Limit each joint and test weights before adding dozens of controls.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal
 
 <a href="../../assets/templates/rigging-record.en.md" download>Download the Rigging: Make the Joints Turn work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li><strong>2.</strong> Collapse was fixed with weights, not covered by extra bones.</li><li><strong>3.</strong> Ten-frame rotation playback shows no tearing or pinching.</li></ul>
@@ -150,5 +149,6 @@ Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/ar
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The joint turns, the weights do not tear" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-edit.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Character and Scene Continuity Check: No New Face in Shot 7"
 summary: "Mid-drama generations often flip clothing, hair or light direction. Use a six-column continuity table to check every shot after locking references, light side and prop positions."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/continuity-check/"
 legacy_path: "/en/drama/continuity-check/"
 translation_key: "ai.drama-continuity-check"
 hero_eyebrow: "Drama / Continuity check"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 16-row continuity sheet plus three locked character reference portraits.","Time":"45–70 minutes","Cost":"0–80 CNY for retest generations","Level":"Intermediate","Not for":"Single-shot product close-ups or landscape-only films with no cross-shot character continuity."}
-meta: ["Continuity check","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Continuity check","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Six-column continuity sheet
 
@@ -93,7 +96,7 @@ If A looks right and B looks left, the cut reads as a conversation. Write each e
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -114,9 +117,9 @@ The common failure is character and screen-direction drift by shot 2; the miscon
 
 ## Worked example
 
-For example, build a 15-second vertical drama opening as 4 beats: conflict action at 0–3s, reaction shot at 4s, reversal at 8s, and a 4-second hook at the end; generate 2 candidate versions, polish only 1, and log the attempts and time per version.
+For example, in shot 7 of a 16-shot episode, compare the character's jacket zipper, the doorframe colour and the hairstyle against the shot-3 reference board; if 2 of 3 markers drift, regenerate shot 7 once with the reference image attached, and if it still drifts swap to a 2-second reaction close-up.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Kling official](https://klingai.kuaishou.com/)
-- [Runway official](https://dev.runwayml.com/)
+- [Kling official](https://kling.ai/quickstart/kling-4-model-user-guide)
+- [Runway official](https://docs.dev.runwayml.com/)

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Adapting a true event: cutting a 3,000-word report into one scene, Three adaptation rules: focus on one moment, keep two real people and label invented material; the scene shows a decision instead of reciting the report. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: a 3,000-word report into one 120-second scene with two people and on
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Adapting a true event: cutting a 3,000-word report into one scene step 1: Pick a moment: circle one moment of action and choice in the 3,000-wor drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Pick a moment: circle one moment of action and choice in the 3,000-word report, writing time, place, two names and the situation." and note the date, conditions and observed result while running "Pick a moment: circle one moment of action and choice in the 3,000-word report, writing time, place, two names and the situation.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

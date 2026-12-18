@@ -32,6 +32,7 @@ sources:
 - S42
 - S16
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>第一次导演最容易高估三件事：拍摄天数、演员可用时间、后期耐心。先写一个 3–5 个场景、2–3 个角色、一个主场地的剧本；每增加一个场地，就多一次许可、搬运和天气风险。</p>
@@ -97,8 +98,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“低成本不是借口。场景少不等于内容少”，优先动作是“开机第一天只排一场戏。”，验证时看“第一天只有一场戏，演员有完整排练时间。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“开机第一天只排一场戏。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -118,8 +117,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
-
-
 <figure class="article-photo" data-media-id="photo-story-skeleton-twins-wins-screenwriting-award-12186664476" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-400.webp 640w, /assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-800.webp" alt="第一次当导演：先保表演，再保机位 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：第一次当导演：先保表演，再保机位。 <span class="media-credit">摄影：PunkToad from oakland, us · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -137,5 +134,6 @@ sources:
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「第一部长片先拍“能完成的”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

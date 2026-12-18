@@ -34,6 +34,7 @@ sources:
 - S42
 - S16
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>"Be sadder" rarely works. Replace it with a playable action: push the cup to the edge, glance then look down, stop mid-sentence. Change the action and the feeling follows.</p>
@@ -100,11 +101,7 @@ Recompute: shoot 2 takes and keep 1 variable per take - 1 verb, 0 adjectives - a
 
 <a href="../../assets/templates/actor-adjustment-record.en.md" download>Download the Adjusting Actors: Give Verbs, Not Adjectives work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not perform it for them.", with "Give one verb at a time, then watch playback." as the first action and "Each adjustment gives one verb with no adjective stack." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -119,8 +116,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give one verb at a time, then watch" and "If it is still wrong, change the verb,". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-film-production-in-paris-place-concorde" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-400.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp" alt="Licensed stock context photo related to Adjusting Actors: Give Verbs, Not Adjectives (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -139,5 +134,6 @@ Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/art
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give an action, not an emotion adjective" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

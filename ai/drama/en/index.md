@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio.en, ai.drama-character.en, ai.drama-continuity-check.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Make a 90-second AI drama with one person"
 summary: "A 90s drama is 16 shots, 2 characters, 6–10 references, one location, one conflict. Do not start with a 10-minute film. Start with one 15s proof scene."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/drama/"
 legacy_path: "/en/drama/"
 translation_key: "ai.drama"
 hero_eyebrow: "Drama / Task hub"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"90s 1080×1920 MP4 + SRT + character bible + shot list.","Time":"2–4 days","Cost":"¥150–500","Level":"Intermediate","Not for":"You have one afternoon and no script."}
-meta: ["Task hub","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task hub","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## The 90s math
 
@@ -109,7 +112,7 @@ Shot 1: C01 close-up. Shot 2: C02 medium. Shot 3: both in wide, silence.
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

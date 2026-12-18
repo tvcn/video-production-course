@@ -31,6 +31,7 @@ sources: [S106, S99, S108]
 related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composition]
 test_context: "复核方式为逐项核对决策表、时间码换算与可观察验收；算例是虚构 12 秒、24 fps 片段，未声称观众实测、软件实机复跑或统一切点规律。"
 known_failures: "需主动检查：为追动作而丢信息、视线方向误读为唯一空间依据、J/L 切尾音被截、动作重复或速度跳变、用音乐遮盖无依据切口、只盯单帧未看前后语境。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -167,6 +168,7 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 <figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -175,4 +177,6 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 - [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。官方入口登记于 2026-12-16。用于核对核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

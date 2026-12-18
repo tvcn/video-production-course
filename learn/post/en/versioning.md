@@ -36,6 +36,7 @@ sources:
 - S60
 - S30
 
+content_type: practical-guide
 ---
 <p>Use v001, v002, never "final" or "final2." Every export gets one line: which scene, which shot, why. Without a note, a version number is just a number.</p>
 <!-- DIAGRAM_START -->
@@ -121,8 +122,6 @@ Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 arc
 
 <a href="../../assets/templates/versioning-record.en.md" download>Download the versioning work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Version control is not saving more files; it is knowing three months later which one can ship and which was a draft.</p>
@@ -142,8 +141,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Filename has project, date, version, status</li><li>No final or final2</li><li>Lock picture before delivery</li><li>Log changes in a change sheet</li><li>Delivery package has a checklist</li><li>Open the archive before closing</li></ul><p>Version control is not for tidiness; it is so the previous version can actually be found.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-recording-sound-am-1965-78-20-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-recording-sound-am-1965-78-20-6-400.webp 640w, /assets/media/derived/photo-post-recording-sound-am-1965-78-20-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-recording-sound-am-1965-78-20-6-800.webp" alt="Licensed stock context photo related to Versioning: Never Name It Final (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Versioning: Never Name It Final. <span class="media-credit">Photo: Metropolitan Phonograph Co. · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,5 +159,6 @@ Read [Producing & Management](https://tvcn.org/en/article/path-producing/) upstr
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Version numbers only go up, with a change note" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

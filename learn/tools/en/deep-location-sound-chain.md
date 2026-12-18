@@ -31,6 +31,7 @@ sources:
 - S27
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Location sound is not one microphone; it is mic, wireless, recorder, backup and log. This page joins Field Recorder: 32-Bit Is Not Magic, Shotgun Mic: Point It, Get Close and Wireless Lav: Frequency and Backup into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: join a recorder, a shotgun mic and a wireless lav into a location sound chain another person can rebuild. Conclusion: set the input with quiet dialogue peaking near -12 dB and an audible noise floor, run one minimal action with deliberate clipping recovered to intelligibility in 32-bit, and judge hand-off with a wind test proving float cannot rescue wind-eaten dialogue. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -63,10 +63,7 @@ Task: join a recorder, a shotgun mic and a wireless lav into a location sound ch
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Speak quietly and hold the peak near -12 dB; on playback the noise floor should be audible but below the dialogue.
 2. Record one deliberately clipped take and confirm the 32-bit file is still intelligible; keep it beside a normal take.
@@ -76,7 +73,6 @@ This page is for creators who know the three single pages and need to join them 
 6. Archive mic distance, wind protection, channel and backup settings so the next person can rebuild the chain.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. One repeated line is recorded at 1 m, 2 m and 3 m; quiet peaks are set near -12 dB and the site is scanned for 2 min. These are conditions to check during execution, not claimed measurements.
 
@@ -124,16 +120,9 @@ Failure contrast: if wind still covers the words with protection fitted at step 
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-location-sound-chain-record.en.md" download>Download the Location sound chain: mic to backup record template (Markdown)</a> The template carries this page's own fields: the -12 dB peak setting, one/two/three-metre takes of the same line, intelligibility of the clipped take, before-and-after wind protection, a two-minute scan and a two-minute continuous take, and whether the backup track stands alone. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8613" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-800.webp" alt="Licensed stock context photo related to Location sound chain: mic to backup (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +141,6 @@ Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) u
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

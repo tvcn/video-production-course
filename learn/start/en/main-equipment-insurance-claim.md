@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Gear damage claims: five photos to take on set before wrapping, Five claim photos cover damage wide and close, serial number, scene, time proof and accessories, kept unedited and reported within 24 hours. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: one damaged camera, five photos, 24-hour reporting, two witnesses. R
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Gear damage claims: five photos to take on set before wrapping step 1: Shoot the damage: take one wide and one close shot of the same spot; i drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Shoot the damage: take one wide and one close shot of the same spot; if it powers on, capture the error code, if not, shoot exterior and ports." and note the date, conditions and observed result while running "Shoot the damage: take one wide and one close shot of the same spot; if it powers on, capture the error code, if not, shoot exterior and por". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

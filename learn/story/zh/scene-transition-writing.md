@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>场景转换不是“然后他去了公司”。写上一个动作留下的后果：他摔门，下一场门还在响；她把杯子放下，下一场杯子在别人手里。后果把两个空间连起来。</p>
@@ -103,8 +104,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“转场不是字幕卡。用字幕解释“三天后””，优先动作是“找共同动作：上一场关门，下一场开门。”，验证时看“相邻两场至少有一个共同动作、物件或声音。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“找共同动作：上一场关门，下一场开门。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -117,8 +116,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“找共同动作：上一场关门，下一场开门”和“或找共同物件：上一场拿起杯子，下一场放下”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-film-still-from-1911-edison-film-the-battle-of-trafa" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-400.webp 640w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-800.webp" alt="场与场之间：用动作接，不用字幕 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -137,5 +134,6 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「转场写“动作的后果”，不写“然后”」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

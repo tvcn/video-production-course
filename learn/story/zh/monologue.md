@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [story.directing.notes-to-actor, story.story.obstacle-escalation, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>一个人对镜头说话，最怕变成朗读。先给他一个对象：不在场的人、镜子里的自己、一个物件；再给他一个动作：收拾、写字、开车。动作打断独白，观众才感到他在想，不是在背。</p>
@@ -103,8 +104,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“独白不是解释剧情的工具”，优先动作是“先安排一个听众：正在收拾行李的人、背对镜头的孩子。”，验证时看“画面里有一个走不开的听众，反应可见。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先安排一个听众：正在收拾行李的人、背对镜头的孩子。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -113,7 +112,6 @@ source_kind: experience
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 画面里有一个走不开的听众，反应可见。</li><li><strong>2.</strong> 人物说话时在做一件打断自己的事。</li><li><strong>3.</strong> 删掉听众后独白明显变弱，说明关系真的在起作用。</li></ul>
 
 <ul><li>画面里有一个走不开的听众，反应可见。</li><li>人物说话时在做一件打断自己的事。</li><li>删掉听众后独白明显变弱，说明关系真的在起作用。</li></ul>
-
 
 > 意图分工：本页负责「独白：别让人物对着空气演讲」的可执行细节；同集群先读 <a href="https://story.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立总判断，再回到本页。
 
@@ -141,8 +139,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-early-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-400.webp 640w, /assets/media/derived/photo-story-early-shang-bronze-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-800.webp" alt="独白：别让人物对着空气演讲 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：独白：别让人物对着空气演讲。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -159,5 +155,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 6 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「独白：别让人物对着空气演讲」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
 

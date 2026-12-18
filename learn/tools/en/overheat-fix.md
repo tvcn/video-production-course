@@ -36,6 +36,7 @@ sources:
 - S57
 - S53
 - S58
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>For long takes, lower resolution, frame rate, bitrate and screen brightness to a stable setting; disable IBIS and wireless, remove the battery to cool. Check temperature every twenty to thirty minutes and swap cards early.</p>
@@ -109,11 +110,7 @@ Worked example: recording at 4K for 20 minutes raises body temperature by 8 degr
 
 <a href="../../assets/templates/overheat-fix-record.en.md" download>Download the Overheating Fix: Cool, Segment, Lower Bitrate work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Overheating is not "broken." It appears with heat, direct sun and high bitrate together", with "Lower resolution or bitrate and turn off in-body stabilization and long monitoring" as the first action and "Resolution or bitrate is lower and stabilization and long monitoring are off" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -128,8 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Lower resolution or bitrate and turn off in-body". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-video-switcher-rear" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-switcher-rear-400.webp 640w, /assets/media/derived/photo-tools-video-switcher-rear-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-switcher-rear-800.webp" alt="Licensed stock context photo related to Overheating Fix: Cool, Segment, Lower Bitrate (not a test of this page)" width="1280" height="956" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstr
 - [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Drop specs before the camera dies" section against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260722013633/https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs)
 - [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

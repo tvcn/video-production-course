@@ -33,6 +33,7 @@ sources:
 - S62
 - S12
 - S50
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>定格布景不是微缩景观。每个需要调整的位置都要留出至少两指宽的操作口；墙、家具和地面要能单独拆装，否则一碰就全倒。</p>
@@ -119,8 +120,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“布景不是越满越好。前景留遮挡，后景留空，手才有地方”，优先动作是“按镜头透视算布景尺寸。”，验证时看“人偶身高和布景尺寸有一份换算记录。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先量人偶身高。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -133,8 +132,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一个 1:6 的纸模布景。动作：先确认摄影机、灯和手都能进去，再放大到正式布景。通过信号：手能伸进去调整人偶而不碰动布景。失败现象：比例错了，怎么打光都假。下一步：拆掉正式布景，回纸模重定比例再做。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-nickelodeon-animation-studio-olive-burbank" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-400.webp 640w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-800.webp" alt="定格布景：尺度与透视线 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,5 +151,6 @@ sources:
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格场景：先定比例，再定光」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「布景先保“手能进去”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+
 <!-- SOURCES_END -->
 

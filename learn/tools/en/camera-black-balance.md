@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.camera.camera-choice, tools.producing.casting, shoot.production.camera-height]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Cap the lens, turn off all light, and black-balance at the shooting frame rate, shutter and gain. A balance made at other settings does not carry over. Shoot a black frame and zoom in for fixed bright dots or color patches.</p>
@@ -99,11 +100,7 @@ Worked example: shoot 3 seconds of black at 25 fps (75 frames); if 5 pixels show
 
 <a href="../../assets/templates/camera-black-balance-record.en.md" download>Download the Camera Black Balance: Do Not Bake Noise work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Black balance cannot fix dead pixels.", with "Cap the lens and run black balance from the menu." as the first action and "Black balance completes per the menu with the lens capped." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -114,7 +111,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Black balance completes per the menu with the lens capped.</li><li><strong>2.</strong> Dark-area footage exists before and after for comparison.</li><li><strong>3.</strong> Shadow noise drops visibly instead of being kept as style.</li></ul>
 
 <ul><li>Black balance completes per the menu with the lens capped.</li><li>Dark-area footage exists before and after for comparison.</li><li>Shadow noise drops visibly instead of being kept as style.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Camera Black Balance: Do Not Bake Noise"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
@@ -142,8 +138,6 @@ Experience page. An AI-assisted desk review of the page Camera Black Balance: Do
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-400.webp 640w, /assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp" alt="Licensed stock context photo related to Camera Black Balance: Do Not Bake Noise (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Camera Black Balance: Do Not Bake Noise. <span class="media-credit">Photo: This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below. I would appr... · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -160,5 +154,6 @@ Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Camera Black Balance: Do Not Bake Noise", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

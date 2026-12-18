@@ -35,9 +35,9 @@ sources:
 test_context: "A fictional teaching scenario demonstrates evidence chains, timecodes and the record form; no real client shoot, audience test or platform-data validation is claimed."
 known_failures: "Check changing consent, subject withdrawal, an unrealized change, conflicts between interviews and location sound, and narration that manufactures causality."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
-
 
 ## Production route
 
@@ -51,8 +51,6 @@ Follow these six stages to take "Documentary Short: Capture a Change" from idea 
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can be generated and label generated shots.
 
@@ -172,10 +170,6 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can 
 <h3>Case: an 8-minute documentary that waited for a change</h3>
 <p>This heading preserves the legacy navigation label. The paragraph provides method only: it does not present the fictional vendor as an anonymous client review or reuse budget, client outcomes or platform performance. Waiting for a real decision and checking each claim are reusable; the person, runtime and consent conditions are not.</p>
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-surveyor-television-camera" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-400.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-800.webp" alt="Licensed stock context photo related to Documentary Short: Capture a Change (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Documentary Short: Capture a Change. <span class="media-credit">Photo: Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -194,4 +188,6 @@ Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions
 <li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI: National Archive</a> — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.</li>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, impartiality, harm and consent principles; not a filming release or a substitute for local law and platform rules.</li>
 </ul>
+
 <!-- SOURCES_END -->
+

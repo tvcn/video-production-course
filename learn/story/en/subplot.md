@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A subplot is not a second couple to make the film rich. At some point it forces the hero to choose differently: because of this person they are late; because of this event they lose an exit.</p>
@@ -108,11 +109,7 @@ Worked example: a 90 minute film with a 15 minutes subplot gives it 5 scenes at 
 
 <a href="../../assets/templates/subplot-record.en.md" download>Download the Subplot: Only the One That Presses the Main Line work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center", with "On first appearance, state what it owes the main line: a favor, a message, leverage" as the first action and "The subplot states its debt to the main line on first appearance" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,5 +137,6 @@ Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstre
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A subplot must change one choice in the main line" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

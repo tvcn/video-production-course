@@ -35,6 +35,7 @@ sources:
 - S31
 - S23
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Photograph the full prop layout before each scene: position, count, state—water level, ash, papers, wounds. Reset against the photo before every setup; do not rely on actor or script-supervisor memory.</p>
@@ -104,11 +105,7 @@ Worked example: 3 props across 8 scenes need 24 photos; keep 2 versions of each 
 
 <a href="../../assets/templates/prop-continuity-record.en.md" download>Download the Prop Continuity: Photograph the Table work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Continuity is not OCD.", with "Photograph the table, hands, and wardrobe before the take, noting the cup handle direction" as the first action and "Cup handle, collar, and table objects face the same way across cuts" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -123,8 +120,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Photograph the table, hands, and wardrobe before the". Compare highlights, skin and background; keep the one that is editable.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1996-path" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-800.webp" alt="Licensed stock context photo related to Prop Continuity: Photograph the Table (not a test of this page)" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +138,6 @@ Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Prop continuity uses photos and a sheet, not memory" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

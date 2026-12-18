@@ -32,6 +32,7 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>跟焦练习从固定距离开始：让对象在一条直线上走，你只做呼吸和手腕微调，不做大幅追焦。每次拍 10 秒，回放看焦点是否在眼睛上，而不是看画面抖不抖。</p>
@@ -112,8 +113,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“不要用自动对焦的“抓到一次”当掌握。手动跟焦要看整个过程”，优先动作是“在 1 米、2 米、3 米贴标记。”，验证时看“2、3 米有地面标记，顺序是 1-2-3-2-1。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“在 1 米、2 米、3 米贴标记。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -126,8 +125,6 @@ source_kind: sourced
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“在 1 米、2 米、3 米贴标记”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-lens-helios-44-m-extension-tubes-and-hood" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-400.webp 640w, /assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-800.webp" alt="跟焦练习：三步走 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="778" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +144,6 @@ source_kind: sourced
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先练“不丢”，再练“跟得漂亮”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「跟焦三步：标点、预演、看边缘」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

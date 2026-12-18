@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-accessibility, main.tool.tool-card-ai-kit, context.literacy.media-literacy]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Bring three things: a real location you can shoot, a person you can cast, and a real action you have seen. Do not start from a theme; start from what someone wants.</p>
@@ -113,11 +114,7 @@ Recompute: keep the logline under 40 characters with 3 filmable images, hold 3 s
 
 <a href="../../assets/templates/path-story-record.en.md" download>Download the Story, Script & Storyboard work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes ""A story about loneliness" produced explanation instead of one action", with "Write one line under forty characters with an action and an obstacle" as the first action and "The line ends on an action a camera can show" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,6 +137,5 @@ Experience page. An AI-assisted desk review of the page Story, Script & Storyboa
 - [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -39,6 +39,7 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
   length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>An experimental film is not random cutting. Write one rule first: fixed camera, fixed duration, fixed color, or one action per shot. The whole piece varies that rule so the strangeness has a logic.</p>
 <!-- DIAGRAM_START -->
@@ -162,6 +163,7 @@ Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 na
 <figcaption>Stock/documentary context photo, not a test of this page: Experimental Structure: Rules Before Effects. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/article/case-experimental/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) sideways.
 
@@ -169,5 +171,7 @@ Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/articl
 
 - [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Experimental can be strange, but it needs a traceable rule" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
 - [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+
 <!-- SOURCES_END -->
+
 

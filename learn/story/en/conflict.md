@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoot.camera.composition]
 test_context: "Editorial review: checked goals, obstacles, costs, escalation and example causality item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: audience comprehension is not quantified; genre, culture and production scale change useful intensity; the course does not validate the fictional example; act ratios, runtime and on-set safety require project-specific checks."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -161,6 +162,7 @@ Download the conflict grid and escalation record. Duplicate it for each scene: f
 <figcaption>Stock/documentary context photo, not a test of this page: Conflict: Both Sides Need a Point. <span class="media-credit">Photo: John Moffat · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
 
@@ -168,4 +170,6 @@ Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) u
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check the broad story-teaching idea of organizing problems around character goals and obstacles. Limit: it is not an experiment proving that two reasonable sides produce better conflict, and it does not validate the fictional characters, dialogue, result, audience comprehension or any minute ratio. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: the four-box model, three-turn escalation and record are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates checkable causality only.
+
 <!-- SOURCES_END -->
+

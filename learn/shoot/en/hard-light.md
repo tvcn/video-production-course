@@ -34,6 +34,7 @@ sources:
 - S31
 - S23
 - S25
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Hard light has a crisp shadow edge and high contrast. Use a small source, bare lamp or distant sun; to keep it hard without clipping, lower output or add ND, not a big softbox.</p>
@@ -102,11 +103,7 @@ Worked example: moving a hard light from 2 meters to 3 meters drops exposure by 
 
 <a href="../../assets/templates/hard-light-record.en.md" download>Download the Hard Light: The Shadow Is the Shape work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Hard is not "no lighting." It needs more precise placement and control", with "Place the hard source to the side so the shadow falls on the wall or background" as the first action and "The shadow falls on the background or wall and becomes part of the composition" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,10 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the hard source to the side so". Compare highlights, skin and background; keep the one that is editable.</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-aline-juliet-camera-assistant-26351220135" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-400.webp 640w, /assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-800.webp" alt="Licensed stock context photo related to Hard Light: The Shadow Is the Shape (not a test of this page)" width="1280" height="958" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +136,6 @@ Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/en
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hard light is read at the shadow edge" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

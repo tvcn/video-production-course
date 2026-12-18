@@ -28,6 +28,7 @@ related: [main.method.role-handoff, post.delivery.mastering, tools.delivery.deli
 verified: 2026-12-01
 source_kind: experience
 sources: []
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 ## At a glance
@@ -100,8 +101,6 @@ Recompute: derive 6 deliverables from 1 master, pass 3 replay points, verify 2 a
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Client wants the vertical cut before the timeline is locked", with "Lock the v2 master first, then derive the vertical cut" as the first action and "Start a separate vertical project and change content" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All six deliverables are present" and note the date, conditions and observed result while running "Lock the master timeline with a version name and export the uncompressed or high-bitrate master.". If any of the three items does not match, return to step one and write down why.
@@ -134,8 +133,6 @@ Experience page. An AI-assisted desk review of the page Delivery factory: one ma
 | Observed result | All six deliverables are present |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-30" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-30-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-30-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-30-800.webp" alt="Licensed stock context photo related to Delivery factory: one master, six files (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Delivery factory: one master, six files. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -148,4 +145,6 @@ Experience page. An AI-assisted desk review of the page Delivery factory: one ma
 
 <!-- SOURCES_START -->
 Experience note: the six deliverables and their checks combine existing delivery-risk, subtitle and accessibility methods on this site, turning a single export into an inspectable file package. Filenames, version fields and receipts are teaching conventions, not one client workflow or a claim about platform specs.
+
 <!-- SOURCES_END -->
+

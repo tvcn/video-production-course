@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.follow-focus-practice, tools.calculators.fov, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>跟焦器让焦点变化有刻度、有手感；自动对焦在暗处和快速运动时不一定靠得住。但它的价值不是"看起来专业"，而是当你需要焦点从近处的人移到远处的物、又不能让机器猜的时候，你能单手稳定地做到。本页用三个地面标记和十次跟焦，把"能不能跟准"变成一个可测的动作。</p>
 <!-- DIAGRAM_START -->
@@ -151,10 +152,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：跟焦器：单手能跟。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [无线图传：延迟与干扰](https://tools.tvcn.org/article/wireless-video/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头与跟焦器、室内外各一次；只讨论「跟焦器：单手能跟」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中五厘米误差与距离标记是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

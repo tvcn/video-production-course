@@ -31,6 +31,7 @@ sources:
 - S23
 - S29
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架。 本页把「剪辑软件怎么选：项目先定」「代理生成：剪辑不卡」「达芬奇节点：节点不是滤镜」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：在同一段素材上试出适合本项目的后期流程，交出一份别人能照着复现的时间线记录。
 
 结论：输入以「同一段素材在三个软件里各剪了 1 分钟」锁定；动作以「代理、协作、字幕、导出四项有对比记录」检查；交接以「选择理由来自项目最缺的一项，不是软件热度」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -69,7 +69,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 取同一段 1 分钟素材，在三个候选软件里各剪同一个 10 秒片段。
 2. 逐项记录代理是否顺、协作是否冲突、字幕是否对位、导出是否需回套原片。
 3. 写出项目最缺的一项（协作、色彩或速度），用它作为选择理由。
@@ -78,7 +77,6 @@ source_kind: sourced
 6. 把节点拆成一节点一任务，逐个关掉对比，定位引入问题的节点后存档。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是同一段 1 分钟素材、三个候选软件；代理为四分之一分辨率 ProRes Proxy，放在独立 SSD 上。
 
@@ -126,16 +124,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-post-workstation-record.zh.md" download>下载后期工作站：NLE、代理、节点记录模板（Markdown）</a> 模板包含本页专属字段：同一段 1 分钟素材在三个软件的四项对比、项目最缺的一项、四分之一 ProRes Proxy 与独立 SSD、回套后的时间码与字幕位置、一节点一任务的拆分记录。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp" alt="后期工作站：NLE、代理、节点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,4 +145,6 @@ source_kind: sourced
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

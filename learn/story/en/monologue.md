@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [story.directing.notes-to-actor, story.story.obstacle-escalation, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>One person talking to camera most easily becomes recitation. Give them a listener—someone absent, the mirror, an object—and an action: packing, writing, driving. The action interrupts the speech so the audience sees thinking, not memorizing.</p>
@@ -104,11 +105,7 @@ Worked example: a 2 minute monologue at 120 words per minute is 240 words; break
 
 <a href="../../assets/templates/monologue-record.en.md" download>Download the Monologue: Give It a Listener and a Block work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A monologue is not a plot explanation.", with "Place a listener: someone packing, a child with their back turned" as the first action and "A listener is trapped in frame and their reaction is visible" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -119,7 +116,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A listener is trapped in frame and their reaction is visible.</li><li><strong>2.</strong> The speaker does an action that interrupts the speech.</li><li><strong>3.</strong> Remove the listener and the monologue weakens, proving the relationship matters.</li></ul>
 
 <ul><li>A listener is trapped in frame and their reaction is visible.</li><li>The speaker does an action that interrupts the speech.</li><li>Remove the listener and the monologue weakens, proving the relationship matters.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Monologue: Give It a Listener and a Block"; start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the cluster-level judgement, then return here.
 
@@ -147,8 +143,6 @@ Experience page. An AI-assisted desk review of the page Monologue: Give It a Lis
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-early-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-400.webp 640w, /assets/media/derived/photo-story-early-shang-bronze-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-800.webp" alt="Licensed stock context photo related to Monologue: Give It a Listener and a Block (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Monologue: Give It a Listener and a Block. <span class="media-credit">Photo: Gary Todd · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -165,5 +159,6 @@ Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/a
 ## Experience note
 
 Experience note:This page draws on 6 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Monologue: Give It a Listener and a Block", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

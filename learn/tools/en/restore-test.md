@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.tutorial.room-tone-record, tools.capability.scope-monitor, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Once a month, restore one random project to a different drive, open it, relink media and export ten seconds. If restore fails, the backup is not there.</p>
@@ -108,11 +109,7 @@ Worked example: restore 100 GB from a 4 TB drive; a 20 minutes test at 5 GB per 
 
 <a href="../../assets/templates/restore-test-record.en.md" download>Download the Restore Test: Pick One Random File work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "RAID and sync folders are not backup.", with "Pick one file at random." as the first action and "A random file is chosen, not the most familiar one." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -123,7 +120,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A random file is chosen, not the most familiar one.</li><li><strong>2.</strong> Restore goes to another machine, not the original path.</li><li><strong>3.</strong> The file opens and plays; failures trigger a redo log.</li></ul>
 
 <ul><li>A random file is chosen, not the most familiar one.</li><li>Restore goes to another machine, not the original path.</li><li>The file opens and plays; failures trigger a redo log.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Restore Test: Pick One Random File"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
@@ -145,8 +141,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-the-tonight-show-with-conan-o-brien-24-061109" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-400.webp 640w, /assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-800.webp" alt="Licensed stock context photo related to Restore Test: Pick One Random File (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Restore Test: Pick One Random File. <span class="media-credit">Photo: rds323 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -163,5 +157,6 @@ Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlo
 ## Experience note
 
 Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Restore Test: Pick One Random File", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

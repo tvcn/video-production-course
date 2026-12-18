@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：围绕“录音增益分级：把峰值定在 -12dBFS 的 3 步设置”，录音增益先设话筒衰减与输入电平，让说话峰值到 -12dBFS、底噪在 -60dBFS 以下，再锁增益不随说话人波动。 读完能按 4 步执行并用一个数值算例复算结果。</p>
@@ -75,8 +76,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“录音增益分级：把峰值定在 -12dBFS 的 3 步设置第1步：设衰减与供电出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“设衰减与供电”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：设衰减与供电：按话筒灵敏度先开 -10dB 衰减或低增益档，确认 48V 幻象供电或无线接收输出匹配。”作为第一项，配合“设衰减与供电：按话筒灵敏度先开 -10dB 衰减或低增益档，确认 48V 幻象供电或无线接收输出匹配。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,4 +97,6 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

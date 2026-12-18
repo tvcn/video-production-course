@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>无障碍检查：字幕、对比度、口述影像、音量、闪烁；交付前逐项过。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
@@ -142,10 +143,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：无障碍检查。 <span class="media-credit">摄影：Joshua Hayes · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [技术检查：黑帧、静帧、断音](https://post.tvcn.org/article/qc/)，横向读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)。
 
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「无障碍检查」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
+

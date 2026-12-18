@@ -36,8 +36,8 @@ sources:
 - S25
 - S30
 - S26
+content_type: practical-guide
 ---
-
 <p>Test HDR on the actual set: lock exposure on a 400-nit monitor, record a 10-second highlight check, and keep the SDR delivery file as backup.</p>
 <!-- DEEP_DIVE_START -->
 <p>HDR is not lifting shadows infinitely; it preserves information from window to dark corner. Expose so highlights just avoid clipping, confirmed with false color or waveform; leave noise room in shadows and decide later how far to push.</p>
@@ -113,11 +113,7 @@ Recompute: shoot 10-bit Log, build HDR10 and HLG as 2 separate versions, keep th
 
 <a href="../../assets/templates/hdr-record.en.md" download>Download the HDR: You Need HDR on Set and in the Room work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "HDR is not a look filter.", with "Confirm the monitor supports HDR and the footage is 10-bit Log" as the first action and "Footage is 10-bit Log and the monitoring chain truly supports HDR" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -132,8 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Confirm the monitor supports HDR and the footage". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-video-production-workers-in-studio-studying-bank-of" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-400.webp 640w, /assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp" alt="Licensed stock context photo related to HDR: You Need HDR on Set and in the Room (not a test of this page)" width="1280" height="867" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,5 +147,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "HDR protects highlights before brightness" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210132759/https://acescentral.com/)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "HDR needs a monitor before it needs a delivery spec" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

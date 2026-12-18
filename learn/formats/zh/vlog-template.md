@@ -33,6 +33,7 @@ sources:
 - S15
 - S29
 - S14
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别让改变只发生在旁白里；画面没有变化，观众不信。</p>
@@ -106,8 +107,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“Vlog 先放风景，没有交代出发理由”，优先动作是“用出发理由开场，交代为什么是这里、这个时间”，验证时看“开头一句话说清为什么来”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“用出发理由开场，交代为什么来。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -120,8 +119,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“用出发理由开场，交代为什么来”和“拍遇到的人或事，让意外进来”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-radio-mart-broadcast-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-radio-mart-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-800.webp" alt="Vlog 模板：出发、遇到、改变 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="833" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -141,5 +138,6 @@ sources:
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

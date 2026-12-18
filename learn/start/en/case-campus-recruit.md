@@ -36,6 +36,7 @@ related:
 - tools.guide.buy-camera-cine
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The admissions film must match what applicants will actually see in class, so the shoot has to follow lab safety rules first. The field conditions are: filming cannot disrupt teaching and lab equipment must follow safety rules. Available resources are about 22000 CNY, 5 schedule slots, 20 shots and 5 crew positions, with a three-minute admissions film and six programme shorts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 20 shots, 5 checks, 5 positions, a at least 70 percent acceptance l
 
 <a href="../../assets/templates/case-campus-recruit-record.en.md" download>Download the Vocational College Admissions Film Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-campus-recruit-deep-check">
   <img src="/images/diagrams/en/case-campus-recruit-check.svg" width="1280" height="720" alt="Vocational College Admissions Film Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with authentic student operation and equipment detail, and step 3 reaches share of authentic classroom footage at at least 70 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-opening-5pages/">
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

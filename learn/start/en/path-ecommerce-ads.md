@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-distribution, formats.ad.product-ad, formats.product-ad.product-ad-breakdown]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ Conditions: a fifteen-second master, six shots, six takes per shot and ninety se
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A strong selling point is hard to show", with "Turn it into an observable comparison: scale, timer or pour" as the first action and "Ask someone who has not seen the product to repeat the point after three seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "The hook became a mood shot and neither product nor action appears in the first three seconds The video looks good but click-through is low Blind-test three hooks and keep the one people continue watching". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Brief states audience, situation, primary selling point and one KPI" and note the date, conditions and observed result while running "**Brief and single KPI**: Compress the brief to one page: audience, use situation, one primary selling point, two secondary points, prohibit". If any of the three items does not match, return to step one and write down why.
@@ -164,8 +163,6 @@ The typical failure on this page is "The hook became a mood shot and neither pro
 
 <a href="../../assets/templates/path-ecommerce-ads-record.en.md" download>Download the E-commerce Ads Path working record template (Markdown)</a>
 
-The template includes conditions, step records, failure causes and acceptance; record observable facts only.
-
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -173,5 +170,6 @@ The template includes conditions, step records, failure causes and acceptance; r
 - [S93] [Think with Google](https://thinkwithgoogle.com/). Official entry registered on 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods. This does not replace on-site testing; current official specifications and terms prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: Public Google Ads creative help and Think with Google resources inform hooks, placement specs and testing; advertising compliance follows current platform rules and local law. Figures, steps and filenames are TVCN teaching scenarios, not claims of external field tests or client results.
+
 <!-- SOURCES_END -->
 

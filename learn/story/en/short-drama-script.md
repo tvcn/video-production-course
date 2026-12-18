@@ -33,6 +33,7 @@ sources: [S96, S146, S147, S70]
 related: [story.story.short-film-economy, story.storyboard.shot-sheet, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Short drama scripts run hook, reversal, cliffhanger, with a situation change every thirty seconds.</p>
@@ -106,11 +107,7 @@ Recompute: list 1 state change every 30 seconds, giving a 60-second drama 2 chan
 
 <a href="../../assets/templates/short-drama-script-record.en.md" download>Download the Short Drama: A Hook Every Thirty Seconds work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "Short Drama: A Hook Every Thirty Seconds"", with "List one situation change every thirty seconds: identity exposed, money taken, door locked" as the first action and "Every thirty seconds has a situation change that can be played as an image" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -123,7 +120,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every thirty seconds has a situation change that can be played as an image.</li><li><strong>2.</strong> The reversal is visible without a character explaining it.</li><li><strong>3.</strong> The ending stops on an unanswered question with no summary.</li></ul>
 
 <ul><li>Every thirty seconds has a situation change that can be played as an image.</li><li>The reversal is visible without a character explaining it.</li><li>The ending stops on an unanswered question with no summary.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Short Drama: A Hook Every Thirty Seconds"; start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: A Want in the First Three Seconds</a> for the cluster-level judgement, then return here.
 
@@ -154,6 +150,5 @@ Experience page. An AI-assisted desk review of the page Short Drama: A Hook Ever
 - [S147] [Writer's Guild Foundation: Writer's Guild Foundation](https://www.wgfoundation.org/). Official entry registered on 2026-12-16. Checks Checks screenwriting education and interview archive; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213163904/https://www.wgfoundation.org/)
 - [S70] [Animation Mentor: 12 Principles of Animation](https://www.animationmentor.com/blog/12-principles-of-animation/). Official entry registered on 2026-12-16. Checks Checks anticipation, follow-through and squash-and-stretch; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

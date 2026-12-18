@@ -1,4 +1,7 @@
 ---
+related: [ai.drama-audio, ai.drama-character, ai.drama-continuity-check]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "竖屏短剧前 3 秒钩子：先给冲突，再交代人"
 summary: "竖屏观众可能在第 2 秒划走。不要先放片名和空镜，用一个可见冲突、一个反常动作或一句有代价的台词开场，再在 4–8 秒内补人物关系。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/drama/vertical-hook/"
 legacy_path: "/drama/vertical-hook/"
 translation_key: "ai.drama-vertical-hook"
 hero_eyebrow: "短剧 / 短剧技巧"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"3 条钩子脚本 + 1 张 8 镜头开场分镜。","时间":"40–60 分钟","花费":"¥30–120（生成测试）","难度":"入门","不适合":"品牌形象片或慢节奏纪录短片，前 3 秒可以不靠冲突，不必硬套本页。"}
-meta: ["短剧技巧","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["短剧技巧","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 3 种有效钩子
 
@@ -103,7 +106,7 @@ meta: ["短剧技巧","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -124,9 +127,9 @@ meta: ["短剧技巧","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 具体算例
 
-例如做一条 15 秒竖屏短剧开场：第 1–3 秒给冲突动作，第 4 秒切到反应镜头，第 8 秒抛出反转，最后 4 秒留钩子；生成 2 套候选，只精修其中 1 套，记录每套的抽卡次数与耗时。
+例如同一条 15 秒短剧剪两版前 3 秒：A 版第一帧就扇耳光，B 版第一帧是“她不是我姐”这句台词；给 5 位观众看，保留让至少 3 人追问“她是谁”的那版，再接后面的冲突。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Kling official](https://klingai.kuaishou.com/)
-- [MiniMax](https://www.minimax.io/)
+- [Kling official](https://kling.ai/quickstart/kling-4-model-user-guide)
+- [MiniMax](https://platform.minimax.io/docs/guides/video-generation)

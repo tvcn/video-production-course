@@ -34,6 +34,7 @@ sources:
 - S42
 - S14
 - S14
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>An MV template uses verse, chorus, memory point; the hook can be an action or an image.</p>
@@ -106,8 +107,6 @@ Recompute: cut a 90-second music video into 3 blocks of 30, 25 and 35 seconds to
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Music Video Template: Verse, Chorus, Memory"; use the matching page when the problem belongs elsewhere.", with "Let the verse establish space and location." as the first action and "The verse establishes where the person is." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Let the verse establish space and location.". If any of the three items does not match, return to step one and write down why.
@@ -126,10 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/music-video-template-record.en.md" download>Download the music video template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-wset-tv-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wset-tv-studios-400.webp 640w, /assets/media/derived/photo-formats-wset-tv-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wset-tv-studios-800.webp" alt="Licensed stock context photo related to Music Video Template: Verse, Chorus, Memory (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music Video Template: Verse, Chorus, Memory. <span class="media-credit">Photo: Nyttend · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -147,5 +142,6 @@ Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

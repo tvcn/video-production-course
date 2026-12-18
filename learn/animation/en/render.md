@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 - S59
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Confirm frame rate, resolution, color space and audio sample rate; render settings must match the delivery sheet. Do not edit while rendering; the file will not match.</p>
@@ -119,11 +120,7 @@ Conditions: Samples and noise come before resolution;
 
 <a href="../../assets/templates/render-record.en.md" download>Download the Render: Samples and Noise work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Rendering is not delivery.", with "Render at 50 percent resolution and low samples to see noise distribution" as the first action and "A 50 percent low-sample pass shows whether noise comes from light or material" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -151,5 +148,6 @@ Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/ar
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rendering: lock samples before denoising" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock the timeline, then the settings" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

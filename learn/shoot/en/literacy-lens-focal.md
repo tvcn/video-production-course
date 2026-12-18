@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: when watching or shooting, distinguish what wide, normal and telephoto lenses each convey, then shoot one take at each of two focal lengths in one scene to compare.</p>
@@ -72,8 +73,6 @@ Conditions: one position, one take each at 24mm and 85mm, subject 3 meters away.
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the focal comparison a 24mm dialogue close-up distorts the face", with "Camera only 30 centimeters from the face" as the first action and "Switch to 50mm and step back to about 1 meter" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Phone zoom looks soft; Cause: Digital zoom used; Fix: Switch to an optical lens or walk closer.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Explains what 24mm, 50mm and 85mm each convey" and note the date, conditions and observed result while running "Identify focal lengths: 24mm is wide, 50mm normal and 85mm telephoto on full frame; on a phone note main and tele multipliers.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Phone zoom looks soft; Cause: Digi
 | Observed result | Explains what 24mm, 50mm and 85mm each convey |
 | Failure condition | Symptom: Phone zoom looks soft; Cause: Digital zoom used; Fix: Switch to an optical lens or walk closer. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-clapper-bridge-graiguenamanagh-january-2024" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-400.webp 640w, /assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-800.webp" alt="Licensed stock context photo related to Focal length language: what wide, normal and telephoto each tell the viewer (not a test of this page)" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Focal length language: what wide, normal and telephoto each tell the viewer. <span class="media-credit">Photo: A.-K. D. · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Phone zoom looks soft; Cause: Digi
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

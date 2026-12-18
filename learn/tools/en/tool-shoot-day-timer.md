@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: an eight-hour shoot day must cover six scenes; using 30-minute blocks, work out moves, meals and shoot time per scene, leaving at least two buffer blocks.</p>
@@ -77,8 +78,6 @@ Conditions: 8 hours, six scenes, one 30-minute block. Recalc: 8 x 60 / 30 = 16 b
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the shoot-day block tool scene 5 overruns by 1 block", with "Blocking was more complex than planned" as the first action and "Spend 1 buffer block and compress the final scene to 1 block" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "8 hours split into 16 half-hour blocks" and note the date, conditions and observed result while running "Convert 8 hours into 16 half-hour blocks and mark one block for a meal and one for a move.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | 8 hours split into 16 half-hour blocks |
 | Failure condition | Symptom: Blocks and reality diverge; Cause: Call sheet lacks block numbers; Fix: Send both clock times and block numbers to everyone. |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-video-editor" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-400.webp 640w, /assets/media/derived/photo-tools-video-editor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-800.webp" alt="Licensed stock context photo related to Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours (not a test of this page)" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours. <span class="media-credit">Photo: Maurice TUYISHIME · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

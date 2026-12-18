@@ -35,6 +35,7 @@ sources:
 test_context: "Copy and public-document review only: no microphones, recorders or locations were physically tested. Distances, levels and examples are teaching assumptions, not a test report."
 known_failures: "Known limits: polar pattern, wardrobe and room acoustics change the result; 32-bit float cannot restore uncaptured sound, analog overload or wireless dropouts."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -173,6 +174,7 @@ Download and duplicate the [microphone position and recording template](../../..
 <figcaption>Stock/documentary context photo, not a test of this page: Audio Basics: Mic Position Beats Price. <span class="media-credit">Photo: Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Mixing](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Buy Audio First](https://tools.tvcn.org/en/article/buy-audio-first/) sideways.
 
@@ -184,4 +186,6 @@ Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions
 - [ZOOM: F3 Operation Manual](https://zoomcorp.com/manuals/f3-en/) — Accessed 2026-11-28. Supports the low-level resolution and digital-clipping recovery benefits of 32-bit float WAV. It does not prove that every device avoids analog overload.
 
 Experience note: this page separates acoustic approximations, public documentation and troubleshooting order. It contains no device, client or location measurements. Distances and examples are teaching assumptions and must be rechecked against the real movement, room and files.
+
 <!-- SOURCES_END -->
+

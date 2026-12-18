@@ -35,6 +35,7 @@ related:
 - post.deep.deep-asset-management
 - tools.deep.deep-camera-lens-kit
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 没有实物样盒，只有二维工程图，三分钟内要让客户看懂七个结构件的折叠顺序与承重点。 现场条件写着：只能依据二维工程图建模且不得虚构未确认结构；现有资源约 36000 元预算、8 次排期、20 条镜头和 5 个岗位，最终交付是90 秒 3D 拆解演示与 4 张爆炸图。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-scene-engine/">场景发动机：欲望、障碍、转折</a>；<a href="https://post.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>；<a href="https://tools.tvcn.org/article/deep-camera-lens-kit/">机身与镜头：一机三镜的现实组合</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

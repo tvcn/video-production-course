@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a vertical short drama needs a 2-minute post delivery, and the platform takes only 9:16 1080x1920; post must hand over master, subtitles, cover, vertical version and clean version as five checked items.</p>
@@ -72,8 +73,6 @@ Conditions: 2 minutes or 120 seconds, 25fps, five deliverables. Recalc: 120 x 25
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Captions are cropped in the vertical version of the 2-minute short drama", with "Captions sit 3% from the bottom" as the first action and "Move into the lower 10% safe area and re-export" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Head is cut off in vertical; Cause: Crop center is off; Fix: Recompose so eyes sit on the upper third.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Master and vertical both 3,000 frames at 25fps, 120 seconds" and note the date, conditions and observed result while running "Check the timeline is 3,000 frames at 25fps, clear empty tracks and duplicate clips, then lock picture.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Head is cut off in vertical; Cause
 | Observed result | Master and vertical both 3,000 frames at 25fps, 120 seconds |
 | Failure condition | Symptom: Head is cut off in vertical; Cause: Crop center is off; Fix: Recompose so eyes sit on the upper third. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-sdi-in" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sdi-in-400.webp 640w, /assets/media/derived/photo-post-sdi-in-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sdi-in-800.webp" alt="Licensed stock context photo related to Case breakdown: post-delivery pack for a 2-minute vertical short drama (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: post-delivery pack for a 2-minute vertical short drama. <span class="media-credit">Photo: Timothée Cognard · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Head is cut off in vertical; Cause
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

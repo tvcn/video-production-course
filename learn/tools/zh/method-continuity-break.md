@@ -31,6 +31,7 @@ related: [main.method.method-axis-jump, post.editing.sound-bridge, main.method.m
 source_kind: sourced
 test_context: "本页采用原创虚构教学场景；人物、镜头号、时间码、动作幅度、道具状态和修复结果均为演算设定，没有真实项目、客户素材或观众测试。"
 known_failures: "照片只能记录可见状态，不能替代录音和动作记录；时间码可能因素材代理或剪辑软件而变化。若基准镜头本身缺失或故事时间故意跳跃，机械对齐反而会制造错误。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -153,6 +154,7 @@ known_failures: "照片只能记录可见状态，不能替代录音和动作记
 <figcaption>图库/纪实示意，不是本页实测：穿帮了。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -160,4 +162,6 @@ known_failures: "照片只能记录可见状态，不能替代录音和动作记
 - [S150] [The Black List：The Black List](https://blcklst.com/)。官方入口登记于 2026-12-16。用于核对核对剧本评估与行业对接入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261006155709/https://blcklst.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.camera.composition]
 test_context: "Editorial review: checked repeated pressure, three choices, failed retreat, cost and opening/closing states item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: no audience-comprehension data; not every character needs positive growth or exactly three choices; culture, genre and runtime alter pacing; the course does not validate the fictional case or fixed model."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -161,6 +162,7 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 <figcaption>Stock/documentary context photo, not a test of this page: Character Arc: Not Better, Different Choices. <span class="media-credit">Photo: sandro bisotti · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Edit Manipulation: Which Sentence Was Cut?](https://context.tvcn.org/en/article/edit-manipulation/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Three Acts: Put the Character Against a Wall](https://story.tvcn.org/en/article/three-act/) sideways.
 
@@ -168,4 +170,6 @@ Read [Edit Manipulation: Which Sentence Was Cut?](https://context.tvcn.org/en/ar
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: "default reaction—old benefit—failed retreat—final cost" is an original teaching check, not an external research conclusion. No project count or audience data is claimed; the example demonstrates observable causality only.
+
 <!-- SOURCES_END -->
+

@@ -7,70 +7,94 @@ route_role: core
 translation_key: main.case.case-night-run
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: city night-run event"
-summary: "A field review of city night-run event with 1 camera, a 5 km route and 4 safety checkpoints: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: city night run (5km, one camera)"
+summary: "A teaching exercise, not a real race record: one camera, a 5km route and four safety checkpoints — practising low-light shooting, crew safety and a 90-second event recap."
 slug: case-night-run
 aliases:
 - case-night-run
 canonical_site: main
 canonical_path: /en/article/case-night-run/
 status: published
-difficulty: beginner
-stage: field-note
+difficulty: intermediate
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
-deep_minutes: 8
+deep_minutes: 9
+related:
+- main.case.case-live-concert-budget.en
+- main.case.case-sports-club-profile.en
+- main.tool.tool-card-lighting-kit.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions.</p>
 
-<p>In this city night-run event case, the crew worked with 1 camera, a 5 km route and 4 safety checkpoints. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 2-minute event film after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-night-run-flow">
+  <img src="/images/diagrams/en/case-night-run.svg" width="1280" height="720" alt="Teaching exercise: city night run (5km, one camera) teaching flow diagram">
+  <figcaption>A teaching exercise, not a real race record: one camera, a 5km route and four safety checkpoints — practising low-light shooting, crew safety and a 90-second event recap. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (start line, follow shot under streetlight, finish sprint) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+With one camera, do not chase runners across the city. Hold four positions: start, 2.5km turnaround, finish sprint and medal/photo zone. Safety first — never stand in traffic, film while cycling or enter closed zones. Use a fast lens and high ISO, protecting faces and reflective strips.
 
-<figure class="article-diagram" data-media-id="case-case-night-run-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (start line, follow shot under streetlight, finish sprint) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 2-minute event film with a filename and version log.
+## Steps
 
-## Worked example
+1. Forty minutes before the start, shoot empty start-area shots, volunteer setup and security checks. Use fill light only within two metres and never aim it into runners’ eyes.
+2. At the start get three shots: mass-start wide, runners passing medium and lead pack close-up. Keep shutter at 1/125s or faster and lock white balance to street lighting.
+3. Take the event shuttle or footpath early to the 2.5km turnaround. Shoot one wide and two close-ups of reflective strips and bibs without crossing barriers.
+4. Hold the finish for 40 minutes: finish line burst for eight seconds, water hand-off, medals, hugs. Close on wet ground and street lights, then apply consistent denoise on export.
 
-For example, with 1 camera, a 5 km route and 4 safety checkpoints, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for follow shot under streetlight, and exported a 2-minute event film after 2 checks. The common failure in this case was underexposed faces at night with no fill light, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| Position | Shots | Safety rule | Duration |
+| --- | --- | --- | --- |
+| Start | Crowd wide / start medium / bibs | Behind barriers, off the course | 20 min |
+| 2.5km turnaround | Turnaround wide / reflective strips / volunteers | Footpath or shuttle only, never cross traffic | 15 min |
+| Finish sprint | Burst / water hand-off / faces | Stay 2m from timing area, clear runner lane | 30 min |
+| Medal & photos | Medal close-up / hug / group | Ask before close shots | 15 min |
+| Closing cutaways | Street lights / wet ground / pack-down | Pack gear before leaving | 5 min |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| start line | Wide camera setup, 10 seconds | Use a 6-second backup |
-| follow shot under streetlight | Close shot plus audio check | Switch to backup recorder |
-| finish sprint | Reaction plus detail shot | Reuse the rehearsal take |
+| Time | 2.5 hours on site + 2 hours edit | 90s film keeping live music and footsteps |
+| Kit | One camera + f/2.8 zoom + small fill light | No drone, nowhere above crowds |
+| Safety | Reflective vest + shuttle + two-person team | No shot is worth standing in a traffic lane |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: underexposed faces at night with no fill light, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Crossing traffic to chase runners is forbidden: hold fixed positions and let runners come to you.
+- Slow shutter smears runners: stay at 1/125s or faster and raise ISO, then denoise in post.
+- Aiming fill light at runners causes glare: bounce it from the side or use it only on static close-ups.
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] All positions sit in safe zones behind barriers or on footpaths.
+- [ ] Shutter 1/125s or faster; consistent night white balance.
+- [ ] All four checkpoints covered without blocking the course.
+- [ ] Crew wear reflective vests and count gear before leaving.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

@@ -30,8 +30,8 @@ review_due: '2027-05-29'
 sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>Use closed-back headphones to check 30 seconds of dialogue, room noise, and a -12 dBFS level peak before pressing record.</p>
 <p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the "clean" you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
 <!-- DIAGRAM_START -->
@@ -147,8 +147,6 @@ Experience page. An AI-assisted desk review of the page Monitoring Headphones: C
   <figcaption>Three headphone monitoring checks: connector and impedance, raising volume from zero, and comparing channels with room sound.</figcaption>
 </figure>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-400.webp 640w, /assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp" alt="Licensed stock context photo related to Monitoring Headphones: Closed, Sealed, Honest (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Monitoring Headphones: Closed, Sealed, Honest. <span class="media-credit">Photo: Roland Tanglao · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,5 +159,5 @@ Experience page. An AI-assisted desk review of the page Monitoring Headphones: C
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 - [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

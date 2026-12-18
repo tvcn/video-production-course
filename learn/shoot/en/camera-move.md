@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 sources: [S113, S114, S127]
 related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -162,10 +163,6 @@ This method applies when a path can be rehearsed and a complete action can be re
 
 Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why Before How checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp" alt="Licensed stock context photo related to Camera Movement: Ask Why Before How (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Camera Movement: Ask Why Before How. <span class="media-credit">Photo: BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -183,5 +180,5 @@ Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why
 - [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

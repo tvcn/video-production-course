@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 
+content_type: practical-guide
 ---
 <p>场景描述不是小说环境描写。写“桌上有一只没洗的杯子，水槽里泡着另一只”，不要写“她感到生活失控”。前者能拍，后者只能演。</p>
 <!-- DIAGRAM_START -->
@@ -149,6 +150,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：CopperHerons35 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [改稿：先删解释，再补动作](https://story.tvcn.org/article/rewrite-pass/)。
 
@@ -156,5 +158,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「只写摄影机能看到和听到的」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

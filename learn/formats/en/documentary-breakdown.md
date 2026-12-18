@@ -32,6 +32,7 @@ sources:
 - S43
 - S16
 - S16
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -94,8 +95,6 @@ Conclusion:An eight-beat breakdown of a three-minute documentary: action, person
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
 Conditions: An eight-beat breakdown of a three-minute documentary: action
 
 | Step | Operation | Observable result |
@@ -127,8 +126,6 @@ This page only covers "Documentary Breakdown: One Person, One Event, One Change"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Titles narrate the background and no action is happening", with "0:00–0:10" as the first action and "An action is happening in the first ten seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "An action is happening in the first ten seconds." and note the date, conditions and observed result while running "An action is happening in the first ten seconds.". If any of the three items does not match, return to step one and write down why.
@@ -140,10 +137,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/documentary-breakdown-record.en.md" download>Download the documentary breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-400.webp 640w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp" alt="Licensed stock context photo related to Documentary Breakdown: One Person, One Event, One Change (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,5 +155,6 @@ Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/sc
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-live-kit, main.tool.tool-card-storage-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>One light: COB, soft box, reflector, two sandbags; one direction first. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
@@ -60,8 +61,6 @@ Conclusion: set the direction of the first light before buying a second; add sof
 | Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
 | Time and equipment | Call sheet, equipment list or project version | Changing several things at once prevents attribution |
 
-This page is for creators with basic gear who need a structured self-check before delivery. It is not a professional inspection and does not present one kit as the only answer.
-
 ## How to do it
 
 1. Write Minimum as three condition rows: material, environment and acceptance.
@@ -71,11 +70,7 @@ This page is for creators with basic gear who need a structured self-check befor
 5. Change one variable per round; archive failed and successful versions together.
 6. Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.
 
-Secure the floor first, add capability second, and treat long-tail risk last. Starting with advanced gear tends to leave the basic miss inside the deliverable.
-
 ## Worked example
-
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; the baseline and candidate differ in one variable; all tiers are judged item by item.
 
 | Step | Operation | Result and check |
 |---|---|---|
@@ -83,8 +78,6 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 | 2 | Make baseline A using only the minimum tier | Continue only when every minimum item passes |
 | 3 | Make candidate B by adding add a 5-in-1 reflector, a black flag and a small background light; now you can separate face, background and edge | The two versions differ in one variable |
 | 4 | Check a second matched light for backup or fill, plus extension cables and independent power; one missing outlet does not stop the shoot when risk is high | Keep the change if every item can be ticked; otherwise revert |
-
-Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
 
 <!-- RECALC_CHECK -->
 <p>Recalculation check: substitute the 20, 1, 60, 9, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
@@ -119,13 +112,7 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 <a href="../../../assets/templates/tool-card-lighting-kit-record.en.md" download>Download the One-Light Kit record template (Markdown)</a>
 
-The template has a three-tier condition sheet, an A/B variable log, item-by-item ticks, a failure record and an acceptance column. Copy one per check and record only observable facts.
-
 ## Boundaries
-
-- This page covers only this checking order, not a professional inspection.
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- AI_DESK_RECHECK -->
 
@@ -154,4 +141,6 @@ Read [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casti
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "One-Light Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
+

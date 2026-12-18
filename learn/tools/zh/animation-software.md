@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。选软件最常犯的错，是拿功能列表比数量——2D、3D、定格是三条不同的工序，画笔多不等于能合成，能建模不等于能交接渲染。本页用同一段 5 秒动作在三条流程各做一版，看哪条最快出可看结果，再按你真正的工序短板选。项目小、团队已熟练时，换软件的成本往往高于收益，先把手上管线的命名、版本和交接跑通。</p>
 <!-- DIAGRAM_START -->
@@ -159,6 +160,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：动画软件：2D、3D、定格。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -167,4 +169,6 @@ source_kind: sourced
 - [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

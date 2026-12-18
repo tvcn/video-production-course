@@ -32,6 +32,7 @@ sources: [S106, S99]
 related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "Checked by recording-condition comparison, cut-point waveform and audio-only playback, and transition-task records. The example is a fictional 40-second, 24 fps, 48 kHz interior sequence; no field recording test, audience data or platform certification is claimed."
 known_failures: "Check deliberately for one bed reused across spaces, timbre jumps from microphone/gain changes, room tone dropping to zero at cuts, audible loops, music covering scene transitions, equipment switched off without permission, and captured private conversations or sensitive locations."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -157,8 +158,6 @@ Download the ambience match and scene-transition record. It keeps matched record
 
 Experience page. An AI-assisted desk review of the page Room Tone: Match the Recording, Hold the Cut, Shape the Transition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-linear-video-editing-console" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-linear-video-editing-console-400.webp 640w, /assets/media/derived/photo-post-linear-video-editing-console-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-linear-video-editing-console-800.webp" alt="Licensed stock context photo related to Room Tone: Match the Recording, Hold the Cut, Shape the Transition (not a test of this page)" width="1280" height="747" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Room Tone: Match the Recording, Hold the Cut, Shape the Transition. <span class="media-credit">Photo: Photo taken by grm_wnr on day of uploading. · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,5 +174,5 @@ Experience page. An AI-assisted desk review of the page Room Tone: Match the Rec
 - [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
 - [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

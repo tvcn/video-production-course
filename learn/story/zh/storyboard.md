@@ -34,6 +34,7 @@ sources:
 test_context: "复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。"
 known_failures: "已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -205,6 +206,7 @@ verified: 2026-11-22
 <figcaption>图库/纪实示意，不是本页实测：分镜表：把一句话拆成 8 个能拍的镜头。 <span class="media-credit">摄影：Runner1616 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
 
@@ -213,4 +215,6 @@ verified: 2026-11-22
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。 · 无公开快照（2026-12-16 查询）
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 原页记录访问日期 2026-11-26；本次未重新访问。用于理解影像资料与叙事语境，不用于核验本页的现场设备、动作结果或覆盖门槛。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - 示例边界：人物、地点、八镜、38 秒与覆盖决定均由 TVCN 编写，用于演示方法，不对应单一真实项目。
+
 <!-- SOURCES_END -->
+

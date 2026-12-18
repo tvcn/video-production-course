@@ -35,6 +35,7 @@ sources:
 - S68
 - S29
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>SRT subtitles protect UTF-8 encoding, timing, and punctuation; wrong encoding shows garbage on platforms.</p>
@@ -108,11 +109,7 @@ Recompute: save as UTF-8, align captions to 1 frame, check timecodes on 3 lines,
 
 <a href="../../assets/templates/subtitle-srt-record.en.md" download>Download the SRT Subtitles: Encoding, Timing, Punctuation work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "SRT Subtitles: Encoding, Timing, Punctuation"; it does not replace Multicam Sync: Timecode and Clap, Test Protocol Library: Ten Reproducible On-Set Tests, Composition: Tell the Eye Where to Look", with "Save as UTF-8." as the first action and "The file is UTF-8 and Chinese renders correctly." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -129,8 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Save as UTF-8.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-compulite-animator" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-compulite-animator-400.webp 640w, /assets/media/derived/photo-tools-compulite-animator-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-compulite-animator-800.webp" alt="Licensed stock context photo related to SRT Subtitles: Encoding, Timing, Punctuation (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitl
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

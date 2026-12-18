@@ -28,6 +28,7 @@ related: [main.method.delivery-gate, shoot.production.shot-list, main.playbook.s
 verified: 2026-12-01
 source_kind: experience
 sources: []
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 ## At a glance
@@ -106,8 +107,6 @@ Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Editor cannot find original media", with "Package media, rights and checksums by shot list before handoff" as the first action and "Send only a link to the finished cut" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "The editor cannot find the original media Only the final cut was handed over Package media and rights with the shot list". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All six handoffs have a filename and a receipt" and note the date, conditions and observed result while running "R2 writes the brief: claim, runtime and aspect, one line each.". If any of the three items does not match, return to step one and write down why.
@@ -147,4 +146,6 @@ Experience page. An AI-assisted desk review of the page Role handoff: who gives 
 
 <!-- SOURCES_START -->
 Experience note: eight roles and six handoffs organise existing shot-list, media, edit, review and delivery methods on this site. The handoff count, filenames and receipt fields are teaching conventions, not one team or client project, and are not presented as an industry standard.
+
 <!-- SOURCES_END -->
+

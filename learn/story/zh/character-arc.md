@@ -31,6 +31,7 @@ deep_minutes: 9
 related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.camera.composition]
 test_context: "编辑复核：逐项核对同一压力、三次选择、失败回退、代价和首尾状态；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：没有观众理解数据；并非所有人物都需要正向成长或三次选择；文化、类型和片长会改变节奏；外部课程不验证本文虚构案例或固定模型。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -160,6 +161,7 @@ known_failures: "已知限制：没有观众理解数据；并非所有人物都
 <figcaption>图库/纪实示意，不是本页实测：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：sandro bisotti · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [剪辑操控：删掉哪一句改变了意思](https://context.tvcn.org/article/edit-manipulation/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [三幕片的骨架：把人物往墙上逼](https://story.tvcn.org/article/three-act/)。
 
@@ -167,4 +169,6 @@ known_failures: "已知限制：没有观众理解数据；并非所有人物都
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的“默认反应—旧收益—失败回退—最终付账”是原创教学检查顺序，不是外部研究结论；未声称项目数量或观众数据，示例只展示可观察因果。
+
 <!-- SOURCES_END -->
+

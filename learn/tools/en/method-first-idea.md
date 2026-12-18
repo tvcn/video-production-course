@@ -31,6 +31,7 @@ related: [main.method.method-no-script, main.method.method-one-location, main.me
 source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. Characters, goal sentences, props, obstacles, actions and three-shot outcomes are teaching assumptions, with no real project, audience feedback or performance statistics."
 known_failures: "A goal sentence and three-shot test establish that a basic cause can be filmed, not that the character arc or short film is compelling. Editing and sound may also change the test's meaning."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -148,8 +149,6 @@ Download the [one-goal three-shot record (Markdown)](../../../assets/templates/m
 
 Experience page. An AI-assisted desk review of the page You Only Have a Vague Idea checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-wow-video-production-work-experience-student-london" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-400.webp 640w, /assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp" alt="Licensed stock context photo related to You Only Have a Vague Idea (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Only Have a Vague Idea. <span class="media-credit">Photo: WOW Video Production · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,5 +160,5 @@ Experience page. An AI-assisted desk review of the page You Only Have a Vague Id
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

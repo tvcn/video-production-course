@@ -30,6 +30,7 @@ review_due: '2027-05-29'
 sources: [S134, S127, S131]
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality. This page treats peak speed and sustained write as two separate jobs: first match the camera's write ceiling, then test whether sustained write drops, then size capacity for a day of footage. The card is usable only when all three hold — reading the advertising number as one lump is how a long take stops midway.</p>
 <!-- DIAGRAM_START -->
@@ -148,8 +149,6 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 - Peak speed, sustained write and heat are three independent issues; this page tests them separately and does not carry a conclusion from one over to another.
 - Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-will-thomas-photographer-on-location-in-western-nort" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-400.webp 640w, /assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-800.webp" alt="Licensed stock context photo related to CFexpress: Speed and Heat (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: CFexpress: Speed and Heat. <span class="media-credit">Photo: WillThomas · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,5 +161,5 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 - [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Official entry registered on 2026-12-16. Checks Checks gear buying and technical primers; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

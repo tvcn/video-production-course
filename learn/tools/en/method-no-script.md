@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-one-location, main.method.method-overexposed, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Turn the three lines into three beats: opening, conflict, ending; one action per beat. Read it to someone who has not seen it and ask them to retell it. If they cannot, the structure is unclear, not the actor.</p>
@@ -116,11 +117,7 @@ Conditions: If you cannot write a script
 
 <a href="../../assets/templates/method-no-script-record.en.md" download>Download the You Cannot Write a Script work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Ten pages of dialogue were written but an outsider cannot say who wants what", with "For each panel write "who does what," with no emotion or explanation" as the first action and "Each of the eight panels has one action and no emotion adjectives" is not the main problem, start with "Every panel has a location, prop, and time you can shoot"" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -146,8 +143,6 @@ Experience page. An AI-assisted desk review of the page You Cannot Write a Scrip
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-israeli-educational-television-a-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-israeli-educational-television-a-studio-400.webp 640w, /assets/media/derived/photo-main-israeli-educational-television-a-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-israeli-educational-television-a-studio-800.webp" alt="Licensed stock context photo related to You Cannot Write a Script (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Cannot Write a Script. <span class="media-credit">Photo: Danny-w · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -159,5 +154,6 @@ Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/articl
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Write a Script", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

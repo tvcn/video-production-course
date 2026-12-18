@@ -31,6 +31,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.follow-focus-practice, tools.calculators.fov, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion. But its value is not "looking professional" — it is the ability to move focus from a near subject to a far one, steadily and one-handed, when you cannot let the camera guess. This page turns "can you follow focus" into a measurable drill with three floor marks and ten pulls.</p>
 <!-- DIAGRAM_START -->
@@ -148,10 +149,13 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 <figcaption>Stock/documentary context photo, not a test of this page: Follow Focus: One Hand Can Follow. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lens and follow focus once indoors and once outdoors; it covers the selection and use limits of "Follow Focus: One Hand Can Follow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The five-centimetre error and floor marks in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

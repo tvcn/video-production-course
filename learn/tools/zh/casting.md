@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 sources: [S127, S128, S135, S121]
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -176,6 +177,7 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 <figcaption>图库/纪实示意，不是本页实测：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -185,4 +187,6 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 - [S121] [RØDE：RØDE 支持](https://rode.com/)。官方入口登记于 2026-12-16。用于核对核对话筒设置、固件与使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

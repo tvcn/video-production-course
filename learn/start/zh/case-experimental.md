@@ -31,6 +31,7 @@ sources: [S100, S101, S104]
 source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型实验影像项目合并改写；片长、质量、设备、预算和结果均为教学设定，没有真实客户数据、观众测试或效果统计。"
 known_failures: "箱子质量并不直接等于主观重量感；路径、用力方式、光线与声音都会改变结果。不可比较素材不能用于证明变量效应，实验影像也不等于科学实验。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。以下规则与数值用于练习控制变量，不作为观众或科学测量结论。</p>
@@ -171,6 +172,7 @@ known_failures: "箱子质量并不直接等于主观重量感；路径、用力
 <figcaption>图库/纪实示意，不是本页实测：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -179,4 +181,6 @@ known_failures: "箱子质量并不直接等于主观重量感；路径、用力
 - [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 sources: [S127, S128, S139, S130]
 related: [tools.producing.budget-map, tools.guide.budget-quote]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -169,6 +170,7 @@ related: [tools.producing.budget-map, tools.guide.budget-quote]
 <figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -178,4 +180,6 @@ related: [tools.producing.budget-map, tools.guide.budget-quote]
 - [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。官方入口登记于 2026-12-16。用于核对核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

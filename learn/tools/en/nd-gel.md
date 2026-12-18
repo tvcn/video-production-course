@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.night-practical, tools.capability.nle-compare, shoot.camera.nd-filter]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For precise, repeatable light reduction, use lens ND or electronic ND, not a guess with a gel. Gels are for colour and atmosphere, not measurement. This page turns "which gel, where" into three observable checks.</p>
 <!-- DIAGRAM_START -->
@@ -151,10 +152,13 @@ The template has a gel inventory, colour and brightness samples, failure attribu
 <figcaption>Stock/documentary context photo, not a test of this page: Lighting Gel: CTO, CTB, ND. <span class="media-credit">Photo: Kreuzschnabel · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed gels, lamps and one mixed window-and-lamp scene; it covers the selection and use limits of "Lighting Gel: CTO, CTB, ND", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The quarter steps and two-layer figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

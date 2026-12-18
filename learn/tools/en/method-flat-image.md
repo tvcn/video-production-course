@@ -31,6 +31,7 @@ related: [main.method.method-line-flat, shoot.camera.lens-distance, main.method.
 source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. People, objects, camera heights, focal lengths, distances, exposures and comparison outcomes are teaching assumptions, with no real project, audience blind test or equipment performance test."
 known_failures: "Perspective, light and layers can affect perceived depth together, and automatic exposure may disturb a one-variable test. Displays, viewing distance and room conditions alter judgements of contrast and sharpness."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -148,8 +149,6 @@ Download the [five-category flat-image comparison sheet (Markdown)](../../../ass
 
 Experience page. An AI-assisted desk review of the page The Image Looks Flat checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-a-behind-the-scene-of-ek-kaktarua-film" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-400.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp" alt="Licensed stock context photo related to The Image Looks Flat (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Image Looks Flat. <span class="media-credit">Photo: RohiniChatterjee · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,5 +160,5 @@ Experience page. An AI-assisted desk review of the page The Image Looks Flat che
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

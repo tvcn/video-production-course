@@ -32,6 +32,7 @@ sources: [S97, S96]
 source_kind: sourced
 test_context: "This is an original fictional teaching workflow. People, service plans, permissions and delivery examples are illustrative; it contains no legal conclusion, real-client review, platform promise or tested service terms."
 known_failures: "Terms, account plans, regions, platform rules and permission scope change. Payment or successful generation does not establish commercial rights. This page cannot decide ownership or replace written review by counsel, a platform or client legal staff."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup, not legal advice:</strong> this workflow identifies evidence gaps. It does not decide whether an asset or output is lawful and does not represent a real-client or platform review.</p>
@@ -163,5 +164,5 @@ Experience page. An AI-assisted desk review of the page AI Asset and Commercial-
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

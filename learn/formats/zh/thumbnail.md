@@ -34,6 +34,7 @@ sources:
 test_context: "尺寸、比例和裁切坐标按本文虚构母版计算；未声称完成真实平台 A/B 测试、点击率测试或观众实测。"
 known_failures: "需主动检查：只看大图、误用平台历史尺寸、标题遮挡、跨比例裁切、正片承诺不符和把试看意见冒充流量数据。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -156,8 +157,6 @@ verified: 2026-11-28
 <h3>深读：把测试问题改成信息问题</h3>
 <p>不要问“哪个更高级”，改问“你看到了谁或什么、正在发生什么、以为接下来会讲什么”。记录回答中的主语、动作和预期词，再定位到主体、裁切或文字。只有当测试者说出的承诺与成片一致，审美偏好才有参考意义。</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -184,8 +183,6 @@ verified: 2026-11-28
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/)——判断是否可生成，生成镜头逐镜标注。
 
 <h2>参考与延伸阅读</h2>
@@ -193,4 +190,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/)——判断是
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、伤害与内容判断原则；不用于规定封面尺寸，也不证明本文的构图规则或测试方法能提高点击。</li>
 <li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube：社区准则</a> — 2026-11-28 访问。用于提醒发布前核对当前内容规则；不是缩略图设计规范，不能作为尺寸、流量或创意效果的依据。</li>
 </ul>
+
 <!-- SOURCES_END -->
+

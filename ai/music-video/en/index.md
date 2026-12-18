@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Music video / concept piece: beats, style and transitions"
 summary: "A music video is not 'a song slapped onto footage' — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/music-video/"
 legacy_path: "/en/music-video/"
 translation_key: "ai.music-video"
 hero_eyebrow: "Short video / Extended task"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 15–60s 9:16 film + beat map + style board.","Time":"1–2 days","Cost":"$7–30","Level":"Advanced","Not for":"Full-length song videos or group choreography; the first version covers only a 15–60s concept."}
-meta: ["Extended task","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Extended task","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Beat map: listen to the song before you write pictures
 
@@ -116,7 +119,7 @@ Negative: no face swap, no extra hands, no text, no sudden style shift.
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.

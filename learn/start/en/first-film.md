@@ -28,6 +28,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [main.method.method-actor-stiff, main.method.method-ai-consistency, context.literacy.media-literacy]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ The final decision is to deliver this 65-second version and write "shoot the end
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "All eight panels are covered but footage is abundant", with "Assemble in board order" as the first action and "Each panel has one main shot in sequence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Correct panels edit into a highlight reel Panels name framing but not how action changes the situation Write the before-and-after change in each action field and remove unchanged shots". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "A player reads a runtime between 60 and 90 seconds." and note the date, conditions and observed result while running "**Day 1: Lock the story.** Write ten lines in the form who + wants what + blocked by what, each with a visible action. Circle one and write ". If any of the three items does not match, return to step one and write down why.
@@ -158,8 +157,6 @@ Experience page. An AI-assisted desk review of the page Your First Film in 7 Day
 | Observed result | A player reads a runtime between 60 and 90 seconds. |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-23" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-23-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-23-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-23-800.webp" alt="Licensed stock context photo related to Your First Film in 7 Days (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Your First Film in 7 Days. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -171,4 +168,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 ## Sources / Experience note
 
 This is a TVCN Editorial practice workflow. It cites no client projects, test samples or third-party results. The seven-day schedule, eight-panel structure and acceptance gates define the exercise; characters, durations and outcomes in the example are hypothetical. Real production must be checked through location tests, permission files and the target delivery specification.
+
 <!-- SOURCES_END -->
+

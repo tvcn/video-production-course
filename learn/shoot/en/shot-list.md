@@ -34,6 +34,7 @@ sources:
 - S52
 - S53
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -53,8 +54,6 @@ Conclusion:A shot list says what comes first, how long it takes, and what happen
 
 <p><strong>Steps to run</strong></p>
 1. Write a Shot List Someone Else Can Run
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Order by camera and light</strong></p>
 Order by camera and light instead. Keep shots facing the same way and using the same kit together. Put wardrobe continuity and the location's time window in the header.
@@ -110,9 +109,6 @@ Worked example: a 12 shots day at 25 fps plans 3 takes per shot; 1 minute averag
 
 <a href="../../assets/templates/shot-list-record.en.md" download>Download the Write a Shot List Someone Else Can Run work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 The first shot list usually follows the script: scene one, scene two. Then you get to set and the lights have to move, the wardrobe has to change, and the sun is already gone.
 
 <figure data-media-id="shoot-shot-list-deep-check">
@@ -121,8 +117,6 @@ The first shot list usually follows the script: scene one, scene two. Then you g
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The list follows script pages and the camera and light crews cannot run it", with "Group by camera and light setup; for each group write shot, size and duration" as the first action and "A different gaffer can light in list order without asking the director" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,8 +134,6 @@ Leave one blank page at the end for what you find on set. The unplanned shots ar
 - The list is grouped by camera and light, not script pages.
 - Every essential shot has a fallback.
 - At wrap, you can point to the rows you did not get.
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-7" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="Licensed stock context photo related to Write a Shot List Someone Else Can Run (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -167,5 +159,6 @@ Read [Notes to Actors: One Executable Sentence](https://story.tvcn.org/en/articl
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Order by camera and light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give every row a fallback" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check the list before wrap" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

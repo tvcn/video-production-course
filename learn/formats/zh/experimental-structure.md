@@ -34,6 +34,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>实验片不是随便剪。先写一条规则：固定机位、固定时长、固定颜色，或每镜只做一个动作；整片按这条规则变化，观众才能感到“怪得有道理”。</p>
 <!-- DIAGRAM_START -->
@@ -158,6 +159,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：实验影像结构：规则先于效果。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [实验影像案例：一条规则，三次重复](https://tvcn.org/article/case-experimental/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)。
 
@@ -165,5 +167,7 @@ source_kind: sourced
 
 - [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「实验可以怪，但必须有一条可追踪的规则」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
 - [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对「实验影像模板：一条规则，重复三次，再打破一次」一节的术语/方法/规则（奥斯卡档案与修复资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+
 <!-- SOURCES_END -->
+
 

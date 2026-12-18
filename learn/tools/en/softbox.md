@@ -30,8 +30,8 @@ review_due: '2027-05-29'
 sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
-
 <p>Move the softbox from 0.5 m to 1.5 m from the subject, compare the cheek shadow on the camera monitor, and pick the softer distance before recording.</p>
 <p>Bigger and closer means softer; move the box before changing the light. Softness comes from the size of the emitting area and its distance to the subject, not from the brand or the stated wattage. This page treats distance and area as two variables you can change separately: first move the same box to see how the shadow edge and eye light respond, then — if the room allows — try a larger box to confirm the gain comes from area. Change both at once and you will never know which one did the work.</p>
 <!-- DIAGRAM_START -->
@@ -156,8 +156,6 @@ Experience page. An AI-assisted desk review of the page Softbox: Size Decides So
   <figcaption>Three softbox checks: size and grid, key distance, and colour shift with a centre hot spot; judge the shadow transition on the face.</figcaption>
 </figure>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-cti-news-camera-tripod-20101010" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-400.webp 640w, /assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-800.webp" alt="Licensed stock context photo related to Softbox: Size Decides Softness (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Softbox: Size Decides Softness. <span class="media-credit">Photo: Solomon203 · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -170,5 +168,5 @@ Experience page. An AI-assisted desk review of the page Softbox: Size Decides So
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 - [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

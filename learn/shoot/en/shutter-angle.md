@@ -34,6 +34,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>1/50 at 25p or 1/48 at 24p approximates 180 degrees and film-like motion. A faster shutter sharpens the instant; a slower one lengthens blur but risks flicker and skew.</p>
 <!-- DIAGRAM_START -->
@@ -106,8 +107,6 @@ Final decision: 1 traceable shutter value, 3 takes at 3 angles, 0 rolling bars i
 
 <a href="../../assets/templates/shutter-angle-record.en.md" download>Download the Shutter Angle: The Amount of Blur work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shutter is calculated from frame rate and angle, not guessed.</li><li><strong>2.</strong> Motion blur matches the choice: crisp action or softer smear.</li><li><strong>3.</strong> Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
@@ -133,8 +132,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Confirm the project frame rate</li><li>Set shutter at twice the rate</li><li>Use 1/50 or 1/100 under 50Hz light</li><li>Use 1/60 or 1/120 under 60Hz light</li><li>Play back a fast-action test</li><li>Calculate light loss before high-speed</li><li>Confirm the lights do not flicker</li><li>Recalculate ND and aperture together</li><li>Keep some blur in action</li><li>Do not hide bad action behind a high shutter</li></ul><p>Shutter serves movement first and style second; if the action is unclear, style is just noise.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-18" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp" alt="Licensed stock context photo related to Shutter Angle: The Amount of Blur (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Shutter Angle: The Amount of Blur. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -153,5 +150,6 @@ Read [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "180 degrees is a start, not a law" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

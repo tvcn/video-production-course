@@ -40,6 +40,7 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
   cause misreads.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Every scene needs at least three kinds of material: a safe master that explains the space, a reverse or over-the-shoulder, and two or three insertable action details. The edit uses them to change pace, hide cheats and rescue performance.</p>
 <!-- DIAGRAM_START -->
@@ -115,8 +116,6 @@ Final decision: 8 takes, 2 sizes for each of 4 beats, 1 action line and 0 axis c
 
 <a href="../../assets/templates/coverage-record.en.md" download>Download the Coverage: Do Not Shoot One Angle work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Wide, medium, close-up, and insert all have at least one usable take.</li><li><strong>2.</strong> The hand or prop insert carries a story beat without voice-over.</li><li><strong>3.</strong> Every information beat has two usable sizes on the timeline; a missing one triggers a pickup.</li></ul>
@@ -144,10 +143,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Master covers the whole action</li><li>Every group has wide, medium, close, insert</li><li>At least two takes per angle</li><li>Reverse and reaction shots listed separately</li><li>Movement did not replace coverage</li><li>Check whether actors are blocked by foreground</li><li>Log actual takes per shot</li><li>Pick up missing inserts before wrap</li><li>Photograph the sheet and send it to edit</li><li>Confirm backup before formatting cards</li></ul><p>Coverage is not shooting more; it is shooting complete. The take the edit needs is often one angle you skipped.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-400.webp 640w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-800.webp" alt="Licensed stock context photo related to Coverage: Do Not Shoot One Angle (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Coverage: Do Not Shoot One Angle. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -166,5 +161,6 @@ Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlo
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Coverage gives the edit choices" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

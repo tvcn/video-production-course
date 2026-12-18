@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.white-balance-gray, tools.capability.wireless-video, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>视频助理负责回放、标记和备份；导演能立刻看到刚才那条，拍摄速度会快很多。但岗位的价值不在"多一个人"，而在导演说"放刚才那条"时，能在几秒内调出来。本页把回放、标记、备份拆成三个可验收的动作：延迟看监看链路，标记看检索粒度，备份看校验记录。</p>
 <!-- DIAGRAM_START -->
@@ -151,10 +152,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：视频助理：现场回放。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [微单拍视频：过热、果冻、裁切](https://tools.tvcn.org/article/mirrorless-video/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列监看链路与备份流程、室内外各一次；只讨论「视频助理：现场回放」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中延迟秒数与点播时间是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

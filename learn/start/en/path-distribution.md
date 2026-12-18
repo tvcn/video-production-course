@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Confirm a locked master, one primary and two distribution platforms, the platform specs for frame, runtime, captions, and cover, and time to check data forty-eight hours after launch.</p>
@@ -112,8 +113,6 @@ Conditions: Release is a pipeline
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "One master was pushed everywhere and the vertical crop cut the subject in half", with "Lock one master and derive each platform cut from that file" as the first action and "Every platform cut traces to the named master" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "One cut for all platforms, a cover rushed on upload day, or a title the film cannot keep The master was revised repeatedly and platform cuts cannot trace back Lock the master and derive every platform cut from it with lo". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "One master; platform cuts trace back." and note the date, conditions and observed result while running "One master; platform cuts trace back.". If any of the three items does not match, return to step one and write down why.
@@ -125,8 +124,6 @@ The typical failure on this page is "One cut for all platforms, a cover rushed o
 ## Reusable output
 
 <a href="../../assets/templates/path-distribution-record.en.md" download>Download the path distribution work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- AI_DESK_RECHECK -->
 
@@ -140,6 +137,5 @@ Experience page. An AI-assisted desk review of the page Release & Distribution c
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

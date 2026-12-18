@@ -30,6 +30,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.follow-focus, tools.tutorial.follow-focus-practice, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 
 <p>Balance the camera on the tripod, set tilt drag to 3, and record a 10-second pan to check start, stop, and horizon before the shot.</p>
@@ -157,10 +158,13 @@ Experience page. An AI-assisted desk review of the page Fluid Head: Pan and Tilt
 <figcaption>Stock/documentary context photo, not a test of this page: Fluid Head: Pan and Tilt Need Drag. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed head and full rig once indoors and once outdoors; it covers the selection and use limits of "Fluid Head: Pan and Tilt Need Drag", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 3-5-3 seconds and drag settings in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S29
 - S57
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Storage is not one drive; it is a chain from card to work disk, backup and offline media. This page joins storage, SSD RAID: Edit Array, Not Archive and 3-2-1 Backup: Finish It Today into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -51,7 +52,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: join card, working array, offsite copy and archive into a storage chain where media can always be found, and leave a record another person can follow. Conclusion: set the input with three copies completed the same day and matching file counts, run one minimal action with two media types and one copy offsite or in the cloud, and judge hand-off with the card formatted only after all three are confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -64,10 +64,7 @@ Task: join card, working array, offsite copy and archive into a storage chain wh
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Count the card files as N and play back one sample; RAID 0 is a working disk only, never the sole store.
 2. Make three copies the same day: the SSD RAID array, a second disk, and an offsite or cloud copy; count each.
@@ -77,7 +74,6 @@ This page is for creators who know the three single pages and need to join them 
 6. Format the card only after three confirmations and archive the location log with any failed attempt.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. The object is one 1 TB card, one SSD RAID working array and 1 offsite copy; the file count N comes from an actual count on site.
 
@@ -125,16 +121,9 @@ Failure contrast: if the working array copy is short of N at step 2, return to 3
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-storage-chain-record.en.md" download>Download the Storage chain: card, SSD, NAS and LTO record template (Markdown)</a> The template carries this page's own fields: the card file count N, each copy's file count, confirmation that RAID 0 is working media only, media types and offsite flag, capacity and speed per copy, 1 TB LTO restore time and the moment the card was formatted. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536-800.webp" alt="Licensed stock context photo related to Storage chain: card, SSD, NAS and LTO (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,4 +143,6 @@ Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+
 <!-- SOURCES_END -->
+

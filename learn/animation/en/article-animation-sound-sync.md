@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: an animator needs to align three audio tracks, dialogue, action sound and music, in a 15-second 24fps short, logging dialogue start frames and keeping final drift within one frame.</p>
@@ -72,8 +73,6 @@ Conditions: 15 seconds, 24fps, 3 tracks, 1 line per cue. Recalc: 15 seconds x 24
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In animation lip-sync the second line trails by 2 frames", with "One mouth keyframe was late" as the first action and "Move the mouth-open frame 1 frame earlier and relisten" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Dialogue drops a syllable; Cause: Plosive hit the mic; Fix: Record that line 15 centimeters from the mouth.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "15 seconds at 24fps, 360 frames total" and note the date, conditions and observed result while running "Record final dialogue and mark the first and last frames of every line at 24fps; copy them to the sync sheet.". If any of the three items does not match, return to step one and write down why.
@@ -99,8 +98,6 @@ The typical failure on this page is "Symptom: Dialogue drops a syllable; Cause: 
 | Observed result | 15 seconds at 24fps, 360 frames total |
 | Failure condition | Symptom: Dialogue drops a syllable; Cause: Plosive hit the mic; Fix: Record that line 15 centimeters from the mouth. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-liver-parts" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp" alt="Licensed stock context photo related to Animation lip-sync and sound sync: keeping 24fps drift within 1 frame (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animation lip-sync and sound sync: keeping 24fps drift within 1 frame. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Symptom: Dialogue drops a syllable; Cause: 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

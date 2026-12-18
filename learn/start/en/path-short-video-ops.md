@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-career, formats.article.format-vertical-cliffhanger]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ Conditions: three videos per week for four weeks, each sixty seconds. At four vi
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Four posts in a row finish below the account median", with "Pause daily posting and check the first three seconds and total length" as the first action and "Rebuild the opening around the result and retest the same topic" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "No batch shoots or fixed template, so every video starts from zero Busy every day but only five posts in thirty days Every one of the twelve schedule slots names a shoot date". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Positioning line names audience, situation, method and result" and note the date, conditions and observed result while running "**One-sentence positioning**: Write the positioning as: I help [who] in [which situation] solve [which problem] with [which method]. For exa". If any of the three items does not match, return to step one and write down why.
@@ -163,8 +162,6 @@ The typical failure on this page is "No batch shoots or fixed template, so every
 
 <a href="../../assets/templates/path-short-video-ops-record.en.md" download>Download the Short-Video Operations working record template (Markdown)</a>
 
-The template includes conditions, step records, failure causes and acceptance; record observable facts only.
-
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -172,5 +169,6 @@ The template includes conditions, step records, failure causes and acceptance; r
 - [S93] [Think with Google](https://thinkwithgoogle.com/). Official entry registered on 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods. This does not replace on-site testing; current official specifications and terms prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: Public TikTok Creative Codes and Think with Google resources inform opening, pacing and review dimensions; platform rules change, so check current versions before publishing. Figures, steps and filenames are TVCN teaching scenarios, not claims of external field tests or client results.
+
 <!-- SOURCES_END -->
 

@@ -36,6 +36,7 @@ related:
 - main.case.case-vlog
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The 12-episode vertical series must be shot within six days, with every episode standing alone while still forming one old-town route. The field conditions are: each episode must finish in half a day without blocking shopfronts. Available resources are about 24000 CNY, 6 schedule slots, 24 shots and 4 crew positions, with twelve 45-second vertical episodes and one cover template set as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 24 shots, 6 checks, 4 positions, a all 12 episodes acceptance line 
 
 <a href="../../assets/templates/case-vertical-travel-series-record.en.md" download>Download the Vertical City Walk Series: 12-Episode Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="formats-case-vertical-travel-series-deep-check">
   <img src="/images/diagrams/en/case-vertical-travel-series-check.svg" width="1280" height="720" alt="Vertical City Walk Series: 12-Episode Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with one clear location and one retellable fact per episode, and step 3 reaches episodes with a completed 3-second hook at all 12 episodes; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-table-read-30min/
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

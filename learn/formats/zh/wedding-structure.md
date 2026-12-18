@@ -34,6 +34,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>婚礼片的结构从“今天发生了什么”开始：早晨的一个动作、两个人各自准备、仪式完整发生、仪式后的第一个拥抱。每个段落只选一个动作，不要把所有环节平均收录。</p>
 <!-- DIAGRAM_START -->
@@ -135,8 +136,6 @@ source_kind: sourced
 <ul><li>誓言完整录到</li><li>交换戒指有画面</li><li>父母反应有镜头</li><li>机位不挡过道</li><li>新人各有一个领夹</li><li>台口有独立录音</li><li>找到一个安静瞬间</li><li>安静瞬间有动作和关系</li><li>准备段不超过三分之一</li><li>音乐不盖誓言</li></ul><p>婚礼片不是证明你拍到了多少，是证明你看见两个人怎么照顾彼此。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-bbc-radio-outside-broadcasts-4979728292" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-400.webp 640w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-800.webp" alt="婚礼片结构：先保仪式，再谈风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：婚礼片结构：先保仪式，再谈风格。 <span class="media-credit">摄影：Amanda Slater from Coventry, West Midlands, UK · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -163,13 +162,12 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/travel/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 参考与延伸阅读
 
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「用一天的动作，不用婚纱静物」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

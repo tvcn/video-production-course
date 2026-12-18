@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>需要挂大柔光箱或高过人头时，小灯架会翻；用重型架或桁架。不要用背包代替沙袋。本页把"灯架稳不稳"变成两步可复现的动作：先配重，再轻推验证。</p>
 <!-- DIAGRAM_START -->
@@ -161,10 +162,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：灯架与沙袋：安全第一。 <span class="media-credit">摄影：High Contrast · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [7 天第一条片](https://tvcn.org/article/first-film/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [时间码：多机同步](https://tools.tvcn.org/article/timecode/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列灯架、灯具与沙袋配置各一次；只讨论「灯架与沙袋：安全第一」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中沙袋数量与两倍重量为判据示例，不是测量结果或承重认证。
+
 <!-- SOURCES_END -->
+

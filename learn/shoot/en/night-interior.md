@@ -34,6 +34,7 @@ sources:
 - S31
 - S23
 
+content_type: practical-guide
 ---
 <p>At least one practical must motivate the light: lamp, window, TV, hallway. Fill the face from that direction, not flat from camera. Protect the shade and window; keep some shadow detail.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Final decision: 1 motivated practical, background at least 1 stop down, 1 nose s
 
 <a href="../../assets/templates/night-interior-record.en.md" download>Download the Night Interior: One Practical Can Carry a Room work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The practical is visibly on and motivates why the face is lit.</li><li><strong>2.</strong> The face has a nose shadow and an eye light, not a flat frontal wash.</li><li><strong>3.</strong> The background sits at least a stop darker than the face and keeps shadow detail.</li></ul>
@@ -140,8 +139,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Find one practical in frame</li><li>Window three stops over the room</li><li>Face one stop over background</li><li>Flag the background down</li><li>Do not underexpose log</li><li>Play back for shadow noise</li></ul><p>Night needs a reason before a mood: the reason is one lamp, the mood is a visible face.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-camera-at-iris-2-filming" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-camera-at-iris-2-filming-400.webp 640w, /assets/media/derived/photo-shoot-camera-at-iris-2-filming-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-camera-at-iris-2-filming-800.webp" alt="Licensed stock context photo related to Night Interior: One Practical Can Carry a Room (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Night Interior: One Practical Can Carry a Room. <span class="media-credit">Photo: Teemeah · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -159,5 +156,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Interior night needs one believable source" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

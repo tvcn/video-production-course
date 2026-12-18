@@ -31,6 +31,7 @@ sources:
 - S68
 - S06
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>字幕交付不是把对白打出来。SDH 要让听障观众获得对白、说话人和重要声音；多语言轨要各自完整；音频描述要补上理解画面所需的信息。三者可以共用时间基准，但不能共用一个“全都写上”的文本轨。</p>
 <!-- DEEP_DIVE_START -->
@@ -161,6 +162,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [声音混音：对白、响度、拟音](https://post.tvcn.org/article/deep-sound-mix/)。
 
@@ -169,5 +171,7 @@ source_kind: sourced
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C：WebVTT 规范</a> — 2026-11-28 访问。用于核对 WebVTT 的时间码、cue 与轨道文本结构；不用于证明某平台接受该格式，也不验证示例阅读速度。</li>
 <li>[S06] <a href="https://www.w3.org/WAI/media/av/captions/">W3C：字幕与说明指南</a> — 2026-11-28 访问。用于核对字幕、说话人、重要声音和可及性任务的概念；具体格式、行数和播放方式仍以项目与目标地区规格为准。</li>
 </ul>
+
 <!-- SOURCES_END -->
 <!-- DEEP_DIVE_END -->
+

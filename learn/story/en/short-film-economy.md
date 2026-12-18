@@ -34,6 +34,7 @@ sources:
 - S41
 - S42
 - S10
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Every extra location, actor and VFX shot adds coordination, transport and a failure point. Compress to one main location, two actors, one time block; put the savings into sound and rehearsal.</p>
@@ -107,11 +108,7 @@ Worked example: a 10 minutes short with 3 locations and 4 people costs 20000 yua
 
 <a href="../../assets/templates/short-film-economy-record.en.md" download>Download the Short-Film Economy: Cut What You Cannot Shoot work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Savings are not a shorter film.", with "Strike the three most expensive scenes: crowd, night exterior, vehicles." as the first action and "The three costliest scenes are gone and the script stands without them" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -126,8 +123,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Strike the three most expensive scenes: crowd, night" and "Rewrite with one room, two people, one prop.". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-charmian-london-s-typewriter-desk" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-charmian-london-s-typewriter-desk-400.webp 640w, /assets/media/derived/photo-story-charmian-london-s-typewriter-desk-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-charmian-london-s-typewriter-desk-800.webp" alt="Licensed stock context photo related to Short-Film Economy: Cut What You Cannot Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +141,6 @@ Read [Your Budget Is Zero](https://tvcn.org/en/article/method-no-budget/) upstre
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Short-film savings come from fewer variables" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

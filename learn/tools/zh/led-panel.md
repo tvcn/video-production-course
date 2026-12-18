@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S124, S134, S127]
 related: [tools.capability.light-stand, tools.tutorial.lighting-one-light, shoot.virtual-production.led-virtual-production]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>需要强方向、远距离或大面积时，面板灯的输出和控光不如 COB 加柔光箱。它适合近距、低功率和快速布置。本页把「显色」和「亮度」当成两件独立的事：人脸发绿是显色问题，加再多瓦数也救不回来；1 米照度不够是亮度问题，换更高显色的灯也补不上。两项分开测，才知道这盏灯该当主光还是只能当补光。</p>
 <!-- DIAGRAM_START -->
@@ -162,6 +163,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：LED 面板灯：显色与亮度。 <span class="media-credit">摄影：Jan Pavelka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -170,4 +172,6 @@ source_kind: sourced
 - [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

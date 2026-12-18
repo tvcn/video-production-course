@@ -34,6 +34,7 @@ sources:
 test_context: "复核方式：对照 Blender 官方手册核对关键帧、插值与曲线术语，用构造帧表核算间距和总帧数；未声明完成物理仿真、客户镜头或真实观众测试。"
 known_failures: "常见失败：把等距当作节奏、用改帧率掩盖时间错误、接触帧没有停顿、循环首尾速度冲突、在错误关键姿势上继续加中间画。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -202,6 +203,7 @@ Blender 文档用于核对关键帧、插值和曲线术语；Britannica 用于�
 <figcaption>图库/纪实示意，不是本页实测：动画的时间感：两张原画之间，决定重量。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -209,4 +211,6 @@ Blender 文档用于核对关键帧、插值和曲线术语；Britannica 用于�
 - [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对关键帧、插值、曲线和时间线术语；不把软件默认曲线当作材质模型，也不证明本文构造动作的审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 方法说明：本文的时间表与验收顺序是 TVCN 的可复用构造演练，未统计客户项目、观众人数或测试次数。所有位移用于展示帧间隔与局部速度的关系，实际动作必须按镜头条件重算。
+
 <!-- SOURCES_END -->
+

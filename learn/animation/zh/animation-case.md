@@ -33,6 +33,7 @@ sources:
 - S63
 - S59
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>看到一个动画案例，先记三样限制：预算、周期、团队规模。风格是这些限制的结果，不是起点。把“好看”拆成可执行的取舍：少角色、少场景、用重复镜头、用有限帧率。</p>
@@ -104,8 +105,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“再看一个具体动作怎么完成：几帧”，优先动作是“逐段对照：分镜 3 格”，验证时看“六个阶段都有对照，不只贴成片截图。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“逐段对照：分镜 3 格、animatic 时长、layout 机位、动画关键帧、灯光、合成。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -118,8 +117,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一条 30 秒参考动画。动作：按分镜、animatic、layout、动画、灯光、合成六段逐段抓一帧。通过信号：每帧能对应到该段的一个具体决定。失败现象：只能夸成片好看，说不出决定落在哪一段。下一步：回到分镜段重看，给每段补一行决定记录。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-kyoto-animation-studio-1a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-400.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp" alt="短片复盘：从分镜到成片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1070" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -139,5 +136,6 @@ sources:
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「案例拆解先看“限制”，再看“风格”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

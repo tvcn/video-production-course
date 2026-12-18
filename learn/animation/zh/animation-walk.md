@@ -35,6 +35,7 @@ sources:
 test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公开文档核对时间线、关键帧、图层和图像序列术语，并用 32 帧构造帧表检查流程可执行性；未声明完成真实演员步态、动作捕捉或客户镜头实测。"
 known_failures: "常见失败：支撑脚世界坐标漂移、四组姿势没有重心起伏、手脚同拍、循环末帧速度与首帧不连续、脚掌滚动生硬、图层注册变化造成轮廓闪烁。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -211,6 +212,7 @@ verified: 2026-11-22
 <figcaption>图库/纪实示意，不是本页实测：走路循环：脚落地那一下。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 要理解循环为何要按时间分配而不是按张数分配，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
@@ -221,4 +223,6 @@ verified: 2026-11-22
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、图像序列和下游输出检查；不支撑本文的延迟帧数或脚底坐标，也不替代目标播放器测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：四组姿势、32 帧循环和记录字段是 TVCN 的可复用构造演练，未统计客户镜头或演员测试次数。坐标与帧号仅用于说明方法，实际角色必须重新测试支撑、节奏与接缝。
+
 <!-- SOURCES_END -->
+

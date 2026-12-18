@@ -1,4 +1,7 @@
 ---
+related: [ai.fix-compression, ai.fix, ai.start-route]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "水印、版权与素材溯源排障：先把来源找回来"
 summary: "成片出现陌生水印、素材授权过期或客户要求证明来源时，不要先擦水印。按来源链、许可链、生成记录和替换方案四步排查，留下可审计记录。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/fix/watermark-license/"
 legacy_path: "/fix/watermark-license/"
 translation_key: "ai.fix-watermark-license"
 hero_eyebrow: "排障交付 / 排障页"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"1 份素材溯源表 + 1 个通过授权检查的替换版本。","时间":"30–60 分钟","花费":"¥0–200","难度":"入门","不适合":"已经收到律师函或平台侵权投诉的项目，应直接联系法务与平台申诉通道，不要只在本页自行处理。"}
-meta: ["排障页","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["排障页","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 4 步溯源
 
@@ -103,7 +106,7 @@ meta: ["排障页","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -124,9 +127,9 @@ meta: ["排障页","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 具体算例
 
-例如一条 10 秒、1080p、30fps 的竖屏成片出现压缩糊块：先在第 1、5、10 秒各截 1 帧定位，再用 8–12 Mbps 重新导出 1 版；若仍有问题，回到母版检查而不是连续压制 3 次。
+例如客户素材 0:02 处带图库水印：先找回图库来源页，再核对授权记录和配乐授权单；3 份文件缺任何 1 份，就先不剪进成片，并在素材台账里记下补件请求。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Creative Commons](https://creativecommons.org/)
-- [Wikimedia Commons](https://commons.wikimedia.org/)
+- [Creative Commons](https://creativecommons.org/licenses/)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Licensing)

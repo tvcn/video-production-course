@@ -31,6 +31,7 @@ sources: [S106, S99]
 related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "复核方式为录音条件对照、切点波形与仅声音播放、转换任务记录；算例是虚构 40 秒、24 fps、48 kHz 室内片段，未声称现场录音实测、观众数据或平台认证。"
 known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增益变化造成音色跳、切点底噪归零、循环痕迹、场景转换用音乐硬盖、未经许可关闭设备、录到私人谈话或敏感地点。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -168,6 +169,7 @@ known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增
 <figcaption>图库/纪实示意，不是本页实测：环境音：同条件录音、切点连续与场景转换。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -175,4 +177,6 @@ known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增
 - [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

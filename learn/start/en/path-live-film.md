@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Confirm a crew of two to four for two weeks, a camera that shoots 4K or 1080p, one working mic, one controllable location, and a backup for cast and location.</p>
@@ -113,11 +114,7 @@ Recompute: an 8-day small-crew shoot targets 3 to 8 minutes, logs 12 to 20 shots
 
 <a href="../../assets/templates/path-live-film-record.en.md" download>Download the 14-Day Live-Action Short work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Two people try to recreate a full crew and the script is still unlocked on day one", with "Write who wants what and what blocks them before day three" as the first action and "The film runs three to eight minutes with one clear change" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,6 +137,5 @@ Experience page. An AI-assisted desk review of the page 14-Day Live-Action Short
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

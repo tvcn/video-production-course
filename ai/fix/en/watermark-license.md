@@ -1,4 +1,7 @@
 ---
+related: [ai.fix-compression.en, ai.fix.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Watermark, Copyright and Asset Provenance Troubleshooting"
 summary: "When an unknown watermark appears, a licence expires or a client asks for provenance, do not erase the mark first. Trace source, licence, generation record and replacement in four steps and keep an audit trail."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/fix/watermark-license/"
 legacy_path: "/en/fix/watermark-license/"
 translation_key: "ai.fix-watermark-license"
 hero_eyebrow: "Fix & deliver / Troubleshooting"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One provenance sheet and one replacement version that passes rights checks.","Time":"30–60 minutes","Cost":"0–200 CNY","Level":"Beginner","Not for":"Cases already receiving legal letters or platform infringement complaints must go to counsel and official appeals, not just this page."}
-meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Four-step provenance trace
 
@@ -91,7 +94,7 @@ Screenshot the timeline, asset paths and generation record before replacing anyt
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -112,9 +115,9 @@ A common misconception is compressing or sharpening harder when the picture look
 
 ## Worked example
 
-For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.
+For example, when a client-supplied clip shows a stock watermark at 0:02, trace its source page and check the licence record and music sheet before editing; if any of the 3 documents is missing, keep the clip out of the cut and log the request in the asset sheet.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Creative Commons](https://creativecommons.org/)
-- [Wikimedia Commons](https://commons.wikimedia.org/)
+- [Creative Commons](https://creativecommons.org/licenses/)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Licensing)

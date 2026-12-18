@@ -34,9 +34,9 @@ sources:
 test_context: "90 秒案例为虚构手工维修品牌教学推演；未声称真实客户投入、效果提升、观看数据或成片回报。"
 known_failures: "需主动检查：口号空泛、产品摆拍、结果无证据、隐性夸大、音乐或字体授权不清，以及删掉品牌标识后仍靠字幕解释。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
-
 
 ## 制作路线
 
@@ -50,8 +50,6 @@ verified: 2026-11-28
 | 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -176,8 +174,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 <h3>案例：90 秒品牌片，删掉两个城市才成立（匿名复合复盘）</h3>
 <p>此标题用于兼容旧内容导航。本段不提供或复述匿名客户、城市、预算与成果；90 秒维修例子明确属于教学推演。可复用的是删去与人物证据无关的城市和场面，不可照搬的是具体场景、品牌承诺与授权条件。</p>
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-studio-wien-schautv-schau-aktuell" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-400.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp" alt="品牌片：先让人相信一句话 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：品牌片：先让人相信一句话。 <span class="media-credit">摄影：Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -196,4 +192,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、利益冲突和伤害等编辑原则；不是广告合规意见，也不证明本文的品牌片结构或案例有效。</li>
 <li>[S42] <a href="https://www.khanacademy.org/partner-content/pixar">Pixar in a Box：叙事课程</a> — 2026-11-28 访问。用于理解人物目标、阻碍和选择等叙事概念；不是品牌策略、报价或营销效果来源。</li>
 </ul>
+
 <!-- SOURCES_END -->
+

@@ -1,4 +1,7 @@
 ---
+related: [ai.fix.en, ai.fix-watermark-license.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Compression and Recompression Softness: Diagnose Before Export"
 summary: "Soft exports can come from low bitrate, long keyframe intervals, over-sharpening or platform recompression. Use a five-item table to locate the cause before re-exporting, relighting or changing motion."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/fix/compression/"
 legacy_path: "/en/fix/compression/"
 translation_key: "ai.fix-compression"
 hero_eyebrow: "Fix & deliver / Troubleshooting"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"One compression checklist and one passing export file.","Time":"20–40 minutes","Cost":"0 CNY","Level":"Beginner","Not for":"If source footage is out of focus or too low-resolution, this is not an encoding issue; return to capture or generation."}
-meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Troubleshooting","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Five-item diagnostic table
 
@@ -92,7 +95,7 @@ Sharpening amplifies blocks and noise, especially in motion. Clean exposure and 
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -113,9 +116,9 @@ A common misconception is compressing or sharpening harder when the picture look
 
 ## Worked example
 
-For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.
+For example, if a 10-second 1080p export shows blocks only in a fast pan at 0:04–0:06, compare frames at 4s and 5s from the master, then export one 12 Mbps pass and one 16 Mbps pass; keep the lower bitrate that removes the blocks.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Adobe](https://www.adobe.com/)
-- [Topaz Labs](https://www.topazlabs.com/)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [Topaz Labs](https://docs.topazlabs.com/)

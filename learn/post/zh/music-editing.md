@@ -32,6 +32,7 @@ sources:
 - S27
 - S35
 
+content_type: practical-guide
 ---
 <p>不要一开始就按节拍切画面。先把故事剪到成立，再把音乐铺上去；需要时移动音乐段落，而不是把画面切碎去凑拍子。</p>
 <!-- DIAGRAM_START -->
@@ -151,6 +152,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：配乐剪辑：让音乐跟着动作。 <span class="media-credit">摄影：Rups63 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [音乐盖对白](https://tvcn.org/article/method-music-over/)，下游读 [吊杆操作：跟着动作走](https://shoot.tvcn.org/article/boom-operator/)，横向读 [Foley：脚步、衣服、门把手](https://post.tvcn.org/article/foley/)。
 
@@ -158,5 +160,7 @@ sources:
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先剪故事，再对音乐」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
+
 

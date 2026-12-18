@@ -34,6 +34,7 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 related: [formats.food.food-video-structure, formats.food.food-video-template, story.directing.actor-adjustment]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -48,8 +49,6 @@ source_kind: sourced
 </figure>
 <!-- DIAGRAM_END -->
 
-
-
 ## 制作路线
 
 按下面 6 个阶段走完，就能把「美食桌面拉片：六个段落怎么落地」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
@@ -63,8 +62,6 @@ source_kind: sourced
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
-
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
@@ -73,14 +70,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 结论：综合样例：把美食桌面拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。
 
-<p><strong>执行步骤</strong></p>
-1. 已标注“综合样例”，不冒充真实客户
-2. 每段画面与声音服务同一作用
-3. 至少一个前后对比可核对
-4. 没有用音乐盖住关键现场声
-5. 结尾没有总结，留了动作/问题
-6. 删掉任意一段，结构仍成立
-
 按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
 
 <p><strong>样本说明：先别把它当真实客户</strong></p>
@@ -88,12 +77,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 <p><strong>逐段拆解：五列对齐</strong></p>
 <p>先看时间，再看段落，最后看画面和声音是否服务同一个作用。任何一列对不上，这一段就会变成“好看但没用”。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>时间</th><th>段落</th><th>画面</th><th>声音</th><th>作用</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>食材</td><td>牛肉纹理/面条近景</td><td>刀/水</td><td>先给质感</td></tr><tr><td>00:08–00:20</td><td>手</td><td>撒盐/下面</td><td>手部声</td><td>让手做事</td></tr><tr><td>00:20–00:35</td><td>热</td><td>锅边蒸汽/油声</td><td>沸腾</td><td>让温度可见</td></tr><tr><td>00:35–00:50</td><td>变化</td><td>同角度生/熟对比</td><td>声音变柔</td><td>只给一个变化</td></tr><tr><td>00:50–01:05</td><td>入口</td><td>夹面/喝汤/表情</td><td>咀嚼</td><td>不夸张</td></tr><tr><td>01:05–01:15</td><td>余味</td><td>空碗/手放下</td><td>环境声</td><td>不喊好吃</td></tr></tbody></table></div>
-
-<p><strong>镜头与声音：哪些能学，哪些别学</strong></p>
-<p><strong>能学</strong>：同一动作的前后对比、手部近景、环境声转场、固定机位拍重复。<strong>别学</strong>：为了煽情加慢动作、用音乐盖住现场声、把示例数字当成果。镜头可以借，证据不能借。</p>
-
-<p><strong>三个可复用动作</strong></p>
-<p>1. 用同一个动作拍两次：一次失败、一次成功，剪在一起，观众自己会比较。2. 每 15 秒给一个手部/物件近景，让抽象 information 落地。3. 结尾不总结，留一个动作或一个问题，让下一集有入口。</p>
 
 ## 适用条件
 
@@ -153,8 +136,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 <p>牛肉面样片里最容易漏掉的是「热/时间」：只拍成品热气，就没法证明生到熟。验收时问三句：断面和热气是不是在同一镜头里？手介入那一行有没有真实动作？去掉音乐后吸面声还能不能成立？两句答不上就重拍或重剪。</p>
 
-<ul><li>已标注“综合样例”，不冒充真实客户。</li><li>每段画面与声音服务同一作用。</li><li>至少一个前后对比可核对。</li><li>没有用音乐盖住关键现场声。</li><li>结尾没有总结，留了动作/问题。</li><li>删掉任意一段，结构仍成立。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/food-video-breakdown-record.zh.md" download>下载food video breakdown工作记录模板（Markdown）</a>
@@ -174,8 +155,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 <p><strong>声音 → 蒸汽 → 质地 → 第一口。</strong> 先让人听见食物在做什么，再看见热气，再看见质地，最后看见有人吃。四步按顺序，食欲才会建立。</p><p>教程型把“第一口”换成“复做验收”：观众按片子做一次，能复现关键信号，片子才算教会。氛围型把“复做”换成“想吃”，但四步顺序不变。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8-800.webp" alt="美食桌面拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：美食桌面拉片：六个段落怎么落地。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -193,5 +172,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

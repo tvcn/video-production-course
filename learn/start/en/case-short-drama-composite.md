@@ -31,6 +31,7 @@ sources: [S100, S105, S101]
 source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar vertical short-drama projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Platform controls change and horizontal cropping loses people; unclear beats, prop-state jumps and slippery local rain effects reduce repairability. Teaching safe areas do not replace the publishing account's current preview."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar vertical short-drama projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>
@@ -166,8 +167,6 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-video-camera-microphone" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-400.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-800.webp" alt="Licensed stock context photo related to Short drama case: three days, one hook, one cost (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Short drama case: three days, one hook, one cost. <span class="media-credit">Photo: Panelxf · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -185,5 +184,5 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

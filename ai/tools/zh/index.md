@@ -1,4 +1,7 @@
 ---
+related: [ai.tools-auto-edit, ai.tools-comfyui, ai.start-route]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "工具全景：每一步用什么软件"
 summary: "工具不是按\"最强\"排，是按\"这一步要什么\"选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/tools/"
 legacy_path: "/tools/"
 translation_key: "ai.tools"
 hero_eyebrow: "工具与模型 / 知识库"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"一张按任务分的工具链 + 21 张工具卡。","时间":"20–30 分钟","花费":"¥0","难度":"零基础","不适合":"想收集所有工具的人；工具越多，产出越少。"}
-meta: ["知识库","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["知识库","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 先分清：软件、模型、工作流
 
@@ -94,7 +97,7 @@ ComfyUI 是软件/前端，不是模型；Wan、H3、LTX 是模型/权重；工�
 
 看 Free / Creator $29 / Pro $49 的月价与 credits；Pro 卡提到 Seedance 2.5 接入。价格会变，购买前按当天页面复核。
 
-[打开官方页 ↗](https://www.heygen.com/pricing)
+[打开官方页 ↗](https://docs.heygen.com/pricing)
 
 ![Runway 官方价格页截图，显示四档套餐与 credits](../../assets/evidence/runway.png)
 
@@ -215,7 +218,7 @@ Sascha Weber / Pexels [许可 ↗](https://www.pexels.com/license/) [Pexels ↗]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -242,7 +245,7 @@ Sascha Weber / Pexels [许可 ↗](https://www.pexels.com/license/) [Pexels ↗]
 
 ## 具体算例
 
-例如在 8GB 显存机器上跑第一条 5 秒、768p 样片：装 2 个必要节点包，按 1 张参考图生成 1 次，记录显存峰值和耗时；若单次超过 10 分钟，就把镜头拆成 3 秒再测，而不是直接堆批次。
+例如按“写—拍—生成—剪—交”5 步配工具：脚本用文档协作，素材用图库台账，生成先用云端试 3 条，剪辑保留 1 套字幕与导出模板；每一步只留 1 个主工具和 1 个备用，别一次装 21 个。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 

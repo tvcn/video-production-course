@@ -31,6 +31,7 @@ sources:
 - S42
 - S14
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A music video is not images over a song; structure, performance and cuts follow the music, not dialogue. This page joins Music Video Template: Verse, Chorus, Memory, Music Video Structure: The Song Is the Timeline and Music Video Breakdown: Map Song Structure to Image into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -63,8 +64,6 @@ Conclusion: the verse shows where the person is; the chorus gesture appears at l
 | Hand-off gate of Music Video Breakdown: Map Song Structure to Image | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -126,14 +125,6 @@ Failure contrast: if the chorus only raises volume in step 3, return to a repeat
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-400.webp 640w, /assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-800.webp" alt="Licensed stock context photo related to Music video: template, structure, breakdown (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music video: template, structure, breakdown. <span class="media-credit">Photo: Mbroky95 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -151,4 +142,6 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
+

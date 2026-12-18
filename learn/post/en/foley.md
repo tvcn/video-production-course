@@ -35,6 +35,7 @@ sources:
 - S27
 - S35
 
+content_type: practical-guide
 ---
 <p>Foley passes first on sync: the frame the foot lands, cloth rubs, cup meets table. Match the action, then add weight and material; out-of-sync Foley is worse than none.</p>
 <!-- DIAGRAM_START -->
@@ -115,8 +116,6 @@ Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry tak
 
 <a href="../../assets/templates/foley-record.en.md" download>Download the Foley: Steps, Cloth, Doors work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Footsteps, cloth, and door handles each land on a specific action.</li><li><strong>2.</strong> With the picture muted, every action has a sound and none arrives half a frame early.</li><li><strong>3.</strong> Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
@@ -146,8 +145,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Record room tone first</li><li>Footsteps split into sole, surface, cadence</li><li>Record cloth separately</li><li>Watch the picture while recording</li><li>Match the action start</li><li>Solo before mixing</li></ul><p>Foley is not a library; it is the weight a body leaves when the actor is no longer there. Land the foot first, then make it sound good. The foot lands first.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-400.webp 640w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-800.webp" alt="Licensed stock context photo related to Foley: Steps, Cloth, Doors (not a test of this page)" width="1280" height="558" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Foley: Steps, Cloth, Doors. <span class="media-credit">Photo: File:Panasonic HDD and DVD video recorder DMR-EH56.jpg: Pittigrilli derivative work: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -165,5 +162,6 @@ Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

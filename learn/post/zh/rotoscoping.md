@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.scopes, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>转描不是描边。先标关节位置和运动方向，再画外轮廓；关节对了，轮廓才有体积。每 5–10 帧检查一次，漂移就修关键帧。</p>
@@ -102,8 +103,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“转描不能替代表演。演员动作不清楚，描得再准也只是复制模糊”，优先动作是“先做 5 帧测试：头发、手指、透明物各一。”，验证时看“五帧测试里头发、手指和透明物边缘都干净。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先做 5 帧测试：头发、手指、透明物各一。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -112,7 +111,6 @@ source_kind: experience
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 五帧测试里头发、手指和透明物边缘都干净。</li><li><strong>2.</strong> 遮罩没有吃进主体，也没有把背景留在边缘。</li><li><strong>3.</strong> 铺满整段后抽三帧复看，没有突然的形变或漂移。</li></ul>
 
 <ul><li>五帧测试里头发、手指和透明物边缘都干净。</li><li>遮罩没有吃进主体，也没有把背景留在边缘。</li><li>铺满整段后抽三帧复看，没有突然的形变或漂移。</li></ul>
-
 
 > 意图分工：本页负责「遮罩：一笔一笔跟」的可执行细节；同集群先读 <a href="https://post.tvcn.org/article/tracking/">跟踪：点要贴在实处</a> 建立总判断，再回到本页。
 
@@ -140,8 +138,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-post-youth-conservation-corps-editing-videos-35797798654" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-400.webp 640w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-800.webp" alt="遮罩：一笔一笔跟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：遮罩：一笔一笔跟。 <span class="media-credit">摄影：Joshua Tree National Park · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -158,5 +154,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 6 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「遮罩：一笔一笔跟」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。
+
 <!-- SOURCES_END -->
 

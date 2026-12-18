@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables, A dual-delivery event uses one two-camera footprint: a fixed live mix on one main signal and a 90-second recap built from five key moments, with matching timecode throughout. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: 30-minute live, 1,800 seconds, 90-second recap, five moments of 12-2
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables step 1: Protect the live feed: lock the main camera as a wide safety, use the drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Protect the live feed: lock the main camera as a wide safety, use the second camera only for medium shots and cut at most once every 30 seconds, avoiding complex moves on air." and note the date, conditions and observed result while running "Protect the live feed: lock the main camera as a wide safety, use the second camera only for medium shots and cut at most once every 30 seco". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

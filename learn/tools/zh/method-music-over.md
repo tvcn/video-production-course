@@ -30,6 +30,7 @@ deep_minutes: 9
 related: [main.method.method-no-actor, main.method.method-no-budget, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>音乐盖对白，先把音乐降六分贝，再检查是不是根本不需要。</p>
@@ -82,8 +83,6 @@ source_kind: sourced
 
 <section><h2 id="section-1">现场</h2><p>音乐降 6 dB，检查是否根本不需要；对白优先。</p></section><section><h2 id="section-2">怎么做</h2><ol><li>独奏对白，确认每个字都能听清。</li><li>音乐在对白段落降六到十分贝，或加侧链和自动化。</li><li>如果降了还盖，删掉音乐，用环境声托底。</li></ol></section><section><h2 id="section-3">别踩</h2><p>别用音乐填满所有空白；安静也是节奏。</p></section><section><h2 id="section-4">三种原因</h2><p>针对“音乐盖对白”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>音乐太满</td><td>音乐从头到尾一个强度，对白没有空间</td><td>让音乐在句间退 6dB</td></tr><tr><td>频段打架</td><td>音乐的中频和对白重叠，词被糊住</td><td>在 1–4kHz 给对白让路</td></tr><tr><td>没有自动化</td><td>音乐整段一个音量，高潮和安静段一样响</td><td>按场景画音量曲线</td></tr></tbody></table></div></section><section><h2 id="section-5">现场诊断</h2><ol><li>solo 对白，确认每个词离开字幕也能听懂。</li><li>solo 音乐，看它是否在每句话之间还在推。</li><li>把两者一起放，听 1–4kHz 是否堆在一起。</li></ol></section><section><h2 id="section-6">修法</h2><p>音乐的任务是托住情绪，不是盖住台词。先让对白清楚，再决定音乐在哪里进来、在哪里退。</p><ol><li>对白段音乐自动降 3–6dB，句间可以回一点。</li><li>用 EQ 在 1–4kHz 轻微挖一个宽坑，给对白让位。</li><li>保留环境声，不要用音乐把现场空间填满。</li><li>在高潮前留一段无音乐，让进入更有力。</li></ol></section><section><h2 id="section-7">失败案例</h2><p>处理“音乐盖对白”时，下面三种做法会更糟；先选一个替换动作，别同时改三个变量。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>为什么会更糟</th><th>替换动作</th></tr></thead><tbody><tr><td>整段压低音乐</td><td>音乐失去起伏，情绪也平</td><td>用自动化，不要一刀切</td></tr><tr><td>直接关掉音乐</td><td>场面突然干，观众察觉技术痕迹</td><td>让音乐退到 -18dB 以下而非消失</td></tr><tr><td>只调音量</td><td>频段还是打架</td><td>EQ 和音量一起处理</td></tr></tbody></table></div></section><section>## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“音乐从头到尾一个强度”，优先动作是“对白段用自动化降 6 dB，句间回一点”，验证时看“独奏对白每个词都清楚”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败做法 / 为什么会更糟 / 替换动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“如果降了还盖，删掉音乐，用环境声托底。”作为第一项，配合“独奏对白，确认每个字都能听清。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -110,5 +109,6 @@ source_kind: sourced
 - [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

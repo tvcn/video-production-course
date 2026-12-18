@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：绑定师要把角色交给动画师前，用 1 张表记录 3 条骨骼链、5 个测试姿势和 1 次重新打开工程后的复查结果，避免交接后才暴露控制器失效。</p>
@@ -75,8 +76,6 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“绑定交付检查表中某条骨骼链权重丢失”，优先动作是“控制器移动时网格不动”，验证时看“重新刷权重并重启工程复测”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“表头含角色名、版本号和 3 条骨骼链”作为第一项，配合“在表里写清角色名、版本号和 3 条骨骼链名称，标出每条的根控制器。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -109,4 +108,6 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

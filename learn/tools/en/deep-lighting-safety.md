@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S31
 - S52
+content_type: practical-guide
 ---
 <p>Low-budget sets cut safety first: three lamps on one strip, a stand with no sandbag, cables across a walkway. Nothing happens and the shoot wraps, but that does not make it right; it only means nothing fell this time. Safety is not luck; it is lowering probability.</p>
 <!-- DIAGRAM_START -->
@@ -107,8 +108,6 @@ Final decision: switch on only when power, heat, fall and load each keep a margi
 
 <a href="../../assets/templates/deep-lighting-safety-record.en.md" download>Download the deep lighting safety work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
@@ -127,8 +126,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-2025-tour-of-japan-p5250119" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-400.webp 640w, /assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-800.webp" alt="Licensed stock context photo related to Lighting Safety: Power, Heat, Falls, Load (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lighting Safety: Power, Heat, Falls, Load. <span class="media-credit">Photo: Fukumoto · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -146,4 +143,6 @@ Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/artic
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
+

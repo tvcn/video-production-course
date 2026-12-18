@@ -33,6 +33,7 @@ sources:
 - S29
 - S13
 - S27
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>母版是唯一高质量文件：最高分辨率、最高码率、无字幕或独立字幕、声音分轨。平台版从母版导出，不要拿平台版再二次压缩。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“母版不是“最大文件””，优先动作是“母版用最高质量 ProRes 或 DNxHR”，验证时看“母版是最高质量格式，文件名明确写 master。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“母版用最高质量 ProRes 或 DNxHR，命名写 master。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“母版用最高质量 ProRes 或 DNxHR，命名写 master”；记下一个时间码和一处差异，再决定是否保留。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-02-sylejmani-jetullah-socexpressionism-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-02-sylejmani-jetullah-socexpressionism-1-400.webp 640w, /assets/media/derived/photo-post-02-sylejmani-jetullah-socexpressionism-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-02-sylejmani-jetullah-socexpressionism-1-800.webp" alt="母版：交付前定一个唯一版本 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +139,6 @@ sources:
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「母版只做一次，平台版从母版派生」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

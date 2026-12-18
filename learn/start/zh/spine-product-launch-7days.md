@@ -35,6 +35,7 @@ related:
 - post.sound.foley
 - tools.calculator.budget-calculator
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 新品发布内容包要在七天内覆盖横屏、竖屏与图文多个渠道，同时保护仅有的两台样机。 现场条件写着：产品样机只有 2 台且必须保持外观无划痕；现有资源约 32000 元预算、7 次排期、18 条镜头和 5 个岗位，最终交付是60 秒发布片、30 秒竖版广告、6 张动图与 3 条开箱片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a>；<a href="https://post.tvcn.org/article/foley/">Foley：脚步、衣服、门把手</a>；<a href="https://tools.tvcn.org/article/budget-calculator/">预算计算器：四块怎么分</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

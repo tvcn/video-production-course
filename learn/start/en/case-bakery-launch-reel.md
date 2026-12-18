@@ -36,6 +36,7 @@ related:
 - tools.deep.deep-backup-321
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 On a small launch budget and inside a cramped kitchen, the film has to explain fresh baking clearly within 30 seconds. The field conditions are: the kitchen has only two ceiling lights and cannot close for the crew. Available resources are about 6500 CNY, 2 schedule slots, 10 shots and 3 crew positions, with a 30-second vertical hero plus three 6-second cutdowns as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 10 shots, 2 checks, 3 positions, a all 3 key selling points present
 
 <a href="../../assets/templates/case-bakery-launch-reel-record.en.md" download>Download the Neighbourhood Bakery Launch Reel: 30-Second Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-bakery-launch-reel-deep-check">
   <img src="/images/diagrams/en/case-bakery-launch-reel-check.svg" width="1280" height="720" alt="Neighbourhood Bakery Launch Reel: 30-Second Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with steam from the oven and the torn-crumb texture shot, and step 3 reaches message completion inside 30 seconds at all 3 key selling points present; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-actor-adjust-verb
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

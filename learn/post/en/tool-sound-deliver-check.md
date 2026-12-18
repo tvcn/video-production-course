@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: before platform delivery, split sound into dialogue, effects and music tracks, check peaks, total loudness and accidental silence on each, and play back on three devices.</p>
@@ -77,8 +78,6 @@ Conditions: 3 minutes or 180 seconds, 3 tracks, 3 devices. Recalc: 180 seconds x
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the sound delivery tool dialogue peaks at 0 dBFS", with "Input gain set too high" as the first action and "Lower dialogue 3 dB and add one limiter" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Dialogue, effects and music exist as 3 separate tracks" and note the date, conditions and observed result while running "Confirm dialogue, effects and music sit on separate tracks; mute others to check dialogue alone and flag any silence over one second.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Dialogue, effects and music exist as 3 separate tracks |
 | Failure condition | Symptom: Dialogue sibilance harsh; Cause: Highs too bright; Fix: Add light de-essing and relisten. |
 
-
-
 <figure class="article-photo" data-media-id="photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-400.webp 640w, /assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-800.webp" alt="Licensed stock context photo related to Sound delivery check tool: 3 tracks and 3 metrics (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sound delivery check tool: 3 tracks and 3 metrics. <span class="media-credit">Photo: Katie Chan · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

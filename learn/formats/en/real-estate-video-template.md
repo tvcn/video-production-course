@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.short-drama.short-drama-breakdown, formats.short-drama.short-drama-template, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -63,10 +64,6 @@ source_kind: sourced
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
 The typical failure on this page is "The walkthrough cuts every few steps, so the viewer cannot feel the size of the room The Route beat was chopped into separate shots instead of one move Walk door to window in a single move with footsteps; pass only if "N". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Real Estate & Space Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Real Estate & Space Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
 
 <h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, circulation has at least two natural-light takes, and the detail matches the living question. Anything missing is a next-day pickup, not a rendering.</p></p><h2>Check</h2><ul><li>One row per beat; circulation and function stay separate.</li><li>Picture names the door, the walk and the counter, not "open plan."</li><li>Sound names footsteps and room tone with a separate backup.</li><li>Pass line is judgeable, e.g. "the walk is one continuous shot."</li><li>Shoot the time-dependent row first.</li><li>Archive the sheet, walk footage and hour record at wrap.</li></ul>
@@ -75,10 +72,6 @@ The typical failure on this page is "The walkthrough cuts every few steps, so th
 ## Reusable output
 
 <a href="../../assets/templates/real-estate-video-template-record.en.md" download>Download the real estate video template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-john-schneider-mirande-country-music-festival-midi-p" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-400.webp 640w, /assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Template: One Sheet to Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -103,5 +96,6 @@ Read [Likeness, Location, and Minors: What a Release Must Say](https://context.t
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

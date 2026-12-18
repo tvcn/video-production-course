@@ -32,6 +32,7 @@ sources: [S98, S96]
 source_kind: sourced
 test_context: "This is an original fictional teaching diagnostic. Clips, people, timecodes and judgements are illustrative; no model was tested, and there is no audience research, psychological measurement or real-client feedback."
 known_failures: "Naturalness depends on shot context, playback size and viewer; it cannot be converted into one universal score. Local repairs can create new edge, lip-sync or movement problems. A passing still does not make continuous action pass."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the clips and judgements below demonstrate symptom logging. They are not a model benchmark, audience study or real-client feedback.</p>
@@ -150,8 +151,6 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 > Intent split: this page diagnoses observable face, hand, movement, voice and rhythm problems, not tool selection or rights release. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge the chain, then return here to locate shot problems; handle rights gaps on the rights page.
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-800.webp" alt="Licensed stock context photo related to Diagnosing Unnatural AI Shots (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Diagnosing Unnatural AI Shots. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -163,5 +162,5 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 - [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

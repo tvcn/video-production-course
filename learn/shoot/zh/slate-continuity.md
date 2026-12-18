@@ -32,6 +32,7 @@ related: [shoot.production.shot-list, shoot.art.prop-continuity, post.editing.fi
 test_context: "2026-11-28 记录流程复核：用同一场次跨两日、两个 setup、三条 take 的教学记录检查编号、首尾动作、最佳段落与回写链路。镜号、日期、文件和状态均为虚构教学设定；没有连接摄影机、剪辑软件或现场执行实测。"
 known_failures: "已知失败：take 编号重复；跨拍摄日后仍写‘同上’；只记板面不记文件；参考照片没标注版本；变更未回写给摄影、服装、道具和剪辑；最佳条目没有动作范围；收工后凭记忆补记；镜像、画幅或时间码基准不一致。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -171,6 +172,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -180,4 +182,6 @@ verified: 2026-11-28
 - [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/civil-drones)。官方入口登记于 2026-12-16。用于核对核对欧盟无人机开放类别与飞行限制；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

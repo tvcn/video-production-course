@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S62
 - S42
+content_type: practical-guide
 ---
 <p>3D 角色最容易“动作正确但像机器”：手到了门把，脚走到了位置，头转对了方向，但观众不觉得它想开门。问题不在绑定，在动画师只 K 了姿势，没有给角色一个意图。</p>
 <!-- DIAGRAM_START -->
@@ -135,6 +136,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：动画表演：给角色一个意图。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)。
 
@@ -142,4 +144,6 @@ sources:
 
 - [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

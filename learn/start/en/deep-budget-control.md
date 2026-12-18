@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S38
 - S41
+content_type: practical-guide
 ---
 <p>Budgets rarely fail because one line is expensive. They fail because the quote turned several variables into a single total. On day three the client adds a location, money moves out of post, and nobody can reconstruct what the original number was meant to cover.</p>
 <!-- DIAGRAM_START -->
@@ -105,8 +106,6 @@ Conditions: A budget is not one total.
 
 <a href="../../assets/templates/deep-budget-control-record.en.md" download>Download the Budget Control: Quote, Reserve, Overrun work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Every variable on the quote has a unit price and a clear included/excluded note.</li><li>The risk reserve is at least 15% and has not been scheduled away.</li><li>There are at least three payment milestones, each tied to an inspectable deliverable.</li><li>The most recent change has a signed change order.</li><li>Apply the Budget Control: Quote, Reserve, Overrun check to one new case and write down the evidence.</li></ul>
@@ -135,4 +134,6 @@ For the rights side of the budget, read [Copyright Chain](https://context.tvcn.o
 
 - [S38] [State Taxation Administration: Official site](https://www.chinatax.gov.cn/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261213084331/https://www.chinatax.gov.cn/)
 - [S41] [Writers Guild of America: WGA contract and credit resources](https://www.wga.org/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

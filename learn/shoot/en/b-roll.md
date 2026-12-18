@@ -40,6 +40,7 @@ sources:
 - S53
 test_context: 'Review method: public equipment documentation compared with the shooting workflow; no new client footage or field test was performed. The line, shot count and time budget are explicitly labelled process examples.'
 known_failures: 'Known failures: actions cannot be repeated; focus or obstruction hides detail; room tone contains sudden noise; footage can imply facts that were never established.'
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -217,6 +218,7 @@ List only three lines per main location: space, action and environmental change.
 <figcaption>Stock/documentary context photo, not a test of this page: B-roll: Give the Sentence a Picture. <span class="media-credit">Photo: U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Edit Rhythm](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Shot List](https://shoot.tvcn.org/en/article/shot-list/) sideways.
 
@@ -227,4 +229,6 @@ No client-project count, number of shoots or amount of tested footage is claimed
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and production terminology; it is not a B-roll checklist tutorial and does not verify the time budget here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for keeping main footage and B-roll consistent; it is not an independent footage test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to frame, frame-rate and file handoff; it does not prove that a shot supports the main line. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

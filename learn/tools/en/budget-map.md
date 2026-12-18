@@ -33,6 +33,7 @@ sources:
 - S41
 - S22
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -52,8 +53,6 @@ Conclusion:A budget is not a column of numbers. It is four buckets: what must be
 
 <p><strong>Steps to run</strong></p>
 1. Budget: Four Buckets, One Decision
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Four buckets: must-pay, on-screen, swappable, buffer</strong></p>
 Must-pay: people, location, insurance, meals, transport. If this stops, the shoot stops. On-screen: art, wardrobe, gear, props. What the audience actually sees. Swappable: what can be borrowed, rented, simplified, or cut. Buffer: 10–15%, and do not touch it.
@@ -112,9 +111,6 @@ Worked example: a 50000 yuan budget with 40% above-the-line is 20000 yuan; keep 
 
 <a href="../../assets/templates/budget-map-record.en.md" download>Download the Budget: Four Buckets, One Decision work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 A budget is not a column of numbers. It is four buckets. Keep the film shootable before you make it pretty.
 
 <figure data-media-id="tools-budget-map-deep-check">
@@ -123,8 +119,6 @@ A budget is not a column of numbers. It is four buckets. Keep the film shootable
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "You listed costs but cannot say which to protect first", with "Split money into four buckets: must-spend, on-screen, replaceable and likely-to-blow-up" as the first action and "The four buckets have proportions rather than one column of numbers" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,14 +133,9 @@ The typical failure on this page is "The shoot ran out of money halfway through 
 - Every line has a cheaper option, not just a total.
 - Actuals are updated daily, so overspend is visible before it happens.
 
-
 <!-- V11_DEEPEN -->
 
 <!-- V11_DEEPEN -->
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-400.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp" alt="Licensed stock context photo related to Budget: Four Buckets, One Decision (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -171,5 +160,6 @@ Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Four buckets: must-pay, on-screen, swappable, buffer" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Spend inside the frame and inside the ear" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

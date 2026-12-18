@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [post.accessibility.audio-description, post.assets.backup-recovery, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -58,8 +59,6 @@ Conclusion:Archiving is not dragging a folder onto a drive. It lets the next per
 4. Restore test runs on another machine
 5. Reuse checks scope, term, and territory
 6. Index tags person, scene, action, and light
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>First decision: what is worth archiving</strong></p>
 <p>Three things are worth archiving: reusable shots (brand, person, place), versions that may change (a client may return), and rights that must be proven (releases, likeness, music). One-off, no-reuse, no-rights footage should not take archive space.</p><p>Ask what the next person will do with it. If there is no answer, keep the delivery package and project, not every source clip.</p>
@@ -113,8 +112,6 @@ Recheck: reuse after 3 years, 5 parts, restore within 30 minutes, 10-second samp
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A client asks for a re-cut three years later — can the archive restore", with "Name the reuse case before closing the archive" as the first action and "A written reuse case exists before the drive is stored." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Reuse value is defined before archiving." and note the date, conditions and observed result while running "Reuse value is defined before archiving.". If any of the three items does not match, return to step one and write down why.
@@ -128,12 +125,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/archive-reuse-record.en.md" download>Download the archive reuse work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-post-me-in-the-coach-house-studio-control-room-5371950661" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-400.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="1280" height="951" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,5 +144,6 @@ Read [Subplot: Only the One That Presses the Main Line](https://story.tvcn.org/e
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: what is worth archiving" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archive package: five parts, none optional" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Restore test: the pass line for an archive" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

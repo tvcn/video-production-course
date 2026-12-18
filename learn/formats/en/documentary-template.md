@@ -32,6 +32,7 @@ sources:
 - S43
 - S16
 
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A documentary template is one person, one concrete task, one visible change; do not start with the era.</p>
@@ -104,8 +105,6 @@ Recompute: in 60 seconds of documentary, film 1 person doing 1 real task, keep t
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "Documentary Template: One Person, One Thing, One Change"", with "Choose one person and one task in progress." as the first action and "The film has one person and one task in progress." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Choose one person and one task in progress.". If any of the three items does not match, return to step one and write down why.
@@ -115,7 +114,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The film has one person and one task in progress.</li><li><strong>2.</strong> Interview does not open the piece; action comes first.</li><li><strong>3.</strong> A visible change occurs, not only the subject saying so.</li></ul>
 
 <ul><li>The film has one person and one task in progress.</li><li>Interview does not open the piece; action comes first.</li><li>A visible change occurs, not only the subject saying so.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Documentary Template: One Person, One Thing, One Change"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
@@ -130,10 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Reusable output
 
 <a href="../../assets/templates/documentary-template-record.en.md" download>Download the documentary template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-fox-tv-camera-9015998464" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-400.webp 640w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp" alt="Licensed stock context photo related to Documentary Template: One Person, One Thing, One Change (not a test of this page)" width="1280" height="988" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,5 +146,6 @@ Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/sc
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ related:
 - post.article.post-multicam-sync-sample
 - tools.guide.buy-audio-first
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 三集微纪录要跟完老匠人完整工序，同时不打断他的工作节奏，还要把工具声和手部动作留下来。 现场条件写着：老匠人每天只工作四小时且工序不能打断；现有资源约 32000 元预算、8 次排期、28 条镜头和 5 个岗位，最终交付是三集各 4 分钟微纪录与 12 条工艺短视频。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-dialogue-subtext-pass/">潜台词改写：把 10 句直说台词改成动作的 3 步</a>；<a href="https://post.tvcn.org/article/post-multicam-sync-sample/">多机位同步：用 1 段拍手声对齐 4 台素材的 3 步</a>；<a href="https://tools.tvcn.org/article/buy-audio-first/">先买录音：麦克风、底噪与增益</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -34,6 +34,7 @@ sources:
 - S31
 - S23
 
+content_type: practical-guide
 ---
 <p>Post stabilization zooms and cuts edges. Confirm the frame has margin; without it you get black or soft edges. Handheld wide is easier to rescue than long lens.</p>
 <!-- DIAGRAM_START -->
@@ -106,8 +107,6 @@ Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven tu
 
 <a href="../../assets/templates/stabilizer-record.en.md" download>Download the Stabilizer: Walk Like You Mean It work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>Order: lens correction, stabilization, then reframe. Do not crop before stabilizing.</p>
@@ -137,8 +136,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Balance three axes before power</li><li>Motors stay cool</li><li>Battery and card seated</li><li>Choose follow or lock mode</li><li>Keep the arm against the body</li><li>Walk thirty percent slower</li><li>Land on the heel</li><li>Look ahead</li><li>Turn with the feet, not the waist</li><li>Play back for vertical bob</li></ul><p>Gimbal stability starts in the body, then in the machine.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-12" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-800.webp" alt="Licensed stock context photo related to Stabilizer: Walk Like You Mean It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stabilizer: Walk Like You Mean It. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -156,5 +153,6 @@ Read [1839: Photography Becomes a Reproducible Image](https://context.tvcn.org/e
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check room to crop before stabilizing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

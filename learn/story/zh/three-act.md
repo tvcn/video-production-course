@@ -31,6 +31,7 @@ deep_minutes: 9
 related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.composition]
 test_context: "编辑复核：逐项核对三幕功能、转折触发、方法变化、因果链和结尾代价；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或影片逐帧分析。"
 known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比例；短片类型与非线性叙事会改变功能顺序；外部课程不验证本文虚构案例；实际片长、制作资源与平台限制须另查。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -152,6 +153,7 @@ known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比
 <figcaption>图库/纪实示意，不是本页实测：三幕片的骨架：把人物往墙上逼。 <span class="media-credit">摄影：FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [人物弧光：不是变好，是选择变了](https://story.tvcn.org/article/character-arc/)。
 
@@ -159,4 +161,6 @@ known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的三幕功能卡和因为所以链是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只展示结构因果。
+
 <!-- SOURCES_END -->
+

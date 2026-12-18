@@ -35,6 +35,7 @@ related:
 - post.assets.project-structure
 - main.case.case-vlog
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 12 集竖屏系列必须在六个拍摄日内完成，每一集都要能单独看懂，也能按顺序连成一条街区路线。 现场条件写着：每集只能在半天内拍完且不能阻断店铺营业；现有资源约 24000 元预算、6 次排期、24 条镜头和 4 个岗位，最终交付是12 集各 45 秒竖屏片与 1 套封面模板。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-table-read-30min/">剧本围读 30 分钟：4 个环节把问题读出来</a>；<a href="https://post.tvcn.org/article/project-structure/">项目结构：文件夹比软件重要</a>；<a href="https://main.tvcn.org/article/case-vlog/">旅拍 Vlog 案例：只拍一个发现</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

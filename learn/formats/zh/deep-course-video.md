@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S16
+content_type: practical-guide
 ---
 <p>课程视频最容易被“讲完”骗过去：老师讲了 12 分钟，画面清楚，字幕准确，学员看完点头。第二天让他拍一段，他还是不会。问题不在信息量，在课程没有设计“学员做什么”。</p>
 <!-- DIAGRAM_START -->
@@ -137,6 +138,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [字幕：让观众读完，不是逐字抄](https://post.tvcn.org/article/subtitles/)，横向读 [直播播客结构：六个拍点](https://formats.tvcn.org/article/live-podcast-structure/)。
 
@@ -144,4 +146,6 @@ sources:
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+

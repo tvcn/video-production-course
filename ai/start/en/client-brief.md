@@ -1,4 +1,7 @@
 ---
+related: [ai.start-budget.en, ai.start-rights-clearance.en, ai.start-route.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Client Brief Breakdown: One Page Decides the Deliverable"
 summary: "When a client says “make something cool”, do not open a generator yet. Turn one sentence into five boxes: deliverable, platform, duration, prohibitions and approver. Fill the gaps before discussing models or budget."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/start/client-brief/"
 legacy_path: "/en/start/client-brief/"
 translation_key: "ai.start-client-brief"
 hero_eyebrow: "Start here / Pre-production"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A one-page brief plus a shot-count and budget estimate sheet.","Time":"30–45 minutes","Cost":"0 CNY (manual)","Level":"Beginner","Not for":"Projects already contracted with a locked storyboard should go to delivery pages; this page is only for unclear briefs."}
-meta: ["Pre-production","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Pre-production","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Fill all five boxes before quoting
 
@@ -100,7 +103,7 @@ If two boxes are empty, send a five-question confirmation first. Guessing usuall
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -121,9 +124,9 @@ Common failures are briefs missing delivery ratios or deadlines, and rights gaps
 
 ## Worked example
 
-For example, take a 15-second brand short: write 1 core selling point, 3 must-have shots, 2 delivery ratios and 1 deadline into the brief; clear 6 rights items (footage, font, music, likeness, location, trademark) before publishing.
+For example, turn a client's two-line request into a one-page brief: one 20-second vertical video, 3 selling points, 2 must-show features, 1 delivery date, 16:9 and 9:16 outputs, and a single approver; ask the client to sign off on that page before generating any shot.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [Runway official](https://dev.runwayml.com/)
+- [Runway official](https://docs.dev.runwayml.com/)
 - [Veo on fal](https://fal.ai/veo-3.1)

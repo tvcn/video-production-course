@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.deliver-export.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Travel / space: location board, light and spatial continuity"
 summary: "What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/travel/"
 legacy_path: "/en/travel/"
 translation_key: "ai.travel"
 hero_eyebrow: "Short video / Extended task"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A 30–60s 16:9 film + location board + lighting sheet + AI disclosure.","Time":"1–2 days","Cost":"$7–30","Level":"Advanced","Not for":"Anyone passing off AI interiors as a real hotel, attraction or property listing; we do not cover that."}
-meta: ["Extended task","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Extended task","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Draw a floor plan before you write a prompt
 
@@ -130,7 +133,7 @@ Negative: no different room, no moved window, no over-sharpening.
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.
@@ -161,4 +164,4 @@ For example, cut a 30-second travel film from 6 location shots of 4 seconds and 
 **Sources** (prices and availability follow official pages.)
 
 - [Veo 3.1](https://fal.ai/veo-3.1)
-- [Runway Gen-4.5](https://dev.runwayml.com/)
+- [Runway Gen-4.5](https://docs.dev.runwayml.com/)

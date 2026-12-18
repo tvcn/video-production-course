@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.follow-focus, tools.tutorial.follow-focus-practice, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>液压云台的价值在阻尼：起停要顺，不能一碰就飞。它解决的是"三脚架上把镜头摇得平顺"，不是"更稳"的万能答案。本页用装完整机器后的一次 3 秒起幅、5 秒横摇、3 秒落幅，把阻尼和动态平衡调到一个可复现的设置。</p>
 <!-- DIAGRAM_START -->
@@ -153,10 +154,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：液压云台：三脚架怎么跟。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列云台与完整配置、室内外各一次；只讨论「液压云台：三脚架怎么跟」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 3-5-3 秒与阻尼设置是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

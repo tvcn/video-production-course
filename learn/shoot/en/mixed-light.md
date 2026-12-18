@@ -35,6 +35,7 @@ sources:
 - S31
 - S23
 - S25
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>With window, lamp and neon together, decide the dominant temperature: daylight leans to window, night to lamp. Use gel or fill to bring others closer; do not neutralize everything to white and lose the place.</p>
@@ -101,11 +102,7 @@ Recompute: keep 2 colour temperatures with cool window light and warm bulbs, set
 
 <a href="../../assets/templates/mixed-light-record.en.md" download>Download the Mixed Light: Keep the Two Temperatures work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Mixed light is not "bad white balance." A warm-cool contrast can be the point", with "With 5600K daylight outside and 3200K bulbs inside, do not force one white balance" as the first action and "The frame shows a cool window and a warm bulb as an intentional contrast" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -120,10 +117,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "With 5600K daylight outside and 3200K bulbs inside,". Compare highlights, skin and background; keep the one that is editable.</p>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-400.webp 640w, /assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-800.webp" alt="Licensed stock context photo related to Mixed Light: Keep the Two Temperatures (not a test of this page)" width="1280" height="896" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +135,6 @@ Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/reh
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Choose one dominant temperature in mixed light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S52
 - S53
+content_type: practical-guide
 ---
 <p>低照度拍摄最容易走进一个循环：画面暗，升 ISO；噪点出来，降噪；细节没了，再加锐化；最后画面又脏又假。问题不在相机，在开机前没有决定“这块黑要不要看见”。</p>
 <!-- DIAGRAM_START -->
@@ -140,6 +141,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：Syced · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [夜景实用光：曝光平衡](https://tools.tvcn.org/article/night-practical/)，横向读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)。
 
@@ -147,4 +149,6 @@ sources:
 
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

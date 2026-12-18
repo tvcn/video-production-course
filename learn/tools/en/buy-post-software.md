@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once.</p>
@@ -121,16 +122,12 @@ Recompute: move media from card to backup, run an export test of 5 minutes, veri
 
 <a href="../../assets/templates/buy-post-software-record.en.md" download>Download the Post Software and Delivery: Workflow Before Tools work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="tools-buy-post-software-deep-check">
   <img src="/images/diagrams/en/tools-buy-post-software-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A subscription buys a tool, not judgment.", with "Media: camera card → two backups → checksum." as the first action and "The timeline references proxies; originals stay untouched." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -145,8 +142,6 @@ The typical failure on this page is "Move / Result / Replace with". Treat it as 
 <!-- P5_EXTRA2_START -->
 <!-- P5_EXTRA3_START -->
 <!-- P5_EXTRA4_START -->
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp" alt="Licensed stock context photo related to Post Software and Delivery: Workflow Before Tools (not a test of this page)" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -166,5 +161,6 @@ Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/art
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test scope: use the same 4K timeline" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Workflow first: six stages, not six apps" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Decision tree: project first, tool second" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

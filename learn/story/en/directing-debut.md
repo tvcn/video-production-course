@@ -34,6 +34,7 @@ sources:
 - S42
 - S16
 - S41
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>First-time directors overestimate three things: shoot days, actor availability and post patience. Write three to five scenes, two to three characters, one main location. Every extra location adds a permit, a move and weather risk.</p>
@@ -103,11 +104,7 @@ Worked example: a 5 minutes short over 4 days needs 20 seconds finished per day;
 
 <a href="../../assets/templates/directing-debut-record.en.md" download>Download the Directing Debut: Protect Performance Before Coverage work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Low budget is not an excuse.", with "Schedule only one scene on day one." as the first action and "Day one has one scene and the actor gets full rehearsal time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -122,8 +119,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Schedule only one scene on day one." and "Shoot a wide and two close-ups so a". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-skeleton-twins-wins-screenwriting-award-12186664476" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-400.webp 640w, /assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-skeleton-twins-wins-screenwriting-award-12186664476-800.webp" alt="Licensed stock context photo related to Directing Debut: Protect Performance Before Coverage (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +137,6 @@ Read [1839: Photography Becomes a Reproducible Image](https://context.tvcn.org/e
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Your first feature should be the one you can finish" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

@@ -33,6 +33,7 @@ sources:
 - S23
 - S67
 - S67
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别只拍一次手；一次没对上，就没有第二次可查。</p>
@@ -108,8 +109,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「双系统合板：拍手与时间码」这一个问题”，优先动作是“拍手 3 次，录机也录。”，验证时看“现场拍了 3 次手，录机和摄影机都录到。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“拍手 3 次，录机也录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -124,8 +123,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“拍手 3 次，录机也录”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-400.webp 640w, /assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-800.webp" alt="双系统合板：拍手与时间码 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -144,5 +141,6 @@ sources:
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
+
 <!-- SOURCES_END -->
 

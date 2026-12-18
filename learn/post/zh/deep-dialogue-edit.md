@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S35
 - S34
+content_type: practical-guide
 ---
 <p>剪辑对白时，最容易把所有气口都切掉，让对话像乒乓球一样来回。听起来很“顺”，但没有反应，也没有人物思考的时间。观众听到的不是交流，是台词接力。</p>
 <!-- DIAGRAM_START -->
@@ -139,6 +140,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [走位：让人用身体说话](https://shoot.tvcn.org/article/blocking/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
 
@@ -146,4 +148,6 @@ sources:
 
 - [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 - [S34] [Adobe Premiere Pro 用户指南：Adobe Premiere Pro 用户指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+
 <!-- SOURCES_END -->
+

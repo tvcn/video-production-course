@@ -31,6 +31,7 @@ source_kind: sourced
 depth: deep
 deep_minutes: 9
 related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -200,6 +201,7 @@ Separate "recordable," "quotable" and "publishable." Permission to record does n
 <figcaption>Stock/documentary context photo, not a test of this page: Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action. <span class="media-credit">Photo: Press Information Department · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Interview Two-Camera Kit](https://tvcn.org/en/article/tool-card-interview-kit/) upstream, [Interview Structure: The Question Matters More](https://formats.tvcn.org/en/article/interview-structure/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
 
@@ -208,4 +210,6 @@ Read [Interview Two-Camera Kit](https://tvcn.org/en/article/tool-card-interview-
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports consent, fairness, accuracy, privacy and harm principles; it does not prescribe this page's question formulas, three-second pause, 30-minute budget or interview results. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - Experience boundary: this page discloses no named projects, real subjects or measured samples. Questions, answers, durations and candidate structures demonstrate an executable method and do not represent a client's interview result.
 - Adapt the method to the pre-interview, subject's language, location sound, local law and the production's consent process. For sensitive experiences, prioritise the subject's right to stop and review.
+
 <!-- SOURCES_END -->
+

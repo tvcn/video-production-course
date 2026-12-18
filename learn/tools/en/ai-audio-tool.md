@@ -31,6 +31,7 @@ review_due: '2027-05-29'
 sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Check rights and audio quality before features; a cloned voice's license matters more than timbre. A tool that can produce a convincing voice does not thereby give you the right to put it in a deliverable — news, documentary, testimony and real-person endorsement especially must not replace an original voice with a clone. This page splits "can I use it" into two gates that must each pass: test audio quality with your own script (sibilance, phrasing, tails), and read the license down to clone scope and output ownership. Judging by the demo or by the words "commercial use" alone will fail at delivery.</p>
 <!-- DIAGRAM_START -->
@@ -150,8 +151,6 @@ The template has a condition sheet, logs for the quality and rights gates, failu
 
 <!-- INTENT_SCOPE -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-400.webp 640w, /assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp" alt="Licensed stock context photo related to AI Audio Tool: Rights and Quality (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI Audio Tool: Rights and Quality. <span class="media-credit">Photo: Blackholeratvoyager1 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -164,5 +163,5 @@ The template has a condition sheet, logs for the quality and rights gates, failu
 - [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
 - [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

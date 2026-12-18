@@ -38,6 +38,7 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
   cause misreads.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Walk the set before rolling: cable paths that trip, stands without sandbags, heights without tie-offs, roads without closure and hi-vis. Give every risk an owner and a stop-work condition.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 
 
 <a href="../../assets/templates/set-safety-record.en.md" download>Download the Set Safety: Cables, Heights, Roads work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> No cable crosses a walkway untaped and every stand is sandbagged.</li><li><strong>2.</strong> High stands have a spotter and everyone near the road wears hi-vis.</li><li><strong>3.</strong> Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
@@ -142,8 +141,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Tape every cable</li><li>Keep the walkway clear</li><li>No chairs as stands</li><li>Do not overload power strips</li><li>Someone holds the ladder</li><li>Tether tools</li><li>Sandbag the tripods</li><li>Look up before lifting a light</li><li>High-vis and cones at the road</li><li>Post emergency contacts</li></ul><p>Safety is not shooting slower; it is making sure everyone can shoot the next take.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-gaffer-project-177369245" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-400.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp" alt="Licensed stock context photo related to Set Safety: Cables, Heights, Roads (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Set Safety: Cables, Heights, Roads. <span class="media-credit">Photo: Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -161,5 +158,6 @@ Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) u
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "People before the shot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

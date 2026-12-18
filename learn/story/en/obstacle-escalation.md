@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [story.directing.performance-scale, story.directing.rehearsal, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Obstacle escalation is not piling more misfortune on the hero. It makes the same goal demand a higher price each time: first face, then time, then a relationship. The audience stays because the next choice is harder than the last.</p>
@@ -101,11 +102,7 @@ Conditions: Hit the same obstacle three times and raise the cost each time
 
 <a href="../../assets/templates/obstacle-escalation-record.en.md" download>Download the Escalation: Same Wall, Higher Cost work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending", with "First refusal costs one sentence." as the first action and "All three refusals come from the same obstacle, not three new troubles" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -116,7 +113,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three refusals come from the same obstacle, not three new troubles.</li><li><strong>2.</strong> Each cost is higher: a sentence, a day, a person.</li><li><strong>3.</strong> After the third, the character must choose and cannot go back unchanged.</li></ul>
 
 <ul><li>All three refusals come from the same obstacle, not three new troubles.</li><li>Each cost is higher: a sentence, a day, a person.</li><li>After the third, the character must choose and cannot go back unchanged.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Escalation: Same Wall, Higher Cost"; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
 
@@ -155,5 +151,6 @@ Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tv
 ## Experience note
 
 Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Escalation: Same Wall, Higher Cost", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

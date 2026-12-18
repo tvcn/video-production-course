@@ -1,4 +1,7 @@
 ---
+related: [ai.models-h3.en, ai.models-seedance-kling.en, ai.models-wan-ltx.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "13 video models and 6 image models: pick by shot, not by leaderboard"
 summary: "A model is a lens, not a religion. H3 for dialogue and product, Seedance for 30s and references, Kling for action, Wan/LTX for local and 4K, Veo/Runway for cinematic shots. Test on your own three shots."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/models/"
 legacy_path: "/en/models/"
 translation_key: "ai.models"
 hero_eyebrow: "Tools & models / Model hub"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"A one-page model matrix with primary / backup / never for dialogue, action, product.","Time":"30 minutes","Cost":"¥0","Level":"Beginner","Not for":"You want one model to do everything. No model does."}
-meta: ["Model hub","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Model hub","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## By shot type
 
@@ -125,7 +128,7 @@ Date: 2026-11-24
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -150,7 +153,7 @@ A common misconception is reading the longest duration and highest resolution as
 
 ## Worked example
 
-For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.
+For example, choose models per shot for a 30-second ad: use a long-take model for the 12-second walk, an image-to-video model for the 3 pack shots, and a talking-head tool for the 8-second presenter line; list the choice and fallback beside each shot.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 

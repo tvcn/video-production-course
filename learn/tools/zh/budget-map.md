@@ -32,6 +32,7 @@ sources:
 - S41
 - S22
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -123,7 +124,6 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-
 预算不是一列数字，是四块怎么分。先保片子能拍完，再谈好看。
 
 <figure data-media-id="tools-budget-map-deep-check">
@@ -132,8 +132,6 @@ sources:
 </figure>
 
 ## 深读：边界条件与复核
-
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
 
 决策表第一行给的情形是“只列了一串花费，不知道先保哪块”，优先动作是“把钱分成四块：必须花的、会上镜的、能替换的、会爆的”，验证时看“四块比例写出来了，没有混成一列数字”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
@@ -147,10 +145,6 @@ sources:
 - 四块比例写出来了，缓冲没有被拿去补别的洞。
 - 每一项都有便宜替代，不只是总价。
 - 每天更新实际支出，超支前就能看见。
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-400.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp" alt="预算表：把钱分成四块 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,5 +163,6 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「四块：必须花、上镜、可替换、缓冲」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「钱花在镜头和耳朵里」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

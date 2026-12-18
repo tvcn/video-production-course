@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：围绕“手机拍片 4 条规则：小团队 1 机位也能交”，手机拍片 4 规则：全程横竖一致、锁曝光与白平衡、外接麦收音、每条预卷 2 秒；关掉自动美化与自动变焦。 读完能按 4 步执行并用一个数值算例复算结果。</p>
@@ -75,8 +76,6 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“手机拍片 4 条规则：小团队 1 机位也能交第1步：定画幅出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“定画幅”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：定画幅：开拍前决定横屏或竖屏，全程不转手机，锁定 4K 或 1080p 25/30fps 与 1 个镜头。”作为第一项，配合“定画幅：开拍前决定横屏或竖屏，全程不转手机，锁定 4K 或 1080p 25/30fps 与 1 个镜头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,4 +97,6 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

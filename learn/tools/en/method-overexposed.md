@@ -33,6 +33,7 @@ sources: [S96, S97]
 related: [main.method.method-pacing-flat, main.method.method-phone-only, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Clipped highlights: stop down a stop, add ND, and kill unnecessary practicals. Blown pixels do not return.</p>
@@ -110,11 +111,7 @@ Recompute: use ND or stop down to bring highlights back into scope, shoot 30 sec
 
 <a href="../../assets/templates/method-overexposed-record.en.md" download>Download the The Highlights Are Gone work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Highlights Are Gone"; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater", with "Use ND or close the iris until highlights sit inside the waveform" is not the main problem, start with "Turn off unneeded bulbs or windows in frame to reduce the ratio"" as the first action and "Highlights sit inside the waveform and the sky or window holds detail" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -143,6 +140,5 @@ Experience page. An AI-assisted desk review of the page The Highlights Are Gone 
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

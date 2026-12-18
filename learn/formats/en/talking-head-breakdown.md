@@ -33,6 +33,7 @@ sources:
 - S15
 - S29
 - S29
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -95,8 +96,6 @@ Conclusion:An eight-beat breakdown of a sixty-second talking head: claim, reason
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
 Conditions: An eight-beat breakdown of a sixty-second talking head: claim
 
 | Step | Operation | Observable result |
@@ -128,8 +127,6 @@ This page only covers "Talking Head Breakdown: Hold Attention for Sixty Seconds"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "A self-introduction opens instead of a claim in the first line", with "0:00–0:03" as the first action and "First line is the claim, not an intro." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "First line is the claim, not an intro." and note the date, conditions and observed result while running "First line is the claim, not an intro.". If any of the three items does not match, return to step one and write down why.
@@ -141,10 +138,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/talking-head-breakdown-record.en.md" download>Download the talking head breakdown work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa-400.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa-800.webp" alt="Licensed stock context photo related to Talking Head Breakdown: Hold Attention for Sixty Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +157,6 @@ Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the Structure" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ related:
 - post.article.post-archive-lto-verify
 - tools.deep.deep-backup-321
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 小店开业预算只有六千多元，后厨空间狭窄，成片必须在 30 秒内把新鲜出炉这件事讲清楚。 现场条件写着：后厨只有两盏顶灯且无法停机清场；现有资源约 6500 元预算、2 次排期、10 条镜头和 3 个岗位，最终交付是30 秒竖版主片与 3 条 6 秒切片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-actor-adjust-verbs/">给演员调戏用动词：3 种指令比“再自然点”有效</a>；<a href="https://post.tvcn.org/article/post-archive-lto-verify/">冷备归档校验：LTO 或硬盘 3 年还能不能读</a>；<a href="https://tools.tvcn.org/article/deep-backup-321/">3-2-1 备份：从卡到异地</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

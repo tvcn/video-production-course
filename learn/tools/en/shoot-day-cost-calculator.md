@@ -36,6 +36,7 @@ related:
 - main.case.case-documentary-composite
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Shoot-day budgets fail when overtime arrives, so the quote must show six cost lines and a 15 percent contingency together in front of the client. The field conditions are: the client demands a capped total and no same-day gear add-ons. Available resources are about 0 CNY, 1 schedule slots, 6 shots and 6 crew positions, with one printable shoot-day cost sheet as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 6 shots, 1 checks, 6 positions, a 0 CNY or less acceptance line and
 
 <a href="../../assets/templates/shoot-day-cost-calculator-record.en.md" download>Download the Shoot-Day Cost Calculator: Six Verifiable Line Items work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="tools-shoot-day-cost-calculator-deep-check">
   <img src="/images/diagrams/en/shoot-day-cost-calculator-check.svg" width="1280" height="720" alt="Shoot-Day Cost Calculator: Six Verifiable Line Items three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with transparent overtime labour and gear rental lines, and step 3 reaches gap between quote and six-line sum at 0 CNY or less; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/casting-callback/">Call
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

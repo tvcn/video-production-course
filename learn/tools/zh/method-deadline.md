@@ -33,6 +33,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>先定交付日和不可动的节点：客户审片、平台上线、活动日期。再倒推后期、拍摄、准备、勘景；每一步留出返工时间，不是留出“应该够”。</p>
 <!-- DIAGRAM_START -->
@@ -169,6 +170,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：时间不够。 <span class="media-credit">摄影：Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [时间码：多机同步](https://tools.tvcn.org/article/timecode/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
 
@@ -177,5 +179,7 @@ sources:
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「从交付日倒排，不从开机日顺排」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「倒排不是把工期压短，是先找关键路径」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
+
 

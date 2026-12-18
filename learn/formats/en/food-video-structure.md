@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.food.food-video-template, formats.interview.interview-breakdown, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -69,8 +70,6 @@ Ingredient close-up
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
-
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Ingredient close-up | Each of six beats is one clear sentence. |
@@ -102,16 +101,12 @@ Worked example: a 45 second food video across 6 beats gives 7.5 seconds per beat
 
 <a href="../../assets/templates/food-video-structure-record.en.md" download>Download the Food & Table Structure: Six Beats work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-food-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-food-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Food video is not a rotating platter.", with "Ingredient close-up" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -120,10 +115,6 @@ The typical failure on this page is "1. Rotating platter first: the six beats be
 ## Check
 
 <p>Plan one shoot day plus two to three post days: capture heat/time and the first change first, because steam and the broken surface cannot be recreated; cut the six beats before mixing. Check three things: the change is visible in frame, a hand really intervenes, and the slurp or sizzle survives separately from music. Do not accept "it looks delicious."</p>
-
-<ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-800.webp" alt="Licensed stock context photo related to Food &amp; Table Structure: Six Beats (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +133,6 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

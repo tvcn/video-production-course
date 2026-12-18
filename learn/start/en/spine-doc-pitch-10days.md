@@ -36,6 +36,7 @@ related:
 - tools.calculator.tool-nd-stops-calc
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A documentary pitch gets ten days of preparation, and the panel will ask who is truly filmable, how the money is spent and how risks are covered. The field conditions are: the pitch budget cannot exceed 45000 CNY and key subjects have not signed yet. Available resources are about 45000 CNY, 10 schedule slots, 20 shots and 4 crew positions, with a 12-page pitch, three-minute sample and risk/fund table as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 20 shots, 10 checks, 4 positions, a at least 12 questions acceptanc
 
 <a href="../../assets/templates/spine-doc-pitch-10days-record.en.md" download>Download the Project Spine: Ten-Day Documentary Pitch Development work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-spine-doc-pitch-10days-deep-check">
   <img src="/images/diagrams/en/spine-doc-pitch-10days-check.svg" width="1280" height="720" alt="Project Spine: Ten-Day Documentary Pitch Development three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real personal conflict, shootability and use of funds, and step 3 reaches due-diligence questions the pitch can answer at at least 12 questions; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/adaptation/">Adaptation
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

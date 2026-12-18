@@ -1,4 +1,7 @@
 ---
+related: [ai.knowledge-ai-voice, ai.start-route, ai.models]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "AI 字幕与翻译交付：自动生成后还要校 5 项"
 summary: "自动字幕能省八成听写时间，但数字、专名、断句和阅读速度仍要人工校。按“听写—断句—译文—样式—导出”五步交付 SRT 与 VTT。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/knowledge/subtitles/"
 legacy_path: "/knowledge/subtitles/"
 translation_key: "ai.knowledge-subtitles"
 hero_eyebrow: "工具与模型 / 交付技能"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"SRT + VTT + 1 份译文用词表。","时间":"30–50 分钟","花费":"¥0–60","难度":"入门","不适合":"直播实时字幕或多人重叠会议记录需要专门工具和实时校对，不适用本页交付流程。"}
-meta: ["交付技能","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["交付技能","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 五步校对顺序
 
@@ -102,7 +105,7 @@ meta: ["交付技能","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -123,9 +126,9 @@ meta: ["交付技能","TVCN AI Desk","编辑 2026-11-28"]
 
 ## 具体算例
 
-例如一段 60 秒、约 150 字的口播：自动字幕生成后检查 5 处（人名、数字、同音字、断句、时间轴），按 1 分钟音频花 2 分钟校对预留时间，最终只导出 1 个带字幕版本。
+例如 45 秒产品口播自动出字幕后，只查 5 项：品牌名、价格、“第二件半价”活动词、断句、字幕与语音同步；发现错字直接改字幕文本文件，不要整段重对时间轴。
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Descript](https://www.descript.com/)
-- [Adobe](https://www.adobe.com/)
+- [Descript](https://help.descript.com/hc/en-us)
+- [Adobe](https://helpx.adobe.com/premiere-pro/user-guide.html)

@@ -35,6 +35,7 @@ related:
 - post.color.color
 - main.playbook.spine-course-5m
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 政策解释片只有 90 秒，必须让适用对象、数字门槛和办理顺序都能回到公开文件原文核对。 现场条件写着：只能使用公开文件与授权素材且不得改写政策口径；现有资源约 9000 元预算、2 次排期、12 条镜头和 3 个岗位，最终交付是90 秒政策解释片与 1 张一图读懂长图。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/deep-scene-object/">物件叙事：让道具替一句台词</a>；<a href="https://post.tvcn.org/article/color/">调色：先统一，再风格</a>；<a href="https://main.tvcn.org/article/spine-course-5m/">贯通主干：5 分钟课程视频</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -31,6 +31,7 @@ sources:
 - S23
 - S29
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>A workstation is not a spec sheet; NLE, proxies, cache and nodes must not fight in one project. This page joins Choosing an NLE: Start With the Project, Proxy Creation: Match the Timeline and DaVinci Nodes: Nodes Are Not Filters into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: try a post workflow on one shared clip and leave a timeline record another person can reproduce. Conclusion: set the input with one minute cut in three apps from the same footage, run one minimal action with proxies, collaboration, subtitles and export compared, and judge hand-off with the choice following the project's weakest need rather than popularity. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -63,10 +63,7 @@ Task: try a post workflow on one shared clip and leave a timeline record another
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Take one minute of shared footage and cut the same ten-second segment in three candidate apps.
 2. Record for each app whether proxies play smoothly, collaboration conflicts, subtitles align and export needs a relink.
@@ -76,7 +73,6 @@ This page is for creators who know the three single pages and need to join them 
 6. Split nodes so each has one task, switch them off one at a time to locate the one that introduced a problem, then archive the order.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. The object is one minute of the same footage in 3 apps, with quarter-resolution ProRes Proxy on a separate SSD.
 
@@ -124,16 +120,9 @@ Failure contrast: if subtitles shift after relinking at step 5, return to proxie
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-post-workstation-record.en.md" download>Download the Post workstation: NLE, proxies, nodes record template (Markdown)</a> The template carries this page's own fields: four-item comparison of three apps on one minute of footage, the project's weakest need, quarter-resolution ProRes Proxy and separate SSD, timecode and subtitle position after relink, and a one-task-per-node breakdown. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653-800.webp" alt="Licensed stock context photo related to Post workstation: NLE, proxies, nodes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +141,6 @@ Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, 
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

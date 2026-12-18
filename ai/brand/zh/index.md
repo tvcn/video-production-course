@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route, ai.models, ai.deliver-export]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "品牌/氛围片：空镜、B-roll、统一色调"
 summary: "没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验\"统一\"：色调、运镜、质感、节奏，缺一个就像素材拼盘。"
 lang: zh
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/brand/"
 legacy_path: "/brand/"
 translation_key: "ai.brand"
 hero_eyebrow: "短视频 / 扩展任务页"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"产出":"30–60 秒 16:9 或 9:16 成片 + mood board + 音乐授权。","时间":"1–2 天","花费":"¥50–200","难度":"进阶","不适合":"需要产品卖点/口播的人；去 /short/product/ 或 /short/talking-head/。"}
-meta: ["扩展任务页","TVCN AI Desk","编辑 2026-11-28"]
+meta: ["扩展任务页","TVCN AI Desk","编辑 2026-12-18"]
 ---
 ## 先做 mood board，不写"高级感"
 
@@ -123,7 +126,7 @@ mood board 不是拼美图，是定 5 个参数：色温（冷/暖）、对比�
 
 ## 本页口径
 
-- 版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。
+- 版本与日期：工具/模型参数按  2026-12-18 复核 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。 下次价格与版本复核：2027-01-01。
 - 许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。
 - 复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。
 - 素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。
@@ -153,5 +156,5 @@ mood board 不是拼美图，是定 5 个参数：色温（冷/暖）、对比�
 
 **参考来源**（参考来源，价格与可用性以官方页为准。）
 
-- [Runway Gen-4.5](https://dev.runwayml.com/)
+- [Runway Gen-4.5](https://docs.dev.runwayml.com/)
 - [Veo 3.1](https://fal.ai/veo-3.1)

@@ -31,6 +31,7 @@ sources: [S106, S109, S88]
 related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual-subtitles]
 test_context: "复核方式为逐句可懂度检查、单变量 A/B、设备交叉试听与时间码记录；算例是虚构 60 秒、24 fps、48 kHz 预混，未声称观众数据、特定软件实机复跑或平台测量通过。"
 known_failures: "需主动检查：逐句拉平造成表演失真、压限过重、辅音被音乐或环境掩蔽、手机漏词、耳机刺耳、设备结果互相否定、自动化跟错字头、把预混峰值误当交付响度。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -168,6 +169,7 @@ known_failures: "需主动检查：逐句拉平造成表演失真、压限过重
 <figcaption>图库/纪实示意，不是本页实测：对白混音：先清晰，再控制动态与掩蔽。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -176,4 +178,6 @@ known_failures: "需主动检查：逐句拉平造成表演失真、压限过重
 - [S88] [YouTube：Creator Academy](https://creatoracademy.youtube.com/)。官方入口登记于 2026-12-16。用于核对核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20211208002848/https://creatoracademy.youtube.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

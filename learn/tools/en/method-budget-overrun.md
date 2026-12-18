@@ -32,6 +32,7 @@ deep_minutes: 9
 sources: [S97, S100, S101]
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with "we&#x27;ll figure it out."</p>
@@ -132,11 +133,7 @@ Recompute: list 2 types of expense (incurred and pending), identify 3 changes in
 
 <a href="../../assets/templates/method-budget-overrun-record.en.md" download>Download the The Budget Is Over work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The client added two scenes but the price did not move; overrun starts with gear and days", with "List spending as incurred and pending; cut pending nonessentials first." as the first action and "Spending is split into incurred and pending; pending nonessentials are cut" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -152,8 +149,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 Experience page. An AI-assisted desk review of the page The Budget Is Over checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-01-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-01-800.webp" alt="Licensed stock context photo related to The Budget Is Over (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Budget Is Over. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -166,6 +161,5 @@ Experience page. An AI-assisted desk review of the page The Budget Is Over check
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

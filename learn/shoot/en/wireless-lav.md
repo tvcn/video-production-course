@@ -35,6 +35,7 @@ sources:
 - S27
 - S23
 
+content_type: practical-guide
 ---
 <p>Scan the room, avoid TV and crowded Wi-Fi bands; keep the transmitter on the body, receiver above the crowd, antennas off metal. Every wireless pair needs a wired backup to camera or a second recorder.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 10-centimetre hide, 2 tracks, 0 dropouts over 1 full lap and 0 r
 
 <a href="../../assets/templates/wireless-lav-record.en.md" download>Download the Wireless Lav: Hide It, Back It Up work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The thirty-second test has no cloth rub, AC hum, or plosive.</li><li><strong>2.</strong> The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks.</li><li><strong>3.</strong> The backup track recorded alongside the main and can be switched in playback.</li></ul>
@@ -137,8 +136,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Read the fabric before choosing a position</li><li>On a stiff collar, place the mic a palm below</li><li>Use a furry cover on a sweater, not bare skin</li><li>Keep silk off skin; it slips and rustles</li><li>Tape the clothes first, then the skin</li><li>Leave a slack fold; never stretch the cable</li><li>Test sitting</li><li>Test turning</li><li>Test crossed arms</li><li>Record on the transmitter and keep camera and phone backups</li></ul><p>The expensive part of a lav is not the gear; it is discovering the rustle after the performance is over. Listen ten seconds to each of the three tracks before wrap and write down the unusable one; do not wait for post.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-newton-stabilized-camera-head-on-a-technocrane" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-400.webp 640w, /assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-800.webp" alt="Licensed stock context photo related to Wireless Lav: Hide It, Back It Up (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Wireless Lav: Hide It, Back It Up. <span class="media-credit">Photo: Testosterossa · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -156,5 +153,6 @@ Read [1895: Turn Film History into a Production Check](https://context.tvcn.org/
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scan frequencies before discussing range" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

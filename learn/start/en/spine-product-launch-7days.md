@@ -36,6 +36,7 @@ related:
 - tools.calculator.budget-calculator
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 The launch pack has to cover landscape, vertical and graphic channels within seven days while protecting the only two sample units. The field conditions are: only two sample units exist and their surfaces must stay scratch-free. Available resources are about 32000 CNY, 7 schedule slots, 18 shots and 5 crew positions, with a 60-second launch film, 30-second vertical ad, six motion graphics and three unboxing shorts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 18 shots, 7 checks, 5 positions, a all 5 channel specs pass accepta
 
 <a href="../../assets/templates/spine-product-launch-7days-record.en.md" download>Download the Project Spine: Seven-Day Product Launch Content Pack work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-spine-product-launch-7days-deep-check">
   <img src="/images/diagrams/en/spine-product-launch-7days-check.svg" width="1280" height="720" alt="Project Spine: Seven-Day Product Launch Content Pack three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with true product appearance, core feature demo and multi-platform framing, and step 3 reaches consistency of aspect ratios and claims across channels at all 5 channel specs pass; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: 
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

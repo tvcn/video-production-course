@@ -36,6 +36,7 @@ sources:
 test_context: "Review method: public equipment documentation compared with the composition workflow; no new field test was performed. Examples are calculations and process illustrations, not client projects or sample tests."
 known_failures: "Known failures: perspective and camera distance alter visual weight; vertical cropping and an uncalibrated monitor can alter judgement."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -206,6 +207,7 @@ Ask who drives the moment, where they are going, how many layers remain and what
 <figcaption>Stock/documentary context photo, not a test of this page: Composition: Tell the Eye Where to Look. <span class="media-credit">Photo: Ank kumar · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Scene Description](https://story.tvcn.org/en/article/scene-description/) upstream, [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream and [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) sideways.
 
@@ -216,4 +218,6 @@ No project count or number of field sessions is claimed. The method is a reusabl
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and related equipment terminology; it is not a general composition tutorial and does not verify the viewing-order conclusions here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for device and delivery-frame review; it is not an independent composition test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to confirming delivery-frame conditions in an example; it does not prove any subject-position percentage. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

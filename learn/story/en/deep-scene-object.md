@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S41
+content_type: practical-guide
 ---
 <p>Many scenes stall because the character keeps announcing how they feel. Take that line away and give them something they can hold, put down, hand over or break. The audience cannot see psychology, but they can see a cup go from full to empty.</p>
 <!-- DIAGRAM_START -->
@@ -113,8 +114,6 @@ Final decision: 1 centre object, 1 active use per character, 1 visible change an
 
 <a href="../../assets/templates/deep-scene-object-record.en.md" download>Download the Object Storytelling: Let a Prop Carry the Line work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>The prop is actively used by at least one character, and the use changes where the dialogue goes.</li><li>The prop changes once in a visible way.</li><li>The prop remains in frame at the end without being explained in dialogue.</li><li>The deleted explanatory line can be reconstructed from the action by a viewer.</li><li>Apply the Object Storytelling: Let a Prop Carry the Line check to one new case and write down the evidence.</li></ul>
@@ -131,8 +130,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Introduce → use → change → remain.</strong> Introduce actively, use against resistance, change visibly, remain without explanation. Remove one beat and the prop falls back into background. Before writing the scene ask: if this object were taken away, what would the scene lose? If the answer is nothing, it should not be in frame.</p><p>The highest use of a prop is not symbolism but exchange: one person trades a cup for a true sentence, another trades keys for a way out. The audience remembers not what the cup stands for, but what he did with it.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-story-the-film-maker-geograph-org-uk-7157695" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-400.webp 640w, /assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-800.webp" alt="Licensed stock context photo related to Object Storytelling: Let a Prop Carry the Line (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -151,4 +148,6 @@ Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstr
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 - [S41] [Writers Guild of America: WGA contract and credit resources](https://www.wga.org/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

@@ -35,6 +35,7 @@ sources:
 - S31
 - S23
 - S32
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Draw the positions: key, fill, rim, background. For each, decide size, color temperature and diffusion. Rent by position, not "more is better."</p>
@@ -104,11 +105,7 @@ Worked example: renting 2 lights at 300 yuan per day for 4 days costs 2400 yuan;
 
 <a href="../../assets/templates/rent-lighting-record.en.md" download>Download the Renting Lighting: List and Damage work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "More lamps is not better light.", with "List lights, softboxes, stands, sandbags, cables, and gels." as the first action and "The list covers lights, softboxes, stands, sandbags, cables, and gels." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -123,8 +120,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "List lights, softboxes, stands, sandbags, cables, and gels.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-evolutionsideview" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-evolutionsideview-400.webp 640w, /assets/media/derived/photo-tools-evolutionsideview-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-evolutionsideview-800.webp" alt="Licensed stock context photo related to Renting Lighting: List and Damage (not a test of this page)" width="1280" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +138,6 @@ Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by lighting roles, not lamp count" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

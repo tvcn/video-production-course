@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -38,8 +39,6 @@ source_kind: sourced
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-
-
 
 ## Production route
 
@@ -53,8 +52,6 @@ Follow these six stages to take "Short Drama Breakdown: One Turn in Thirty Secon
 | Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
 
@@ -130,8 +127,6 @@ This page only covers "Short Drama Breakdown: One Turn in Thirty Seconds"
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The opening sets up a world with no odd action in two seconds", with "0:00–0:02" as the first action and "An odd action in the first two seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "An odd action in the first two seconds." and note the date, conditions and observed result while running "An odd action in the first two seconds.". If any of the three items does not match, return to step one and write down why.
@@ -139,7 +134,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>An odd action in the first two seconds.</li><li>The first twenty-five seconds serve one false answer.</li><li>Setup uses three facts.</li><li>Escalation is one wrong action, not a new character.</li><li>Clue appears twice in frame.</li><li>Turn is action, not dialogue explanation.</li><li>End on reaction, no voice-over recap.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Short Drama Breakdown: One Turn in Thirty Seconds"; start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: A Want in the First Three Seconds</a> for the cluster-level judgement, then return here.
 
@@ -151,15 +145,11 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <a href="../../assets/templates/short-drama-breakdown-record.en.md" download>Download the short drama breakdown work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <!-- AI_DESK_RECHECK -->
 
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Short Drama Breakdown: One Turn in Thirty Seconds checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-400.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp" alt="Licensed stock context photo related to Short Drama Breakdown: One Turn in Thirty Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -179,6 +169,5 @@ Experience page. An AI-assisted desk review of the page Short Drama Breakdown: O
 - [S88] [YouTube: Creator Academy](https://creatoracademy.youtube.com/). Official entry registered on 2026-12-16. Checks Checks platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20211208002848/https://creatoracademy.youtube.com/)
 - [S92] [Vimeo: Vimeo Handbook](https://vimeo.com/handbook). Official entry registered on 2026-12-16. Checks Checks video publishing and compression settings; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

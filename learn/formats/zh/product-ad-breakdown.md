@@ -35,6 +35,7 @@ test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPho
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -94,8 +95,6 @@ source_kind: sourced
   <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
 </figure>
 
-
-
 条件：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 
 | 步骤 | 操作 | 可观察结果 |
@@ -137,8 +136,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“先拍 logo 和产品特写，3 秒内没有问题”，优先动作是“0:00–0:03 ｜画面：问题正在发生”，验证时看“前 3 秒能看到具体问题，不是产品旋转。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 3 秒能看到具体问题，不是产品旋转。”作为第一项，配合“0:00–0:03 ｜画面：问题正在发生，手忙脚乱或一次失败动作。声音：同期声，环境先于音乐。作用：让观众认出自己的问题。可偷：用动作开场，不用产品。不可偷：把”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -148,8 +145,6 @@ source_kind: sourced
 <p>这条广告的骨架是“问题—代价—答案—证据—异议—再证据—结果—行动”。每 10 秒必须给一个新信息；产品出现前，观众要知道自己为什么要看下去。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，60 秒的片子就会散。</p>
 
 <ul><li>前 3 秒能看到具体问题，不是产品旋转。</li><li>产品第一次出现不早于 5 秒。</li><li>中段有一个同机位、可验证的证据。</li><li>价格/参数只读关键数字，不念说明书。</li><li>第二个证据不是演员演的惊喜。</li><li>结尾只有一个动作。</li><li>全片没有一句旁白替观众下结论。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-max-mittelbach-digital-editing-suite" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-400.webp 640w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp" alt="产品广告拉片：问题怎么变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,5 +164,6 @@ source_kind: sourced
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「结构判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

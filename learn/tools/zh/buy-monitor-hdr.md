@@ -31,6 +31,7 @@ related: [tools.capability.scope-monitor, tools.delivery.delivery-specs, tools.t
 source_kind: sourced
 test_context: "2026-11-28 复核用途划分、PQ/HLG 与元数据核对流程及教学预算算术。未对任何监视器、信号发生器、探色仪或平台做仪器测量；1000nit、D65、30 分钟预热、10% 亮度和 29100 元预算均为教学设定，不是市场报价或产品结论。"
 known_failures: "已知失败：肉眼样片只能发现功能问题，不能认证亮度、色域、EOTF 或 ΔE；PQ/HLG 标签正确不代表整条变换正确；自动局部调光、屏漆、固件、环境光与校准漂移会改变判断；租赁、价格、保修和可用性需另向供应方确认。"
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -163,6 +164,7 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 <figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -172,4 +174,6 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 - [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。官方入口登记于 2026-12-16。用于核对核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

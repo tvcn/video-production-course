@@ -35,6 +35,7 @@ sources:
 - S68
 - S06
 - S65
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Deliver multilingual captions as separate tracks: one language each, aligned timecode, separate styles. Do not stack Chinese and English on one line; mobile collapses and neither can be turned off.</p>
@@ -106,11 +107,7 @@ Conditions: Do not stack two languages in one line;
 
 <a href="../../assets/templates/multilingual-subtitles-record.en.md" download>Download the Multilingual Subtitles: One Language at a Time work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Translation is not word replacement.", with "One language per line." as the first action and "Each line holds one language with no stacked bilingual text." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -125,8 +122,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "One language per line.". Note one timecode and one difference before keeping it.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-post-syrup-grades-large" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-syrup-grades-large-400.webp 640w, /assets/media/derived/photo-post-syrup-grades-large-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-syrup-grades-large-800.webp" alt="Licensed stock context photo related to Multilingual Subtitles: One Language at a Time (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -145,5 +140,6 @@ Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One track per language, never mixed" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+
 <!-- SOURCES_END -->
 

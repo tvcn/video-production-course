@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S62
 - S42
+content_type: practical-guide
 ---
 <p>A 3D character most easily becomes "technically correct but mechanical": the hand reaches the handle, the feet reach the mark, the head turns the right way, but the audience does not believe it wants to open the door. The rig is not the problem; the animator keyed poses without giving the character an intention.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Failure contrast: If step 2 makes eyes, head and hand arrive on the same frame, 
 
 <a href="../../assets/templates/deep-animation-acting-record.en.md" download>Download the Animation Acting: Give the Character an Intention work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>The audience can say what the character wants before the action.</li><li>At least one anticipation group precedes the action; it does not start directly.</li><li>Eyes, head and hand arrive at three separate times.</li><li>After the action, the body shows a reaction change.</li><li>Apply the Animation Acting: Give the Character an Intention check to one new case and write down the evidence.</li></ul>
@@ -127,8 +126,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Intention → anticipation → action → reaction.</strong> Intention tells the audience why; anticipation tells them it is coming; action shows what; reaction shows where the result lands. The hardest beat is reaction; many animations stop at action.</p><p>Write one main intention per shot, at most two resistances. If you cannot write the main intention, the shot is not designed; it is only moving a character. Write intention before keying; do not key to find intention.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-fibula-structure" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-800.webp" alt="Licensed stock context photo related to Animation Acting: Give the Character an Intention (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,4 +144,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 
 - [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

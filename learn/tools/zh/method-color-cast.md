@@ -31,6 +31,7 @@ sources: [S100, S101, S105]
 source_kind: sourced
 test_context: "本文是原创虚构教学流程，场景、相机设置、灰卡读数与匹配结果均为演示设定；没有真实客户素材、显示器校准、LUT 实测或观众色彩研究。"
 known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较；灰卡也会受光照、曝光、材质和镜头影响。全局偏色可校正不代表混合光、肤色或相邻镜头的局部差异自动消失。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下场景与数值只用于说明排查顺序，不是真实客户素材、设备测试或观众色彩研究。</p>
@@ -158,6 +159,7 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
 <figcaption>图库/纪实示意，不是本页实测：偏色诊断与相邻镜头匹配。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -166,4 +168,6 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

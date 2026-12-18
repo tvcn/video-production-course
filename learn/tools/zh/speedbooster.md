@@ -29,6 +29,7 @@ review_due: '2027-05-29'
 sources: [S142, S143, S127]
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>增光减焦把全画幅镜头压到小画幅机身上，视角变宽、光圈约快一档，但边缘可能变软。它是转接方案，不是免费升级：多赚的那一档光，是用边缘锐度、暗角和可能的对焦兼容去换的。本页用同机位同镜头、装与不装两张对比，把三项收益和代价分别量出来——视角变宽多少、进光量是否真的一档、四角有没有变软——再判断这套转接值不值得留在你的包里。</p>
 <!-- DIAGRAM_START -->
@@ -157,6 +158,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：增光减焦：画幅与光圈。 <span class="media-credit">摄影：U.S. Navy photo by Chief Journalist Rick Chernitzer · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -165,4 +167,6 @@ source_kind: sourced
 - [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

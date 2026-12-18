@@ -1,4 +1,7 @@
 ---
+related: [ai.start-route.en, ai.models.en, ai.tools.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Export, platform specs and 12-point QC"
 summary: "A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/deliver/export/"
 legacy_path: "/en/deliver/export/"
 translation_key: "ai.deliver-export"
 hero_eyebrow: "Fix & deliver / Delivery guide"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"MP4 + SRT + cover + delivery note + QC sheet.","Time":"1–2 hours","Cost":"¥0","Level":"Beginner","Not for":"You need a broadcast master; this is social/web delivery."}
-meta: ["Delivery guide","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Delivery guide","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Platform specs (read 2026-11-24)
 
@@ -115,7 +118,7 @@ ffmpeg -i input.mp4 -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 -c:
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.

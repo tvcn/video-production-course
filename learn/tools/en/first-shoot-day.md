@@ -33,6 +33,7 @@ sources:
 - S23
 - S31
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -54,8 +55,6 @@ Conclusion:First shoots fall apart around time, place, ownership, shot order, ba
 1. 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body
 2. 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups
 3. 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>A call sheet that fits on one page</strong></p>
 A call sheet is not paperwork for the crew. It forces you to name what you are unsure about: call time, address, contact, lunch, parking, and the latest wrap time. Six lines will do. If you cannot write a street number, you have not scouted the location.
@@ -122,16 +121,12 @@ Conditions: First shoots fall apart around time
 
 <a href="../../assets/templates/first-shoot-day-record.en.md" download>Download the Six Things to Write Down Before Your First Shoot Day work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="tools-first-shoot-day-deep-check">
   <img src="/images/diagrams/en/tools-first-shoot-day-check-en.svg" width="1280" height="720" alt="Six Things to Write Down Before Your First Shoot Day — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "First shoot day: time, location and ownership live only in people's heads", with "Put time, location, ownership, first shot, fallback and wrap standard on one page" as the first action and "All six items are written down; nobody asks on set who should be where" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -146,12 +141,9 @@ The typical failure on this page is "The crew waited around because nobody knew 
 - The irreplaceable light is shot within two hours of rolling.
 - Before wrap, the footage opens from a second drive.
 
-
 <!-- V11_DEEPEN -->
 
 <!-- V11_DEEPEN -->
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8614" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp" alt="Licensed stock context photo related to Six Things to Write Down Before Your First Shoot Day (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -170,5 +162,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A call sheet that fits on one page" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Shoot the light before the scene" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+
 <!-- SOURCES_END -->
 

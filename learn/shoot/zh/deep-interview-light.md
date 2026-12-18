@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S31
 - S52
+content_type: practical-guide
 ---
 <p>访谈布光最常见的错误，是两盏灯从左右同时打平。脸是亮了，但人物没有立体感，眼睛没有眼神光，剪辑时也找不到反应。访谈不是肖像，人物要说话，光要让他愿意说。</p>
 <!-- DIAGRAM_START -->
@@ -140,6 +141,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：访谈布光：窗光、单灯与混合光。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [硬光：影子也是构图](https://shoot.tvcn.org/article/hard-light/)。
 
@@ -147,4 +149,6 @@ sources:
 
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
+

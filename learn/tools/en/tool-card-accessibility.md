@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Accessibility check: captions, contrast, audio description, loudness, flicker; one by one before delivery. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
@@ -61,8 +62,6 @@ Conclusion: pass captions, contrast and flashing checks first; add audio descrip
 | Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
 | Time and equipment | Call sheet, equipment list or project version | Changing several things at once prevents attribution |
 
-This page is for creators with basic gear who need a structured self-check before delivery. It is not a professional inspection and does not present one kit as the only answer.
-
 ## How to do it
 
 1. Write Minimum as three condition rows: material, environment and acceptance.
@@ -72,11 +71,7 @@ This page is for creators with basic gear who need a structured self-check befor
 5. Change one variable per round; archive failed and successful versions together.
 6. Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.
 
-Secure the floor first, add capability second, and treat long-tail risk last. Starting with advanced gear tends to leave the basic miss inside the deliverable.
-
 ## Worked example
-
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; the baseline and candidate differ in one variable; all tiers are judged item by item.
 
 | Step | Operation | Result and check |
 |---|---|---|
@@ -84,8 +79,6 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 | 2 | Make baseline A using only the minimum tier | Continue only when every minimum item passes |
 | 3 | Make candidate B by adding SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages | The two versions differ in one variable |
 | 4 | Check multilingual captions, described audio mix, flash testing, tests with real users when risk is high | Keep the change if every item can be ticked; otherwise revert |
-
-Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
 
 <!-- RECALC_CHECK -->
 <p>Recalculation check: substitute the 20, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
@@ -120,8 +113,6 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 <a href="../../../assets/templates/tool-card-accessibility-record.en.md" download>Download the Accessibility Check Kit record template (Markdown)</a>
 
-The template has a three-tier condition sheet, an A/B variable log, item-by-item ticks, a failure record and an acceptance column. Copy one per check and record only observable facts.
-
 ## Boundaries
 
 - This page only covers "Accessibility Check Kit"; it does not replace AI Workflow Kit, Audio Starter Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
@@ -151,4 +142,6 @@ Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tv
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Accessibility Check Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
+

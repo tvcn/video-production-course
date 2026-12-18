@@ -32,6 +32,7 @@ sources:
 - S23
 - S31
 - S31
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -89,7 +90,6 @@ sources:
 3. 现场先按纸上的第一镜与优先清单开机，天气或场地变化直接切备用方案。
 4. 收工前对照六项逐条打勾，记录完成镜头与未拍项，把下一场重排写进通告。
 
-
 ## 完整例子
 
 条件：第一次拍片
@@ -130,8 +130,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“第一次拍片，时间地点谁负责全靠脑子记”，优先动作是“把时间、地点、谁负责、先拍什么、备用方案、收工标准写在一页纸上”，验证时看“六件事都在纸上，现场不用问人”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第一次开机，先把这 6 件事写下来”作为第一项，配合“开机前在一页纸上写清六件事：时间、地点、谁负责、先拍什么、备用方案、收工标准。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -144,8 +142,6 @@ sources:
 - 通告上的地址，司机能直接导航到。
 - 最不可复制的光，在开机后两小时内拍完。
 - 收工前，素材在另一块盘上能打开。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8614" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +160,6 @@ sources:
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先拍光，再拍戏」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+
 <!-- SOURCES_END -->
 

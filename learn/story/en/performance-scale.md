@@ -35,6 +35,7 @@ sources:
 - S42
 - S16
 - S10
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Small action is invisible in a wide; exaggeration looks false in a close-up. Lock the framing, then the scale: wides use body and blocking, closes use breath, eyes and fingers.</p>
@@ -104,11 +105,7 @@ Worked example: a 15 meters distance on a 50 mm lens makes a 1.8 meters actor fi
 
 <a href="../../assets/templates/performance-scale-record.en.md" download>Download the Performance Scale: Closer Camera, Smaller Action work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes ""Cinematic" does not mean permanently restrained.", with "Rehearse the wide with larger actions so spatial relationships read." as the first action and "Wide and close actions differ visibly, with the close halved." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -123,8 +120,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Rehearse the wide with larger actions so spatial" and "Before the close-up, ask the actor to halve". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-400.webp 640w, /assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp" alt="Licensed stock context photo related to Performance Scale: Closer Camera, Smaller Action (not a test of this page)" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -143,5 +138,6 @@ Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) ups
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Framing sets the size of performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

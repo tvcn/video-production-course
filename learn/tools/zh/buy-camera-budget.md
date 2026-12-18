@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-camera-cine, tools.guide.buy-gimbal-first, shoot.camera.axis-line]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（4,000–8,000）：APS-C + 套机镜头 + 1 卡 1 电”，验证时看“按本页检查项实测；注意：暗光与对焦有限”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“机身不超过总预算一半。”作为第一项，配合“机身不超过总预算一半。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -132,8 +131,6 @@ source_kind: sourced
 <h2>补：失败案例</h2>
 <p>下面三种买法最常见，也都是把预算花在错误的轴上。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>后果</th><th>替换动作</th></tr></thead><tbody><tr><td>为了 4K120 买机身，灯和镜头没预算</td><td>高帧率拍出来没有光，片子仍不能用</td><td>先租机身，把钱留给灯和镜头</td></tr><tr><td>只看样片，不查固件/保修</td><td>量产机对焦或过热表现不同</td><td>带自己的卡试 30 分钟</td></tr><tr><td>先买冷门卡口</td><td>镜头群小，转接牺牲自动对焦</td><td>按已有镜头选卡口</td></tr></tbody></table></div>
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-microphone-in-spnn-podcast-studio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-400.webp 640w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-800.webp" alt="购买相机：先定预算，再定机身 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：购买相机：先定预算，再定机身。 <span class="media-credit">摄影：Myotus · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -152,5 +149,6 @@ source_kind: sourced
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：相机与镜头中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

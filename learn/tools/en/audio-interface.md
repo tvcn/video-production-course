@@ -32,6 +32,7 @@ related: [tools.guide.audio-noise-fix, tools.audio.audio-position, shoot.camera.
 sources:
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes. This page treats "is there enough gain" and "is the noise floor acceptable" as two separate jobs: too little gain and quiet dialogue cannot be raised; enough gain but high noise and raising it produces hiss. Read them together to know whether this interface can record the sound you need.</p>
 <!-- DIAGRAM_START -->
@@ -168,10 +169,13 @@ The template carries a condition sheet, logs for the noise and gain tests, failu
 <figcaption>Stock/documentary context photo, not a test of this page: Audio Interface: Inputs and Gain. <span class="media-credit">Photo: Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) sideways.
 
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What to compare first" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

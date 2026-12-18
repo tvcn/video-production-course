@@ -32,6 +32,7 @@ sources:
 - S31
 - S16
 
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -152,6 +153,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：一个人怎么拍。 <span class="media-credit">摄影：Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 单人拍摄也要先排练动作，读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)。
 
@@ -160,4 +162,6 @@ sources:
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与灯光技术文档入口，用于核对具体设备的录制、对焦与曝光操作；它不是单人拍摄流程的规范，也不证明本文步骤在某一机型上的表现。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对隐私、同意与拍摄风险的编辑原则；它不提供摄影机操作参数，也不替代拍摄地许可。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - 本文的工作顺序、覆盖策略和备份检查是方法整理，不是 TVCN 项目数量或客户成果申报；假设例子没有实拍、设备性能或观众测试数据。
+
 <!-- SOURCES_END -->
+

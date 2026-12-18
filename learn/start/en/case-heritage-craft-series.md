@@ -36,8 +36,8 @@ related:
 - tools.guide.buy-audio-first
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
-
 <p>Before filming the bamboo-weaving series, write a 3-part shot plan that records each step, the maker hands, and a 20-second finished-work shot.</p>
 <!-- DEEP_DIVE_START -->
 Across three short episodes the crew must follow the master's full process without interrupting his rhythm and keep tool sounds audible. The field conditions are: the master works only four hours a day and processes cannot pause. Available resources are about 32000 CNY, 8 schedule slots, 28 shots and 5 crew positions, with three four-minute episodes and twelve craft shorts as the final deliverable.
@@ -109,8 +109,6 @@ Recalculate: 28 shots, 8 checks, 5 positions, a at least 8 shots per each of 3 p
 
 <a href="../../assets/templates/case-heritage-craft-series-record.en.md" download>Download the Intangible-Heritage Bamboo Weaving: Three-Part Micro-Documentary Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-heritage-craft-series-deep-check">
   <img src="/images/diagrams/en/case-heritage-craft-series-check.svg" width="1280" height="720" alt="Intangible-Heritage Bamboo Weaving: Three-Part Micro-Documentary Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with hand movement and natural tool sound, and step 3 reaches process shot coverage at at least 8 shots per each of 3 processes; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -132,5 +130,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-dialogue-subtext-
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

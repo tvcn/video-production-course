@@ -35,6 +35,7 @@ related:
 - post.sound.sound
 - tools.calculator.tool-nd-stops-calc
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 纪录片提案只有十天准备期，评审会追问人物是否可拍、钱怎么花、风险怎么兜底。 现场条件写着：提案预算不得超过 45000 元且主要拍摄对象尚未签约；现有资源约 45000 元预算、10 次排期、20 条镜头和 4 个岗位，最终交付是12 页提案、3 分钟样片与 1 份风险与资金表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/adaptation/">改编：从真实事件到可拍剧本</a>；<a href="https://post.tvcn.org/article/sound/">声音：先对白，再音乐</a>；<a href="https://tools.tvcn.org/article/tool-nd-stops-calc/">ND 减光档位：1/1000 秒想降到 1/50 要几档</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

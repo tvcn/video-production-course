@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-live-film, main.path.path-post, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ Recompute: a 38-second repost has only a 52-second longer cut and 0 original fil
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Two apparently independent sources cite the same film", with "Treat them as one source chain" as the first action and "The pages provide different original evidence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Repost time is reported as event time Page, upload and occurrence times were merged Record all three in separate columns with time zone". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The claim includes person, place, time and action, with an intended use." and note the date, conditions and observed result while running "**Write the claim.** State who, where, when and what action in one sentence, then state the intended use. A factual assertion and a visual e". If any of the three items does not match, return to step one and write down why.
@@ -165,4 +164,6 @@ Read [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en
 ## Sources / Experience note
 
 This is a TVCN Editorial verification-record method. It cites no real clients, distribution data or detection tests. The example video, place, durations and conclusions are hypothetical. Checking can reduce misinterpretation but cannot guarantee discovery of every edit, generation or rights issue. Not finding evidence does not mean something is absent, and finding an anomaly does not refute an event.
+
 <!-- SOURCES_END -->
+

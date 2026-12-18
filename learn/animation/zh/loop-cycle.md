@@ -32,6 +32,7 @@ sources:
 - S62
 - S59
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>走路、跑步、呼吸的循环，第一帧和最后一帧必须能无缝接上。先做关键姿势，再补中间帧；接点处多留一帧重叠，循环才不跳。</p>
@@ -107,8 +108,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“循环长度由动作决定，不由音乐决定”，优先动作是“首尾各画同一帧。”，验证时看“首帧和尾帧是同一姿势，位置和形状一致。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“首尾各画同一帧。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ source_kind: sourced
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>条件：一个 1 秒行走循环。动作：把首尾帧对齐，再在第 2 圈加一点手部变化。通过信号：连播 3 圈接缝不抖，第 2 圈有可辨识的小差异。失败现象：首尾帧对不上，每转一圈抖一下；完全重复又三秒看腻。下一步：先对齐首尾帧，再加小变化。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-kmos-tv-studio-sedalia-missouri" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-400.webp 640w, /assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-800.webp" alt="循环动作：首尾怎么接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +139,6 @@ source_kind: sourced
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「循环先保“接点”，再保“变化”」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

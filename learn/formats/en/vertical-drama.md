@@ -36,6 +36,7 @@ sources:
 test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, audience test or platform-device test was conducted."
 known_failures: "Known risks: losing faces and hands through horizontal cropping, revealing the clue only after the turn, and stale safe areas after platform interfaces change."
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -162,8 +163,6 @@ Download the [30-second vertical-drama design and acceptance record](../../../as
 - Vertical composition does not replace blocking, evidence planning or continuity management.
 - Final acceptance uses target-phone legibility, complete 30-second material and the project's clearance list. Platform rules constrain publication; they do not prove the drama works.
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-800.webp" alt="Licensed stock context photo related to Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -190,8 +189,6 @@ Follow these six stages to take "Vertical Drama: Turn a 30-Second Two-Person Sce
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
-
 AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
 
 ## Sources / Experience note
@@ -200,4 +197,6 @@ AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be genera
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace target-platform safe-area previews. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - The scene, timing and review questions are teaching examples, not a TVCN project retrospective; there are no client, budget, sample-size or performance data.
+
 <!-- SOURCES_END -->
+

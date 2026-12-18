@@ -35,6 +35,7 @@ sources:
 - S41
 - S42
 - S42
+content_type: practical-guide
 ---
 <p>Bring two people who do not know the story, read it start to finish without interruption. Log three columns: unclear, boring, unbelievable. Do not log "add a shot here"; that is the next pass.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 rep
 
 <a href="../../assets/templates/table-read-record.en.md" download>Download the Table Read: Listen for Three Problems Only work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three problem types are separated by color and not mixed in discussion.</li><li><strong>2.</strong> No act discusses more than three notes and no line-by-line rewrite happens.</li><li><strong>3.</strong> Only one repeated problem is changed after the read; the rest are logged.</li></ul>
@@ -147,5 +146,6 @@ Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A table read logs three kinds of problem" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

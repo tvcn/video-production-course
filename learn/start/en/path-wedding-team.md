@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-career, main.path.path-post, main.path.path-producing]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ Conditions: two cameras, ten hours, five recorded hours per camera, 4K at 100 Mb
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The entrance is starting but camera B has not reached the aisle", with "Camera A holds the front view; B stays at the side for a wide" as the first action and "Check that A's medium shot is clear and B has both sides of the family" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "The lav had no wind protection or was clipped outside the collar Vow playback is all wind noise Monitor all three sources for thirty seconds before recording". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Package scope, hours and overtime rate are confirmed in writing" and note the date, conditions and observed result while running "**Package boundaries**: Write down camera count, service hours, deliverables, revision rounds and the overtime rate. Package A is one camera". If any of the three items does not match, return to step one and write down why.
@@ -163,8 +162,6 @@ The typical failure on this page is "The lav had no wind protection or was clipp
 
 <a href="../../assets/templates/path-wedding-team-record.en.md" download>Download the Wedding Film Team working record template (Markdown)</a>
 
-The template includes conditions, step records, failure causes and acceptance; record observable facts only.
-
 <!-- SOURCES_START -->
 ## Sources and method notes
 
@@ -172,5 +169,6 @@ The template includes conditions, step records, failure causes and acceptance; r
 - [S98] [StudioBinder blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Used for studioBinder blog: shot lists, camera blocking and directing diagrams. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 Method note: No Film School and StudioBinder production resources are used to cross-check indie workflow, camera roles and on-set check methods; they do not replace venue rules or contract terms. Figures, steps and filenames are TVCN teaching scenarios, not claims of external field tests or client results.
+
 <!-- SOURCES_END -->
 

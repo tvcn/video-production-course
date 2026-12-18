@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S38
 - S41
+content_type: practical-guide
 ---
 <p>预算失控很少是因为某一项特别贵，而是因为报价时把变量写成了一个总价。拍摄第三天客户加一个外景，钱从后期挪；后期不够，再从利润里补。等发现时，已经没人记得最初那笔钱对应什么。</p>
 <!-- DIAGRAM_START -->
@@ -124,6 +125,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：预算控制：报价、预留与超支。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 预算边界还要看权利成本，读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)。
 
@@ -131,4 +133,6 @@ sources:
 
 - [S38] [国家税务总局：官方网站](https://www.chinatax.gov.cn/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261213084331/https://www.chinatax.gov.cn/)
 - [S41] [美国编剧工会：WGA 合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

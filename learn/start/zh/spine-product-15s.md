@@ -27,6 +27,7 @@ depth: deep
 deep_minutes: 9
 sources: [S98, S101, S102]
 related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一家小店、1–3 人、2 天、一件折叠桌、15 秒竖版、6 个镜头（3 秒问题、7 秒演示、3 秒结果、2 秒行动）。主张、镜头号、时间码、文件名在每阶段一致；每条主张都要有一个能拍到的证据。</p>
@@ -213,8 +214,6 @@ related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.musi
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“主张写成“耐用十年”却拍不到证据”，优先动作是“改成可拍动作“一秒展开”，画面里演示一次”，验证时看“每个主张都能指到 1 个镜头”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“必读：交付规格、封面。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 个镜头 3+5+2+3+1+1 秒相加为 15 秒，演示段 S02–S03 共 7 秒”作为第一项，配合“第 1 天上午把每条主张改写成能拍到的动作，写 3+7+3+2 秒镜头结构。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -250,4 +249,6 @@ related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.musi
 - [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

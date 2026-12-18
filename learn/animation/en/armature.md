@@ -36,6 +36,7 @@ sources:
 - S62
 - S12
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Test three moves: standing without wobble, raising an arm without sag, sitting without collapse. Use a metal armature with silicone pads and enlarge the feet; do not start with fingers before the center of gravity and knees are stable.</p>
@@ -122,11 +123,7 @@ Worked example: a 15 cm puppet arm with a 3 cm upper link and 2 cm forearm needs
 
 <a href="../../assets/templates/armature-record.en.md" download>Download the Armature: It Must Stand Before It Acts work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Harder is not better.", with "Stand the puppet for ten seconds without wobble." as the first action and "The puppet stands ten seconds without wobble and the feet are weighted" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -141,8 +138,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: a stop-motion puppet and a 10-frame test. Action: shoot ten walking frames without holding the puppet. Pass signal: the puppet stands on its own and the centre of mass does not collapse. Failure: a soft armature falls by frame six, so no performance is possible. Next: reinforce the armature and reshoot ten standing frames.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-the-storyboard-tool-in-celtx" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-the-storyboard-tool-in-celtx-400.webp 640w, /assets/media/derived/photo-animation-the-storyboard-tool-in-celtx-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-the-storyboard-tool-in-celtx-800.webp" alt="Licensed stock context photo related to Armature: It Must Stand Before It Acts (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,5 +157,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The armature must stand before it performs" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rigging: run extreme-pose tests before animation" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+
 <!-- SOURCES_END -->
 

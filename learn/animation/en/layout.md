@@ -35,6 +35,7 @@ sources:
 - S62
 - S59
 - S59
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>3D layout is not pretty placement. Draw the ground line, camera height and focal length first, then the character. With those three, space exists. Wrong scale makes later animation look pasted on.</p>
@@ -121,11 +122,7 @@ Worked example: a 1920 by 1080 frame with 40 pixels margin leaves 1840 by 1000 p
 
 <a href="../../assets/templates/layout-record.en.md" download>Download the Layout: Camera and Asset Handoff work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Layout is not the final shot.", with "Lock three things: camera, character scale, asset version." as the first action and "Camera, character scale, and asset version are locked and versioned." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,8 +137,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: simple blocks and a playblast. Action: lock camera, proportions and asset version, then check occlusion and silhouette. Pass signal: silhouettes read clearly and occlusion is decidable at block stage. Failure: an unclear handoff leaves the animator guessing camera and version. Next: write the camera number, proportions and asset version into the handoff sheet.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-2-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-2-800.webp" alt="Licensed stock context photo related to Layout: Camera and Asset Handoff (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,5 +155,6 @@ Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) ups
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Layout starts with camera and ground" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

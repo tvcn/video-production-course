@@ -31,6 +31,7 @@ sources:
 - S18
 - S36
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Set safety is not a signature; risk, permit and wrap checks must reach every moving person. This page joins Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -58,8 +59,6 @@ Conclusion: set the input with "no cable crosses a walkway untaped and every sta
 | Hand-off gate of Permits: Parks, Transit, Shops | Single page and a third review | Do not treat "we'll shoot quickly and leave" as permission; secur… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -121,18 +120,10 @@ Failure contrast: if someone cannot repeat the assembly point in step 4, return 
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
 <figure data-media-id="deep-set-safety-checks">
   <img src="/images/diagrams/en/deep-set-safety-checks.svg" width="1280" height="720" alt="Set safety check diagram: location anchoring, power protection, and emergency steps.">
   <figcaption>Three pre-shoot set-safety checks: anchoring and ballast, power protection, and emergency cutoff and contacts; stop if any fails.</figcaption>
 </figure>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-400.webp 640w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp" alt="Licensed stock context photo related to Set safety: risk, permit, wrap (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -151,4 +142,6 @@ Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.headphone-monitor, tools.guide.jelly-fix, shoot.movement.handheld]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Two hands on the camera, elbows against ribs, viewfinder to brow, feet shoulder-width, knees soft. Walk heel-first and move the body with the camera; do not let the arms swing alone.</p>
@@ -106,11 +107,7 @@ Recompute: build 3 points at chest, elbow and left hand, hold breath for 5 secon
 
 <a href="../../assets/templates/handheld-brace-record.en.md" download>Download the Handheld Brace: Three Contact Points work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Handheld is not "as stable as possible." A frozen frame looks like a tripod and loses presence", with "Press the chest against the camera back and tuck the elbow to the ribs" as the first action and "Chest, elbow, and left hand all make contact." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Chest, elbow, and left hand all make contact.</li><li><strong>2.</strong> Ten static seconds show only slight breathing, no big sway.</li><li><strong>3.</strong> Arms are not extended and the center of gravity stays close.</li></ul>
 
 <ul><li>Chest, elbow, and left hand all make contact.</li><li>Ten static seconds show only slight breathing, no big sway.</li><li>Arms are not extended and the center of gravity stays close.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Handheld Brace: Three Contact Points"; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
 
@@ -149,8 +145,6 @@ Experience page. An AI-assisted desk review of the page Handheld Brace: Three Co
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-field-production-lighting-and-camera-rig-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-400.webp 640w, /assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-800.webp" alt="Licensed stock context photo related to Handheld Brace: Three Contact Points (not a test of this page)" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Handheld Brace: Three Contact Points. <span class="media-credit">Photo: Tessa Bury · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +161,6 @@ Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Handheld Brace: Three Contact Points", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

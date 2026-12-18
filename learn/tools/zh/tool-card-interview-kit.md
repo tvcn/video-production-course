@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-lighting-kit, main.tool.tool-card-live-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>采访双机：A 机中景、B 机近景，外加枪麦和备用领夹；剪辑才有选择。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
@@ -148,10 +149,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：采访双机。 <span class="media-credit">摄影：Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [采访别问“你有什么感受”：把问题换成动作](https://story.tvcn.org/article/interview-questions/)，下游读 [采访拉片：3 分钟怎么让人物成立](https://formats.tvcn.org/article/interview-breakdown/)，横向读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)。
 
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「采访双机」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
+

@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [shoot.virtual-production.led-volume, shoot.camera.lens-distance, post.color.color]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -57,8 +58,6 @@ Conclusion:LED virtual production is not swapping a backdrop for a screen. It bi
 4. Wall refresh matches shutter with no scan lines
 5. Wall color and brightness serve the face first
 6. Each color stage has a transform, with grey-card and skin references
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>First decision: wall or green screen</strong></p>
 <p>A wall suits scenes the actor can see and the light can hit: car windows, interior windows, distant ridges, interactive screens. It gives real eyelines and ambient light. Green screen suits heavy set changes, added characters, or close-ups where wall resolution is not enough; post is freer, but the set has no reference.</p><p>If the film has many close-up faces, transparent materials, or fine hair, do not use a wall just to save post. Wall resolution and moiré amplify those problems. Ask: what does the actor need to see, and is it worth building a wall for?</p>
@@ -108,16 +107,12 @@ Recheck: wall lowered 2 stops, color temperature 5600K, one push-in, 3 monitors.
 
 <a href="../../assets/templates/led-virtual-production-record.en.md" download>Download the LED Virtual Production: Wall, Tracking, Sync, and Color work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="shoot-led-virtual-production-deep-check">
   <img src="/images/diagrams/en/shoot-led-virtual-production-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The whole background is composited later and the actor has nothing to react to", with "Only a background the actor must see is worth a wall" as the first action and "The wall supplies what the actor must see and the frame edges hold up" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -128,10 +123,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 <p>Low: small-pitch wall, locked camera, 2D background, ¥15,000–40,000/day. Mid: tracking, real-time engine, sync, color management, ¥40,000–100,000/day. High: multicam, complex interaction, on-set comp team, ¥100,000–300,000/day. Excludes content, cast, and venue.</p>
 
 <ul><li>The background the actor must see is worth a wall.</li><li>Tracking records camera, focal length, and distortion.</li><li>Latency is tested with a moving object and lip sync.</li><li>Wall refresh matches shutter with no scan lines.</li><li>Wall color and brightness serve the face first.</li><li>Each color stage has a transform, with grey-card and skin references.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-shoot-on-location-spring-street-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-400.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp" alt="Licensed stock context photo related to LED Virtual Production: Wall, Tracking, Sync, and Color (not a test of this page)" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,5 +141,6 @@ Read [Music Licensing: Sync, Performance, and Platform Libraries](https://contex
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Color: the wall is a light, not a monitor" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: wall or green screen" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+
 <!-- SOURCES_END -->
 

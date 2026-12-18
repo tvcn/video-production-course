@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [main.tool.tool-card-interview-kit, main.tool.tool-card-lighting-kit, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Sound first, light second, lenses last. Viewers forgive a flat image; they do not forgive dialogue they cannot hear. The body sets the ceiling; sound and lighting set the floor.</p>
@@ -107,11 +108,7 @@ Conditions: Minimum kit: a camera
 
 <a href="../../assets/templates/tool-card-basic-kit-record.en.md" download>Download the Minimum Kit work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A camera body was picked first while the four jobs it must do were never written", with "A body, standard zoom, tripod, and lav." as the first action and "Each of four items maps to one named capability." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -148,5 +145,6 @@ Read [The One-Line Story: Who Wants What, and What Stands in the Way](https://st
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Minimum Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

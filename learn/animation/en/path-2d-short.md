@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a first-time 2D filmmaker has 7 days to cover four stages for a 15-second short, handing off one checkable file per stage and exporting one subtitled master.</p>
@@ -77,8 +78,6 @@ Conditions: 15 seconds, 12 shots, 24fps, 7 days. Recalc: 15 seconds x 24fps = 36
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "On day 4 of the 7-day path the boards are unfinished", with "Cut to 8 shots of 1.5 seconds" as the first action and "Complete the board within 1 hour" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "7 days follow 2/2/2/1 with one completion note per day" and note the date, conditions and observed result while running "Days 1-2: compress the story into one line naming who wants what and what blocks them in 15 seconds; deliver a one-page synopsis.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | 7 days follow 2/2/2/1 with one completion note per day |
 | Failure condition | Symptom: Board sequence is hard to follow; Cause: 12 shots lack numbers and direction; Fix: Add shot number, in/out points and motion arrows. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-10" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp" alt="Licensed stock context photo related to 7-day 2D short film learning path (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 7-day 2D short film learning path. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources: [S106, S99, S108]
 related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composition]
 test_context: "Checked against the decision table, timecode arithmetic and observable acceptance actions. The worked example is a fictional 12-second, 24 fps sequence; no audience test, software rerun or universal cut rule is claimed."
 known_failures: "Check deliberately for information lost while chasing motion, eye-line direction treated as the only spatial clue, clipped word endings on J/L-cuts, repeated or speed-changing action, music hiding unsupported cuts, and single-frame review without context."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -154,10 +155,6 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 
 Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Information, Action, Eye Line and Sound checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-splice-vision-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="Licensed stock context photo related to Cut Points: Hand Off Information, Action, Eye Line and Sound (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Cut Points: Hand Off Information, Action, Eye Line and Sound. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,5 +172,5 @@ Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Inf
 - [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 - [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Official entry registered on 2026-12-16. Checks Checks ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -34,6 +34,7 @@ sources:
 test_context: "复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。"
 known_failures: "已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。"
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -145,8 +146,6 @@ verified: 2026-11-22
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「一句话故事：谁想要什么”，优先动作是“写 5 个“谁想要什么””，验证时看“句子里有一个具体的人、一个具体的目标、一个具体的障碍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“只有状态，没有目标。** “一个女孩很孤独”不是故事，因为没有可行动的目标。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“能用「"一句话故事：谁想要什么，被什么挡住"」的判断处理一个新案例，并写下依据。”作为第一项，配合“写 5 个“谁想要什么”的初稿，每个人都要有具体目标与具体障碍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -156,8 +155,6 @@ verified: 2026-11-22
 - 句子里有一个具体的人、一个具体的目标、一个具体的障碍。
 - 一个没看过素材的人，听完能复述。
 - 这句话能直接想出至少 3 个画面。
-
-
 
 <figure class="article-photo" data-media-id="photo-story-screenwriting" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-400.webp 640w, /assets/media/derived/photo-story-screenwriting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-800.webp" alt="一句话故事：谁想要什么，被什么挡住 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -179,5 +176,6 @@ verified: 2026-11-22
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「为什么先写这一句」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「三个零件」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
 

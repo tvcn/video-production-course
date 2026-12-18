@@ -31,8 +31,8 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-subtitle-bad, main.method.method-thumbnail-weak, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
-
 <p>Write the 3-act shot plan first: 5 slow establishing shots, 1 interview scene, and a 30-second ending image before shooting.</p>
 <!-- DEEP_DIVE_START -->
 <p>Show only the first eight seconds to someone who has not seen it, muted, then ask: who did you see, what did they want, what blocked them? If they cannot answer, the opening has not started. Do not use music or titles to supply the answer.</p>
@@ -118,11 +118,7 @@ Conditions: Cut the first thirty seconds and start where someone is already acti
 
 <a href="../../assets/templates/method-story-slow-record.en.md" download>Download the The Opening Is Too Slow work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The first two minutes explain the world and the viewer has already scrolled", with "Find the first shot where the character must act, and start there" as the first action and "The film starts where the character is already doing something." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -159,5 +155,6 @@ Read [Streaming: Watching Became a List](https://context.tvcn.org/en/article/str
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Opening Is Too Slow", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

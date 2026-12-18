@@ -32,6 +32,7 @@ sources:
 - S41
 - S42
 - S42
+content_type: practical-guide
 ---
 <p>找两个不知道故事的人，从头读到尾，不打断。你只记三列：哪里听不懂、哪里不想看、哪里不相信。不要记“这里可以加个镜头”，那是下一轮的事。</p>
 <!-- DIAGRAM_START -->
@@ -138,6 +139,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：读稿会：只记三个问题。 <span class="media-credit">摄影：AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [独白：别让人物对着空气演讲](https://story.tvcn.org/article/monologue/)。
 
@@ -145,5 +147,7 @@ sources:
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「读稿只记三类问题」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

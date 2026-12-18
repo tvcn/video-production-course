@@ -36,6 +36,7 @@ related:
 - tools.guide.buy-lens-zoom
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A cycling film needs a sense of speed while still showing beginners real road conditions, and the crew cannot close any roads. The field conditions are: the crew can only follow riders before morning traffic and cannot close roads. Available resources are about 15000 CNY, 3 schedule slots, 15 shots and 3 crew positions, with a two-minute brand film and eight route guide shorts as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 15 shots, 3 checks, 3 positions, a at least 80 percent acceptance l
 
 <a href="../../assets/templates/case-cycling-route-film-record.en.md" download>Download the City Cycling Route Brand Film Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-cycling-route-film-deep-check">
   <img src="/images/diagrams/en/case-cycling-route-film-check.svg" width="1280" height="720" alt="City Cycling Route Brand Film Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with first-person riding view and route landmarks, and step 3 reaches share of shots with controllable wind noise at at least 80 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-rehearsal-blockin
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

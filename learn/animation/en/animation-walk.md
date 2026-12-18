@@ -36,6 +36,7 @@ sources:
 test_context: "Review method: timeline, keyframe, layer and image-sequence terminology checked against public Toon Boom, Blender and After Effects documentation; a constructed 32-frame chart checks workflow clarity. No performer gait, motion-capture or client-shot test is claimed."
 known_failures: "Common failures: drifting support-foot world positions, key poses without weight shift, synchronous limbs, mismatched loop-seam velocity, stiff foot roll and contour flicker from changing layer registration."
 verified: 2026-11-22
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -212,6 +213,7 @@ Carry the loop record into production with anticipation and character-support ch
 <figcaption>Stock/documentary context photo, not a test of this page: The Walk Cycle: The Foot Plant. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 To see why a cycle is timed rather than counted in drawings, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
@@ -222,4 +224,6 @@ To see why a cycle is timed rather than counted in drawings, read [Animation His
 - [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the four pose groups, 32-frame cycle and record fields are a reusable TVCN constructed exercise. No client-shot or performer-test count is claimed. Coordinates and frame numbers explain the method; retest support, rhythm and seams for each character.
+
 <!-- SOURCES_END -->
+

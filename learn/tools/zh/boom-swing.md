@@ -32,6 +32,7 @@ sources:
 - S27
 - S23
 - S35
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>操作杆的人要提前知道演员下一步去哪：看排练、听指令、盯脚步。杆头保持在演员前上方 40–60 厘米，避免影子入画；换位时从画面外绕，不要从头顶横过去。</p>
@@ -108,8 +109,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“杆不是越近越好。太近会录到呼吸和衣服”，优先动作是“让吊杆头跟着演员胸口。”，验证时看“吊杆跟着胸口，不是追嘴。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“让吊杆头跟着演员胸口。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -122,8 +121,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“让吊杆头跟着演员胸口”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-400.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp" alt="吊杆移动：跟着台词走 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -142,5 +139,6 @@ sources:
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「话筒杆跟着动作走，不横穿画面」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「吊杆跟着台词走，不跟着人走」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

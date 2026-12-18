@@ -35,6 +35,7 @@ sources:
 - S59
 - S62
 - S63
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Motion-graphics transitions are not decorative wipes. They carry meaning: a circle becomes a chart, a line becomes a timeline, a word splits into a new word. After the transition, the viewer knows one more thing.</p>
@@ -108,11 +109,7 @@ Worked example: a 1 second transition at 25 fps uses 25 frames; hold 5 frames in
 
 <a href="../../assets/templates/mg-transition-record.en.md" download>Download the Motion Graphics Transition: Shape to Shape work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A transition cannot hide a structural problem.", with "Choose a shape pair: circle to square, line to arrow." as the first action and "The same shape morphs across the transition instead of hard-cutting." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -127,8 +124,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong>Condition: a circle and a square. Action: write one line about what changes into what, then build a single shape morph. Pass signal: the transition shows how the circle becomes the square and carries information. Failure: a white flash or preset push hides the change and carries no meaning. Next: delete the flash, rewrite the from-to statement, then morph.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-800.webp" alt="Licensed stock context photo related to Motion Graphics Transition: Shape to Shape (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ Read [The Transition Is Jarring](https://tvcn.org/en/article/method-transition-j
 
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A transition must carry information, not hide a cut" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+
 <!-- SOURCES_END -->
 

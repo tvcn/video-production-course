@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.cloud-render, tools.capability.cob-light, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>预算有限、团队小于三人或只需要轻便单机时，电影机不是必需；微单加外录可能更适合。不要用机器等级替代故事。本页把「判断一台电影机能不能用」拆成三项可复现的自测，而不是比参数表。</p>
 <!-- DIAGRAM_START -->
@@ -156,10 +157,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：电影机：传感器、卡口、录制。 <span class="media-credit">摄影：Heathart · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头、卡与 4K 60p 连续录制一次；只讨论「电影机：传感器、卡口、录制」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中时长、格式均为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

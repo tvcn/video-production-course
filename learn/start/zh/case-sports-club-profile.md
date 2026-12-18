@@ -35,6 +35,7 @@ related:
 - post.article.post-hdr-deliver-simul
 - tools.guide.audio-noise-fix
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 俱乐部招生季需要用真实训练画面回答家长最关心的安全与教学问题，同时遵守未成年人拍摄边界。 现场条件写着：只能在放学后两小时拍摄且未成年人须家长陪同；现有资源约 16000 元预算、4 次排期、16 条镜头和 4 个岗位，最终交付是2 分钟招生片与 5 条训练要点短片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/story-child-actor-direction/">儿童演员现场引导：3 个规则不靠反复喊重来</a>；<a href="https://post.tvcn.org/article/post-hdr-deliver-simul/">HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点</a>；<a href="https://tools.tvcn.org/article/audio-noise-fix/">底噪排查：从房间开始</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

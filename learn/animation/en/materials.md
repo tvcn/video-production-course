@@ -34,6 +34,7 @@ sources:
 - S62
 - S59
 - S59
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Do not start with "metal" or "wood"; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same "metal" can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
@@ -117,11 +118,7 @@ Recompute: test 3 spheres under 1 lamp with roughness from 0.2 to 0.8; state the
 
 <a href="../../assets/templates/materials-record.en.md" download>Download the Materials: Roughness and Specular work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Materials cannot save a model.", with "Test three spheres under one light with roughness from 0.2 to 0" as the first action and "Three spheres show clearly different highlight sizes under one light." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -149,5 +146,6 @@ Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Materials: scale first, roughness second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the surface does before naming it" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+
 <!-- SOURCES_END -->
 

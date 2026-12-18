@@ -30,6 +30,7 @@ sources: [S96, S146, S147, S70]
 related: [story.story.short-film-economy, story.storyboard.shot-sheet, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>别让角色解释反转；反转要发生在画面上。</p>
@@ -103,8 +104,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「短剧剧本：30 秒一个钩子」这一个问题”，优先动作是“每 30 秒列一个局面变化：身份暴露、钱被拿走、门被锁。”，验证时看“每 30 秒有一个局面变化，能用画面演出来。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“每 30 秒列一个局面变化：身份暴露、钱被拿走、门被锁。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -115,7 +114,6 @@ source_kind: sourced
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每 30 秒有一个局面变化，能用画面演出来。</li><li><strong>2.</strong> 反转不靠角色台词解释，观众能直接看到。</li><li><strong>3.</strong> 结尾停在一个未回答的问题上，没有总结。</li></ul>
 
 <ul><li>每 30 秒有一个局面变化，能用画面演出来。</li><li>反转不靠角色台词解释，观众能直接看到。</li><li>结尾停在一个未回答的问题上，没有总结。</li></ul>
-
 
 > 意图分工：本页负责「短剧剧本：30 秒一个钩子」的可执行细节；同集群先读 <a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：前三秒先让人物要东西</a> 建立总判断，再回到本页。
 
@@ -147,5 +145,6 @@ source_kind: sourced
 - [S70] [Animation Mentor：动画十二原则](https://www.animationmentor.com/blog/12-principles-of-animation/)。官方入口登记于 2026-12-16。用于核对核对预备、跟随与挤压拉伸等原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

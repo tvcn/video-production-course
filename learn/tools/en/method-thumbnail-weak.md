@@ -29,6 +29,7 @@ deep_minutes: 9
 sources: [S96, S97]
 related: [main.method.method-title-boring, main.method.method-too-long, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Place three candidates side by side at phone width, cover the titles, and look only at the images: can you say what it is about in three seconds? Then reveal the title and check that image and words tell the same story. Pick the one that needs no explanation. When not to bait A thumbnail can be specific, but must not promise what the video lacks. One bait click buys long-term distrust, and platforms punish it through retention and negative feedback.</p>
@@ -55,8 +56,6 @@ Conclusion:Weak thumbnails usually lack an action; show a face doing something.
 2. Legibility: at 120px wide the subject disappears. Crop out the background; keep one face, one object or one action
 3. Mismatch: the thumbnail promises something the video does not deliver. Viewers leave immediately and the damage compounds
 4. Contrast: face and background share a tone, or type sits on a busy pattern. Use a solid block or vignette to separate the subject
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Is it unseen or unclicked?</strong></p>
 <ul><li><strong>Distribution:</strong> the platform did not show it to the right audience. Check publish time, title terms and first frame before redesigning the image.</li><li><strong>Legibility:</strong> at 120px wide the subject disappears. Crop out the background; keep one face, one object or one action.</li><li><strong>Mismatch:</strong> the thumbnail promises something the video does not deliver. Viewers leave immediately and the damage compounds.</li><li><strong>Contrast:</strong> face and background share a tone, or type sits on a busy pattern. Use a solid block or vignette to separate the subject.</li></ul>
@@ -126,11 +125,7 @@ Conditions: Weak thumbnails usually lack an action;
 
 <a href="../../assets/templates/method-thumbnail-weak-record.en.md" download>Download the The Thumbnail Gets No Clicks work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "The thumbnail is empty scenery plus big text and yields nothing at phone size", with "Choose a frame with a person, an action, and contrast; scale the subject to at least a third of the frame and darken the background." as the first action and "[ ] The thumbnail has a person, an action, and contrast" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -164,6 +159,5 @@ Experience page. An AI-assisted desk review of the page The Thumbnail Gets No Cl
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

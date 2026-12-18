@@ -32,6 +32,7 @@ sources:
 - S15
 - S29
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Short drama is not a shortened feature; template, breakdown and script are rebuilt around a 30-second hook. This page joins Short Drama Template: A Hook Every Thirty Seconds, Short Drama Breakdown: One Turn in Thirty Seconds and Short Drama: A Hook Every Thirty Seconds into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: 0-5, 5-35 and 35-60 each carry 1 new fact or obstacle; the gap is se
 | Hand-off gate of Short Drama: A Hook Every Thirty Seconds | Single page and a third review | The final question has no setup in the previous minute |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -129,14 +128,6 @@ Failure contrast: if the closing question has no evidence in the first minute at
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-opening-ceremony-wikimania-katowice-2024-03" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-400.webp 640w, /assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-800.webp" alt="Licensed stock context photo related to Short drama: template, breakdown, script (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Short drama: template, breakdown, script. <span class="media-credit">Photo: Lord Ravager · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -155,4 +146,6 @@ Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/articl
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S68
 - S06
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Subtitle delivery is not transcription alone. SDH gives deaf and hard-of-hearing viewers dialogue, speaker identity and important sounds; each translation track must stand on its own; audio description supplies visual information needed to follow the film. They share a timebase, but they cannot share one catch-all text track.</p>
 <!-- DEEP_DIVE_START -->
@@ -161,6 +162,7 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitle delivery: SDH, multilingual, audio description. <span class="media-credit">Photo: United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Sound mix: dialogue, loudness, foley](https://post.tvcn.org/en/article/deep-sound-mix/) sideways.
 
@@ -169,5 +171,7 @@ Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C: WebVTT specification</a> — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.</li>
 <li>[S06] <a href="https://www.w3.org/WAI/media/av/captions/">W3C: Captions and subtitles</a> — Accessed 2026-11-28. Used to check caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification.</li>
 </ul>
+
 <!-- SOURCES_END -->
 <!-- DEEP_DIVE_END -->
+

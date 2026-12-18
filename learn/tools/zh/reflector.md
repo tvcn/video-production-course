@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.guide.rent-camera, tools.guide.rent-lighting, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>反光板五合一不是五种风格，是五种补光强度；先用白色，别一上来就银面。五张面里，白、银、金是补光，黑是用来压暗的——把它们当成"风格滤镜"乱换，只会把肤色和光向搞乱。本页给一个固定的试光顺序，让每次换面都有理由、有样张对比。</p>
 <!-- DIAGRAM_START -->
@@ -150,10 +151,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：反光板：五合一怎么用。 <span class="media-credit">摄影：GlacierNPS · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列五合一反光板、室内外各一次；只讨论「反光板：五合一怎么用」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 45 度与试光顺序是判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 
+content_type: practical-guide
 ---
 <p>波形图告诉你亮度落在哪：左边是黑，右边是白。先看肤色是否落在中间偏上，再看高光是否贴顶、暗部是否堆底。一个镜头“平均曝光正确”但脸在黑里，仍然不能用。</p>
 <!-- DIAGRAM_START -->
@@ -148,6 +149,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：波形图：看曝光，不靠感觉。 <span class="media-credit">摄影：Tisha Mukherjee · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)，横向读 [曝光三角：先把高光保住](https://shoot.tvcn.org/article/exposure/)。
 
@@ -156,5 +158,7 @@ sources:
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「看分布，不只看一个峰值」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+
 

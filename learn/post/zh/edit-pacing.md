@@ -35,6 +35,7 @@ sources:
 test_context: "例子采用 25 fps 非丢帧时间码，所有人物、镜头和读数为虚构教学设定；未声称完成客户试映或特定软件实机复跑。"
 known_failures: "需主动检查：代理播放卡顿、源片段句柄不足、声音版本不一致、波纹编辑后字幕与音乐漂移。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -175,6 +176,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)，下游读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)，横向读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)。
 
@@ -183,4 +185,6 @@ verified: 2026-11-28
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和播放等操作术语；不用于证明删镜规则、反应时长或示例效果。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的联动和代理行为需单独复核。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。用于核对剪辑页、代理和时间线功能术语；软件功能说明不是观众判断证据。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
+

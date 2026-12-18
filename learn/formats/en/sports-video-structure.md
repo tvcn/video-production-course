@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.sports.sports-video-template, formats.talk.talking-head, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -69,8 +70,6 @@ Before the start
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
-
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Before the start | Each of six beats is one clear sentence. |
@@ -99,16 +98,12 @@ Worked example: a 60 second match recap with 12 shots averages 5 seconds per sho
 
 <a href="../../assets/templates/sports-video-structure-record.en.md" download>Download the Sports Film Structure: Six Beats work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-sports-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-sports-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A sports film is not a slow-motion highlight.", with "Before the start" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -117,10 +112,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <p>Plan one to two shoot days plus two to three post days: capture the first failure and the tipping point first, because a missed training cycle cannot be rebuilt; cut the six physical nodes before music. Check three things: the goal exists in the action, failure and tipping point were really shot, and breathing and footfall survive. Do not accept "it feels epic."</p>
-
-<ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-exterior-lighting-tuschinski-theater" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-400.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp" alt="Licensed stock context photo related to Sports Film Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -139,5 +130,6 @@ Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/articl
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

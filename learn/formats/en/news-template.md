@@ -33,6 +33,7 @@ sources:
 - S83
 - S16
 - S16
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>A news template runs scene, context, impact; every segment answers a viewer question.</p>
@@ -105,8 +106,6 @@ Recompute: split 60 seconds of news into 3 parts (scene, background, impact), ea
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "This page only covers "News Template: Scene, Context, Impact"; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way", with "What happened on scene." as the first action and "The three parts answer what happened, why, and what next." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "What happened on scene.". If any of the three items does not match, return to step one and write down why.
@@ -125,10 +124,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <a href="../../assets/templates/news-template-record.en.md" download>Download the news template work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-playhousetheatreinterior" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-playhousetheatreinterior-400.webp 640w, /assets/media/derived/photo-formats-playhousetheatreinterior-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-playhousetheatreinterior-800.webp" alt="Licensed stock context photo related to News Template: Scene, Context, Impact (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: News Template: Scene, Context, Impact. <span class="media-credit">Photo: Peripatetic · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -146,5 +141,6 @@ Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.o
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

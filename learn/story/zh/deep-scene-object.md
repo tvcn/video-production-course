@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S41
+content_type: practical-guide
 ---
 <p>很多场景写不下去，是因为人物一直在说“我现在是什么感受”。把这句话拿走，给他一个能拿、能放、能递、能弄坏的东西，场景就有了身体。观众看不见心理，但看得见杯子从满到空。</p>
 <!-- DIAGRAM_START -->
@@ -138,6 +139,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：物件叙事：让道具替一句台词。 <span class="media-credit">摄影：Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [陈设：用道具说人物](https://shoot.tvcn.org/article/set-dressing/)，横向读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)。
 
@@ -145,4 +147,6 @@ sources:
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 - [S41] [美国编剧工会：WGA 合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

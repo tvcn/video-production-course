@@ -34,6 +34,7 @@ sources:
 - S27
 - S23
 - S27
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>The enemy is cloth friction and muffling. Anchor the capsule inside a collar, tape the cable away from skin, keep jacket and buttons off the capsule. Do not bury it in hair or a scarf.</p>
@@ -110,11 +111,7 @@ Conditions: Try collar
 
 <a href="../../assets/templates/lav-hidden-record.en.md" download>Download the Lav Hiding: Collar, Hair, Tape work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Invisible is not audible.", with "Try the collar, then the hair." as the first action and "The lav tries collar then hair with positions logged." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -129,8 +126,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Try the collar, then the hair.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-400.webp 640w, /assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-800.webp" alt="Licensed stock context photo related to Lav Hiding: Collar, Hair, Tape (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstr
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hide a lav: 15–20cm below the mouth, protect against cloth first" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hide the lav without rubbing" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
 

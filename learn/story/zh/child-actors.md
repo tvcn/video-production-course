@@ -32,6 +32,7 @@ sources:
 - S42
 - S16
 - S16
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>儿童演员的现场规则要写进通告：每天最长工作时间、休息与吃饭时间、监护人始终在场、不得单独进入封闭空间、不得拍摄危险动作。</p>
@@ -107,8 +108,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“孩子点头不等于同意。监护人可以在任何时刻喊停”，优先动作是“给孩子一个具体任务和一个时限：30 秒内把三样东西装进袋子”，验证时看“孩子接到的是具体任务和时限，不是情绪指令。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“给孩子一个具体任务和一个时限：30 秒内把三样东西装进袋子。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -121,8 +120,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给给孩子一个具体任务和一个时限：30 秒内把三样东西装进袋子”和“不要喊“表现自然”，只说明任务和边界”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-book-of-mountains-and-seas-the-studebaker-theater" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-400.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp" alt="拍孩子：给任务，不给指令 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -141,5 +138,6 @@ sources:
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先保作息和监护，再谈表演」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

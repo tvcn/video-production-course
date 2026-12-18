@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.softbox, tools.capability.speedbooster, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>用滑轨时先问：移动要让观众多看到什么关系？前景遮挡到露出人物、从一个人的背到另一个人的脸、从空椅到门口。没有关系变化，移动就是多余。</p>
@@ -108,8 +109,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“滑轨不适合快速动作和狭窄空间”，优先动作是“起幅停 1 秒。”，验证时看“起幅 1 秒、过程 3 秒、落幅 1 秒的时间码可查。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“起幅停 1 秒。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -118,7 +117,6 @@ source_kind: experience
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 起幅 1 秒、过程 3 秒、落幅 1 秒的时间码可查。</li><li><strong>2.</strong> 监视器里起停没有突然加速或急停。</li><li><strong>3.</strong> 运动靠滑轨，不靠手腕硬掰。</li></ul>
 
 <ul><li>起幅 1 秒、过程 3 秒、落幅 1 秒的时间码可查。</li><li>监视器里起停没有突然加速或急停。</li><li>运动靠滑轨，不靠手腕硬掰。</li></ul>
-
 
 > 意图分工：本页负责「滑轨起停：让运动有头尾」的可执行细节；同集群先读 <a href="https://shoot.tvcn.org/article/stabilizer/">稳定器：走路的节奏</a> 建立总判断，再回到本页。
 
@@ -146,8 +144,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-400.webp 640w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-800.webp" alt="滑轨起停：让运动有头尾 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：滑轨起停：让运动有头尾。 <span class="media-credit">摄影：Teardown Central · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -164,5 +160,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 4 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「滑轨起停：让运动有头尾」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。
+
 <!-- SOURCES_END -->
 

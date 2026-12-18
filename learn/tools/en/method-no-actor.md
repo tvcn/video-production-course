@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Ask for three actions: enter, look for something, hear bad news. Give verbs, not adjectives. Watch whether the response is natural and repeatable. Someone who cannot repeat it will consume the whole day on set.</p>
@@ -116,11 +117,7 @@ Conditions: No actors?
 
 <a href="../../assets/templates/method-no-actor-record.en.md" download>Download the You Cannot Find Actors work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Three auditions all felt "unnatural" — the role needed carrying things, not lines", with "Break the character into four shootable parts: hands, back, profile, shadow" as the first action and "You have hands, back, profile, and shadow shots." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -146,8 +143,6 @@ Experience page. An AI-assisted desk review of the page You Cannot Find Actors c
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-400.webp 640w, /assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp" alt="Licensed stock context photo related to You Cannot Find Actors (not a test of this page)" width="1280" height="870" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Cannot Find Actors. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -159,5 +154,6 @@ Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/ar
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Find Actors", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+
 <!-- SOURCES_END -->
 

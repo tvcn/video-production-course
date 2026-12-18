@@ -35,6 +35,7 @@ sources:
 - S27
 - S35
 
+content_type: practical-guide
 ---
 <p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track&#x27;s sections when needed instead of chopping picture to fit.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words,
 
 <a href="../../assets/templates/music-editing-record.en.md" download>Download the Music Editing: Let the Music Follow the Action work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Music has at least one clear entrance, change, and exit.</li><li><strong>2.</strong> The three action points line up with musical changes instead of arbitrary beats.</li><li><strong>3.</strong> The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
@@ -141,8 +140,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Mark the musical accents</li><li>Drop music under dialogue</li><li>Leave a breath at transitions</li><li>Hold two seconds at the end</li><li>Be silent when silence is right</li><li>Listen on a phone speaker</li></ul><p>Music enters to push, and leaves so the audience can take a step alone. It does not fill silence; it decides where silence belongs. Silence is part of the score; let the last beat land on the picture before it leaves.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-tom-at-desk" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tom-at-desk-400.webp 640w, /assets/media/derived/photo-post-tom-at-desk-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tom-at-desk-800.webp" alt="Licensed stock context photo related to Music Editing: Let the Music Follow the Action (not a test of this page)" width="1280" height="817" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music Editing: Let the Music Follow the Action. <span class="media-credit">Photo: Tom Harpel from Seattle, Washington, United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -160,5 +157,6 @@ Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/)
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut the story first, then the music" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+
 <!-- SOURCES_END -->
 

@@ -28,6 +28,7 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>让对方做三个动作：进门、找东西、听到一个坏消息。不要给形容词，只给动词。看反应是否自然、是否能重复。不能重复的人，进现场会耗掉所有时间。</p>
@@ -110,8 +111,6 @@ source_kind: experience
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“试了三个人都“不自然”，其实角色需要的是搬东西不是念台词”，优先动作是“把角色拆成手、背影、侧脸、影子四个可拍部分。”，验证时看“像： 职业、年龄、身体状态”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把角色拆成手、背影、侧脸、影子四个可拍部分。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -139,8 +138,6 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
-
-
 <figure class="article-photo" data-media-id="photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-400.webp 640w, /assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp" alt="找不到演员 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="870" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：找不到演员。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -152,5 +149,6 @@ source_kind: experience
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「找不到演员」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+
 <!-- SOURCES_END -->
 

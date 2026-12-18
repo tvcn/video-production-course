@@ -28,12 +28,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S102, S152]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.playbook.spine-course-5m, context.law.music-license]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: two camera operators plus one editor, a four-hour event, a 90-second highlight cut, 6 segments at 5+15+20+20+20+10 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -210,8 +209,6 @@ The template carries 6 segment durations, the two-camera clip log, live-sound ch
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Stage speech live audio is missing", with "Use backup camera or lav audio; never fake speech with music" as the first action and "Every speech segment has a checkable sync-audio file" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure signal: S03 stage speech has pictures while the mixer audio file is empty.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The 6 segments 5+15+20+20+20+10 seconds total 90 seconds" and note the date, conditions and observed result while running "One day before the event, confirm location permission, off-limits areas, stage schedule and the 6-part structure, and send the 12-clip list to both camera operators.". If any of the three items does not match, return to step one and write down why.
@@ -248,5 +245,5 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 - [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

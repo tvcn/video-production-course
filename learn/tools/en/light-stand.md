@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns "is the stand stable" into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->
@@ -162,10 +163,13 @@ Experience page. An AI-assisted desk review of the page Light Stand: Sandbag Eve
 <figcaption>Stock/documentary context photo, not a test of this page: Light Stand: Sandbag Everything. <span class="media-credit">Photo: High Contrast · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed stand, lamp and sandbag configuration once each; it covers the selection and use limits of "Light Stand: Sandbag Everything", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bag count and the twice-weight figure are example criteria, not measurements or load certification.
+
 <!-- SOURCES_END -->
+

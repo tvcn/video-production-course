@@ -35,6 +35,7 @@ related:
 - post.accessibility.audio-description
 - tools.article.article-gear-rental-math
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 这场演出只有两天进场时间，必须在不干扰演出的前提下同时保留横版回顾与竖版传播素材。 现场条件写着：场地仅允许 2 天进场且不能用大型摇臂；现有资源约 48000 元预算、2 次排期、18 条镜头和 8 个岗位，最终交付是3 分钟回顾片与 6 条竖版切片。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/article-scene-economy/">小成本场景经济：1 个空间拍 6 场戏的 3 个条件</a>；<a href="https://post.tvcn.org/article/audio-description/">口述影像：把画面说给人听</a>；<a href="https://tools.tvcn.org/article/article-gear-rental-math/">器材租赁算账：3 天拍摄租还是买的 3 个临界点</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

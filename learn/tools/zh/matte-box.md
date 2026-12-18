@@ -28,6 +28,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.mirrorless-video, tools.capability.nas, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>遮光斗先挡杂光，再装滤镜；便宜的遮光斗可能漏光，反而毁画面。本页把「挡光」和「装滤镜」当成两件独立的事：先证明遮光斗本身不漏光，再谈滤镜槽。两件事的测试方法和失败信号完全不同，混在一起调，只会越调越乱。</p>
 <!-- DIAGRAM_START -->
@@ -158,10 +159,13 @@ source_kind: experience
 <figcaption>图库/纪实示意，不是本页实测：遮光斗：滤镜与漏光。 <span class="media-credit">摄影：Zzubnik · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [达芬奇节点：节点不是滤镜](https://tools.tvcn.org/article/davinci-node/)。
 
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列焦段与滤镜组合、逆光与柔光各一次；只讨论「遮光斗：滤镜与漏光」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中焦段、片数均为判据示例，不是测量结果。
+
 <!-- SOURCES_END -->
+

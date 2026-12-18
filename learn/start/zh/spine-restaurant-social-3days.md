@@ -35,6 +35,7 @@ related:
 - post.vfx.cg-integration
 - tools.deep-lighting-safety
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 餐厅不能为了拍片停掉午市，三天内还要同时产出视频、菜品图和发布节奏表。 现场条件写着：不能影响午晚高峰出餐且后厨仅有 40 分钟可用；现有资源约 7200 元预算、3 次排期、14 条镜头和 3 个岗位，最终交付是4 条 20 秒竖版视频、12 张菜品图与 1 份发布表。
@@ -122,6 +123,7 @@ source_kind: sourced
 
 延伸阅读：<a href="https://story.tvcn.org/article/comedy-writing/">喜剧：先搭预期，再拆</a>；<a href="https://post.tvcn.org/article/cg-integration/">CG 合成：光、影、雾一起对</a>；<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -130,4 +132,6 @@ source_kind: sourced
 - [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

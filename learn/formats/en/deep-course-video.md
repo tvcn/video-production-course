@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S42
 - S16
+content_type: practical-guide
 ---
 <p>Course video easily mistakes "covered" for "learned": the teacher talks for twelve minutes, the picture is clear, the subtitles are accurate, and the learner nods. The next day they shoot a frame and still cannot do it. The problem is not the amount of information; the course never designed what the learner does.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +111,6 @@ Final decision: a doable goal, in-video practice and judgeable acceptance in 3 c
 
 <a href="../../assets/templates/deep-course-video-record.en.md" download>Download the Course Video: Make Them Learn, Not Just Finish work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li><li>Apply the Course Video: Make Them Learn, Not Just Finish check to one new case and write down the evidence.</li></ul>
@@ -128,8 +127,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Goal → demonstrate → practice → check.</strong> The goal is one action; the demo shows the result first; practice does it now; the check lets the learner judge. When all four are in the video, it is a course, not a lecture.</p><p>Keep one action per lesson; move everything else to "next lesson" or an appendix. What you cut is not wasted; it lets the learner actually learn this one. Confidence from one action brings them back for the second.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-400.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp" alt="Licensed stock context photo related to Course Video: Make Them Learn, Not Just Finish (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -148,4 +145,6 @@ Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
+

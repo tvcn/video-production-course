@@ -35,6 +35,7 @@ sources:
 - S20
 - S04
 
+content_type: practical-guide
 ---
 <p>Split the quote into four: days, gear, post, licensing. Low quotes count only the shoot day, missing prep, revisions, delivery and archiving—plus gear depreciation and software subscriptions.</p>
 <!-- DIAGRAM_START -->
@@ -133,8 +134,6 @@ Failure contrast: If step 2 omits post and tax from the 4 costs, break-even drop
 
 <a href="../../assets/templates/method-quote-low-record.en.md" download>Download the Your Quote Is Too Low work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Break-even is calculated: days times day rate plus gear, location, post, and tax.</li><li>Ten to twenty percent risk is added, with revision rounds and overtime stated.</li><li>Three tiers let the client choose scope; the rate is not cut.</li><li>Apply the Your Quote Is Too Low check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Your Quote Is Too Low exercise so another person can repeat it.</li></ul>
@@ -167,5 +166,6 @@ Read [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Low quotes usually miss three costs" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+
 <!-- SOURCES_END -->
 

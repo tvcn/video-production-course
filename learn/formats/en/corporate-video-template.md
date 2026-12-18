@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.deep.deep-brand-film, formats.deep.deep-documentary, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -63,14 +64,9 @@ source_kind: sourced
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
-The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
 The typical failure on this page is "The picture column says "premium" and the camera operator still asks what to shoot Style labels were used instead of visible nouns Write what the viewer sees - hands, desk, thermometer - and let the operator place the ca". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Corporate Video Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Corporate Video Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
 
 <h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the failed old way has at least two takes, and the cold-store ambience has a separate backup. Anything missing is a next-day pickup, not a post decision.</p></p><h2>Check</h2><ul><li>One row per beat; problem and result stay separate.</li><li>Picture names hands, door and temperature log, not "efficiency."</li><li>Sound names cold-store ambience with a separate backup.</li><li>Pass line is judgeable, e.g. "no company name in beat one."</li><li>Shoot the row needing the person and permission first.</li><li>Archive the sheet with footage and sound backups at wrap.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Corporate Video Template: One Sheet to Shoot"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
@@ -80,12 +76,6 @@ The typical failure on this page is "The picture column says "premium" and the c
 ## Reusable output
 
 <a href="../../assets/templates/corporate-video-template-record.en.md" download>Download the corporate video template work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-tv-camera-at-oslo-2011" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-400.webp 640w, /assets/media/derived/photo-formats-tv-camera-at-oslo-2011-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-800.webp" alt="Licensed stock context photo related to Corporate Video Template: One Sheet to Shoot (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -110,5 +100,6 @@ Read [Likeness, Location, and Minors: What a Release Must Say](https://context.t
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

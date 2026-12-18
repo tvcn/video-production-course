@@ -36,8 +36,8 @@ related:
 - tools.deep.deep-storage-chain
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
-
 <p>For a 12-minute community theatre trailer, shoot 6 rehearsal scenes and 2 interviews, then finish with a 90-second cut for social media.</p>
 <!-- DEEP_DIVE_START -->
 With only a rehearsal and opening night available under low stage light, the trailer still has to distinguish three very different plays. The field conditions are: filming is limited to one rehearsal and opening night under dim stage light. Available resources are about 12000 CNY, 3 schedule slots, 12 shots and 4 crew positions, with a 90-second season trailer and three play cutdowns as the final deliverable.
@@ -109,8 +109,6 @@ Recalculate: 12 shots, 3 checks, 4 positions, a at least 12 shots acceptance lin
 
 <a href="../../assets/templates/case-community-theatre-record.en.md" download>Download the Community Theatre Season Trailer Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="main-case-community-theatre-deep-check">
   <img src="/images/diagrams/en/case-community-theatre-check.svg" width="1280" height="720" alt="Community Theatre Season Trailer Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with performers&#x27; expressions and stage blocking, and step 3 reaches usable low-light shots at at least 12 shots; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -132,5 +130,5 @@ Further reading: <a href="https://story.tvcn.org/article/story-beat-sheet-10min/
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

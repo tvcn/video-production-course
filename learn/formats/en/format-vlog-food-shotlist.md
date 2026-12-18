@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Food vlog shot list: eight must-shoot shots for one dish, Eight food shots: ingredient wide, prep close-up, pan action, sound close-up, heat change, top-down plating, tasting and scene closer, four to six seconds each, about 40 seconds. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: eight shots, four to six seconds each, about 40 seconds. Recalc: 8 x
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Food vlog shot list: eight must-shoot shots for one dish step 1: List eight shots: ingredient wide, prep, pan action, sound, heat chang drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: List eight shots: ingredient wide, prep, pan action, sound, heat change, plating, tasting and scene closer, with no duplicate types." and note the date, conditions and observed result while running "List eight shots: ingredient wide, prep, pan action, sound, heat change, plating, tasting and scene closer, with no duplicate types.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

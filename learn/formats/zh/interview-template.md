@@ -29,6 +29,7 @@ deep_minutes: 9
 sources: [S94, S89, S90]
 related: [formats.live-podcast.live-podcast-breakdown, formats.live-podcast.live-podcast-structure, story.interview.interview-questions]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>现场里先看：人物、问题、场景；先拍他能做事的地方，再坐下来。</p>
@@ -100,8 +101,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“本页只解决「访谈模板：人物、问题、场景」这一个问题”，优先动作是“选一个他能做事的地方。”，验证时看“场景是他真正做事的地方，不是空会议室。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“选一个他能做事的地方。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -110,7 +109,6 @@ source_kind: sourced
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 场景是他真正做事的地方，不是空会议室。</li><li><strong>2.</strong> 坐下访谈前已经拍到他做一件事。</li><li><strong>3.</strong> 问题围绕动作，没有问出生地和履历。</li></ul>
 
 <ul><li>场景是他真正做事的地方，不是空会议室。</li><li>坐下访谈前已经拍到他做一件事。</li><li>问题围绕动作，没有问出生地和履历。</li></ul>
-
 
 > 意图分工：本页负责「访谈模板：人物、问题、场景」的可执行细节；同集群先读 <a href="https://formats.tvcn.org/article/interview-structure/">访谈结构：问题比机位重要</a> 建立总判断，再回到本页。
 
@@ -134,8 +132,6 @@ source_kind: sourced
 
 本页为经验型内容。编辑部用 AI 辅助对《访谈模板：人物、问题、场景》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12-800.webp" alt="访谈模板：人物、问题、场景 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：访谈模板：人物、问题、场景。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -154,5 +150,6 @@ source_kind: sourced
 - [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
 

@@ -29,6 +29,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.capability.prime-lens, tools.tutorial.proxy-create, shoot.lighting.practical-light]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns "can I use this bulb" into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->
@@ -157,10 +158,13 @@ Experience page. An AI-assisted desk review of the page Practical Bulb: Color Te
 <figcaption>Stock/documentary context photo, not a test of this page: Practical Bulb: Color Temperature and Dimming. <span class="media-credit">Photo: Leon Brooks · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed bulb, dimmer and one indoor table-lamp scene; it covers the selection and use limits of "Practical Bulb: Color Temperature and Dimming", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The 3200K, 30% and half-stop figures are example criteria, not measurements.
+
 <!-- SOURCES_END -->
+

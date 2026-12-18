@@ -35,6 +35,7 @@ test_context: 'Review setup: composite samples and public cases; previewed on Ma
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -94,10 +95,6 @@ Conclusion:A nine-beat breakdown of a sixty-second product ad: problem, failed f
   <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
 </figure>
 
-
-
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
-
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action. Sound: sync, room before music. Job: let viewers recognize their own problem. Steal: open on action, not product. Do not copy: turn the problem into a spectacle | The first three seconds show a concrete problem, not a turntable |
@@ -124,16 +121,12 @@ This page solves one concrete problem and does not replace other pages
 
 <a href="../../assets/templates/product-ad-breakdown-record.en.md" download>Download the Product Ad Breakdown: Problem Becomes Proof work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="formats-product-ad-breakdown-deep-check">
   <img src="/images/diagrams/en/formats-product-ad-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A logo and product close-up open with no problem in three seconds", with "0:00–0:03" as the first action and "The first three seconds show a concrete problem, not a turntable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -142,8 +135,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Check
 
 <ul><li>The first three seconds show a concrete problem, not a turntable.</li><li>Product enters no earlier than five seconds.</li><li>One same-setup, verifiable proof exists mid-section.</li><li>Price/spec reads only key numbers, not a manual.</li><li>Second proof is not an acted surprise.</li><li>One action at the end.</li><li>No narration concludes for the viewer.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-max-mittelbach-digital-editing-suite" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-400.webp 640w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp" alt="Licensed stock context photo related to Product Ad Breakdown: Problem Becomes Proof (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -163,5 +154,6 @@ Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/arti
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the Structure" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
 

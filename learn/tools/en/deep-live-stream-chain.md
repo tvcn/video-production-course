@@ -31,6 +31,7 @@ sources:
 - S23
 - S29
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Live is not camera-to-laptop; wireless, monitoring, timecode and backup are one chain. This page joins Wireless Video: Latency and Interference, Video Assist: Playback on Set and Timecode: Sync Without Guessing into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: join wireless video, monitoring and timecode into a link that works on set, and leave a record another person can rebuild. Conclusion: set the input with latency and dropouts logged across the set, run one minimal action with director and focus monitoring on two separate links, and judge hand-off with each dropout spot having a response such as antennas or a channel change. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -63,10 +63,7 @@ Task: join wireless video, monitoring and timecode into a link that works on set
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Walk every shooting position and log latency seconds and dropout locations.
 2. Split director monitoring and focus monitoring into two independent links; one may fail while the other still shows picture.
@@ -76,7 +73,6 @@ This page is for creators who know the three single pages and need to join them 
 6. Archive the wireless, monitoring, timecode and backup settings so the next person can rebuild the link.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. The object is several cameras and shooting positions in one session. A director's pick must be retrievable 1 clip within 30 s, and timecode is checked at noon and again in the afternoon.
 
@@ -124,16 +120,9 @@ Failure contrast: if one camera's timecode has drifted by the afternoon check at
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-live-stream-chain-record.en.md" download>Download the Live chain: wireless, monitoring, timecode record template (Markdown)</a> The template carries this page's own fields: latency seconds and dropout locations per shooting position, confirmation of two independent monitoring links, antenna or channel changes at each dropout spot, clip tags with a thirty-second retrieval timer, and two timecode checks at noon and in the afternoon. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-pioneer-digital-audio-tape-deck-d-07" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-400.webp 640w, /assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-pioneer-digital-audio-tape-deck-d-07-800.webp" alt="Licensed stock context photo related to Live chain: wireless, monitoring, timecode (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,4 +141,6 @@ Read [Live Streaming Kit](https://tvcn.org/en/article/tool-card-live-kit/) upstr
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+
 <!-- SOURCES_END -->
+

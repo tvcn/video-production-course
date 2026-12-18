@@ -7,8 +7,8 @@ route_role: core
 translation_key: main.case.case-school-sports-rain
 translation_status: reviewed
 translation_reviewed: 2026-12-18
-title: "Case review: school sports team rainy match day"
-summary: "A field review of school sports team rainy match day with 1 camera, 2 hours and 9 shots: 3-step method, worked numbers, failure log and checklist."
+title: "Teaching exercise: school sports day in rain (one camera)"
+summary: "A teaching exercise, not a real school record: one camera, two hours and nine shots — prioritising safety, story and gear in flat rain light and a busy field."
 slug: case-school-sports-rain
 aliases:
 - case-school-sports-rain
@@ -16,61 +16,89 @@ canonical_site: main
 canonical_path: /en/article/case-school-sports-rain/
 status: published
 difficulty: beginner
-stage: field-note
+stage: exercise
 format: case-study
+content_type: teaching-exercise
 authors:
 - TVCN Editorial
 last_verified: 2026-12-18
 review_due: 2027-06-18
 depth: deep
 deep_minutes: 8
+related:
+- main.case.case-cycling-route-film.en
+- main.tool.tool-card-basic-kit.en
+- shoot.article.article-wind-sound.en
 sources:
-- S16
-- S42
+- S-BBC
+- S-W3C
 source_kind: sourced
 ---
+<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent.</p>
 
-<p>In this school sports team rainy match day case, the crew worked with 1 camera, 2 hours and 9 shots. The shoot kept a camera and shot list on one page, recorded every take on a numbered card, and delivered a 90-second match recap after checking the 3 key moments first.</p>
+<figure class="article-diagram" data-media-id="case-school-sports-rain-flow">
+  <img src="/images/diagrams/en/case-school-sports-rain.svg" width="1280" height="720" alt="Teaching exercise: school sports day in rain (one camera) teaching flow diagram">
+  <figcaption>A teaching exercise, not a real school record: one camera, two hours and nine shots — prioritising safety, story and gear in flat rain light and a busy field. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
+</figure>
 
 ## Start with the answer
 
-The answer: protect the 3 key beats (warm-up, race sprint, team huddle) before any bonus shots, and treat the shot list as the contract. The limits are clear: this workflow suits a small single-location shoot; it does not suit a multi-day production that needs a dedicated sound recordist or 4 or more camera operators.
+With one camera in rain, nine shots should form one emotional line: weather, start, race, setback or persistence, teammates, finish, hug, medal, packing up wet. Protect the camera first, stand in safe positions and never chase runners onto the track.
 
-<figure class="article-diagram" data-media-id="case-case-school-sports-rain-flow">
-  <figcaption>Workflow: lock the 3 must-have beats, record backup audio, then export and check before delivery.</figcaption>
-</figure>
+## Exercise setup and limits
 
-## Three-step method
+Simulated scenario: a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
-1. Write the 3 must-have beats (warm-up, race sprint, team huddle) on one shot list and mark the camera position for each.
-2. Record 30 seconds of room tone, check the audio level at -12 dBFS, and shoot each beat with one backup take.
-3. Export the master, check the 3 key clips on 2 players, and deliver a 90-second match recap with a filename and version log.
+## Steps
 
-## Worked example
+1. Put a rain cover on camera and lens first, keep lens cloths in an inside pocket, bag spare batteries and confirm shutter and storage.
+2. Choose three safe spots outside the track: start side, outside bend and behind finish line. Spend about 15 minutes at each and avoid crossing lanes.
+3. Use 1/250s or faster to freeze rain and stride, lock white balance near 5600K, and record at least five seconds of the start and finish.
+4. After each block, check three seconds for water drops on the lens; finish with three cutaways — wet track, umbrellas and muddy footprints.
 
-For example, with 1 camera, 2 hours and 9 shots, the crew finished all 3 key beats in the first 70 percent of the schedule, used 1 backup take for race sprint, and exported a 90-second match recap after 2 checks. The common failure in this case was rain on the lens and no spare card, which added 3 hours of repair time before delivery.
+## Shot and timing plan
 
-## Decision table
+| No. | Shot | Position | Length/rule |
+| --- | --- | --- | --- |
+| 1 | Flag and track in rain | Stand edge | 5s locked cutaway |
+| 2 | Athletes checking in | Outside check-in | 5s medium + 2s hands |
+| 3 | Start | 3m beside start, safe side | 6s burst with start sound |
+| 4 | Bend race | Outside bend safe zone | 70mm, 8s burst |
+| 5 | Teammates cheering | Front of stand | 5s reaction |
+| 6 | Rise after a slip | Behind finish side | Consented athlete only, 4s |
+| 7 | Finish line | Behind finish side | 1/500s, 6s burst |
+| 8 | Hug / water hand-off | Outside finish | 5s close shot |
+| 9 | Packing gear in rain | Gear area | 8s closing shot |
 
-| Beat | Must-have shot | If it fails |
+## Time, budget and delivery assumptions
+
+| Item | Exercise assumption | Note |
 | --- | --- | --- |
-| warm-up | Wide camera setup, 10 seconds | Use a 6-second backup |
-| race sprint | Close shot plus audio check | Switch to backup recorder |
-| team huddle | Reaction plus detail shot | Reuse the rehearsal take |
+| Time | 2 hours on site + 1.5 hours edit | 60s film using 7–8 of 9 shots |
+| Protection | Rain cover + two lens cloths + dry bag | Never stand on track or block lanes with umbrella |
+| Audio | On-camera mic for ambience | Keep rain, starter and cheering; no sentimental score |
 
-## Common failures and misconceptions
+## Common failures and fixes
 
-Common failures: rain on the lens and no spare card, no backup audio, and a shot list that ignores travel time. A common misconception is that more shots fix a missing key beat; avoid adding gear or b-roll before the 3 protected beats pass.
+- Running onto the track for a sprint shot: safety and rules come first; use telephoto from safe zones and accept fewer close-ups.
+- Water on the lens ruins a whole block: wipe and review for three seconds after each shot and reshoot immediately if needed.
+- Filming student faces without consent: collect forms through the school and use coloured bibs on site to mark who may appear.
 
-## Checklist
+## Acceptance checklist
 
-- [ ] Confirm the 3 key beats and camera positions before rolling.
-- [ ] Record 30 seconds of room tone and check the backup audio path.
-- [ ] Back up cards and verify the 3 key clips before export.
+- [ ] Rain cover, lens cloths and spare batteries ready.
+- [ ] Film students only within school and guardian consent.
+- [ ] At least seven of nine shots usable and free of water drops.
+- [ ] Keep location sound and check the export on phone speakers.
 
 ## Sources and further reading
 
 <!-- SOURCES_START -->
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Used for ethics and consent checks, 2026-12-18 accessed.
-- [S42] [W3C Media Accessibility](https://www.w3.org/WAI/media/av/) — Used for accessibility and delivery checks, 2026-12-18 accessed.
+
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
+- [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
+- [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
+
 <!-- SOURCES_END -->
+

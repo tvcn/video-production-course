@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>先别记结论：测试协议库：十项现场可复现测试 这一页只回答一个现场问题——同一项测试在不同机器上能不能得到同样结构的记录；先写条件与读数，再比较结论，不拿单次结果当通用性能。</p>
@@ -139,8 +140,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“这 10 个协议是给有器材的人照做的，不是实验室成绩单”，优先动作是“一次只改一个变量；其他条件锁死”，验证时看“[ ] 测试协议库：十项现场可复现测试”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“先写通过线，再写失败点。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“测试协议库：十项现场可复现测试”作为第一项，配合“从十项协议里只选一项与当前决策相关的测试，记录机器、固件、镜头、软件版本与环境。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -161,8 +160,6 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-redonecamera" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-redonecamera-400.webp 640w, /assets/media/derived/photo-tools-redonecamera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-redonecamera-800.webp" alt="测试协议库：十项现场可复现测试 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：测试协议库：十项现场可复现测试。 <span class="media-credit">摄影：Non-dropframe (talk) / Non-dropframe at en.wikipedia · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -180,5 +177,6 @@ source_kind: sourced
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「使用说明：没有实测就写“未实测”」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「04 镜头呼吸与齐焦」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+
 <!-- SOURCES_END -->
 

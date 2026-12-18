@@ -33,6 +33,7 @@ deep_minutes: 9
 related: [main.method.method-music-over, main.method.method-no-actor, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Flat lines: cut explanation, add action, and have the actor speak to a person. More adjectives will not help.</p>
@@ -146,11 +147,7 @@ Run one 60-second take after cutting the explanatory lines. If the actor still c
 
 <a href="../../assets/templates/method-line-flat-record.en.md" download>Download the The Lines Sound Read work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Lines Sound Read"; it does not replace Music Covers the Dialogue, You Cannot Find Actors, 16mm: Cinema Left the Theater", with "Delete lines that explain; keep only want and obstacle." as the first action and "Explanatory lines are gone; only want and obstacle remain." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -179,6 +176,5 @@ Experience page. An AI-assisted desk review of the page The Lines Sound Read che
 - [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

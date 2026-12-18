@@ -32,6 +32,7 @@ sources:
 - S31
 - S52
 - S53
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -167,6 +168,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
 
@@ -177,4 +179,6 @@ sources:
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。 · 无公开快照（2026-12-16 查询）
 
 本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
+
 <!-- SOURCES_END -->
+

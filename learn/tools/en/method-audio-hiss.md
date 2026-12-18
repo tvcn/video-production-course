@@ -32,6 +32,7 @@ sources: [S96, S97]
 related: [main.method.method-axis-jump, main.method.method-budget-overrun, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Hiss starts with the room, air conditioning, cables, and gain. The microphone is the last thing to replace.</p>
@@ -109,11 +110,7 @@ Recompute: switch off air conditioning, fridge and lights, record 30 seconds of 
 
 <a href="../../assets/templates/method-audio-hiss-record.en.md" download>Download the The Audio Has Hiss work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "The Audio Has Hiss"; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater", with "Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables" as the first action and "Thirty seconds of silence was recorded with AC, fridge, and lights off" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -131,8 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 Experience page. An AI-assisted desk review of the page The Audio Has Hiss checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-07" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-07-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-07-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-07-800.webp" alt="Licensed stock context photo related to The Audio Has Hiss (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Audio Has Hiss. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -144,6 +139,5 @@ Experience page. An AI-assisted desk review of the page The Audio Has Hiss check
 - [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 - [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Small-crew quoting: pricing three people for two shoot days without losing money, Crew cost is each day rate times people times days; add kit, travel and tax, then divide by the target margin to reach a quote. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: three people for two days, day rates 2,000, 1,500 and 1,500, kit and
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Small-crew quoting: pricing three people for two shoot days without losing money step 1: List day rates: state each role's daily rate, working hours and overti drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: List day rates: state each role's daily rate, working hours and overtime rate; two shoot days are ten hours each." and note the date, conditions and observed result while running "List day rates: state each role's daily rate, working hours and overtime rate; two shoot days are ten hours each.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

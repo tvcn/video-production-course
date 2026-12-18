@@ -31,6 +31,7 @@ deep_minutes: 9
 related: [story.story.want-stakes, story.directing.actor-adjustment, shoot.camera.composition]
 sources:
 - S42
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -178,6 +179,7 @@ This method applies to narration that can be revised against a stable picture. L
 <figcaption>Stock/documentary context photo, not a test of this page: Voice-Over: Do Not Summarize What the Picture Already Says. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
 
@@ -185,4 +187,6 @@ Read [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/a
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page offers a reusable revision and recording process. It claims no client case, actor audition, audience study or laboratory test. Every example result is an expected acceptance signal. Retest with the actual script, picture, performer and target device.
+
 <!-- SOURCES_END -->
+

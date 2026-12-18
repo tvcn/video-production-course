@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想安排外景拍摄的读者需要看清天气管理的 3 个阶段：看天出工、按 24 小时预报排期、按 3 小时窗口表分工，并比较各自的准备时间。</p>
@@ -71,8 +72,6 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“外景天气窗口表日出前到达却过了黄金段”，优先动作是“迟到 1 小时”，验证时看“把出发时间提前 90 分钟并写进通告单”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“页面并排比较 3 个阶段的准备时间与决策方式”作为第一项，配合“看天阶段：只有 1 个判断人，出工前看云和风，准备时间约 30 分钟，废片率靠经验控制。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,10 +97,6 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 | 观测结果 | 页面并排比较 3 个阶段的准备时间与决策方式 |
 | 失效条件 | 症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。 |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-cinematography-quarter-2023-07-1689970685" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-400.webp 640w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-800.webp" alt="外景拍摄与天气窗口：从看天出工到 3 小时窗口表 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：外景拍摄与天气窗口：从看天出工到 3 小时窗口表。 <span class="media-credit">摄影：Artyom Svetlov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -114,4 +109,6 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

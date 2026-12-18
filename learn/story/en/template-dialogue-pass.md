@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: cut a 400-character scene to 280 or fewer while preserving the lead's goal and ending change, logging three passes with characters cut and reasons.</p>
@@ -77,8 +78,6 @@ Conditions: 400-character draft, 3 passes, about 40 characters cut each. Recalc:
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Pass 1 of the dialogue polish log cuts only 10 characters", with "Pages repeat explanations" as the first action and "Mark 3 known facts and cut under 360 characters" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Log records 3 passes with before-after counts" and note the date, conditions and observed result while running "Pass 1: read twice, mark repeated known information, cut under 360 characters and log one reason.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Log records 3 passes with before-after counts |
 | Failure condition | Symptom: Key information cut; Cause: A prop clue was treated as filler; Fix: Restore the line and cut another explanation. |
 
-
-
 <figure class="article-photo" data-media-id="photo-story-photo-leica-24x36-camera-1965-touring-club-italiano" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-400.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp" alt="Licensed stock context photo related to Dialogue polish log: 3 passes from 400 to 280 characters (not a test of this page)" width="1280" height="1066" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue polish log: 3 passes from 400 to 280 characters. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

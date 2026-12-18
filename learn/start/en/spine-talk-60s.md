@@ -28,12 +28,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S102, S104]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.playbook.spine-course-5m, formats.ad.product-ad]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one knowledge creator, one day, one locked tripod, one 60-second talking-head video, 6 shots (5+12+14+14+10+5 seconds). Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -210,8 +209,6 @@ The template carries 6 segment durations, gestures mapped to shots, the 12-clip 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "One step needs a lab meter to judge", with "Delete the step, replace it with a visible action or say it needs professional testing" as the first action and "Every step can be shown on camera" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Failure signal: during the S02 playback a reflection covers the lens and the hand/port action cannot be read.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The 6 shots 5+12+14+14+10+5 seconds total 60 seconds and the three steps total 40" and note the date, conditions and observed result while running "Day 1 morning: split the topic into 3 actions (check the port, feel the cable, read the marking) and 1 counterexample, then write a 6-part script under 220 characters.". If any of the three items does not match, return to step one and write down why.
@@ -248,5 +245,5 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 - [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 - [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

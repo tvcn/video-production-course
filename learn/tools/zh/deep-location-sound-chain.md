@@ -31,6 +31,7 @@ sources:
 - S27
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>现场声音不是一支麦克风，而是麦克风、无线、录音机、备份和场记的一条链。 本页把「录音机：32-bit 浮点」「枪麦：指向性与离轴」「无线领夹系统：频段与备份」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：把录音机、枪麦和无线领夹接成一条现场能用的声音链，交出一份别人能照着搭起来的记录。
 
 结论：输入以「小声对白峰值在 −12 dB 左右，底噪可听」锁定；动作以「故意削波后 32-bit 能恢复可懂度」检查；交接以「风噪测试证明浮点救不回被风吞掉的对白」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -69,7 +69,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 小声说台词，把峰值控制在 −12 dB 左右，回放时底噪可听但不盖过对白。
 2. 故意把一条录到削波，回放确认 32-bit 文件仍可懂，与正常那条一起存。
 3. 同一句台词在 1 米、2 米、3 米各录一条，回放时指出从哪一米起环境声盖住对白。
@@ -78,7 +77,6 @@ source_kind: sourced
 6. 把麦距、防风、频段与备份设置存档，让下一个人按记录搭出同样链路。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是一句重复台词，分别在 1 米、2 米、3 米录制；小声峰值按 −12 dB 设置，到场扫频 2 分钟。这些数字是执行时可调的条件，不是宣称的测量结果。
 
@@ -126,16 +124,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-location-sound-chain-record.zh.md" download>下载现场声音链：从麦克风到备份记录模板（Markdown）</a> 模板包含本页专属字段：−12 dB 峰值设定、1/2/3 米同台词录音、削波恢复的可懂度、防风前后对比、2 分钟扫频与 2 分钟连录、备份轨是否独立可用。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8613" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8613-800.webp" alt="现场声音链：从麦克风到备份 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,4 +145,6 @@ source_kind: sourced
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

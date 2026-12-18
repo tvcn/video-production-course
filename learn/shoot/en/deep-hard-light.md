@@ -31,6 +31,7 @@ sources:
 - S31
 - S23
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>Hard light is not a defect; the question is whether hard, practical and colour are arranged on the same face. This page joins Hard Light: The Shadow Is the Shape, Mixed Light: Keep the Two Temperatures and Practical Light: Use the Lamp in the Frame into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -63,8 +64,6 @@ Conclusion: set the input with "the shadow falls on the background or wall and b
 | Hand-off gate of Practical Light: Use the Lamp in the Frame | Single page and a third review | Do not make the visible bulb the only key; it cannot light the fa… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -124,14 +123,6 @@ Failure contrast: if the bulb blows to a white block in step 4 and the face has 
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp" alt="Licensed stock context photo related to Hard light on location: hard, mixed, practical (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Hard light on location: hard, mixed, practical. <span class="media-credit">Photo: IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -149,4 +140,6 @@ Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) u
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ related: [shoot.safety.risk-assessment, shoot.production.scene-space, post.color
 test_context: "2026-11-28 方法复核：按入射照度、反射亮度、距离比和曝光档差四种记录方式交叉核对。文中 lux、米与光比均为明确教学设定；未使用指定机身、灯具或测光表做实测，也不声称跨设备一致。"
 known_failures: "已知失败：把入射光当成脸部反射亮度；测光点移动后直接比较；在软光或非点光源上硬套平方反比；忽略表面颜色、背景光、镜头曝光与监视器校准；把光比当成情绪保证。"
 verified: 2026-11-28
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -167,6 +168,7 @@ verified: 2026-11-28
 <figcaption>图库/纪实示意，不是本页实测：灯比记录：把亮度差测清楚，再决定怎么拍。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -175,4 +177,6 @@ verified: 2026-11-28
 - [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

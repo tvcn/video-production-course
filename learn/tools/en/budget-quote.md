@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.guide.buy-audio-field, tools.guide.buy-audio-first, shoot.camera.composition]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -57,8 +58,6 @@ Conclusion:A budget is not a cost list; it protects the line that would stop the
 4. Quote splits production, post, rights, and rush
 5. Revision rounds are numeric with overage pricing
 6. Payment milestones have dates
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Find the stop-shoot line before the total</strong></p>
 <p>The first number is not the total; it is the line that stops the shoot if exceeded. Cast dates, location permits, gear rental, and key crew time can each stop production. Write those four as hard limits before allocating anything else.</p><p>Contingency is not what is left over; it is 10–15% held before the shoot. A budget without contingency pushes risk onto the shoot day.</p>
@@ -85,7 +84,6 @@ Four stop-shoot lines are written
 
 Reproduce once with this page's object: Four stop-shoot lines are written
 
-
 Recompute: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as contingency, and specify 2 rounds of rough cut plus 1 round of fine cut and 1 round of subtitles.
 
 ## Decision table
@@ -107,8 +105,6 @@ Recompute: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as co
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "The client wants to cut the budget", with "Name which block, how many days and how many versions are removed" as the first action and "Each of the five blocks has a cap and cut order tied to a deliverable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four stop-shoot lines are written." and note the date, conditions and observed result while running "Four stop-shoot lines are written.". If any of the three items does not match, return to step one and write down why.
@@ -122,12 +118,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 ## Reusable output
 
 <a href="../../assets/templates/budget-quote-record.en.md" download>Download the budget quote work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-800.webp" alt="Licensed stock context photo related to Budget and Quote: Put Risk into the Number (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +136,6 @@ Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the stop-shoot line before the total" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Five blocks: every block needs a cap" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

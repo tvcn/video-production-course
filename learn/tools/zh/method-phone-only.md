@@ -31,6 +31,7 @@ related: [main.method.method-platform-reject, main.method.method-portfolio-empty
 source_kind: sourced
 test_context: "本文提供手机拍摄方法；完整例子中的 4K、25 帧、100 兆比特每秒、45 分钟、温度提示和文件大小均为教学设定，没有手机型号、设备性能、平台规范或实测结果。"
 known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自动对焦和播放器压缩都会改变结果；手机规格与教学模式通过均不构成画面保证，无法恢复的过热停录或缺失对白必须补录。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>只有手机也能组织一条可交付短片，但要把“手机能录”拆成七个现场控制：<strong>存储、散热、电量、对焦、防抖、收音、交付</strong>。先用目标格式做短试拍，确认资源余量和真实文件；再固定手机、锁定对焦并监听声音。所有数值只用于教学演算，不是某款手机或平台的统一标准。</p>
@@ -154,6 +155,7 @@ known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自
 <figcaption>图库/纪实示意，不是本页实测：只有手机。 <span class="media-credit">摄影：Original: Dispe / Derivative work: Danyele · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -162,4 +164,6 @@ known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自
 - [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.softbox, tools.capability.speedbooster, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Ask what relationship the move reveals: foreground blocking giving way to a face, one person&#x27;s back to another&#x27;s face, an empty chair to a doorway. Without a change in relationship, the move is decoration.</p>
@@ -106,11 +107,7 @@ Conditions: A slider shot needs a head
 
 <a href="../../assets/templates/slider-shot-record.en.md" download>Download the Slider Shot: Head, Body, Tail work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake", with "Hold one second at the start." as the first action and "Start hold, three-second travel, and end hold are timecoded." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Start hold, three-second travel, and end hold are timecoded.</li><li><strong>2.</strong> The monitor shows no sudden acceleration or stop.</li><li><strong>3.</strong> Movement comes from the slider, not a forced wrist.</li></ul>
 
 <ul><li>Start hold, three-second travel, and end hold are timecoded.</li><li>The monitor shows no sudden acceleration or stop.</li><li>Movement comes from the slider, not a forced wrist.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Slider Shot: Head, Body, Tail"; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
 
@@ -149,8 +145,6 @@ Experience page. An AI-assisted desk review of the page Slider Shot: Head, Body,
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-400.webp 640w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-800.webp" alt="Licensed stock context photo related to Slider Shot: Head, Body, Tail (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Slider Shot: Head, Body, Tail. <span class="media-credit">Photo: Teardown Central · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +161,6 @@ Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/
 ## Experience note
 
 Experience note:This page draws on 4 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Slider Shot: Head, Body, Tail", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

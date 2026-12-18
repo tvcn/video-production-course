@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 related: [main.path.path-story, context.path.path-archive-doc, formats.article.format-mini-doc-5min]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
@@ -142,8 +143,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“对方在镜头前只说套话”，优先动作是“停机，改拍他正在做的事，等动作出现后再补问”，验证时看“回看素材是否有具体时间、地点和动作”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“开放问题能被现场证据支持或推翻”作为第一项，配合“**开放问题与调研**：把主题改写成一条可以回答“是、否或取决于什么”的开放问题，例如“外卖骑手在雨天如何决定接不接远单”。列出 5 个你已有的假设，再写每一条”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -173,5 +172,6 @@ source_kind: sourced
 - [S152] [International Documentary Association](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于International Documentary Association：纪录片伦理、制作与行业资源。不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
 方法说明：Dangerous Documentaries（CMSI）与 International Documentary Association 的公开资料用于核对知情同意、风险与伦理决策；不替代当地法律与机构审查。 本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果。
+
 <!-- SOURCES_END -->
 

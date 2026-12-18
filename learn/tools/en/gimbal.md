@@ -30,6 +30,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
+content_type: practical-guide
 ---
 <p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to "cancel out" an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks "balanced" and "walk" separately, by listening to the motors at power-on and walking ten metres.</p>
 <!-- DIAGRAM_START -->
@@ -159,10 +160,13 @@ Experience page. An AI-assisted desk review of the page Gimbal: Balance Before P
 <figcaption>Stock/documentary context photo, not a test of this page: Gimbal: Balance Before Power. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
 
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of "Gimbal: Balance Before Power", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.
+
 <!-- SOURCES_END -->
+

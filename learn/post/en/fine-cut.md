@@ -33,6 +33,7 @@ sources:
 - S60
 - S30
 
+content_type: practical-guide
 ---
 <p>A fine cut does three things: remove the extra half second around each shot, align action cuts, and drop reactions the performance does not need. Structural problems go back to the rough cut; do not hide them with transitions here.</p>
 <!-- DIAGRAM_START -->
@@ -107,8 +108,6 @@ Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewer
 
 <a href="../../assets/templates/fine-cut-record.en.md" download>Download the Fine Cut: Remove the Rough Edges work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each scene loses at least three specific burrs and cuts no longer bite.</li><li><strong>2.</strong> Breaths and pauses connect without a line being cut in half.</li><li><strong>3.</strong> The stranger checks the phone less, or you can name why the drag remains.</li></ul>
@@ -134,8 +133,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Cut halfway through a reach</li><li>Cut between the looker and the looked-at</li><li>Let a line tail cover the picture change</li><li>Align a door, table edge, or shoulder across the cut</li><li>Delete repeated information</li><li>Delete the full walk from sofa to door</li><li>Delete reactions that change nothing</li><li>Leave one two-second pause in every scene</li><li>Break three same-length shots in a row</li><li>After every deletion, ask what the character loses</li></ul><p>Fine-cutting is not beautifying frames; it is finding the places that are almost right. Do it ten times and you will start trusting your discomfort. After every cut, play five seconds on each side; pace lives in the relationship, not the cut point alone.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-film-editing-table-5201101743" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-table-5201101743-400.webp 640w, /assets/media/derived/photo-post-film-editing-table-5201101743-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-table-5201101743-800.webp" alt="Licensed stock context photo related to Fine Cut: Remove the Rough Edges (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Fine Cut: Remove the Rough Edges. <span class="media-credit">Photo: Marcel Oosterwijk from Amsterdam, The Netherlands · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -154,5 +151,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fine cut trims edges, not structure" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+
 <!-- SOURCES_END -->
 

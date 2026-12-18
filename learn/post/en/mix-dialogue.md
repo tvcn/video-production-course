@@ -32,6 +32,7 @@ sources: [S106, S109, S88]
 related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual-subtitles]
 test_context: "Checked by line-level intelligibility, single-variable A/B, device cross-checks and timecode records. The example is a fictional 60-second, 24 fps, 48 kHz premix; no audience data, specific software rerun or platform measurement pass is claimed."
 known_failures: "Check deliberately for flattened performance from line-by-line levelling, heavy compression, consonants masked by music or ambience, missed words on phone, harsh headphones, contradictory device results, automation following the wrong word starts, and premix peaks mistaken for delivery loudness."
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -157,8 +158,6 @@ Download the dialogue premix and device-check record. It places the reference li
 
 Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity, Natural Dynamics and Masking checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-sound-studio-n-march-2004" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-studio-n-march-2004-400.webp 640w, /assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp" alt="Licensed stock context photo related to Dialogue Mixing: Clarity, Natural Dynamics and Masking (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue Mixing: Clarity, Natural Dynamics and Masking. <span class="media-credit">Photo: Stockhausen_March_2004.jpg: Kathinka Pasveer derivative work: Shoulder-synth (talk) · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -176,5 +175,5 @@ Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity
 - [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Official entry registered on 2026-12-16. Checks Checks programme loudness and true-peak targets; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S88] [YouTube: Creator Academy](https://creatoracademy.youtube.com/). Official entry registered on 2026-12-16. Checks Checks platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20211208002848/https://creatoracademy.youtube.com/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

@@ -31,6 +31,7 @@ sources:
 - S19
 - S20
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>AI 工具不是一键出片；生成、配音、渲染和人工复核必须排成一条可追溯的链。 本页把「AI 视频工具：先看可控性」「AI 音频工具：授权与音质」「云渲染：成本与传输」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -50,7 +51,6 @@ source_kind: sourced
 
 ## 先看结论
 
-
 任务：把一条 30 秒台词、三个镜头，从生成、配音走到渲染，交出一份别人能照着复做的记录。
 
 结论：输入以「同一条提示下角色在三个镜头里保持一致」锁定；动作以「镜头运动和时长能被具体参数控制」检查；交接以「失败案例有保存，知道边界在哪里」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。
@@ -69,7 +69,6 @@ source_kind: sourced
 
 ## 怎么做
 
-
 1. 写三行条件表：角色参考图与种子、每段 10 秒共 30 秒的台词、这份项目需要的商用授权范围。
 2. 用同一提示生成三个 10 秒镜头，只记录发型、眼镜、外套颜色三项是否对得上。
 3. 只改镜头运动一个参数（固定改为横移），时长仍是 10 秒，导出两版对照。
@@ -80,7 +79,6 @@ source_kind: sourced
 顺序是先让输入可核对，再让动作可观察，最后才谈交接；反过来先追完整效果，会把单点问题误判成整条链的问题。
 
 ## 完整例子
-
 
 条件：TVCN 编写的演练，不是客户案例或实测。对象是一条 30 秒台词、三个各 10 秒的镜头，素材包按 10 GB 计；所有数字都是执行时可核对的条件，不是宣称的测量结果。
 
@@ -128,16 +126,9 @@ source_kind: sourced
 
 ## 可复用产出
 
-
 <a href="../../assets/templates/deep-ai-toolchain-record.zh.md" download>下载AI 工具链：生成、配音、渲染记录模板（Markdown）</a> 模板包含本页专属字段：角色参考图与种子、三个镜头逐项对照、10 秒时长与运动参数、30 秒台词的三处听感、10 GB 上传速率与三段耗时、商用授权书面范围。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 ## 边界
-
-- 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
-- 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
-- 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492-800.webp" alt="AI 工具链：生成、配音、渲染 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,4 +147,6 @@ source_kind: sourced
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+
 <!-- SOURCES_END -->
+

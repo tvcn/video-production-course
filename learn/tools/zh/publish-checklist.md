@@ -37,6 +37,7 @@ sources:
 - S29
 - S28
 
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -189,6 +190,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：发布前 12 项检查：别在最后一小时翻车。 <span class="media-credit">摄影：W.carter · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
 
@@ -201,4 +203,6 @@ sources:
 - [S27] [ITU-R BS.1770：响度与真峰值](https://www.itu.int/rec/R-REC-BS.1770/en) — 来源库访问日期 2026-11-27。用于核对“再查技术”中响度和真峰值测量术语；具体目标值由客户或平台书面给出。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。用于核对画面、帧率、码率和音频编码检查项；不是所有平台的统一交付标准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 来源库访问日期 2026-11-26。用于说明平台 QC 与交付要求需要按具体去处核对；Netflix 规格不直接套用于普通网络发布。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

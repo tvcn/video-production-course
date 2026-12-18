@@ -31,6 +31,7 @@ related: [tools.tutorial.subtitle-srt, tools.tutorial.sync-multicam, shoot.camer
 source_kind: sourced
 test_context: "文案与公式复算：未招募观众、未做平台上传或设备播放测试；24 字、2 秒、项目工作线 12 CPS 与修改方案均为教学假设，不是地区法规、平台规则或阅读实测。"
 known_failures: "已知失败：CPS 是平均值，不反映画面信息量、专名、数字、语言熟练度与显示设备；不同平台计数口径和时间制式可能不同，计算器的 9/15 提示不是合规认证。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -167,6 +168,7 @@ known_failures: "已知失败：CPS 是平均值，不反映画面信息量、�
 <figcaption>图库/纪实示意，不是本页实测：字幕 CPS 计算器：项目工作线不是平台规则。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -175,4 +177,6 @@ known_failures: "已知失败：CPS 是平均值，不反映画面信息量、�
 - [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ sources:
 - S34
 - S60
 - S60
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>生成代理时不要改文件名，也不要换目录结构。剪辑软件靠原名和时间码回批；改名会让回批变成手工找文件。</p>
@@ -112,8 +113,6 @@ sources:
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“代理不是交付。输出母版前确认时间线链接的是原素材”，优先动作是“按四分之一分辨率生成 ProRes Proxy。”，验证时看“代理是四分之一分辨率 ProRes Proxy”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“按四分之一分辨率生成 ProRes Proxy。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -126,8 +125,6 @@ sources:
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-2012-blackmagic-cinema-camera-back-2013-cp" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-400.webp 640w, /assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-800.webp" alt="代理生成：剪辑不卡 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -146,5 +143,6 @@ sources:
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「代理要保留原名、时间码和卷名」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「代理规格：能剪、能回套、不丢原片」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+
 <!-- SOURCES_END -->
 

@@ -31,6 +31,7 @@ sources: [S146, S151, S95, S149]
 related: [story.story.ending-choice, story.directing.ensemble-scene, shoot.camera.composition]
 test_context: "编辑复核：逐项核对同意、安全、动作任务、排练、拍摄、停止流程与剪辑因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或现场复拍。"
 known_failures: "已知限制：同意书和隐私要求随地区、平台与主体身份变化；未提供法律意见；动作任务不保证消除紧张；剪辑可能改变原意；高风险动作、未成年人与危机题材需另找专业支持。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -163,6 +164,7 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 <figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -172,4 +174,6 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 - [S149] [Austin Film Festival：Austin Film Festival](https://austinfilmfestival.com/)。官方入口登记于 2026-12-16。用于核对核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119183240/https://austinfilmfestival.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

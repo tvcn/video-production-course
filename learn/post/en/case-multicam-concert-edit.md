@@ -36,6 +36,7 @@ related:
 - tools.audio.audio-position
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 Four camera angles came from different recorders, and post has four days to bring an eighteen-minute concert film into sync and loudness compliance. The field conditions are: only four working days of post are available and no reshoots are possible. Available resources are about 22000 CNY, 4 schedule slots, 24 shots and 4 crew positions, with an 18-minute concert film and one multitrack mix project as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 24 shots, 4 checks, 4 positions, a drift within 1 frame and -16 LUF
 
 <a href="../../assets/templates/case-multicam-concert-edit-record.en.md" download>Download the Multicamera Concert Sync and Mixing Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="post-case-multicam-concert-edit-deep-check">
   <img src="/images/diagrams/en/case-multicam-concert-edit-check.svg" width="1280" height="720" alt="Multicamera Concert Sync and Mixing Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with multicamera sync and loudness compliance, and step 3 reaches multicamera drift and integrated loudness at drift within 1 frame and -16 LUFS; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-dialogue-subtext/"
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

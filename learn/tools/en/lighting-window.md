@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.location-scout, tools.capability.lto-archive, shoot.lighting.lighting-style]
 source_kind: experience
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Window light is not a fixed source; it cools, dims and moves. Lock the shooting window, then use sheer curtains, blinds or bounce to control hardness and direction. Do not mix morning and afternoon light in one scene.</p>
@@ -106,11 +107,7 @@ Conditions: Place the reflector on the shadow side
 
 <a href="../../assets/templates/lighting-window-record.en.md" download>Download the Window Light Fill: Reflector Placement work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Window light is beautiful and unstable.", with "Place the reflector on the shadow side, one meter from the face" as the first action and "The reflector sits on the shadow side, one meter away at about 45 degrees" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -121,7 +118,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The reflector sits on the shadow side, one meter away at about 45 degrees.</li><li><strong>2.</strong> Shadows lift without highlight clipping.</li><li><strong>3.</strong> Before-and-after shows more shadow detail.</li></ul>
 
 <ul><li>The reflector sits on the shadow side, one meter away at about 45 degrees.</li><li>Shadows lift without highlight clipping.</li><li>Before-and-after shows more shadow detail.</li></ul>
-
 
 > Intent split: this page covers the practical details of "Window Light Fill: Reflector Placement"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
@@ -149,8 +145,6 @@ Experience page. An AI-assisted desk review of the page Window Light Fill: Refle
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-television-camera-fortepan-60728" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-television-camera-fortepan-60728-400.webp 640w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-television-camera-fortepan-60728-800.webp" alt="Licensed stock context photo related to Window Light Fill: Reflector Placement (not a test of this page)" width="1280" height="1030" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Window Light Fill: Reflector Placement. <span class="media-credit">Photo: FOTO:Fortepan — ID 60728: Adományozó/Donor: Krantz Károly. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -167,5 +161,6 @@ Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Window Light Fill: Reflector Placement", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+
 <!-- SOURCES_END -->
 

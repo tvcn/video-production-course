@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [formats.real-estate.real-estate-video-template, formats.short-drama.short-drama-breakdown, story.screenplay.logline]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -114,8 +115,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“用广角扫楼，看不到门口的问题和动线”，优先动作是“从门口的钥匙、鞋或快递开始”，验证时看“第一拍能看出谁住进来”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“1. 先拍广角航拍：观众只看到楼，不知道谁住进来。把第一拍换成门口的一个生活问题。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六拍每一拍都能用一句话说清。”作为第一项，配合“门口问题——看到「六拍每一拍都能用一句话说清」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -125,10 +124,6 @@ source_kind: sourced
 <p>房产空间结构只回答一个现场问题：每个镜头回答哪个居住问题。能复述「门口问题—空间动线—一个功能—一个细节—光线/时间—离开」并逐条对上空间证据，才算读懂；说不出居住问题就先回到户型图，不要先开机。</p><p>适合：有真实可走通的动线、能指出具体功能细节、并能在合适时段拍到自然光的空间。不适合：只剩效果图或样板间摆设、不允许拍自然光的房源；这类素材先换成平面讲解页。</p>
 
 <p>这类片子通常 1 个拍摄日 + 1–2 个后期日：先拍「光线/时间」和「空间动线」，这两个受时段和现场清空影响，后期补不回；粗剪先排六个居住问题，配乐最后进。验收只看三件事：每个镜头是否回答一个居住问题、动线是否真的走得通、功能细节是否和「谁住进来」对得上。不要用「看着高级」当验收。</p>
-
-<ul><li>六拍每一拍都能用一句话说清。</li><li>第一拍是问题/动作，不是 logo。</li><li>每拍至少一个主镜头。</li><li>结果有前后对比或第三方。</li><li>至少拍到一个不可替代的动作。</li><li>粗剪后六拍仍完整。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-formats-uefa-euro-2020-television-studio-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-400.webp 640w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp" alt="房产空间结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,5 +142,6 @@ source_kind: sourced
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
 

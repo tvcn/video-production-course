@@ -33,6 +33,7 @@ sources:
 - S28
 test_context: "本文是交付流程与教学算例，没有真实客户文件、平台上传结果或设备实测；例子中的码率、容量和文件名均为演示设定。"
 known_failures: "平台要求会变化；编码器、素材、色彩流程、播放设备和接收方环境都可能改变结果。规格表不能替代实际文件检查。"
+content_type: practical-guide
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -174,6 +175,7 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
 <figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [发布前 12 项检查：别在最后一小时翻车](https://tools.tvcn.org/article/publish-checklist/)。
 
@@ -183,4 +185,6 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。 · 无公开快照（2026-12-16 查询）
 
 经验说明：本页把规格确认、母版、派生、实际文件检查和回执写成可复用流程。没有声称完成真实平台上传、设备测试或客户验收；示例字段必须由使用者按当前项目替换。
+
 <!-- SOURCES_END -->
+

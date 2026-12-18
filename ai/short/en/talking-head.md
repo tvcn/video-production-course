@@ -1,4 +1,7 @@
 ---
+related: [ai.short-15s.en, ai.short-beauty-product.en, ai.short-food-menu.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Talking head: clear rights first, script before avatar"
 summary: "Release criterion: permission, script length, voice, lip sync, captions and platform disclosure must all pass. A convincing likeness cannot substitute for any one of them."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/short/talking-head/"
 legacy_path: "/en/short/talking-head/"
 translation_key: "ai.short-talking-head"
 hero_eyebrow: "Short-form / Task guide"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"30–60-second 9:16 video, sentence-level audio and timing sheet, permission record, captions, cover and publishing-path record.","Time":"1–2 hours","Cost":"¥20–100 (planning range)","Level":"Beginner","Not for":"Do not impersonate a real person, celebrity or expert, or present a synthetic presenter as a genuine customer or specialist."}
-meta: ["Task guide","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Task guide","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Task conclusion: six release gates, no shortcuts
 
@@ -277,7 +280,7 @@ Reviewer/date: ____
 
 ## Page basis
 
-- Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.
+- Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.
 - License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.
 - Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.
 - Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.
@@ -300,5 +303,5 @@ Once talking-head delivery is stable, use [/en/drama/edit/](../../drama/en/edit.
 
 **参考来源**（Sources; prices and availability follow the official page.）
 
-- [HeyGen](https://www.heygen.com/)
-- [Hedra](https://www.hedra.com/)
+- [HeyGen](https://docs.heygen.com/)
+- [Hedra](https://docs.hedra.com/)

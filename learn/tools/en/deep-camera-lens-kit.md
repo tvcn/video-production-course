@@ -32,6 +32,7 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
 <p>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often. This page joins Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -46,7 +47,6 @@ source_kind: sourced
 
 ## Start with the answer
 
-
 Task: settle the camera-and-lens combination before the shoot, and leave a record another person can use to build the same framing. Conclusion: set the input with a thirty-minute 4K 25p run logging temperature or warnings, run one minimal action with rolling shutter on the railing visible and described, and judge hand-off with a before-and-after angle comparison at 4K 60p. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
@@ -59,10 +59,7 @@ Task: settle the camera-and-lens combination before the shoot, and leave a recor
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
-
 ## How to do it
-
 
 1. Record 4K 25p continuously for thirty minutes and check temperature or warnings every five minutes.
 2. Pan across a railing once and describe the rolling shutter in observable terms, for example vertical bars slanting in the middle, not a slight wobble.
@@ -72,7 +69,6 @@ This page is for creators who know the three single pages and need to join them 
 6. Archive the body, lenses, format, crop and any overheat time so the next person can build the same combination.
 
 ## Worked example
-
 
 Conditions: a TVCN exercise, not a client case or a measurement. The object is one body, one prime and one zoom, recorded at 4K 25p and 4K 60p for a continuous 30 min, with a two-metre change of position.
 
@@ -120,21 +116,14 @@ Failure contrast: if the recording stops around minute twenty at step 1, return 
 
 ## Reusable output
 
-
 <a href="../../../assets/templates/deep-camera-lens-kit-record.en.md" download>Download the Camera and lens kit: one body, three lenses record template (Markdown)</a> The template carries this page's own fields: temperature and warning times across a thirty-minute run, the observed railing description, a 25p versus 60p edge comparison, two frames two metres apart, wide-angle and backlit edge checks, and the body-lens-format configuration. Copy one per session and record only observable facts.
 
 ## Boundaries
-
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <figure data-media-id="deep-camera-lens-kit-checks">
   <img src="/images/diagrams/en/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="Camera and lens kit diagram: mount coverage, focal assignment, and weight backup.">
   <figcaption>Three camera and lens kit checks: mount and coverage, focal lengths by task, and total weight with a backup plan.</figcaption>
 </figure>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-400.webp 640w, /assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp" alt="Licensed stock context photo related to Camera and lens kit: one body, three lenses (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -154,4 +143,6 @@ Read [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-c
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

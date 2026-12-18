@@ -31,6 +31,7 @@ sources: [S98, S96]
 source_kind: sourced
 test_context: "本文是原创虚构教学流程，人物、项目、参数与结果均为演示设定；没有调用或评测具体模型，没有观众研究、真实客户或效果统计。"
 known_failures: "不同工具对参考图、角色参考和镜头参数的支持不同；种子相同也不保证跨版本一致。近景身份、复杂遮挡和连续动作可能仍需人工重绘、实拍或缩短镜头。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下人物、镜头和数值只用于演示记录方法，不是模型实测、观众测试或真实客户案例。</p>
@@ -155,6 +156,7 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 <figcaption>图库/纪实示意，不是本页实测：AI 角色与镜头一致性。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -162,4 +164,6 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 - [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

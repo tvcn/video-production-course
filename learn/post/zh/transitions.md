@@ -29,6 +29,7 @@ depth: deep
 deep_minutes: 9
 sources: [S106, S108, S111]
 related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composition]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -159,6 +160,7 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 <figcaption>图库/纪实示意，不是本页实测：转场：不是遮住时间，是交代时间。 <span class="media-credit">摄影：TaurusEmerald · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -167,4 +169,6 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 - [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

@@ -33,6 +33,7 @@ sources:
 - S52
 - S53
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Start at a fixed distance: the subject walks a straight line while you only breathe and micro-adjust the wrist. Shoot ten seconds, play back and check whether focus stays on the eye, not whether the frame is steady.</p>
@@ -109,11 +110,7 @@ Conditions: Three steps: mark the barrel
 
 <a href="../../assets/templates/follow-focus-practice-record.en.md" download>Download the Follow Focus Practice: Mark, Watch, Breathe work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "One autofocus hit is not mastery.", with "Mark one, two, and three meters." as the first action and "One, two, and three meters are marked and walked 1-2-3-2-1." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -128,8 +125,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Mark one, two, and three meters.". Record two numbers: what you need and what the gear actually gives.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-lens-helios-44-m-extension-tubes-and-hood" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-400.webp 640w, /assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-helios-44-m-extension-tubes-and-hood-800.webp" alt="Licensed stock context photo related to Follow Focus Practice: Mark, Watch, Breathe (not a test of this page)" width="1280" height="778" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -149,5 +144,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Practice not losing focus before making it pretty" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Follow focus in three steps: marks, rehearsal, edges" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
 

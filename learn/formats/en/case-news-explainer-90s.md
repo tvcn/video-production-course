@@ -36,6 +36,7 @@ related:
 - main.playbook.spine-course-5m
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 A 90-second policy film must let viewers trace eligibility, thresholds and procedure directly back to the published document. The field conditions are: only public documents and cleared assets may be used and policy wording cannot be altered. Available resources are about 9000 CNY, 2 schedule slots, 12 shots and 3 crew positions, with a 90-second explainer and one visual summary sheet as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 12 shots, 2 checks, 3 positions, a 100 percent acceptance line and 
 
 <a href="../../assets/templates/case-news-explainer-90s-record.en.md" download>Download the 90-Second Policy Explainer Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="formats-case-news-explainer-90s-deep-check">
   <img src="/images/diagrams/en/case-news-explainer-90s-check.svg" width="1280" height="720" alt="90-Second Policy Explainer Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with key numbers, eligibility and application order, and step 3 reaches figures checked against source text at 100 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-scene-object/">Obj
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

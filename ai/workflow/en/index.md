@@ -1,4 +1,7 @@
 ---
+related: [ai.workflow-team-review.en, ai.start-route.en, ai.models.en]
+price_checked: '2026-12-18'
+price_review_due: '2027-01-01'
 title: "Project, assets, versions and backup: find anything in 10 minutes"
 summary: "A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening twenty files called 'final'."
 lang: en
@@ -13,12 +16,12 @@ source_url: "https://ai.tvcn.org/en/workflow/"
 legacy_path: "/en/workflow/"
 translation_key: "ai.workflow"
 hero_eyebrow: "Fixes & delivery / Management"
-updated: "2026-11-28"
-review_due: "2027-05-28"
+updated: 2026-12-18
+review_due: '2027-06-18'
 source_kind: sourced
-last_verified: 2026-11-28
+last_verified: '2026-12-18'
 task: {"Output":"Project folder template + naming rules + version log + backup checklist.","Time":"30–60 minutes","Cost":"$0","Level":"Beginner","Not for":"Anyone making a single 15-second clip and never looking back — though you still need to store the licence."}
-meta: ["Management","TVCN AI Desk","Edited 2026-11-28"]
+meta: ["Management","TVCN AI Desk","Edited 2026-12-18"]
 ---
 ## Folder structure: seven levels, no more
 
@@ -101,7 +104,7 @@ Back up licences, invoices and chat records too. A commercial film without its l
 
 ## Page scope
 
-- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.
+- Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-12-18; prices, quotas, queues and regional availability change, so check the official page before you run.
 - Licensing: commercial terms for tools and models follow the official pages; labels such as "free / open / official" are search tags, not a licence conclusion.
 - Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.
 - Media labels: live-action samples are marked "not AI-generated"; official screenshots are marked "official public page"; unlabelled images are illustrative, not outputs from this page.

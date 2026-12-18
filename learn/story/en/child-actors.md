@@ -34,6 +34,7 @@ sources:
 - S42
 - S16
 - S16
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Put child-actor rules on the call sheet: maximum hours, breaks and meals, guardian always present, no closed room alone, no dangerous action.</p>
@@ -105,11 +106,7 @@ Conditions: With children
 
 <a href="../../assets/templates/child-actors-record.en.md" download>Download the Directing Children: Give a Task, Not a Line Reading work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A child's nod is not consent.", with "Give a concrete task and a time limit: put three things in a bag in thirty seconds" as the first action and "The child receives a concrete task and time limit, not an emotion direction" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -124,8 +121,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 ## Extend
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give a concrete task and a time limit:" and "Do not say "act natural"; state the task". Cut every explanation and ask one person to retell what the character wants.</p>
-
-
 
 <figure class="article-photo" data-media-id="photo-story-book-of-mountains-and-seas-the-studebaker-theater" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-400.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp" alt="Licensed stock context photo related to Directing Children: Give a Task, Not a Line Reading (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -144,5 +139,6 @@ Read [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) upstr
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect rest and guardianship before performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

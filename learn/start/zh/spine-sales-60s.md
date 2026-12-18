@@ -27,12 +27,11 @@ depth: deep
 deep_minutes: 9
 sources: [S97, S100, S102]
 related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, formats.ad.product-ad, tools.calculator.subtitle-cps]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 名主播 + 1 名剪辑，1 件保温杯，1 天直播回放，60 秒竖版带货短片，6 段 5+10+15+15+10+5 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
-
 
 <!-- DIAGRAM_START -->
 
@@ -209,8 +208,6 @@ related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, format
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“直播原话只说「今天价」没有写期限”，优先动作是“在字幕补当天页面可核对的条件或删掉价格段”，验证时看“价格与条件同屏且能指到当天页面”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“失败现象：S05 价格句没有期限与数量条件，观众会理解成长期有效。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 5+10+15+15+10+5 秒相加为 60 秒”作为第一项，配合“第 1 天上午回看直播回放，把「6 小时保温」 Demonstration 和原话时间码标出来，列出 12 条候选切片。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -247,4 +244,6 @@ related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, format
 - [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

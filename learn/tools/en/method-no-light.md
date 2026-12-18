@@ -30,6 +30,7 @@ deep_minutes: 9
 sources: [S100, S101, S105]
 related: [main.method.method-no-script, main.method.method-one-location, context.history.16mm]
 source_kind: sourced
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -148,8 +149,6 @@ Download the [no-light three-position record sheet (Markdown)](../../../assets/t
 - White paper and walls are not guaranteed neutral. Flicker and heat from phone lights and practicals vary with the device, shutter and recording mode.
 - Final acceptance uses the project's exposure intention, acceptable highlight and shadow detail, location sound and the actual delivery image. Use appropriate metering or complex lighting methods when precision is required.
 
-
-
 <figure class="article-photo" data-media-id="photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-400.webp 640w, /assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-800.webp" alt="Licensed stock context photo related to You Have No Lights (not a test of this page)" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Have No Lights. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,5 +161,5 @@ Download the [no-light three-position record sheet (Markdown)](../../../assets/t
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

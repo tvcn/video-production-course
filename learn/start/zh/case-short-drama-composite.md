@@ -31,6 +31,7 @@ sources: [S100, S105, S101]
 source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型竖屏短剧项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏点不明、道具状态跳变和局部雨效打滑都会破坏可修复性。教学安全区不替代发布账号的当前预览。"
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型竖屏短剧项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>
@@ -178,6 +179,7 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
 <figcaption>图库/纪实示意，不是本页实测：短剧案例：三天的钩子与代价。 <span class="media-credit">摄影：Ocean Observatories Initiative · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -186,4 +188,6 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
 - [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

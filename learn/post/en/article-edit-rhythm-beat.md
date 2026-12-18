@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: when cutting a 60-second film, plan shots in 3- and 6-second units, lock ten main cut points first, then check where a 6-second hold beats a 3-second cut.</p>
@@ -72,8 +73,6 @@ Conditions: 60 seconds, ten 6-second units, at most twenty short cuts. Recalc: 6
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the 60-second rhythm piece 4 shots in a row run only 1.5 seconds", with "Cutting too fast to see action" as the first action and "Merge into two 3-second shots or one 6-second hold" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Axis flips between shots; Cause: Subjects face opposite directions; Fix: Add one neutral shot or move the cut.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "60 seconds split into ten 6-second units with ten main cuts" and note the date, conditions and observed result while running "Split 60 seconds into ten 6-second units, write the one piece of information each unit delivers and lock ten main cuts.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Axis flips between shots; Cause: S
 | Observed result | 60 seconds split into ten 6-second units with ten main cuts |
 | Failure condition | Symptom: Axis flips between shots; Cause: Subjects face opposite directions; Fix: Add one neutral shot or move the cut. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-resolution-hire-production-equipment-rental-agency-q" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-resolution-hire-production-equipment-rental-agency-q-400.webp 640w, /assets/media/derived/photo-post-resolution-hire-production-equipment-rental-agency-q-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-resolution-hire-production-equipment-rental-agency-q-800.webp" alt="Licensed stock context photo related to Editing rhythm: placing cuts on 3-second and 6-second breathing points (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Editing rhythm: placing cuts on 3-second and 6-second breathing points. <span class="media-credit">Photo: Resolution hire · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Axis flips between shots; Cause: S
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

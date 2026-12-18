@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
+content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew, A 6 + 1 + 3 day: a one-hour meal within six hours, a 15-minute break every three afternoon hours and two fixed times on the call sheet instead of pushing through. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: ten-hour call, 6 + 1 + 3 split, two 15-minute afternoon breaks. Reca
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew step 1: Set call time: budget eight net shooting hours plus one hour meal and drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set call time: budget eight net shooting hours plus one hour meal and one hour moves and wrap, write a ten-hour call and place the meal at hour five after call." and note the date, conditions and observed result while running "Set call time: budget eight net shooting hours plus one hour meal and one hour moves and wrap, write a ten-hour call and place the meal at h". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+
