@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-podcast-vertical
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：播客视频化与竖屏切片"
 summary: "教学演练，非真实节目记录：1 期 60 分钟播客剪出 8 条竖屏切片，练习选段、独立音频、安全区构图与字幕校对。"
@@ -86,9 +86,8 @@ source_kind: sourced
 - [ ] 音频独立录制，无明显口型偏移。
 - [ ] 导出前静音看一遍、外放听一遍。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -96,4 +95,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

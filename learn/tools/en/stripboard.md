@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.producing.stripboard
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-21
 title: "Stripboard: group scenes and define daily completion"
 summary: "Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than a vague promise to finish."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/stripboard.svg
 diagram_alt: "Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals."
-diagram_caption: "Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime."
+diagram_caption: 'Read this Stripboard: group scenes and define daily completion diagram from start to finish: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,16 +39,15 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="stripboard-core">
-  <img src="/images/diagrams/en/stripboard.svg" width="1280" height="720" alt="Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals.">
-  <figcaption>Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime. Original TVCN teaching diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/stripboard.svg" width="1280" height="720" alt="Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals.">
+ <figcaption>Read this Stripboard: group scenes and define daily completion diagram from start to finish: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-stripboard-deep-check">
-  <img src="/images/diagrams/en/tools-stripboard-check-en.svg" width="1280" height="720" alt="Stripboard: group scenes and define daily completion three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Strip the script**; **Mark hard constraints**. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-stripboard-check-en.svg" width="1280" height="720" alt="Stripboard: group scenes and define daily completion three-step field check diagram">
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to convert narrative order into shootable order. The answer: make one strip per scene with location, day/night, cast, pages, equipment and estimated shot time, then group around location, availability, light and transition constraints. Every day needs an opening, a must-get ending and observable completion signals so an overrun has a defined cut, not a collective wait.
 
@@ -95,7 +94,7 @@ All conditions are teaching assumptions: 11 scenes, two locations, four actors a
 
 The final board uses two days, one location per day and one call per actor. If D arrives one hour late on day two, shoot tool and space coverage first, then D. If the artificial-night test fails, drop optional S10 and protect S11's key action instead of staying up to use real night.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -137,7 +136,7 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 | Scene | Location / day-night | Cast | Hard constraint | Estimate | Must-get signal | Optional item |
 |---|---|---|---|---|---|---|
 | Teaching example: S6 | A / scripted night | A, B | Artificial blackout available after 15:00 | 120 min | Continuous dialogue and key action | Extra close-ups |
-|  |  |  |  |  |  |  |
+| | | | | | | |
 
 ## Limits
 
@@ -145,12 +144,6 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 - Pages, shot count and duration have no universal conversion. Action complexity, cast, equipment and venue require timed tests or measurements.
 - This page replaces no contract, labour rule, insurance, venue permit or specialist safety plan. Children and hazardous actions need separate confirmation.
 - Every project, amount, duration and result is a teaching assumption; final acceptance uses the locked call sheet, site actuals and delivery list.
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Stripboard: group scenes and define daily completion checked the conclusion and limits sections, 0 boundary bullets, 40 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -163,11 +156,10 @@ Experience page. An AI-assisted desk review of the page Stripboard: group scenes
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

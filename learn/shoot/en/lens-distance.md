@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.lens-distance
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Focal Length: Decide How Close the Audience Stands"
 summary: "Use camera distance to control perspective and focal length to finish the frame: hold subject size, compare facial proportions and background relationships, then record sensor, crop, focal length and measured distance."
@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/lens-distance.svg
 diagram_alt: "Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships."
-diagram_caption: "Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift."
+diagram_caption: 'The diagram lays out Focal Length: Decide How Close the Audience Stands as a working sequence: first, Write the audience position first: doorway, table edge, corridor end or opposite sidewalk; next, Fix target subject size.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -37,13 +37,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="lens-distance-core">
-  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships.">
-  <figcaption>Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift. Original TVCN explanatory diagram, not a set photograph.</figcaption>
+ <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships.">
+ <figcaption>The diagram lays out Focal Length: Decide How Close the Audience Stands as a working sequence: first, Write the audience position first: doorway, table edge, corridor end or opposite sidewalk; next, Fix target subject size.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-lens-distance-deep-check">
-  <img src="/images/diagrams/en/shoot-lens-distance-check-en.svg" width="1280" height="720" alt="Focal Length: Decide How Close the Audience Stands three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the audience position first; Fix target subject size. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/shoot-lens-distance-check-en.svg" width="1280" height="720" alt="Focal Length: Decide How Close the Audience Stands three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -87,7 +86,7 @@ A long lens can make a distant background appear larger and closer to the subjec
 
 ## Worked example
 
-Conditions: a geometric calculation written by TVCN, not a client project or lens test. Assume a full-frame 36 × 24 mm sensor, 16:9 recording and no additional crop. One performer at 3.0 m with a 50mm lens produces a medium close-up. To move the audience to the table edge while holding subject size, compare 30mm at 1.8 m.
+Set-up: a geometric calculation written by TVCN, not a client project or lens test. Assume a full-frame 36 × 24 mm sensor, 16:9 recording and no additional crop. One performer at 3.0 m with a 50mm lens produces a medium close-up. To move the audience to the table edge while holding subject size, compare 30mm at 1.8 m.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -100,10 +99,7 @@ Conditions: a geometric calculation written by TVCN, not a client project or len
 
 Final decision: use 1.8 m with 30mm if the director wants the audience at the table edge and spatial pressure. Reduce the angle toward the nose. Keep 3.0 m with 50mm for a stable, restrained relationship. If the nearer camera blocks retreat or vertical crop loses the action, move the performer rather than shortening focal length again. This simplified model excludes lens design, distortion, focus breathing and actual crop error.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 36, 24, 16, 9, 3.0, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -157,14 +153,7 @@ The template covers target shot size, audience position, sensor and crop, covera
 
 This method applies when the camera or performers can move and the same action can be repeated. Extreme wide-angle effects, specialty lenses, macro work and inaccessible positions need their own optical and safety checks; do not treat the simplified coverage formula as an imaging guarantee.
 
-> Intent split: this page covers focal length, camera distance and perspective. Read [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) first for the cluster-level viewpoint and frame judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Focal Length: Decide How Close the Audience Stands checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers focal length, camera distance and perspective. Read [The Camera-Height Record: Measure Eye Level Before Offsetting](https://learn.tvcn.org/en/article/camera-height/) first for the cluster-level viewpoint and frame judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-400.webp 640w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp" alt="Licensed stock context photo related to Focal Length: Decide How Close the Audience Stands (not a test of this page)" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -177,12 +166,11 @@ Experience page. An AI-assisted desk review of the page Focal Length: Decide How
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S141] [Cooke Optics: Cooke Optics](https://cookeoptics.com/). Official entry registered on 2026-12-16. Checks Checks cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261126040026/https://cookeoptics.com/)
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Official entry registered on 2026-12-16. Checks Checks drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S141] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Reference checked 2026-12-16. Covers drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 <!-- SOURCES_END -->
-

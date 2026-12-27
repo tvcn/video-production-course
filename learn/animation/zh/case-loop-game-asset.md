@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-loop-game-asset-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：8 帧、128×128、3fps、循环 3 秒内。复算：8 帧 ÷ 3fps ≈ 2.67 秒；8 列 × 128 像素 = 1024 像素宽，精灵图为 1024×128；另导出 64×64 共 2 档，包内文件 4 个。复测：引擎里连续播放 10 次循环，首尾位移差不超过 1 像素。
+设定：8 帧、128×128、3fps、循环 3 秒内。复算：8 帧 ÷ 3fps ≈ 2.67 秒；8 列 × 128 像素 = 1024 像素宽，精灵图为 1024×128；另导出 64×64 共 2 档，包内文件 4 个。复测：引擎里连续播放 10 次循环，首尾位移差不超过 1 像素。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 8 帧循环游戏道具播放时有跳动 | 第 8 帧与第 1 帧中心点差 3 像素 | 叠影检查并回调第 8 帧到 1 像素内 |
@@ -66,20 +66,15 @@ content_type: practical-guide
 | 透明背景出现白边 | 导出时开了白色蒙版 | 关闭蒙版并检查 alpha 通道 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：循环停顿 2 帧；原因：时间线末帧被延长；修复：把末帧时长改回 1/3 秒并重导。
 - 症状：道具旋转方向反了；原因：关键帧顺序倒置；修复：反转 8 帧顺序后重新检查中心点。
 - 症状：精灵图少 1 帧；原因：第 1 帧与透明边距合并；修复：重导并核对 8 列全部非空。
 
 <figure data-media-id="animation-case-loop-game-asset-deep-check">
   <img src="/images/diagrams/zh/animation-case-loop-game-asset-check-zh.svg" width="1280" height="720" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“8 帧循环游戏道具播放时有跳动”，优先动作是“第 8 帧与第 1 帧中心点差 3 像素”，验证时看“叠影检查并回调第 8 帧到 1 像素内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“8 帧循环在 3 秒内完成，实测约 2.67 秒”作为第一项，配合“先在 128×128 画布上画出 8 个关键姿势，标出道具中心点和旋转轴。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 8 帧循环在 3 秒内完成，实测约 2.67 秒
@@ -91,29 +86,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../path-2d-short/">7 天 2D 短片学习路径</a> · <a href="../path-3d-shot/">5 天 3D 单镜头学习路径</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 8 帧循环、128×128 画布（确认方式：精灵图按 8 列排布） |
-| 设备与环境 | 先在 128×128 画布上画出 8 个关键姿势 |
-| 观测结果 | 8 帧循环在 3 秒内完成，实测约 2.67 秒 |
-| 失效条件 | 症状：循环停顿 2 帧；原因：时间线末帧被延长；修复：把末帧时长改回 1/3 秒并重导。 |
-
-<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：8 帧循环游戏道具的 24fps 交付。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-animation-storyboard-in-belau-national-museum" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-400.webp 640w, /assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：8 帧循环游戏道具的 24fps 交付。 <span class="media-credit">摄影：Zykasaa · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《案例拆解：8 帧循环游戏道具的 24fps 交付》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
 
 <!-- SOURCES_END -->
-

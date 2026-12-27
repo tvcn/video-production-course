@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-one-location"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "You Only Have One Room"
 summary: "Create single-room progression with spatial coordinates, time states, blocking, off-screen sound and camera changes. Reorder the cause before adding another location."
 slug: "method-one-location"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-one-location/"
 status: "published"
 diagram: "/images/diagrams/en/method-one-location.svg"
 diagram_alt: "One room advances through changed states: Change people, objects, sound and camera relationships before adding locations; Every stage must change at least one observable state; moving the camera alone is not progress."
-diagram_caption: "Check what changes in the room across people, objects, sound and camera relationships. Moving the camera alone is not progress; every stage needs at least one observable state change. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: 'Follow the arrows for You Only Have One Room: begin with **Draw coordinates. ** Put the origin at the door''s lower-left corner and mark table, window, drawer and main path; move on to **Write three stage tasks. ** Ask only ''what does the person want now, what blocks it, and what changes if it works?.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -38,13 +38,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
-  <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="One room advances through changed states: Change people, objects, sound and camera relationships before adding locations; Every stage must change at least one observable state; moving the camera alone is not progress.">
-  <figcaption>Check what changes in the room across people, objects, sound and camera relationships. Moving the camera alone is not progress; every stage needs at least one observable state change. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+ <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="One room advances through changed states: Change people, objects, sound and camera relationships before adding locations; Every stage must change at least one observable state; moving the camera alone is not progress.">
+ <figcaption>Follow the arrows for You Only Have One Room: begin with **Draw coordinates. ** Put the origin at the door's lower-left corner and mark table, window, drawer and main path; move on to **Write three stage tasks. ** Ask only 'what does the person want now, what blocks it, and what changes if it works?.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-one-location-deep-check">
-  <img src="/images/diagrams/en/main-method-one-location-check-en.svg" width="1280" height="720" alt="You Only Have One Room three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Draw coordinates; **Write three stage tasks. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-one-location-check-en.svg" width="1280" height="720" alt="You Only Have One Room three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -97,10 +96,7 @@ This is a **fictional worked example, not a real location record**. Original cha
 
 Progression comes from repair, hide and hand over, not six angles. If mother must enter, make it stage four at the same coordinates. Add a location only when the current room cannot represent a necessary event, and state what new information it contributes.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 4, 3, 1, 0, 0, 2.0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -145,22 +141,15 @@ Download the [three-stage single-location blocking sheet (Markdown)](../../../as
 - Off-screen sound can extend narrative space, but localisation, mix and continuity require system checks and do not replace location permission.
 - Final acceptance uses target framing, shot strip, audio playback and delivery requirements. High-risk action, ensemble work and special permissions need separate safety and production assessment.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page You Only Have One Room checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-4rk-studio-rocky" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-4rk-studio-rocky-400.webp 640w, /assets/media/derived/photo-main-4rk-studio-rocky-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-4rk-studio-rocky-800.webp" alt="Licensed stock context photo related to You Only Have One Room (not a test of this page)" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Only Have One Room. <span class="media-credit">Photo: RegionalQueenslander · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

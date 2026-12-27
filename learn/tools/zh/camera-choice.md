@@ -47,7 +47,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
   <img src="/images/diagrams/zh/deep-camera-lens-kit.svg" width="1280" height="720" alt="相机选择与机身镜头组合六项约束的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-camera-lens-kit/">机身与镜头组合</a>的六项约束：看交付、时长、机动性、镜头、供电存储和预算是否先于品牌被确认，再回本页核三道门槛；先比品牌会让选择无法复盘。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-camera-lens-kit/">机身与镜头组合</a>的六项约束：看交付、时长、机动性、镜头、供电存储和预算是否先于品牌被确认，再回本页核三道门槛；先比品牌会让选择无法复盘。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -93,7 +93,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：教学设定为 4K25、10-bit、4:2:2 访谈交付，单条最长 90 分钟，全天计划录制 6 小时，需手持约 2 小时，已有两支镜头，预算上限为 100 个成本单位。成本单位只用于相对比较，不对应货币或真实报价；三个候选机及测试结果均为虚构。
+设定：教学设定为 4K25、10-bit、4:2:2 访谈交付，单条最长 90 分钟，全天计划录制 6 小时，需手持约 2 小时，已有两支镜头，预算上限为 100 个成本单位。成本单位只用于相对比较，不对应货币或真实报价；三个候选机及测试结果均为虚构。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -107,10 +107,7 @@ content_type: practical-guide
 
 最终决定是租候选 A 完成项目，不直接购买。若交付改为 4K60，必须重开格式、散热、媒体和预算条件；若需要全天 12 小时采访，必须重新验证供电与散热；若已有镜头卡口不匹配，应把转接或换镜头成本计入系统，而不是只看机身。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5、10、4、2、2、90 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -161,11 +158,7 @@ content_type: practical-guide
 - 标称续航、连续录制时间和散热表现依赖温度、模式、配件和固件；公开规格不能替代完整拍摄日。
 - 二手快门数只是信息之一，不能证明传感器、卡口、接口或录制链路健康。最终以验机、实际文件、维修条款和目标观看链路验收。
 
-> 意图分工：本页负责「相机选型与完整拍摄系统验收」的具体执行；同集群先读 [购买相机：先定预算，再定机身](https://tools.tvcn.org/article/buy-camera-budget/) 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「相机选型与完整拍摄系统验收」的具体执行；同集群先读 [购买相机：先定预算，再定机身](https://learn.tvcn.org/article/buy-camera-budget/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -177,18 +170,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：F123 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流；不是通用品牌排名。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对具体型号的公开录制格式、帧率与许可证限制；不构成本页实测或购买建议。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。 · 无公开快照（2026-12-16 查询）
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。
 - [ARRI：AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — 2026-11-28 访问。用于区分传感器模式、录制格式与发行格式，并说明传感器模式会影响镜头覆盖和记录数据率。
 
-经验说明：本页使用公开规格作为筛选依据，用教学例子演示计算和淘汰流程。没有候选机实测、客户案例或真实价格；最终以实际录制文件、完整拍摄日和项目交付规范为准。
-
 <!-- SOURCES_END -->
-

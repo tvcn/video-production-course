@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.sound.dual-system-sound
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Dual-System Sound: Slate and Timecode'
 summary: Sync dual-system sound with a clap or timecode. With neither, post is guessing.
 slug: dual-system-sound
@@ -16,9 +16,7 @@ canonical_path: /en/article/dual-system-sound/
 status: published
 diagram: /images/diagrams/en/dual-system-sound.svg
 diagram_alt: 'Structure diagram for Dual-System Sound: Slate and Timecode.'
-diagram_caption: Watch "Clap three times at the head so camera" and "Jam timecode
-  or announce the scene and take"; judge whether highlights, skin and sound survive
-  together.
+diagram_caption: 'Follow the arrows for Dual-System Sound: Slate and Timecode: begin with Set the recorder to 48 kHz / 24 bit and keep the original WAV; move on to Jam timecode once before roll so camera and recorder show the same frame.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,67 +37,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="dual-system-sound-core">
-  <img src="/images/diagrams/en/dual-system-sound.svg" alt="Structure diagram for Dual-System Sound: Slate and Timecode.">
-  <figcaption>Watch "Clap three times at the head so camera" and "Jam timecode or announce the scene and take"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/dual-system-sound.svg" alt="Structure diagram for Dual-System Sound: Slate and Timecode.">
+ <figcaption>Follow the arrows for Dual-System Sound: Slate and Timecode: begin with Set the recorder to 48 kHz / 24 bit and keep the original WAV; move on to Jam timecode once before roll so camera and recorder show the same frame.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-sound-rig-core">
-  <img src="/images/diagrams/en/deep-sound-rig.svg" width="1280" height="720" alt="Comparison diagram of Dual-System Sound: Slate and Timecode and Sound rig: dual system, wireless, boom.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-sound-rig/">Sound rig: dual system, wireless, boom</a>: see how dual-system and wireless backup are recorded together, then verify here whether your sync is a clap or timecode; without either, post can only guess.</figcaption>
+ <img src="/images/diagrams/en/deep-sound-rig.svg" width="1280" height="720" alt="Comparison diagram of Dual-System Sound: Slate and Timecode and Sound rig: dual system, wireless, boom.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-sound-rig/">Sound rig: dual system, wireless, boom</a>: see how dual-system and wireless backup are recorded together, then verify here whether your sync is a clap or timecode; without either, post can only guess.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set
+<p><strong>Sync dual-system sound with a clap or timecode. With neither, post is guessing.</strong></p>
 
-Conclusion:Sync dual-system sound with a clap or timecode. With neither, post is guessing.
+## Dual system records scratch and clean sound
 
-<p><strong>Dual system records scratch and clean sound</strong></p>
 <p>Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Clap three times at the head, or sync the recorder to timecode | Dual system is not "two copies of sound." If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set |
-| Field conditions | Field practice: Clap three times at the head so camera and recorder both capture it | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Dual system is not "two copies of sound." If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set.</p>
+<ul><li>Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it</li></ul>
 
-## Do this
-
-<p>Two audio files are not automatically in sync. Set the recorder to 48 kHz / 24 bit, jam timecode once, clap 3 times, announce the scene and take, then check 3 lip-sync points across a 30-minute take.</p>
+## How to do it
 
 <ol><li>Set the recorder to 48 kHz / 24 bit and keep the original WAV</li><li>Jam timecode once before roll so camera and recorder show the same frame</li><li>Clap 3 times at the head of every take for both camera and recorder</li><li>Announce the scene and take once at the end of every run</li><li>Sync on the clap frame first and verify against timecode</li><li>Play the full 30 minutes and check lip-sync at 3 points</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 2 cameras and 1 recorder at 48 kHz / 24 bit WAV, 3 claps, 0 frames of timecode difference and 3 lip-sync checks across a 30-minute take, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Set the recorder to 48 kHz / 24 bit and keep the original WAV | 2 settings correct with 0 noise reduction or compression on location |
-| 2 | Jam timecode once before roll so camera and recorder show the same frame | 2 devices differ by 0 frames |
-| 3 | Clap 3 times at the head of every take for both camera and recorder | 3 claps visible and audible with 0 takes missing a mark |
-| 4 | Announce the scene and take once at the end of every run | 2 identifiers land on the audio tail with 0 guessing |
-| 5 | Sync on the clap frame first and verify against timecode | 2 alignment methods differ by at most 1 frame |
-| 6 | Play the full 30 minutes and check lip-sync at 3 points | 3 points show 0 drift with no growing offset |
-
-Failure contrast: if step 3 skips the clap and there is no timecode, waveform alignment drifts further over 30 minutes. Add 3 claps and jam timecode once, then realign and check 3 points again.
-Final decision: 48 kHz / 24 bit, 3 claps, 0 frames of timecode difference and 0 drift at 3 points over 30 minutes; monitor the lav mic on location before relying on post.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 1, 48, 24, 3, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Dual system is not "two copies of sound." If the lav is misplaced or gain is wrong, the clean track is also ruined | Clap three times at the head so camera and recorder both capture it | Jam timecode or announce the scene and take at the end of each run | Every take starts with three claps visible and audible. |
-| Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it | Sync on the clap frame or timecode in post, then check each take for drift | Check 1 is only staged ("Every take starts with three claps visible and audible | Timecode or slate notes are complete enough for post to match audio by scene |
-| Sync dual-system sound with a clap or timecode. | Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it | After sync, playback stays in lip-sync from head to tail. |
+<p>Teaching run, not field evidence: take a small test job through "Dual-System Sound: Slate and Timecode" in 3 moves — Set the recorder to 48 kHz / 24 bit and keep the original WAV; Jam timecode once before roll so camera and recorder show the same frame; Clap 3 times at the head of every take for both camera and recorder. After export, confirm Every take starts with three claps visible and audible. If this misses on "Dual-System Sound: Slate and Timecode", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -111,15 +78,12 @@ Final decision: 48 kHz / 24 bit, 3 claps, 0 frames of timecode difference and 0 
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every take starts with three claps visible and audible.</li><li><strong>2.</strong> Timecode or slate notes are complete enough for post to match audio by scene.</li><li><strong>3.</strong> After sync, playback stays in lip-sync from head to tail.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Every take starts with three claps visible and audible. | Pass / fail, with date |
+| Check 2 | Timecode or slate notes are complete enough for post to match audio by scene. | Pass / fail, with date |
+| Check 3 | After sync, playback stays in lip-sync from head to tail. | Pass / fail, with date |
 
-<ul><li>Every take starts with three claps visible and audible.</li><li>Timecode or slate notes are complete enough for post to match audio by scene.</li><li>After sync, playback stays in lip-sync from head to tail.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Clap three times at the head so camera". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> The real cost of dual-system sound is not the recorder; it is sync. If sync is wrong, the sound does not count.</p>
 ### Shoot three things before syncing
@@ -145,12 +109,9 @@ Final decision: 48 kHz / 24 bit, 3 claps, 0 frames of timecode difference and 0 
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) sideways.
-
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dual system records scratch and clean sound" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terminology and method against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->
-

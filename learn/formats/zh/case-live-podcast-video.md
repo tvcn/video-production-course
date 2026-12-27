@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-live-podcast-video-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：60 分钟、3 机位、2 路麦、每 15 秒切 1 次。复算：60 分钟 × 60 秒 = 3600 秒；3600 ÷ 15 秒 = 240 次切换；2 路麦加 1 路备份共 3 条录音轨；试录 1 分钟为直播前 15 分钟开始。复测：试录回放 3 机画面与 2 路声音口型误差不超过 2 帧。
+设定：60 分钟、3 机位、2 路麦、每 15 秒切 1 次。复算：60 分钟 × 60 秒 = 3600 秒；3600 ÷ 15 秒 = 240 次切换；2 路麦加 1 路备份共 3 条录音轨；试录 1 分钟为直播前 15 分钟开始。复测：试录回放 3 机画面与 2 路声音口型误差不超过 2 帧。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 60 分钟直播播客视频化试录发现 1 路麦克风没声 | 电池未开 | 换电池并回放 30 秒确认波形有跳动 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 直播中相机过热关机 | 连续录 60 分钟未留散热 | 给相机留出风口并准备 1 台备用机 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。
 - 症状：直播画面卡顿；原因：推流码率设得过高；修复：按上行速度降到 6 Mbps 并复测。
 - 症状：主持人出画；原因：中近景留边不足；修复：把机位后移 20 厘米留出头顶空间。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“60 分钟直播播客视频化试录发现 1 路麦克风没声”，优先动作是“电池未开”，验证时看“换电池并回放 30 秒确认波形有跳动”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“3 机位分工明确：1 全景加 2 特写，全部 25fps”作为第一项，配合“机位 1 拍双人全景，机位 2 拍主持人 A 中近景，机位 3 拍主持人 B 中近景，三机统一 25fps。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 3 机位分工明确：1 全景加 2 特写，全部 25fps
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-tutorial-series/">案例拆解：5 集×3 分钟教程系列的结构与交付</a> · <a href="../case-sports-highlight/">案例拆解：90 秒体育集锦的 6 段节奏与素材管理</a>
-<p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 2 位主持人、60 分钟、3 机位（确认方式：机位表与切换表） |
-| 设备与环境 | 机位 1 拍双人全景 |
-| 观测结果 | 3 机位分工明确：1 全景加 2 特写，全部 25fps |
-| 失效条件 | 症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。 |
-
-<figure class="article-photo" data-media-id="photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-400.webp 640w, /assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713-800.webp" alt="案例拆解：60 分钟直播播客视频化的 3 机位方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：60 分钟直播播客视频化的 3 机位方案。 <span class="media-credit">摄影：Frans Berkelaar · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-formats-panorama-of-an-imax-15-70-mm-film-projector" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-400.webp 640w, /assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-800.webp" alt="案例拆解：60 分钟直播播客视频化的 3 机位方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="607" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：60 分钟直播播客视频化的 3 机位方案。 <span class="media-credit">摄影：DiscoA340 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《案例拆解：60 分钟直播播客视频化的 3 机位方案》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
 
 <!-- SOURCES_END -->
-

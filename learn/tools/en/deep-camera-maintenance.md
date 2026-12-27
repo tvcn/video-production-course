@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.deep-camera-maintenance
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Gear Maintenance: Before Call, After Wrap, In Storage'
 summary: 'Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.'
 slug: deep-camera-maintenance
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-camera-maintenance/
 status: published
 diagram: /images/diagrams/en/deep-camera-maintenance.svg
 diagram_alt: 'Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.'
-diagram_caption: 'Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.'
+diagram_caption: 'The diagram lays out Gear Maintenance: Before Call, After Wrap, In Storage as a working sequence: first, Ten checks before call: mount, sensor dust, front and rear lens groups, battery voltage, card space, firmware, record test, timecode, vents; next, Three things after wrap: blow the sensor and lens, wipe salt or rain off the body, let the body cool ten minutes before packing.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,66 +38,35 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-camera-maintenance-core">
-  <img src="/images/diagrams/en/deep-camera-maintenance.svg" alt="Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.">
-  <figcaption>Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.</figcaption>
+ <img src="/images/diagrams/en/deep-camera-maintenance.svg" alt="Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.">
+ <figcaption>The diagram lays out Gear Maintenance: Before Call, After Wrap, In Storage as a working sequence: first, Ten checks before call: mount, sensor dust, front and rear lens groups, battery voltage, card space, firmware, record test, timecode, vents; next, Three things after wrap: blow the sensor and lens, wipe salt or rain off the body, let the body cool ten minutes before packing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="dit-data-handoff-core">
-  <img src="/images/diagrams/en/dit-data-handoff.svg" width="1280" height="720" alt="Comparison diagram of three maintenance checkpoints and five DIT handoff steps.">
-  <figcaption>Compare the five DIT handoff steps in <a href="https://post.tvcn.org/en/article/dit-data-handoff/">DIT Data Handoff</a>: check whether before-call, after-wrap and storage each leave an inspectable handoff, then verify cleaning, cooling and logs here; cleaned gear is not a maintenance record.</figcaption>
+ <img src="/images/diagrams/en/dit-data-handoff.svg" width="1280" height="720" alt="Comparison diagram of three maintenance checkpoints and five DIT handoff steps.">
+ <figcaption>Compare the five DIT handoff steps in <a href="https://learn.tvcn.org/en/article/dit-data-handoff/">DIT Data Handoff</a>: check whether before-call, after-wrap and storage each leave an inspectable handoff, then verify cleaning, cooling and logs here; cleaned gear is not a maintenance record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start
+<p><strong>Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.</strong></p>
 
-Conclusion:Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start. The team wipes the lens with a shirttail, swaps a battery and keeps shooting. Three months later the mount fails completely; the repair quote is close to half the used price.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Mount and lens seat:</strong> does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it.</li><li><strong>Sensor:</strong> shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor.</li><li><strong>Battery:</strong> a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing.</li><li><strong>Firmware and storage:</strong> firmware version, card health and dropped frames; do not discover a card error on set.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Ten checks before call: mount, sensor dust, front and rear lens groups, battery voltage, card space, firmware, record test, timecode, vents, strap lugs.</li><li>Three things after wrap: blow the sensor and lens, wipe salt or rain off the body, let the body cool ten minutes before packing.</li><li>Store batteries at 40–60%, not full; run a full charge-discharge every three months and log health.</li><li>Use a dry cabinet at 40–50% humidity; keep lens and body separate, cap the mount, do not seal in a plastic bag.</li><li>Keep a maintenance log: date, project, problem found, action, next check. The log travels with the body, not with the person.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This covers digital bodies, lenses, batteries and cards. It does not replace manufacturer service and is not for film or vintage mechanical cameras. If you are not confident with sensor cleaning, do not try it; a sensor costs far more than a cleaning. A body that has been wet or dropped goes straight to repair; do not power it on to test |
-| Field conditions | Field practice: Mount and lens seat: does the lens wobble up and down after mounting | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This covers digital bodies, lenses, batteries and cards. It does not replace manufacturer service and is not for film or vintage mechanical cameras. If you are not confident with sensor cleaning, do not try it; a sensor costs far more than a cleaning. A body that has been wet or dropped goes straight to repair; do not power it on to test.</p>
-
-## Do this
-
-Mount and lens seat: does the lens wobble up and down after mounting
-
-## Worked example
-
-Conditions: Most gear failures are not sudden.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it | The ten pre-call checks fit on one sheet and take under five minutes |
-| 2 | Sensor: shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor | The sensor dust test is logged, with the last cleaning date |
-| 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded. |
-| 4 | Firmware and storage: firmware version, card health and dropped frames; do not discover a card error on set | Body, lens and cards have unique IDs that match the maintenance log |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 16, 3, 20, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This covers digital bodies, lenses, batteries and cards. | Mount and lens seat: does the lens wobble up and down after mounting | Sensor: shoot a white wall at f/16 and look for fixed spots | The ten pre-call checks fit on one sheet and take under five minutes |
-| This covers digital bodies, lenses, batteries and cards. | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Wiping a lens with a shirttail: fibres and sand leave fine scratches | The sensor dust test is logged, with the last cleaning date |
-| Most gear failures are not sudden. | A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start | No cleaning after the coast: salt stays on the mount and screws and starts corroding within weeks | Batteries are stored at 40–60%, with health recorded. |
 
 ## Failure and fix
 
@@ -109,11 +78,15 @@ Conditions: Most gear failures are not sudden.
 
 ## Check
 
-<ul><li>The ten pre-call checks fit on one sheet and take under five minutes.</li><li>The sensor dust test is logged, with the last cleaning date.</li><li>Batteries are stored at 40–60%, with health recorded.</li><li>Body, lens and cards have unique IDs that match the maintenance log.</li><li>Apply the Gear Maintenance: Before Call, After Wrap, In Storage check to one new case and write down the evidence.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The ten pre-call checks fit on one sheet and take under five minutes. | Pass / fail, with date |
+| Check 2 | The sensor dust test is logged, with the last cleaning date. | Pass / fail, with date |
+| Check 3 | Batteries are stored at 40–60%, with health recorded. | Pass / fail, with date |
+| Check 4 | Body, lens and cards have unique IDs that match the maintenance log. | Pass / fail, with date |
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Gear Maintenance in two different conditions, then gives a counterexample and a reusable model. For Gear Maintenance, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: rented body
 <p>For a rental, maintenance is handover evidence. On pickup, shoot a thirty-second video: body exterior, mount, sensor against a white wall, every button, a record test and the accessory list. Do not rely on stills. Before returning, shoot the same sequence and compare for new scratches, spots or errors. A time-stamped video beats a verbal description.</p><p>Do not deep-clean a rental on set, especially not the sensor; contact the rental house first and keep a record. For a short rental, spend ten extra minutes on handover rather than lose the deposit on return.</p>
 ### Condition B: owned body
@@ -135,12 +108,9 @@ Conditions: Most gear failures are not sudden.
 </figure>
 
 <!-- SOURCES_START -->
-Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) upstream, [DIT Data Handoff](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [Storage Chain](https://tools.tvcn.org/en/article/deep-storage-chain/) sideways.
+## References and further reading
 
-## Further reading
-
-- [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
-- [S33] [Canon Support: Canon Support](https://www.usa.canon.com/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
+- [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S33] [Canon Support: Canon Support](https://www.usa.canon.com/support) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
 
 <!-- SOURCES_END -->
-

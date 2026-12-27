@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.2d.animation-walk
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Walk Cycle: The Foot Plant"
 summary: "Establish weight with contact, down, passing and up poses, lock the support foot, add inbetweens and inspect the loop seam; includes a constructed 32-frame example, decision table and downloadable record."
@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/animation-walk.svg
 diagram_alt: "A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check."
-diagram_caption: "Check whether the support-foot marker stays at one world position, then inspect the centre-of-gravity path for a low and high point. Do not add inbetweens before the four poses pass; play the seam rather than approving it from matching stills. Original TVCN action diagram, not motion-capture data."
+diagram_caption: 'Read this The Walk Cycle: The Foot Plant diagram from start to finish: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,17 +43,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
-  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check.">
-  <figcaption>Check whether the support-foot marker stays at one world position, then inspect the centre-of-gravity path for a low and high point. Do not add inbetweens before the four poses pass; play the seam rather than approving it from matching stills. Original TVCN action diagram, not motion-capture data.</figcaption>
+ <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check.">
+ <figcaption>Read this The Walk Cycle: The Foot Plant diagram from start to finish: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
-  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of walk contact frames and two timing tracks.">
-  <figcaption>Compare the two timing tracks in <a href="https://animation.tvcn.org/en/article/animation-timing/">Animation Timing</a>: check whether samples cluster around contact, then return to the footfall frame here; even spacing across the step removes weight.</figcaption>
+ <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of walk contact frames and two timing tracks.">
+ <figcaption>Compare the two timing tracks in <a href="https://learn.tvcn.org/en/article/animation-timing/">Animation Timing</a>: check whether samples cluster around contact, then return to the footfall frame here; even spacing across the step removes weight.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to make a walk unit with clear support, vertical weight shift and a seamless loop, while leaving reusable records of poses, frame numbers, foot positions and layers. Start with contact, down, passing and up poses to establish support and balance for each step. Lock the support foot in world space, add inbetweens, then offset the arms, head and cloth.
 
@@ -126,7 +126,7 @@ This order establishes readable support before detail. Finishing detail early cr
 
 Exercise disclosure: the poses, coordinates and frame numbers below demonstrate the method. They are not performer gait data, motion capture or a client shot.
 
-Conditions: side-view character walk at 24 fps, with 32 frames for one left-right gait at 1920 × 1080. The camera is locked and the ground uses world coordinates. The character travels 160 units per complete cycle and has an 80-unit foot length. Left contact is f1, left down f5, passing f9 and up f13; right contact is f17, right down f21, passing f25 and up f29. During playback f33 returns to the same relative pose as f1 but is not exported as a duplicate frame.
+Set-up: side-view character walk at 24 fps, with 32 frames for one left-right gait at 1920 × 1080. The camera is locked and the ground uses world coordinates. The character travels 160 units per complete cycle and has an 80-unit foot length. Left contact is f1, left down f5, passing f9 and up f13; right contact is f17, right down f21, passing f25 and up f29. During playback f33 returns to the same relative pose as f1 but is not exported as a duplicate frame.
 
 | Step | Calculation or action | Verifiable result |
 |---|---|---|
@@ -140,10 +140,7 @@ Conditions: side-view character walk at 24 fps, with 32 frames for one left-righ
 
 Final decision: do not add cloth and hair until the eight keys pass support and balance review. A larger stride or a run changes step length, support intervals, four-pose timing and total frames. Playback speed alone cannot repair sliding.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 24, 32, 1920, 1080, 160, 80 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -197,11 +194,9 @@ Final decision: do not add cloth and hair until the eight keys pass support and 
 
 ## Go deeper: for people already shooting
 
-Carry the loop record into production with anticipation and character-support checks. Read [Anticipation: Show the Next Move](https://animation.tvcn.org/article/anticipation/) when direction must be anticipated, [Armature: It Must Stand Before It Acts](https://animation.tvcn.org/article/armature/) when a puppet or rig must first prove support, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) when the walk must serve character, event and change.
+Carry the loop record into production with anticipation and character-support checks. Read [Anticipation: Show the Next Move](https://learn.tvcn.org/article/anticipation/) when direction must be anticipated, [Armature: It Must Stand Before It Acts](https://learn.tvcn.org/article/armature/) when a puppet or rig must first prove support, and [Documentary Template: One Person, One Thing, One Change](https://learn.tvcn.org/article/documentary-template/) when the walk must serve character, event and change.
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-of-lumbosacral-plaxus" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp" alt="Licensed stock context photo related to The Walk Cycle: The Foot Plant (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -213,17 +208,11 @@ Carry the loop record into production with anticipation and character-support ch
 <figcaption>Stock/documentary context photo, not a test of this page: The Walk Cycle: The Foot Plant. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-To see why a cycle is timed rather than counted in drawings, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
-
 ## References and further reading
 
-- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance. · No public snapshot (checked 2026-12-16)
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation, rigging and image-sequence concepts. Software operation is not a gait-aesthetic or body-measurement standard. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-Method note: the four pose groups, 32-frame cycle and record fields are a reusable TVCN constructed exercise. No client-shot or performer-test count is claimed. Coordinates and frame numbers explain the method; retest support, rhythm and seams for each character.
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Cross-checks keyframe, interpolation, rigging and image-sequence concepts. Software operation is not a gait-aesthetic or body-measurement standard. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

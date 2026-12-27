@@ -35,8 +35,8 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>短剧不是把长片剪短；模板、拆解和剧本要围绕一个 30 秒钩子重新排。 本页把「短剧模板：30 秒一个钩子」「短剧拉片：30 秒一个反转」「短剧剧本：30 秒一个钩子」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="deep-short-drama-core">
@@ -46,41 +46,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="vertical-drama-core">
   <img src="/images/diagrams/zh/vertical-drama.svg" width="1280" height="720" alt="短剧：模板、拆解、剧本与竖屏短剧：把30秒双人戏做成一次关系翻转的对照示意图。">
-  <figcaption>对照<a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a>：看“左侧竖屏把人脸放在上三分之一、手和道具放在下三分之一，并标出平台控件遮挡区”，再回本页核“短剧不是把长片剪短”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a>：看“左侧竖屏把人脸放在上三分之一、手和道具放在下三分之一，并标出平台控件遮挡区”，再回本页核“短剧不是把长片剪短”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：在一次工作会话里把 30 秒钩子、反转和信息差接成闭环，交出一张写有三段时间线、前五秒信息差和结尾伏笔位置的记录。
+<p><strong>0–5、5–35、35–60 三段各有 1 次新信息或新阻碍；信息差在前 5 秒建立，观众知道谁不知道什么；结尾留的问题能在前 1 分钟找到依据。只改钩子时反转必须保持同一条。</strong></p>
+<p>在一次工作会话里把 30 秒钩子、反转和信息差接成闭环，交出一张写有三段时间线、前五秒信息差和结尾伏笔位置的记录。</p>
 
-结论：0–5、5–35、35–60 三段各有 1 次新信息或新阻碍；信息差在前 5 秒建立，观众知道谁不知道什么；结尾留的问题能在前 1 分钟找到依据。只改钩子时反转必须保持同一条。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>前 5 秒没有异常动作，钩子无从建立</li><li>反转靠台词解释，画面里没有变化</li><li>结尾留下的疑问在前一分钟找不到依据</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 「短剧模板：30 秒一个钩子」的输入 | 对应单页、素材清单与现场记录 | 前 5 秒没有异常动作，钩子无从建立 |
-| 「短剧拉片：30 秒一个反转」的中间结果 | 对应单页、样片或工程文件 | 反转靠台词解释，画面里没有变化 |
-| 「短剧剧本：30 秒一个钩子」的交接判据 | 对应单页与第三次复核 | 结尾留下的疑问在前一分钟找不到依据 |
-| 记录与回放 | 同一份记录表、同一组条件 | 只记结论不记条件，下一个人无法复做 |
-| 时间与设备 | 通告单、设备清单或工程版本 | 同时改两处，结果无法归因 |
+## 操作步骤
 
-本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。
-
-## 怎么做
-
-1. 给 0–5、5–35、35–60 三段各写 1 条新信息或阻碍。
-2. 把最反常画面提到第 1 秒，只换首帧重剪 1 版。
-3. 前 5 秒写清信息差两栏：观众知道什么、角色不知道什么。
-4. 前 25 秒只保留 1 个假答案，删掉多余线索。
-5. 设定控制在 3 条，反转靠画面不靠台词说出。
-6. 在 35–60 秒补 1 处伏笔，倒回第 40 秒核验。
-7. 第 2 版只改钩子，反转用同一条，放 1 版对照。
+<ol><li>给 0–5、5–35、35–60 三段各写 1 条新信息或阻碍。</li><li>把最反常画面提到第 1 秒，只换首帧重剪 1 版。</li><li>前 5 秒写清信息差两栏：观众知道什么、角色不知道什么。</li><li>前 25 秒只保留 1 个假答案，删掉多余线索。</li><li>设定控制在 3 条，反转靠画面不靠台词说出。</li><li>在 35–60 秒补 1 处伏笔，倒回第 40 秒核验。</li><li>第 2 版只改钩子，反转用同一条，放 1 版对照。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。3 段时间线各 1 条新信息，前 2 秒有反常画面，3 条设定，第 2 版只改钩子 1 处。
+设定：TVCN 编写的演练，不是客户案例或实测。3 段时间线各 1 条新信息，前 2 秒有反常画面，3 条设定，第 2 版只改钩子 1 处。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -93,18 +78,6 @@ content_type: practical-guide
 | 7 | 第 2 版只改钩子，反转用同一条，对照 1 次 | 差异可归因到钩子 1 处，不是同时改两处 |
 
 失败对照：第 6 步若结尾问题在前 1 分钟找不到依据，在 35–60 秒只补 1 条伏笔再倒回第 40 秒看 1 次。不要每遇漏洞就加角色，设定超过 3 条观众就记不住谁是谁。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、1、2、3、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 前 2 秒没出现异常动作，观众还没停住就划走 | 把最反常的画面提到第 1 秒，身份信息后移 | 只换首帧重剪一版，不改后面 55 秒 | 静音看前 2 秒，观众能复述那处反常 |
-| 前 25 秒铺了几条线，观众猜到了假答案 | 删掉多余线索，让这 25 秒只服务一个假答案 | 只保留三条设定里的一条推进 | 问观众「你以为谁会赢」，答案集中到同一人 |
-| 反转靠角色一句话说出来，画面没变 | 让信息差在前五秒成立：观众先知道，角色后知道 | 只重拍反转那一下的画面，不动台词 | 关掉声音看 30 秒，仍能看出谁被蒙在鼓里 |
-| 结尾留的疑问，前一分钟找不到依据 | 在 35–60 秒补一处能回答它的伏笔 | 只补一条信息，不加第四个设定 | 倒回第 40 秒，观众能指出伏笔在哪一镜 |
 
 ## 失败与修复
 
@@ -128,8 +101,6 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-short-drama-record.zh.md" download>下载短剧钩子记录模板（Markdown）</a> 模板包含本页专属字段：3 段时间线各 1 条新信息、前 2 秒反常画面、前 5 秒信息差两栏、前 25 秒 1 个假答案、3 条设定上限、第 40 秒伏笔核验、只改钩子的 2 版对照。每份只记录可观察事实，不用「挺转折」这类无法定位的结论。
 
-## 边界
-
 <figure class="article-photo" data-media-id="photo-formats-opening-ceremony-wikimania-katowice-2024-03" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-400.webp 640w, /assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-opening-ceremony-wikimania-katowice-2024-03-800.webp" alt="短剧：模板、拆解、剧本 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：短剧：模板、拆解、剧本。 <span class="media-credit">摄影：Lord Ravager · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -141,13 +112,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)。
-
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「做法」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

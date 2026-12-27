@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-2d-explainer-60s-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：60 秒、4 段、24fps、最多 8 图层。复算：4 段 × 15 秒 = 60 秒，4 段 × 24fps × 15 = 1440 帧；每段字幕 45 字，全片最多 180 字；导出母版与无字版共 2 个视频和 1 个工程。复测：逐段统计图层面板均为 8 层。
+设定：60 秒、4 段、24fps、最多 8 图层。复算：4 段 × 15 秒 = 60 秒，4 段 × 24fps × 15 = 1440 帧；每段字幕 45 字，全片最多 180 字；导出母版与无字版共 2 个视频和 1 个工程。复测：逐段统计图层面板均为 8 层。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 60 秒 2D 科普动画某段出现 2 个新词 | 删掉一个词，把第二个词移到下一段 | 每段只保留 1 个动作和 1 个数字 |
@@ -72,14 +72,7 @@ content_type: practical-guide
 
 <figure data-media-id="animation-case-2d-explainer-60s-deep-check">
   <img src="/images/diagrams/zh/animation-case-2d-explainer-60s-check-zh.svg" width="1280" height="720" alt="案例拆解：60 秒 2D 科普动画的 8 图层拆解 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“60 秒 2D 科普动画某段出现 2 个新词”，优先动作是“删掉一个词，把第二个词移到下一段”，验证时看“每段只保留 1 个动作和 1 个数字”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“全片 60 秒、4 段各 15 秒、共 1440 帧”作为第一项，配合“把 60 秒分成 4 段各 15 秒，每段写 1 个动作和 1 个数字，全片只保留 4 个关键词。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 全片 60 秒、4 段各 15 秒、共 1440 帧
@@ -91,29 +84,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-loop-game-asset/">案例拆解：8 帧循环游戏道具的 24fps 交付</a> · <a href="../path-2d-short/">7 天 2D 短片学习路径</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 成片 60 秒、4 段、8 图层内（确认方式：分镜表与图层面板） |
-| 设备与环境 | 把 60 秒分成 4 段各 15 秒 |
-| 观测结果 | 全片 60 秒、4 段各 15 秒、共 1440 帧 |
-| 失效条件 | 症状：箭头指向错误道具；原因：时间线关键帧错位 3 帧；修复：把箭头入点后移 3 帧并复核。 |
-
-<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-5" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-800.webp" alt="案例拆解：60 秒 2D 科普动画的 8 图层拆解 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：60 秒 2D 科普动画的 8 图层拆解。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-animation-damon-shelton-capturing-the-last-of-us-motion-ca" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-damon-shelton-capturing-the-last-of-us-motion-ca-400.webp 640w, /assets/media/derived/photo-animation-damon-shelton-capturing-the-last-of-us-motion-ca-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-damon-shelton-capturing-the-last-of-us-motion-ca-800.webp" alt="案例拆解：60 秒 2D 科普动画的 8 图层拆解 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：60 秒 2D 科普动画的 8 图层拆解。 <span class="media-credit">摄影：Official GDC · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《案例拆解：60 秒 2D 科普动画的 8 图层拆解》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

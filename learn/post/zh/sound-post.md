@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="sound-post-core">
   <img src="/images/diagrams/zh/sound-post.svg" width="1280" height="720" alt="终混交付链路：锁定预混，核对路由和声道，制作母版，测量响度与真峰值，派生编码文件，再检查接收端解码播放。">
-  <figcaption>先看预混是否锁定、路由与声道是否符合 brief，再看母版测量和编码文件；接收端无声或失真时沿文件、解码、设备和播放路径逐段排查。图中为 TVCN 原创流程图，不是实测界面。</figcaption>
+  <figcaption>先看预混是否锁定、路由与声道是否符合 brief，再看母版测量和编码文件；接收端无声或失真时沿文件、解码、设备和播放路径逐段排查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-sound-post-deep-check">
   <img src="/images/diagrams/zh/post-sound-post-check-zh.svg" width="1280" height="720" alt="声音后期：终混、母版与接收链路测量 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：建立交付卡；锁定输入。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -81,7 +80,7 @@ content_type: practical-guide
 
 ## 完整例子：90 秒立体声母版的教学演算
 
-条件：虚构 90 秒成片，24 fps，48 kHz；接收方 brief 明确要求无损母版为 48 kHz/24-bit PCM、立体声 L/R，整片积分响度目标 −18 LUFS、允许偏差 ±0.5 LU，最大真峰值不超过 −2 dBTP；分发文件为 AAC 320 kb/s、48 kHz、2.0 声道。以上全部是教学假设的项目 brief，不是任何平台或广播标准。
+设定：虚构 90 秒成片，24 fps，48 kHz；接收方 brief 明确要求无损母版为 48 kHz/24-bit PCM、立体声 L/R，整片积分响度目标 −18 LUFS、允许偏差 ±0.5 LU，最大真峰值不超过 −2 dBTP；分发文件为 AAC 320 kb/s、48 kHz、2.0 声道。以上全部是教学假设的项目 brief，不是任何平台或广播标准。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -96,10 +95,7 @@ content_type: practical-guide
 
 本例最终保留无损母版 V03，分发文件另行调整并实测，不用母版读数代替编码结果。若接收方把目标改为广播规范、5.1 布局或更严峰值，就必须改交付卡、路由与测量流程，不能沿用 −18 LUFS 和立体声假设。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 90、90、24、48、48、24 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -140,9 +136,8 @@ content_type: practical-guide
 
 <a href="../../assets/templates/sound-post-record.zh.md" download>下载终混母版与接收链路记录模板（Markdown）</a>
 
-> 意图分工：本页从锁定预混负责终混、声道、母版与接收链路测量；同集群先读 <a href="https://post.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> 建立总判断，再回到本页。剪辑到预混的对白/环境/音乐分层由 sound 负责，本页不重复。
+> 意图分工：本页从锁定预混负责终混、声道、母版与接收链路测量；同集群先读 <a href="https://learn.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> 建立总判断，再回到本页。剪辑到预混的对白/环境/音乐分层由 sound 负责，本页不重复。
 
-<!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页只解决「声音后期：终混、母版与接收链路测量」；不重新设计对白/环境/音乐分层，不替代声音采集、创意声音设计或对白预混。</p></section>
 
 ## 边界
@@ -151,8 +146,6 @@ content_type: practical-guide
 - −18 LUFS、±0.5 LU、−2 dBTP、48 kHz/24-bit、AAC 320 kb/s 和立体声全部是虚构 brief 的教学假设，不是通用标准；当前项目必须使用接收方书面数字。
 - 响度和真峰值合格不证明台词可懂度、声道空间感、所有设备播放或法律/平台认证通过；这些需各自验收。
 - 本例只做文档与数值演算，没有客户文件、软件、编码器、平台处理或播放设备实测；最终以实际交付文件与接收链路回执为准。
-
-
 
 <figure class="article-photo" data-media-id="photo-post-video-shooter-at-work" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-800.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,14 +157,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)。
-
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 项目登记日期 2026-11-27。用于核对积分响度、节目响度与真峰值的测量术语；不用于给本例或接收方指定目标数字，也不证明任何文件已经通过测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 项目登记日期 2026-11-26。用于核对时间线路由、自动化、混音与导出的操作入口；不用于确认特定版本的声道行为、编码器结果、响度合规或接收设备表现。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

@@ -47,7 +47,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-sound-deep-check">
   <img src="/images/diagrams/zh/post-sound-check-zh.svg" width="1280" height="720" alt="声音：先对白，再音乐 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：锁定参考版本；对白单独听。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -82,7 +81,7 @@ content_type: practical-guide
 
 ## 完整例子：45 秒厨房对话的声音分层
 
-条件：虚构厨房对话片段，45 秒，24 fps 非丢帧，48 kHz 音频，序列从 00:00:00:00 开始。共有六句对白、一条 30 秒同场环境声和一条 45 秒候选音乐。人物、台词、软件和项目均为教学设定，不是客户素材或实测记录。
+设定：虚构厨房对话片段，45 秒，24 fps 非丢帧，48 kHz 音频，序列从 00:00:00:00 开始。共有六句对白、一条 30 秒同场环境声和一条 45 秒候选音乐。人物、台词、软件和项目均为教学设定，不是客户素材或实测记录。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -95,10 +94,7 @@ content_type: practical-guide
 
 核算：6 帧 ÷ 24 fps = 0.25 秒。这里能验证的是时间线长度与连接位置，不能证明某种降噪强度或音乐音量适合所有片段。最终决定是把音乐限制在第 18 秒和第 41 秒附近，并保留两处无人声留白；如果 D04 没有完整备用 take，或目标播放规范不允许当前响度，这个决定就要回到对白修复和终混分别处理。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 45、45、24、48、00、00 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表：判断先退回哪一层
+## 怎么选：判断先退回哪一层
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -147,8 +143,6 @@ content_type: practical-guide
 - 示例没有声称客户试映、理解率提升、设备对比或软件实机复跑；它只展示如何记录分层决策。
 - Avid 资料用于确认常见时间线音频操作入口，不构成对具体降噪算法或音乐平衡的独立评测。
 
-
-
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-800.webp" alt="声音：先对白，再音乐 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音：先对白，再音乐。 <span class="media-credit">摄影：Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -159,14 +153,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：声音：先对白，再音乐。 <span class="media-credit">摄影：bekassine... · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)，横向读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)。
-
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度、真峰值与对白可懂度；不用于证明音乐平衡、降噪强度或本例的创意决定。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段、自动化和混音操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

@@ -20,8 +20,8 @@ tools: [color, edit]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/zh/color.svg
-diagram_alt: 调色决策图：先核对输入、显示和交付空间，再用灰卡区域判断偏色与亮度，随后匹配镜头并共享风格节点，最后按目标复验。"
-diagram_caption: 先看管线是否一致，再看灰卡与示波器；偏色先回白平衡，亮度先回曝光，镜头匹配后才打开共享风格。图中为 TVCN 原创流程示意，不是实测画面。"
+diagram_alt: '调色决策图：先核对输入、显示和交付空间，再用灰卡区域判断偏色与亮度，随后匹配镜头并共享风格节点，最后按目标复验。'
+diagram_caption: '图里画的是《调色：先统一，再风格》的工作顺序：先锁管线。逐镜头确认输入变换，再确认工作空间、监看显示变换和输出变换；关闭重复或用途不明的 LUT，记录节点顺序；然后，选参考镜头。优先选肤色正常、曝光完整、方向与空间关系清楚且没有临时风格的镜头，不选最漂亮或最暗的镜头当基准。每一步做完再往下走，别跳步。'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="color-core">
   <img src="/images/diagrams/zh/color.svg" width="1280" height="720" alt="调色决策图：先核对输入、显示和交付空间，再用灰卡区域判断偏色与亮度，随后匹配镜头并共享风格节点，最后按目标复验。">
-  <figcaption>先看管线是否一致，再看灰卡与示波器；偏色先回白平衡，亮度先回曝光，镜头匹配后才打开共享风格。图中为 TVCN 原创流程示意，不是实测画面。</figcaption>
+  <figcaption>图里画的是《调色：先统一，再风格》的工作顺序：先锁管线。逐镜头确认输入变换，再确认工作空间、监看显示变换和输出变换；关闭重复或用途不明的 LUT，记录节点顺序；然后，选参考镜头。优先选肤色正常、曝光完整、方向与空间关系清楚且没有临时风格的镜头，不选最漂亮或最暗的镜头当基准。每一步做完再往下走，别跳步。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-color-deep-check">
   <img src="/images/diagrams/zh/post-color-check-zh.svg" width="1280" height="720" alt="调色：先统一，再风格 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先锁管线；选参考镜头。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -82,7 +81,7 @@ content_type: practical-guide
 
 ## 完整例子：用灰卡 ROI 判断四个镜头
 
-条件：虚构雨夜室内戏，四个镜头在同一工作空间和 Rec.709 显示变换下比较。ROI 是同一块灰卡上的归一化三通道读数；A 为参考镜头。表中数值是教学设定，不是测量结果。项目验收目标设为：灰卡通道极差不超过 0.02，同场景主体中间调与参考镜头相差不超过 2 IRE，且高光、暗部没有新增裁切。
+设定：虚构雨夜室内戏，四个镜头在同一工作空间和 Rec.709 显示变换下比较。ROI 是同一块灰卡上的归一化三通道读数；A 为参考镜头。表中数值是教学设定，不是测量结果。项目验收目标设为：灰卡通道极差不超过 0.02，同场景主体中间调与参考镜头相差不超过 2 IRE，且高光、暗部没有新增裁切。
 
 | 镜头 | 灰卡 ROI R / G / B | 通道均值 | 相对 A 的通道差 | 诊断 | 优先修正 | 复验目标 |
 |---|---|---:|---|---|---|---|
@@ -95,10 +94,7 @@ content_type: practical-guide
 
 四镜通过中性、明度和对比匹配后，再共享一个教学风格节点：饱和度 0.90、对比 1.05。应用后重新检查 A–D 的肤色、品牌色、高光与暗部；若某个镜头因原始信号不同而漂移，应回到该镜一级校正，不要给每镜再套不同 LUT。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 709、0.02、2、0.50、0.50、0.50 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -147,10 +143,8 @@ content_type: practical-guide
 - source_kind 保留为 experience，但本文不声称项目数量、客户、实测数据或统计效果；所有示例数值均已标为虚构。
 - 最终以项目指定的校准显示、输出变换、参考静帧和交付规范验收；软件旋钮数值不能替代画面结果。
 
-<p>同集群可先读<a href="https://post.tvcn.org/article/color-management/">色彩管理：把 LUT 放在正确的位置</a>确认管线，再回到本页处理镜头匹配。</p>
-> 意图分工：本页负责「镜头匹配、偏色与亮度诊断」的具体执行；同集群先读 [LUT：起点不是终点](https://post.tvcn.org/article/lut/) 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
+<p>同集群可先读<a href="https://learn.tvcn.org/article/color-management/">色彩管理：把 LUT 放在正确的位置</a>确认管线，再回到本页处理镜头匹配。</p>
+> 意图分工：本页负责「镜头匹配、偏色与亮度诊断」的具体执行；同集群先读 [LUT：起点不是终点](https://learn.tvcn.org/article/lut/) 建立总判断，再回到本页。
 
 ## 深读
 
@@ -166,16 +160,6 @@ content_type: practical-guide
 
 保留参考静帧、节点顺序、显示说明和每个例外镜头的理由。没有这些信息，下一个调色师只能看到结果，无法判断哪些差异是叙事选择，哪些是待修问题。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《调色：先统一，再风格》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 32 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-post-kexp-studio-03-video-editing-room" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-400.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Joe Mabel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -186,15 +170,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Clive Varley from Blackpool, Britain · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
-- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S110] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S106] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。用于核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->
-

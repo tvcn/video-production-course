@@ -29,19 +29,16 @@ sources: [S97, S102, S98]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.playbook.spine-product-15s, tools.calculator.subtitle-cps]
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 个人、3 天、1 台手机/相机、180 秒旅行 Vlog、6 段结构 10+30+40+45+35+20 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 
 <!-- DIAGRAM_START -->
 
 ## 先看结论
 
-任务：1 个人用 3 天、1 台相机完成 3 分钟旅行 Vlog，围绕「第一次独自坐夜车到海边」讲清出发、路上、到达、夜行、清晨和回程 6 段。
+<p><strong>6 段按 10+30+40+45+35+20 秒相加为 180 秒；每段 2 条共 12 条主素材，按 3-2-1 备份；时间码、日期、地点在镜头、场记、字幕中保持一致，不把不同日期拼成同一天。</strong></p>
+<p>1 个人用 3 天、1 台相机完成 3 分钟旅行 Vlog，围绕「第一次独自坐夜车到海边」讲清出发、路上、到达、夜行、清晨和回程 6 段。</p>
 
-结论：6 段按 10+30+40+45+35+20 秒相加为 180 秒；每段 2 条共 12 条主素材，按 3-2-1 备份；时间码、日期、地点在镜头、场记、字幕中保持一致，不把不同日期拼成同一天。
-
-## 适用条件
+## 适用范围与边界
 
 - 适用于 1 个人、3 天、1 台相机、180 秒的旅行 Vlog 演练。
 - 拍摄前确认车站、场馆、海边等地点是否允许拍摄，避免拍到陌生人正脸。
@@ -71,27 +68,14 @@ content_type: practical-guide
 
 复算：6 段分别 10 秒、30 秒、40 秒、45 秒、35 秒、20 秒，10+30+40+45+35+20=180 秒；每段 2 条共 12 条主素材，按 3 份、2 种介质、1 份异地保存；3 天每天最多保留 4 条主素材，最终从 12 条里选 6 条；字幕按每秒 4 字计算，180 秒不超过 720 字。
 
-## 怎么做
+## 操作步骤
 
-1. 出发前写清 6 段结构：10 秒出发、30 秒路上、40 秒到达、45 秒夜行、35 秒清晨、20 秒回程，每天只安排 2 段拍摄。
-2. 每天开机前用手机显示日期时光码拍 1 条 3 秒参照，确保不同设备与日期可区分。
-3. 每段至少拍 2 条主素材：1 条环境全景、1 条人物动作或手部细节，不追拍陌生人正脸。
-4. 每晚回到住处按 3-2-1 备份当天素材，把日期、地点、段号写进 `shoot-log.md`。
-5. 回家后按 180 秒 6 段粗剪到 `vlog180_v1-cut`，加字幕到 `vlog180_v2-sub`，过 7 道门后导出 `vlog180_master`。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 验证方式 |
-|---|---|---|
-| 相机与手机日期设置不同 | 每天拍 3 秒屏幕日期作参照，剪辑时以参照为准 | 每段素材能查到拍摄日期与地点 |
-| 某一天只拍了 1 条主素材 | 用次日同段号补拍，但不谎称同一天 | 地点与日期说明一致 |
-| 路人正脸清楚入镜 | 裁切、打码或换用背影/环境镜头 | 最终画面无可识别正脸 |
-| 剪出来超过 180 秒 | 先删重复转场和空镜，再压回程段 | 6 段回到 10+30+40+45+35+20 |
+<ol><li>出发前写清 6 段结构：10 秒出发、30 秒路上、40 秒到达、45 秒夜行、35 秒清晨、20 秒回程，每天只安排 2 段拍摄。</li><li>每天开机前用手机显示日期时光码拍 1 条 3 秒参照，确保不同设备与日期可区分。</li><li>每段至少拍 2 条主素材：1 条环境全景、1 条人物动作或手部细节，不追拍陌生人正脸。</li><li>每晚回到住处按 3-2-1 备份当天素材，把日期、地点、段号写进 `shoot-log.md`。</li><li>回家后按 180 秒 6 段粗剪到 `vlog180_v1-cut`，加字幕到 `vlog180_v2-sub`，过 7 道门后导出 `vlog180_master`。</li></ol>
 
 ## 6 阶段作业表
 
 ### 阶段 1 · 任务边界（出发前）
-- 必读：[旅行 Vlog 结构：三段式还是一件事](https://formats.tvcn.org/article/vlog-structure/)、[来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)。
+- 必读：[旅行 Vlog 结构：三段式还是一件事](https://learn.tvcn.org/article/vlog-structure/)、[来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/)。
 - 动作：确定旅行主题「第一次独自坐夜车到海边」，写清 6 段、3 天和不能拍的地点。
 - 产物：`brief.md`：180 秒、6 段、3 天、拍摄禁区。
 - 模板字段：`client-brief` 的主题 / 路线 / 天数 / 禁区四栏。
@@ -102,7 +86,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 2 · 结构设计（出发前）
-- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)、[旅行 Vlog 结构：三段式还是一件事](https://formats.tvcn.org/article/vlog-structure/)。
+- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/)、[旅行 Vlog 结构：三段式还是一件事](https://learn.tvcn.org/article/vlog-structure/)。
 - 动作：把 6 段分配到 S01–S06，按 10-30-40-45-35-20 分配秒数，安排每天拍 2 段。
 - 产物：`shot-sheet.csv`（6 行）+ `structure.md`。
 - 模板字段：`shot-list` 的段号 / 地点 / 日期 / 秒数四栏。
@@ -113,7 +97,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 3 · 开机准备（每天出发前）
-- 必读：[场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)、[3-2-1 备份：文件至少存三份](https://tools.tvcn.org/article/backup-3-2-1/)。
+- 必读：[场地许可：纸要写什么](https://his.tvcn.org/article/location-release/)、[3-2-1 备份：文件至少存三份](https://learn.tvcn.org/article/backup-3-2-1/)。
 - 动作：检查电池、存储卡和防水袋；用手机显示日期拍 3 秒时间参照；确认当天主地点。
 - 产物：`prep-checklist.md` + 时间参照片段。
 - 模板字段：`call-sheet` 的日期 / 地点 / 设备 / 存储位置。
@@ -128,7 +112,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 4 · 拍摄（3 天旅行中）
-- 必读：[拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)、[覆盖：把关键动作拍到能剪](https://shoot.tvcn.org/article/coverage/)。
+- 必读：[拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/)、[覆盖：把关键动作拍到能剪](https://learn.tvcn.org/article/coverage/)。
 - 动作：每天拍 2 段，每段至少 2 条主素材；遇到路人正脸避开或改拍背影与手部动作。
 - 产物：`shoot-log.md` + `vlog180_S01_t01.mp4` … `vlog180_S06_t02.mp4`。
 - 模板字段：`call-sheet` 的段号 / 日期 / 地点 / 备份位置。
@@ -139,7 +123,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 5 · 后期（回家后）
-- 必读：[字幕：让静音观看也能读懂](https://post.tvcn.org/article/subtitles/)、[母版与版本管理](https://post.tvcn.org/article/mastering/)。
+- 必读：[字幕：让静音观看也能读懂](https://learn.tvcn.org/article/subtitles/)、[母版与版本管理](https://learn.tvcn.org/article/mastering/)。
 - 动作：先按日期和段号整理素材，再按 6 段结构粗剪到 `vlog180_v1-cut`，加字幕导出 `vlog180_v2-sub`。
 - 产物：`edit-handoff.md` + 字幕文件。
 - 模板字段：`subtitle-cps` 的时间码 / 字数 / 读速栏。
@@ -163,7 +147,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 6 · 交付复盘（回家后）
-- 必读：[交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
+- 必读：[交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
 - 动作：导出唯一母版 `vlog180_master`，派生发布版、封面和字幕版，完成交付清单与复盘。
 - 产物：`delivery-manifest.md` + `review.md`。
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
@@ -180,13 +164,10 @@ content_type: practical-guide
 ## 三级练习（同一行程与 S01–S06）
 
 ### L1 照做（10 分钟）
-<p><strong>10 分钟练习：</strong>条件：本页固定的 180 秒 6 段结构。动作：按 10+30+40+45+35+20 秒摆好 6 段，导出 30 秒样片。通过信号：6 段相加 180 秒，每段有 1 个动作镜头。失败现象：6 段都变成空镜。下一步：每段补一个手部或脚步动作镜头，重排后再剪。</p>
 
 ### L2 换一个变量（20 分钟）
-<p><strong>10 分钟练习：</strong>条件：保留 180 秒和 6 段，只把 S05 清晨段从海边改成青旅走廊。动作：重拍 S05 两条，其余段号时间码不变。通过信号：S05 为 35 秒且有 2 条主素材。失败现象：新地点混进 S04 夜行段。下一步：在字幕和场记中写清日期地点，重排 S05。</p>
 
 ### L3 迁移到自己的素材（45 分钟）
-<p><strong>10 分钟练习：</strong>条件：用自己旅行拍的素材。动作：按本页模板写 `vlog180-location.csv`，每段写日期、地点、2 条素材文件名。通过信号：6 段都有日期地点和 2 条素材。失败现象：有一段只有地点没有日期。下一步：按手机照片信息或日期参照补日期，补不上就删掉该段。</p>
 
 ## 交付门（缺一不可）
 
@@ -206,30 +187,14 @@ content_type: practical-guide
 
 模板含 6 段秒数、日期地点对照、12 条素材备份与 6 项验收；每次演练复制一份。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“相机与手机日期设置不同”，优先动作是“每天拍 3 秒屏幕日期作参照，剪辑时以参照为准”，验证时看“每段素材能查到拍摄日期与地点”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“失败现象：同一段 S04 的相机文件比手机文件早 47 分钟，场记日期无法对应。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 10+30+40+45+35+20 秒相加为 180 秒”作为第一项，配合“出发前写清 6 段结构：10 秒出发、30 秒路上、40 秒到达、45 秒夜行、35 秒清晨、20 秒回程，每天只安排 2 段拍摄。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
-- [ ] 6 段 10+30+40+45+35+20 秒相加为 180 秒
-- [ ] 每段 2 条共 12 条主素材，3-2-1 备份完成
-- [ ] 日期、地点、段号在素材、场记和字幕中一致
-- [ ] 路人无可识别正脸入镜
-- [ ] 字幕不挡主体，静音能理解 6 段行程
-- [ ] 母版、字幕版、封面与回执名称带版本号
 
-## 参考与延伸阅读 / 经验说明
+<ul><li>6 段 10+30+40+45+35+20 秒相加为 180 秒</li><li>每段 2 条共 12 条主素材，3-2-1 备份完成</li><li>日期、地点、段号在素材、场记和字幕中一致</li><li>路人无可识别正脸入镜</li><li>字幕不挡主体，静音能理解 6 段行程</li><li>母版、字幕版、封面与回执名称带版本号</li></ul>
 
-- 方法判据来自 [旅行 Vlog 结构](https://formats.tvcn.org/article/vlog-structure/)、[分镜表](https://story.tvcn.org/article/storyboard/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/)；平台规则以原页登记为准。
+## 参考与延伸阅读
+
+- 方法判据来自 [旅行 Vlog 结构](https://learn.tvcn.org/article/vlog-structure/)、[分镜表](https://learn.tvcn.org/article/storyboard/) 与 [字幕 CPS](https://learn.tvcn.org/article/subtitle-cps/)；平台规则以原页登记为准。
 - 180 秒、6 段、3 天与 12 条主素材是演练数据，不对应真实旅行线路或传播效果。
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《贯通主干：3 分钟旅行 Vlog》做了一次桌面复核：核对结论、适用条件、固定数据、6 阶段作业表、10 处图解、6 项验收与记录模板是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <figure class="article-photo" data-media-id="photo-main-panasonic-dvcpro50-camera-20140224" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-panasonic-dvcpro50-camera-20140224-400.webp 640w, /assets/media/derived/photo-main-panasonic-dvcpro50-camera-20140224-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-panasonic-dvcpro50-camera-20140224-800.webp" alt="贯通主干：3 分钟旅行 Vlog 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -237,13 +202,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 <!-- SOURCES_END -->
-

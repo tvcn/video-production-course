@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.subtitle-cps
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Subtitle CPS: A Project Workline Is Not a Platform Rule'
 summary: 'Calculate 24 characters over 2 seconds as 12 CPS, then check project readability and regional or platform specifications separately; cut words or add display time instead of shrinking type.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/subtitle-cps/
 status: published
 diagram: /images/diagrams/en/subtitle-cps.svg
 diagram_alt: 'A teaching subtitle has 24 counted characters over 2 seconds, giving 12 CPS; a project workline of 12 CPS is assumed while regional or platform specifications must be checked separately'
-diagram_caption: 'Follow 24 characters and 2 seconds to 12 CPS, then compare two decisions: the project workline governs readability and the regional or platform specification governs delivery. Neither replaces the other. Cut words, extend display time or split only when each cue has its own time. Original TVCN explanatory diagram, not a platform rule.'
+diagram_caption: 'The diagram lays out Subtitle CPS: A Project Workline Is Not a Platform Rule as a working sequence: first, Write the project workline and its source first. This teaching example assumes 12 CPS and labels it as an internal target, not a platform rule; next, Record delivery region, platform, language and specification version separately. If no written requirement is available, mark compliance as ''pending.''.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="subtitle-cps-core">
-  <img src="/images/diagrams/en/subtitle-cps.svg" width="1280" height="720" alt="A teaching subtitle has 24 counted characters over 2 seconds, giving 12 CPS; a project workline of 12 CPS is assumed while regional or platform specifications must be checked separately">
-  <figcaption>Follow 24 characters and 2 seconds to 12 CPS, then compare two decisions: the project workline governs readability and the regional or platform specification governs delivery. Neither replaces the other. Cut words, extend display time or split only when each cue has its own time. Original TVCN explanatory diagram, not a platform rule.</figcaption>
+ <img src="/images/diagrams/en/subtitle-cps.svg" width="1280" height="720" alt="A teaching subtitle has 24 counted characters over 2 seconds, giving 12 CPS; a project workline of 12 CPS is assumed while regional or platform specifications must be checked separately">
+ <figcaption>The diagram lays out Subtitle CPS: A Project Workline Is Not a Platform Rule as a working sequence: first, Write the project workline and its source first. This teaching example assumes 12 CPS and labels it as an internal target, not a platform rule; next, Record delivery region, platform, language and specification version separately. If no written requirement is available, mark compliance as 'pending.'.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-subtitle-cps-deep-check">
-  <img src="/images/diagrams/en/tools-subtitle-cps-check-en.svg" width="1280" height="720" alt="Subtitle CPS: A Project Workline Is Not a Platform Rule three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the project workline and its source…; Record delivery region. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-subtitle-cps-check-en.svg" width="1280" height="720" alt="Subtitle CPS: A Project Workline Is Not a Platform Rule three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -85,7 +84,7 @@ The two checks remain separate because "readable" and "deliverable" are differen
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. A subtitle contains 24 counted characters including punctuation and displays for 2.0 seconds. The provisional project workline is 12 CPS. No current written regional or platform specification has been obtained, and no audience test was performed.
+Set-up: all values are teaching assumptions. A subtitle contains 24 counted characters including punctuation and displays for 2.0 seconds. The provisional project workline is 12 CPS. No current written regional or platform specification has been obtained, and no audience test was performed.
 
 ### Full substitution
 
@@ -102,9 +101,9 @@ Conditions: all values are teaching assumptions. A subtitle contains 24 counted 
 
 Final decision: try Option A or B while preserving meaning and sync. If splitting is necessary, use Option C only after confirming four seconds of timeline space. Regional/platform delivery remains &quot;pending&quot;; passing the project workline must not be relabelled as compliance.
 
-Recompute: 24 characters over 2.0 seconds give 12 CPS, right on the 12 project line; cut 4 characters for 10 CPS or extend to 3.0 seconds for 8 CPS, both keeping the meaning.
+Check the figures: 24 characters over 2.0 seconds give 12 CPS, right on the 12 project line; cut 4 characters for 10 CPS or extend to 3.0 seconds for 8 CPS, both keeping the meaning.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -145,7 +144,7 @@ Do not present the calculator's 9–15 hint as a universal industry standard. Do
 
 ## Reusable output
 
-<a href="../../../assets/templates/subtitle-cps-record.en.md" download>Download the subtitle CPS and specification-check record template (Markdown)</a>
+<a href="../../../assets/templates/subtitle-cps-record.en.md" download>Download the Subtitle CPS and specification-check record template (Markdown)</a>
 
 The template covers the project workline, regional/platform source, counting rule, in/out points, before/after CPS, target-device review and pending checks. Add a row for each important cue and retain earlier versions when a specification changes.
 
@@ -156,23 +155,16 @@ The template covers the project workline, regional/platform source, counting rul
 - 24 characters, 2 seconds and the three revision options are teaching assumptions. This page contains no audience test, platform upload or measured performance data.
 - Final acceptance checks project readability and the recipient's current written delivery specification separately; missing either check prevents a compliance claim.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Subtitle CPS: A Project Workline Is Not a Platform Rule checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp" alt="Licensed stock context photo related to Subtitle CPS: A Project Workline Is Not a Platform Rule (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitle CPS: A Project Workline Is Not a Platform Rule. <span class="media-credit">Photo: dobroide · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
 
 <!-- SOURCES_END -->
-

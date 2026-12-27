@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-school-sports-rain
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：校园运动队雨天比赛日（单机位）"
 summary: "教学演练，非真实校园记录：1 台机位、2 小时、9 个镜头，练习在雨天低对比度与杂乱现场中优先保安全、保故事、保设备。"
@@ -80,6 +80,8 @@ source_kind: sourced
 
 ## 常见失败与改法
 
+下面逐条列出「教学演练」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
+
 - 为了拍冲刺跑进跑道：安全和规则优先，使用长焦站在安全区，宁可少一条近景。
 - 镜头沾水整段报废：每拍完一段立刻擦镜并回看 3 秒，发现水珠马上重拍。
 - 没有同意就拍学生正脸：提前由学校发同意书，现场佩戴不同颜色号码布区分可拍与不可拍。
@@ -91,9 +93,8 @@ source_kind: sourced
 - [ ] 9 个镜头中至少 7 个可用且无镜头水珠。
 - [ ] 保留现场声，导出前手机外放检查一次。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -101,4 +102,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

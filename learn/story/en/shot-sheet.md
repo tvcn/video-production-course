@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: story.storyboard.shot-sheet
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Shot Sheet: Number, Framing, Action, Duration'
 summary: 'Four columns are enough: number, framing, action, duration. If these are
-  vague, the set will be chaos.'
+ vague, the set will be chaos.'
 slug: shot-sheet
 aliases:
 - shot-sheet
@@ -17,8 +17,7 @@ canonical_path: /en/article/shot-sheet/
 status: published
 diagram: /images/diagrams/en/shot-sheet.svg
 diagram_alt: 'Structure diagram for Shot Sheet: Number, Framing, Action, Duration.'
-diagram_caption: Watch "Fill shots 1, 3, and 5 first, each" and "Cut or split any
-  shot over eight seconds"; judge whether the want can be said with one visible action.
+diagram_caption: 'This figure maps Shot Sheet: Number, Framing, Action, Duration in order — Fill shots 1, 3 and 5 first with 1 verb and 1 duration each; then Complete all 4 columns across 5 shots: number, size, action, seconds.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,64 +39,33 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="shot-sheet-core">
-  <img src="/images/diagrams/en/shot-sheet.svg" alt="Structure diagram for Shot Sheet: Number, Framing, Action, Duration.">
-  <figcaption>Watch "Fill shots 1, 3, and 5 first, each" and "Cut or split any shot over eight seconds"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/shot-sheet.svg" alt="Structure diagram for Shot Sheet: Number, Framing, Action, Duration.">
+ <figcaption>This figure maps Shot Sheet: Number, Framing, Action, Duration in order — Fill shots 1, 3 and 5 first with 1 verb and 1 duration each; then Complete all 4 columns across 5 shots: number, size, action, seconds.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="storyboard-core">
-  <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Comparison diagram of Shot Sheet: Number, Framing, Action, Duration and The Shot Sheet: Turn One Line into Eight Shootable Shots.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/storyboard/">The Shot Sheet: Turn One Line into Eight Shootable Shots</a>: check whether One sentence becomes eight panels for space, then verify Four columns are enough: number, framing, action, duration here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Comparison diagram of Shot Sheet: Number, Framing, Action, Duration and The Shot Sheet: Turn One Line into Eight Shootable Shots.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/storyboard/">The Shot Sheet: Turn One Line into Eight Shootable Shots</a>: check whether One sentence becomes eight panels for space, then verify Four columns are enough: number, framing, action, duration here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:The sheet can change, but every change goes to camera, sound and script supervisor
+<p><strong>Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.</strong></p>
+<p>The sheet can change, but every change goes to camera, sound and script supervisor</p>
 
-Conclusion:Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.
-
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Order by shoot sequence, not edit sequence, grouping the same camera and light to reduce moves | The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet |
-| Field conditions | Field practice: Fill shots 1, 3, and 5 first, each with one verb and one duration | Do not draw what the camera cannot shoot; a board is not an illustration |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet.</p>
+<ul><li>Do not draw what the camera cannot shoot; a board is not an illustration</li></ul>
 
-## Do this
-
-<p>A shot sheet needs 4 columns: number, size, action, seconds. Fill shots 1, 3 and 5 first with 1 verb and 1 duration each; cut or split anything over 8 seconds and keep 1 version shared by 3 departments.</p>
+## How to do it
 
 <ol><li>Fill shots 1, 3 and 5 first with 1 verb and 1 duration each</li><li>Complete all 4 columns across 5 shots: number, size, action, seconds</li><li>Cut or split any shot over 8 seconds or without a verb</li><li>Order by shooting sequence and group the same setup and light</li><li>Sync changes to camera, sound and script and keep 1 version</li><li>Ask a third person to recite the order before roll</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 5 shots with 4 columns, shots 1/3/5 filled first, an 8-second ceiling, 1 shared version for camera, sound and script, and a third person reciting the order, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Fill shots 1, 3 and 5 first with 1 verb and 1 duration each | 3 shots with 1 verb and 1 duration each and 0 empty columns |
-| 2 | Complete all 4 columns across 5 shots: number, size, action, seconds | 5 shots times 4 columns = 20 cells with 0 empty |
-| 3 | Cut or split any shot over 8 seconds or without a verb | 0 shots over 8 seconds with 1 split recorded on the sheet |
-| 4 | Order by shooting sequence and group the same setup and light | 2 setup groups merged with 0 repeated relights |
-| 5 | Sync changes to camera, sound and script and keep 1 version | 3 departments on 1 version with 0 old copies in hand |
-| 6 | Ask a third person to recite the order before roll | 1 person recites all 5 shots correctly with 0 order disputes |
-
-Failure contrast: if step 3 leaves 3 departments holding 3 versions, the set is worse off than with no sheet. Delete old copies, keep 1 shared version and recite it once before roll.
-Final decision: 5 shots with 4 columns each, 0 shots over 8 seconds, 3 departments on 1 version and a third person reciting all 5 shots correctly.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 4, 1, 3, 5, 8 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The sheet can change, but every change goes to camera, sound and script supervisor | Fill shots 1, 3, and 5 first, each with one verb and one duration | Cut or split any shot over eight seconds or without an action | Every shot has number, size, action, and seconds; no column is missing |
-| Do not draw what the camera cannot shoot; a board is not an illustration | Read it aloud before rolling so camera and edit can repeat the order | Check 1 is only staged ("Every shot has number, size, action, and seconds | No shot runs over eight seconds without an action. |
-| Four columns are enough: number | The sheet can change, but every change goes to camera, sound and script supervisor | Do not draw what the camera cannot shoot; a board is not an illustration | A third person can repeat the shooting order from the sheet |
+<p>Teaching run, not field evidence: take a small test job through "Shot Sheet: Number, Framing, Action, Duration" in 3 moves — Fill shots 1, 3 and 5 first with 1 verb and 1 duration each; Complete all 4 columns across 5 shots: number, size, action, seconds; Cut or split any shot over 8 seconds or without a verb. After export, confirm Every shot has number, size, action, and seconds; no column is missing. If this misses on "Shot Sheet: Number, Framing, Action, Duration", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -109,15 +77,12 @@ Final decision: 5 shots with 4 columns each, 0 shots over 8 seconds, 3 departmen
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every shot has number, size, action, and seconds; no column is missing.</li><li><strong>2.</strong> No shot runs over eight seconds without an action.</li><li><strong>3.</strong> A third person can repeat the shooting order from the sheet.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Every shot has number, size, action, and seconds; no column is missing. | Pass / fail, with date |
+| Check 2 | No shot runs over eight seconds without an action. | Pass / fail, with date |
+| Check 3 | A third person can repeat the shooting order from the sheet. | Pass / fail, with date |
 
-<ul><li>Every shot has number, size, action, and seconds; no column is missing.</li><li>No shot runs over eight seconds without an action.</li><li>A third person can repeat the shooting order from the sheet.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Fill shots 1, 3, and 5 first, each" and "Cut or split any shot over eight seconds". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> A shot sheet is not a second storyboard. It decides what gets shot first, how many takes, and when the day can wrap.</p>
 ### A shot sheet is not a storyboard
@@ -143,12 +108,9 @@ Final decision: 5 shots with 4 columns each, 0 shots over 8 seconds, 3 departmen
 </figure>
 
 <!-- SOURCES_START -->
-Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) sideways.
-
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A shot sheet must be executable on set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check terminology and method against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->
-

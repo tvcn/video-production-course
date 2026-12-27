@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.deep.deep-subtitle-delivery
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Subtitle delivery: SDH, multilingual, audio description'
 summary: Turn locked picture, dialogue, key sounds and visual information into separate, verifiable deliverables; decide region, player and format before choosing subtitle and description tracks.
@@ -41,12 +41,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-subtitle-delivery-core">
   <img src="/images/diagrams/en/deep-subtitle-delivery.svg" width="1280" height="720" alt="Flowchart showing separate SDH, multilingual subtitle and audio description branches from locked picture to regional player acceptance.">
-  <figcaption>Choose the format and safe area for the release region and player first, then decide which tracks ship separately; the three branches must not become one tiny bilingual cue. Original TVCN process diagram, not a platform interface or location photograph.</figcaption>
+  <figcaption>Choose the format and safe area for the release region and player first, then decide which tracks ship separately; the three branches must not become one tiny bilingual cue.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
   <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Comparison diagram of Subtitle delivery: SDH, multilingual, audio description and Cut Points: Hand Off Information, Action, Eye Line and Sound.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Turn locked picture here; if the two do not match, return to the source record.</figcaption>
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Turn locked picture here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -99,7 +99,7 @@ content_type: practical-guide
 
 <h2>Worked example: 75 seconds with two SDH tracks and English description</h2>
 
-Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds. Lin searches a kitchen table for keys, a door slams off-screen, then Lin runs to the exit; the brief requires English SDH, Spanish SDH, an English description script and 1 full-length description mix.
+Set-up: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds. Lin searches a kitchen table for keys, a door slams off-screen, then Lin runs to the exit; the brief requires English SDH, Spanish SDH, an English description script and 1 full-length description mix.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -110,7 +110,7 @@ Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and 
 | 5 | Place description at 00:00:18-00:00:22 in a 4-second gap | 1 dialogue-free window with 0 description over speech |
 | 6 | Deliver WebVTT masters, SRT copies and a 75-second WAV | 1 manifest records version, region, format and review date |
 
-Failure contrast: if step 5 description covers key dialogue, it was written before the mix with no reserved window. Mark no-go zones in the final mix, fit the description into the 4-second gap or deliver a separate described version and listen through once in full.
+What goes wrong: if step 5 description covers key dialogue, it was written before the mix with no reserved window. Mark no-go zones in the final mix, fit the description into the 4-second gap or deliver a separate described version and listen through once in full.
 Final decision: matching frame rate and start, 1 rate figure per SDH track and 0 description over dialogue in the 4-second gap; deliver as separate tracks, never burned-in bilingual.
 
 <h2>Failures and fixes</h2>
@@ -141,16 +141,12 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 <p><a href="../../../assets/templates/deep-subtitle-delivery-record.en.md" download>Download the subtitle delivery record template (Markdown)</a></p>
 
 <h2>Limits</h2>
-<ul>
 <li>A two-line limit or a project reading-rate ceiling is a production constraint, not a universal regional or platform rule. Confirm actual values in the brief and destination specification.</li>
 <li>SDH, translation and audio description serve different audience tasks. Translation does not automatically add important sounds, and a description script is not automatically a playable full audio track.</li>
 <li>Automatic transcription, machine translation and speech synthesis can create drafts, but speakers, terminology, timing windows and final playback still require human review.</li>
 <li>This article reports no client acceptance, platform upload test or human readability trial. The example demonstrates only a reproducible file and timecode structure.</li>
 <li>W3C material supports format and accessibility concepts, not creative recommendations or platform acceptance. Community guidelines are not a method source for this article.</li>
 </ul>
-<!-- INTENT_SCOPE -->
-
-
 
 <figure class="article-photo" data-media-id="photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-400.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp" alt="Licensed stock context photo related to Subtitle delivery: SDH, multilingual, audio description (not a test of this page)" width="1280" height="698" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,16 +158,13 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitle delivery: SDH, multilingual, audio description. <span class="media-credit">Photo: United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
-<!-- SOURCES_START -->
-Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Sound mix: dialogue, loudness, foley](https://post.tvcn.org/en/article/deep-sound-mix/) sideways.
-
-<h2>Sources and further reading</h2>
-<ul>
-<li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C: WebVTT specification</a> — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.</li>
-<li>[S06] <a href="https://www.w3.org/WAI/media/av/captions/">W3C: Captions and subtitles</a> — Accessed 2026-11-28. Used to check caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification.</li>
-</ul>
-
-<!-- SOURCES_END -->
 <!-- DEEP_DIVE_END -->
 
+<!-- SOURCES_START -->
+## References and further reading
+
+- [S-EXT1] [Ofcom: Guidelines on providing TV and on-demand access services](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — checked 2026-12-27. Supports the subtitle accuracy, readability and audio-description quality requirements statements in "Subtitle delivery: SDH, multilingual, audio description"; follow the current official page for exact terms and values.
+- [S68] [W3C: WebVTT specification](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.
+- [S06] [W3C: Captions and subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification. Sources and further reading
+
+<!-- SOURCES_END -->

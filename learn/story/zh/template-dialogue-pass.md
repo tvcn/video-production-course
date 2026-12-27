@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/template-dialogue-pass-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：初稿 400 字、3 轮、每轮约删 40 字。复算：400 − 40 = 360 字，360 − 40 = 320 字，320 − 40 = 280 字，共删 120 字；280 字 ÷ 3.5 字/秒 = 80 秒朗读时长。复测：朗读实测在 85 秒以内且结尾变化仍在。
+设定：初稿 400 字、3 轮、每轮约删 40 字。复算：400 − 40 = 360 字，360 − 40 = 320 字，320 − 40 = 280 字，共删 120 字；280 字 ÷ 3.5 字/秒 = 80 秒朗读时长。复测：朗读实测在 85 秒以内且结尾变化仍在。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 对白精修记录表第 1 轮只删了 10 字 | 满篇都是重复解释 | 标出 3 条已知信息并删到 360 字以内 |
@@ -66,20 +66,15 @@ content_type: practical-guide
 | 朗读超过 100 秒 | 字数仍有 320 字 | 继续删解释性台词到 280 字以内 |
 
 ## 失败与修复
+
+下面逐条列出「对白精修记录表」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：删掉关键信息；原因：把道具线索当废话；修复：恢复该句并改删另一句解释。
 - 症状：短句太碎；原因：每句只有 4 个字；修复：合并相邻两句并保留 1 个停顿。
 - 症状：人物语气全一样；原因：删掉了口头习惯；修复：给 1 个角色保留 1 个重复口头词。
 
 <figure data-media-id="story-template-dialogue-pass-deep-check">
   <img src="/images/diagrams/zh/story-template-dialogue-pass-check-zh.svg" width="1280" height="720" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“对白精修记录表第 1 轮只删了 10 字”，优先动作是“满篇都是重复解释”，验证时看“标出 3 条已知信息并删到 360 字以内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“记录表含 3 轮删改及每轮前后字数”作为第一项，配合“第 1 轮读 2 遍，标出重复已知信息，删到 360 字以内并写 1 条删除理由。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 记录表含 3 轮删改及每轮前后字数
@@ -91,24 +86,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../article-subtext-action/">把潜台词落成动作：3 个改写步骤</a> · <a href="../article-scene-economy/">小成本场景经济：1 个空间拍 6 场戏的 3 个条件</a>
-<p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 1 场戏、400 字对白、3 轮删改（确认方式：精修记录表 3 行） |
-| 设备与环境 | 第 1 轮读 2 遍 |
-| 观测结果 | 记录表含 3 轮删改及每轮前后字数 |
-| 失效条件 | 症状：删掉关键信息；原因：把道具线索当废话；修复：恢复该句并改删另一句解释。 |
-
-<figure class="article-photo" data-media-id="photo-story-photo-leica-24x36-camera-1965-touring-club-italiano" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-400.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1066" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：对白精修记录表：3 轮删改把 400 字压到 280 字。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《对白精修记录表：3 轮删改把 400 字压到 280 字》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

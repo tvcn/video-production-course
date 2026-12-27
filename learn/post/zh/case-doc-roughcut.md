@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-doc-roughcut-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：90 分钟素材、12 个时间码、5 段各约 60 秒。复算：90 分钟 ÷ 12 条 = 每 7.5 分钟记 1 条；5 段 × 60 秒 = 300 秒 = 5 分钟；粗剪用 1 天，留 3 处补拍标记。复测：导出 v1 核对总长 300 秒、5 段均有主线句。
+设定：90 分钟素材、12 个时间码、5 段各约 60 秒。复算：90 分钟 ÷ 12 条 = 每 7.5 分钟记 1 条；5 段 × 60 秒 = 300 秒 = 5 分钟；粗剪用 1 天，留 3 处补拍标记。复测：导出 v1 核对总长 300 秒、5 段均有主线句。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 90 分钟纪录片素材粗剪找不到开场 | 12 个时间码只记了事件 | 回看前 15 分钟补记人物与矛盾时间码 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 粗剪里加了音乐 | 想提前看气氛 | 删掉音乐轨，留到精剪再加 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：时间码对不上素材；原因：用了未同步的录音稿；修复：按时间线重新核对 12 条时间码。
 - 症状：段落之间跳戏；原因：缺少过渡动作；修复：标记 3 处补空镜并写画面需求。
 - 症状：粗剪导出黑帧；原因：素材尾部有空段；修复：逐段检查并剪掉空帧。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“90 分钟纪录片素材粗剪找不到开场”，优先动作是“12 个时间码只记了事件”，验证时看“回看前 15 分钟补记人物与矛盾时间码”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：时间码对不上素材；原因：用了未同步的录音稿；修复：按时间线重新核对 12 条时间码。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“90 分钟素材记满 12 个时间码”作为第一项，配合“过一遍 90 分钟素材，按每 7.5 分钟至少记 1 条，共记 12 个时间码，写清内容、人物和可用场景。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 90 分钟素材记满 12 个时间码
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-vertical-drama-post/">案例拆解：2 分钟竖屏短剧的后期交付包</a> · <a href="../tool-sound-deliver-check/">声音交付检查工具：3 条音轨与 3 个指标</a>
-<p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 90 分钟素材、5 分钟粗剪、1 天（确认方式：时间码表与粗剪版本 v1） |
-| 设备与环境 | 过一遍 90 分钟素材 |
-| 观测结果 | 90 分钟素材记满 12 个时间码 |
-| 失效条件 | 症状：时间码对不上素材；原因：用了未同步的录音稿；修复：按时间线重新核对 12 条时间码。 |
-
-<figure class="article-photo" data-media-id="photo-post-ce18-awards-ceremony-alexander-fischbacher-managing" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-400.webp 640w, /assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-800.webp" alt="案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步。 <span class="media-credit">摄影：Crossing Europe Film Festival Linz from Linz, Österreich · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-400.webp 640w, /assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-800.webp" alt="案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
 
 <!-- SOURCES_END -->
-

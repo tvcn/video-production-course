@@ -47,62 +47,30 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="sound-post-core">
   <img src="/images/diagrams/zh/sound-post.svg" width="1280" height="720" alt="响度：平台目标与真峰值与声音后期：终混、母版与接收链路测量的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/sound-post/">声音后期：终混、母版与接收链路测量</a>：看“上方是锁定预混、核对路由声道、制作母版和测量”，再回本页核“响度按平台目标交付，真峰值留余量”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/sound-post/">声音后期：终混、母版与接收链路测量</a>：看“上方是锁定预混、核对路由声道、制作母版和测量”，再回本页核“响度按平台目标交付，真峰值留余量”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：不同平台目标不同，交付前查当前规格
+<p><strong>响度按平台目标交付，真峰值留余量；声音大不等于声音好。</strong></p>
 
-结论：响度按平台目标交付，真峰值留余量；声音大不等于声音好。
+## 对白优先，响度按平台，真峰值留余量
 
-<p><strong>对白优先，响度按平台，真峰值留余量</strong></p>
 <p>不同平台目标不同，交付前查当前规格；同一母版投多个平台时，分别导出版本，不要一版通投。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：平台常用 -14 LUFS、真峰值 -1 dB；先混到目标，再留 0 | 响度不是越响越好。把音乐拉满、对白靠字幕，短期刺激，长期没人愿意听完。对白听不清时，先回混音，不要只加总增益 |
-| 现场条件 | 现场做法：先混到平台目标，常用 -14 LUFS | 别把响度当竞争力；压限器压扁了，对白会更累 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>响度不是越响越好。把音乐拉满、对白靠字幕，短期刺激，长期没人愿意听完。对白听不清时，先回混音，不要只加总增益。</p>
+<ul><li>别把响度当竞争力；压限器压扁了，对白会更累</li></ul>
 
-## 怎么做
-
-<p>一段 60 秒的交付片，耳朵里刚好，平台一测却越线。响度不是把推子往上推，而是先定 −14 LUFS 这 1 次读数，再给真峰值留 0.5–1 dB 余量，最后用手机外放复核。</p>
+## 操作步骤
 
 <ol><li>按平台目标测 1 次 60 秒混音，目标 −14 LUFS。</li><li>隔 30 秒再测 1 次，记 2 个真峰值。</li><li>真峰值再留 0.5–1 dB 余量，输出 1 版母版。</li><li>抽 2 处对白与 1 处音乐，看短时响度。</li><li>用手机外放放 1 遍，再回到表上读 1 次。</li><li>如果超线，退回对白和动态，不用限幅器硬顶。</li></ol>
 
 ## 完整例子
 
-条件：一段 60 秒 web 交付、平台目标 −14 LUFS、真峰值 −1 dBTP、再留 0.5–1 dB 余量、2 次读数与 1 次手机外放的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 按平台目标测 1 次 60 秒混音，目标 −14 LUFS | 1 次读数落在目标 ±1 LUFS 内，0 处靠耳朵猜 |
-| 2 | 隔 30 秒再测 1 次，记 2 个真峰值 | 2 次读数都 ≤ −1 dBTP，彼此差 ≤ 0.5 dB |
-| 3 | 真峰值再留 0.5–1 dB 余量，输出 1 版母版 | 输出读数落在 −1.5 至 −2.0 dBTP，0 秒持续红 |
-| 4 | 抽 2 处对白与 1 处音乐，看短时响度 | 2 处对白在同一区间，音乐 0 处盖字 |
-| 5 | 用手机外放放 1 遍，再回到表上读 1 次 | 2 处对白仍能听清，读数 0 处越线 |
-| 6 | 如果超线，退回对白和动态，不用限幅器硬顶 | 限幅增益减免 ≤ 1 dB，动态 0 处被压平 |
-
-失败对照：第 3 步若靠限幅器把真峰值硬顶到 0 dBTP，音乐一进对白就发扁；退回 −14 LUFS 的混音，留 0.5–1 dB 余量后再输出 1 版。
-
-最终决定：2 次读数在 −14 ±1 LUFS、2 次真峰值 ≤ −1 dBTP、余量 0.5–1 dB、限幅减免 ≤ 1 dB，4 条都过才算交付；任一条不过，先回混音，不推母版推子。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、14、1、0.5、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 响度不是越响越好 | 先混到平台目标，常用 -14 LUFS。 | 真峰值压到 -1 dB，再留 0.5 到 1 dB 余量 | 整片积分响度落在平台目标附近，不是凭耳朵猜。 |
-| 别把响度当竞争力；压限器压扁了，对白会更累。 | 不要靠压限器硬顶，回到对白和动态检查。 | 只做到“整片积分响度落在平台目标附近 | 真峰值不超过 -1 dB，没有连续红区。 |
-| 响度按平台目标交付 | 不同平台目标不同，交付前查当前规格 | 别把响度当竞争力；压限器压扁了，对白会更累。 | 对白仍然清楚，音乐和环境没有把动态压死。 |
+<p>教学假设：60 秒短片混音目标 -14 LUFS。先测一次记读数，隔 30 秒再测并记两个真峰值；留 0.5 到 1 dB 余量输出母版；抽两处对白和一处音乐听短时响度，若对白被压扁就回调压限。</p>
 
 ## 失败与修复
 
@@ -112,19 +80,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/loudness-record.zh.md" download>下载响度：平台目标与真峰值工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 整片积分响度落在平台目标附近，不是凭耳朵猜。</li><li><strong>2.</strong> 真峰值不超过 -1 dB，没有连续红区。</li><li><strong>3.</strong> 对白仍然清楚，音乐和环境没有把动态压死。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 整片积分响度落在平台目标附近，不是凭耳朵猜。 | 通过/不通过，记日期 |
+| 检查 2 | 真峰值不超过 -1 dB，没有连续红区。 | 通过/不通过，记日期 |
+| 检查 3 | 对白仍然清楚，音乐和环境没有把动态压死。 | 通过/不通过，记日期 |
 
-<ul><li>整片积分响度落在平台目标附近，不是凭耳朵猜。</li><li>真峰值不超过 -1 dB，没有连续红区。</li><li>对白仍然清楚，音乐和环境没有把动态压死。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先混到平台目标，常用 -14 LUFS”；记下一个时间码和一处差异，再决定是否保留。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 响度不是把音量拧大，而是让对白在平台、耳机和外放上都站得住。</p>
 ### LUFS 不是音量旋钮
@@ -139,8 +102,6 @@ content_type: practical-guide
 <ul><li>先 solo 对白，确认每句都能听懂</li><li>加音乐再听一遍</li><li>加环境再听一遍</li><li>手机外放，音量一半，站到两米外</li><li>耳机听一遍，注意齿音和爆音</li><li>笔记本外放再听一遍</li><li>记下最安静那句的时间码</li><li>记下最吵那句的时间码</li><li>交付前直接跳到这两个点复查</li><li>确认真峰值没有超过负一</li></ul><p>响度表只能证明数字对，不能证明观众听懂。最后一遍一定要用耳朵，不是眼睛。最后让一个没看过片子的人听一遍，问他哪一句没听清，那通常就是你要修的地方。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-post-audiovisualstudio" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-audiovisualstudio-400.webp 640w, /assets/media/derived/photo-post-audiovisualstudio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-audiovisualstudio-800.webp" alt="响度：平台目标与真峰值 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：响度：平台目标与真峰值。 <span class="media-credit">摄影：Oscar · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -151,15 +112,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：响度：平台目标与真峰值。 <span class="media-credit">摄影：Ting Yuet Tsang 08 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [平台不过审](https://tvcn.org/article/method-platform-reject/)，下游读 [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/)，横向读 [Foley：脚步、衣服、门把手](https://post.tvcn.org/article/foley/)。
-
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「对白优先，响度按平台，真峰值留余量」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-
-

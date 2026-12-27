@@ -45,7 +45,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-backup-321-core">
   <img src="/images/diagrams/zh/deep-backup-321.svg" width="1280" height="720" alt="素材存储与 3-2-1 备份三份独立副本的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-backup-321/">3-2-1 备份</a>的三份独立副本：看工作盘、离线盘与异地副本是否都能恢复，再回本页核三份校验通过后才格式化素材卡；“复制完成”不是可恢复。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-backup-321/">3-2-1 备份</a>的三份独立副本：看工作盘、离线盘与异地副本是否都能恢复，再回本页核三份校验通过后才格式化素材卡；“复制完成”不是可恢复。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -111,7 +111,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：假设两天拍摄，每天两机各录 480 分钟；A 机 200 Mbps，B 机 100 Mbps；三份保留副本；规划余量 20%。所有数值均为演示计算，不是某项目实测。
+设定：假设两天拍摄，每天两机各录 480 分钟；A 机 200 Mbps，B 机 100 Mbps；三份保留副本；规划余量 20%。所有数值均为演示计算，不是某项目实测。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -124,7 +124,7 @@ content_type: practical-guide
 
 决定：每个目的地使用标称 4 TB 的介质作为演示配置，工作、离线、异地各一份；实际购买前仍要核对可用容量、持续写入和文件系统。若增加一台 400 Mbps 机位并录制同样时长，原始量增加 1,440 GB/天，必须重新计算，不能沿用原表。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -173,8 +173,6 @@ content_type: practical-guide
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-400.webp 640w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp" alt="素材管理：当天备份，命名可查 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：Tony Webster · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -185,10 +183,7 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：TCExplorer · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [3-2-1 备份：从卡到异地](https://tools.tvcn.org/article/deep-backup-321/)。
-
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 来源库访问日期 2026-11-26。用于核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语；不构成备份规范，也不证明本页任何硬盘或复制速度。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
@@ -196,4 +191,3 @@ content_type: practical-guide
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 来源库访问日期 2026-11-26。用于说明码率与录制模式必须从具体设备规格取得；本页示例不声称来自该机实测。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->
-

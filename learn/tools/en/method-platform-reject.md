@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-platform-reject"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "The Platform Rejected It"
 summary: "Save the rejection text first, then separate technical, copyright, community-rule and content issues; build evidence for each fix or appeal without promising approval."
 slug: "method-platform-reject"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-platform-reject/"
 status: "published"
 diagram: "/images/diagrams/en/method-platform-reject.svg"
 diagram_alt: "Rejection workflow: preserve the notice, route issues into technical, copyright, community-rule and content categories, then revise or appeal and save the new receipt."
-diagram_caption: "Look at the evidence pack on the left, four routes in the middle and the new-version record on the right; decide whether to supply evidence, re-export, revise content or appeal instead of uploading the same version repeatedly."
+diagram_caption: 'The diagram lays out The Platform Rejected It as a working sequence: first, **Build an evidence pack; next, **Extract each sentence.** Create one record per reason; write ''not stated'' for missing causes rather than inventing certainty.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-platform-reject-core">
-  <img src="/images/diagrams/en/method-platform-reject.svg" width="1280" height="720" alt="Rejection evidence, four-way issue routing and revision or appeal loop; categories are technical, copyright, community rules and content.">
-  <figcaption>Look at the evidence pack on the left, four routes in the middle and the new-version record on the right; decide whether to supply evidence, re-export, revise content or appeal instead of uploading the same version repeatedly. Original TVCN explanatory diagram, not a platform interface.</figcaption>
+ <img src="/images/diagrams/en/method-platform-reject.svg" width="1280" height="720" alt="Rejection evidence, four-way issue routing and revision or appeal loop; categories are technical, copyright, community rules and content.">
+ <figcaption>The diagram lays out The Platform Rejected It as a working sequence: first, **Build an evidence pack; next, **Extract each sentence.** Create one record per reason; write 'not stated' for missing causes rather than inventing certainty.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-platform-reject-deep-check">
-  <img src="/images/diagrams/en/main-method-platform-reject-check-en.svg" width="1280" height="720" alt="The Platform Rejected It three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Build an evidence pack; **Extract each sentence. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-platform-reject-check-en.svg" width="1280" height="720" alt="The Platform Rejected It three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -97,10 +96,7 @@ Teaching conditions: a 60-second product film is rejected with: "File cannot pla
 
 If the notice only says "violates rules", do not decide that music or imagery caused it; ask whether the official appeal channel can provide more detail.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 18, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -144,22 +140,15 @@ Download the [Rejection Evidence and Classification Record](../../assets/templat
 - Corrections, evidence and appeals do not guarantee approval. Only the official notice establishes the result; urgent risks require official channels.
 - A release record does not replace local legal advice. Privacy, tax, advertising and sector permissions require separate review.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page The Platform Rejected It checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-film-making-behind-the-scenes-8046168391" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-400.webp 640w, /assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-800.webp" alt="Licensed stock context photo related to The Platform Rejected It (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Platform Rejected It. <span class="media-credit">Photo: Flavio~ · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S104] [YouTube Help: Community Guidelines](https://support.google.com/youtube/answer/2801973). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

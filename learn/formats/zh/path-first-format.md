@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/path-first-format-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：60 秒、7 天、1 个片型、每镜 2 条。复算：7 天 = 1 选型 + 2 写结构 + 2 拍摄 + 2 后期；口播 6 镜 × 2 条 = 12 条素材，若产品 5 镜 × 2 条 = 10 条；60 秒按 24fps 共 1440 帧。复测：粗剪时间线核对总长 1440 帧。
+设定：60 秒、7 天、1 个片型、每镜 2 条。复算：7 天 = 1 选型 + 2 写结构 + 2 拍摄 + 2 后期；口播 6 镜 × 2 条 = 12 条素材，若产品 5 镜 × 2 条 = 10 条；60 秒按 24fps 共 1440 帧。复测：粗剪时间线核对总长 1440 帧。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 7 天选片型路径第 2 天还想换片型 | 看到别人拍活动也想改 | 按第 1 天分数锁定，不换片型只换镜头 |
@@ -66,20 +66,15 @@ content_type: practical-guide
 | 第 6 天粗剪 90 秒 | 每镜都舍不得删 | 按镜头表砍掉多余 30 秒 |
 
 ## 失败与修复
+
+下面逐条列出「7 天选片型并拍第一条片学习路径」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：片型分数相同；原因：3 个条件都没写具体；修复：给每个条件写下 1 个可验证事实再评分。
 - 症状：镜头号混乱；原因：拍摄时跳号；修复：收工前重排 1–6 并写进备份名。
 - 症状：字幕错字；原因：没校对；修复：导出前通读 1 遍并对照画面核对。
 
 <figure data-media-id="formats-path-first-format-deep-check">
   <img src="/images/diagrams/zh/formats-path-first-format-check-zh.svg" width="1280" height="720" alt="7 天选片型并拍第一条片学习路径 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“7 天选片型路径第 2 天还想换片型”，优先动作是“看到别人拍活动也想改”，验证时看“按第 1 天分数锁定，不换片型只换镜头”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第 1 天完成 3 片型评分并选定 1 个”作为第一项，配合“第 1 天用 3 个判断条件给口播、产品展示、活动快剪各打 1 次分，选最高分且能立刻开拍的 1 个。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 第 1 天完成 3 片型评分并选定 1 个
@@ -91,24 +86,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../template-live-run-sheet/">直播流程单模板：60 分钟 12 段逐段检查</a> · <a href="../template-series-bible/">系列片圣经模板：5 集统一设定与交付表</a>
-<p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 个人、7 天、60 秒、3 选 1（确认方式：片型判断表与 7 天日程） |
-| 设备与环境 | 第 1 天用 3 个判断条件给口播、产品展示、活动快剪各打 1 次分 |
-| 观测结果 | 第 1 天完成 3 片型评分并选定 1 个 |
-| 失效条件 | 症状：片型分数相同；原因：3 个条件都没写具体；修复：给每个条件写下 1 个可验证事实再评分。 |
-
-<figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-400.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-800.webp" alt="7 天选片型并拍第一条片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1013" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：7 天选片型并拍第一条片学习路径。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《7 天选片型并拍第一条片学习路径》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

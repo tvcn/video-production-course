@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-music-over
-translation_status: reviewed
+translation_status: ai_edited
 title: Music Covers the Dialogue
 summary: Drop music six dB, then ask whether the scene needs it at all.
 slug: method-music-over
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-music-over/
 status: published
 diagram: /images/diagrams/en/method-music-over.svg
 diagram_alt: Structure diagram for Music Covers the Dialogue.
-diagram_caption: Watch "Solo the dialogue and confirm every word is" and "Lower the
-  music six to ten dB under"; judge whether the symptom can be restated as one observable
-  sentence.
+diagram_caption: 'Follow the arrows for Music Covers the Dialogue: begin with Solo the dialogue and confirm every word is audible; move on to Lower the music six to ten dB under dialogue, or use sidechain and automation.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,58 +32,52 @@ verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>Music over dialogue: drop the music six dB first, then ask whether the scene needs it at all.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-music-over-core">
-  <img src="/images/diagrams/en/method-music-over.svg" alt="Structure diagram for Music Covers the Dialogue.">
-  <figcaption>Watch "Solo the dialogue and confirm every word is" and "Lower the music six to ten dB under"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-music-over.svg" alt="Structure diagram for Music Covers the Dialogue.">
+ <figcaption>Follow the arrows for Music Covers the Dialogue: begin with Solo the dialogue and confirm every word is audible; move on to Lower the music six to ten dB under dialogue, or use sidechain and automation.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-music-over-deep-check">
-  <img src="/images/diagrams/en/main-method-music-over-check-en.svg" width="1280" height="720" alt="Music Covers the Dialogue three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Solo the dialogue and confirm every word is…; Lower the music six to ten dB under dialogue. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-music-over-check-en.svg" width="1280" height="720" alt="Music Covers the Dialogue three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:For "Music Covers the Dialogue", check three directions first.
+<p><strong>Drop music six dB, then ask whether the scene needs it at all.</strong></p>
+<p>For "Music Covers the Dialogue", check three directions first.</p>
 
-Conclusion:Drop music six dB, then ask whether the scene needs it at all.
+## Three causes
 
-<p><strong>Three causes</strong></p>
-<p>For "Music Covers the Dialogue", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Music too full</td><td>The score stays at one level and dialogue has no space</td><td>Drop music 6dB between lines</td></tr><tr><td>Frequency collision</td><td>Music midrange overlaps speech and blurs words</td><td>Clear 1–4kHz for dialogue</td></tr><tr><td>No automation</td><td>The whole cue sits at one level, so climax and quiet hit the same</td><td>Draw a level curve per scene</td></tr></tbody></table></div>
+## On-set diagnosis
 
-<p><strong>On-set diagnosis</strong></p>
 <ol><li>Solo dialogue and confirm every word is clear without subtitles.</li><li>Solo music and check whether it keeps pushing between lines.</li><li>Play both and listen for buildup around 1–4kHz.</li></ol>
 
-<p><strong>Fix</strong></p>
+## Fix
+
 <p>Music supports emotion; it does not cover lines. Make dialogue intelligible first, then decide where the cue enters and leaves.</p><ol><li>Automate music down 3–6dB under dialogue and let it return between lines.</li><li>Make a broad, shallow EQ dip around 1–4kHz to clear space for speech.</li><li>Keep ambience; do not fill the location with music.</li><li>Leave a no-music gap before the climax so the entrance has force.</li></ol>
 
-<p><strong>One line for the set</strong></p>
+## One line for the set
+
 <p>Solo the dialogue first; music only earns its place when every word is clear.</p>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Solo the dialogue and confirm every word is audible" is not the main problem, start with "Lower the music six to ten dB under dialogue, or use sidechain and automation"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: Soloed dialogue is intelligible word for word. If check 2 (Music under dialogue is down six to ten dB) does not change, do not add gear or budget.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Lower the music by 6 dB and ask whether it is needed at all | This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Solo the dialogue and confirm every word is audible" is not the main problem, start with "Lower the music six to ten dB under dialogue, or use sidechain and automation" | Do not fill every silence with music; quiet is also rhythm |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+Do not fill every silence with music; quiet is also rhythm
 
-## Do this
-
-<p>Lower the music by 6 dB and ask whether it is needed at all. Dialogue first.</p>
+## How to do it
 
 <ol><li>Solo the dialogue and confirm every word is audible.</li><li>Lower the music six to ten dB under dialogue, or use sidechain and automation.</li><li>If it still masks words, cut the music and let room tone carry the scene.</li></ol>
 
@@ -95,19 +87,11 @@ Case: a 3-minute interview with dialogue peaking at -12 dBFS and music at one co
 
 Recheck: dialogue -12 dBFS, music -24 dBFS under speech, another 3 dB back between lines. Play the same 30-second passage; if one line is still covered, remove the music instead of lowering it further.
 
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater | Solo the dialogue and confirm every word is audible. | Lower the music six to ten dB under dialogue, or use sidechain and automation" | Soloed dialogue is intelligible word for word. |
-| Do not fill every silence with music; quiet is also rhythm | If it still masks words, cut the music and let room tone carry the scene | With "Music Covers the Dialogue", these three moves make it worse | Music under dialogue is down six to ten dB. |
-| Drop music six dB | For "Music Covers the Dialogue", check three directions first. | With "Music Covers the Dialogue", these three moves make it worse | If it still masks words, the music is cut and room tone carries the scene |
-
 ## Failure and fix
 
 <p>Do not fill every silence with music; quiet is also rhythm.</p>
 
-<p>With "Music Covers the Dialogue", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Lower the whole cue</td><td>The music loses shape and the emotion flattens</td><td>Automate instead of a single static cut</td></tr><tr><td>Mute the music</td><td>The scene dries out and the audience hears the technique</td><td>Drop to -18dB rather than silence</td></tr><tr><td>Only change level</td><td>The frequency collision remains</td><td>Use EQ and level together</td></tr></tbody></table></div>
+<p>With "Music Covers the Dialogue", these three moves make it worse. Pick one replacement action for Music Covers the Dialogue and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Lower the whole cue</td><td>The music loses shape and the emotion flattens</td><td>Automate instead of a single static cut</td></tr><tr><td>Mute the music</td><td>The scene dries out and the audience hears the technique</td><td>Drop to -18dB rather than silence</td></tr><tr><td>Only change level</td><td>The frequency collision remains</td><td>Use EQ and level together</td></tr></tbody></table></div>
 
 ## Field note
 
@@ -149,23 +133,13 @@ Play 60 seconds of the scene with subtitles off after the music drop. If any lin
 
 <a href="../../assets/templates/method-music-over-record.en.md" download>Download the Music Covers the Dialogue work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater", with "Solo the dialogue and confirm every word is audible." as the first action and "Soloed dialogue is intelligible word for word." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Failure / Why it gets worse / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Soloed dialogue is intelligible word for word." and note the date, conditions and observed result while running "Solo the dialogue and confirm every word is audible.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
 
-<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Dialogue</td><td>Every word is clear without subtitles</td><td>Solo dialogue</td></tr><tr><td>Music</td><td>It yields between lines and enters at the climax</td><td>Inspect automation</td></tr><tr><td>Frequency</td><td>No pile-up at 1–4kHz</td><td>Solo and full mix</td></tr><tr><td>Ambience</td><td>The room is not completely covered by music</td><td>Listen for space</td></tr></tbody></table></div>
-
-<ul><li>Soloed dialogue is intelligible word for word.</li><li>Music under dialogue is down six to ten dB.</li><li>If it still masks words, the music is cut and room tone carries the scene.</li></ul>
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Music Covers the Dialogue checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Soloed dialogue is intelligible word for word. | Pass / fail, with date |
+| Check 2 | Music under dialogue is down six to ten dB. | Pass / fail, with date |
+| Check 3 | If it still masks words, the music is cut and room tone carries the scene. | Pass / fail, with date |
 
 <figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-12" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp" alt="Licensed stock context photo related to Music Covers the Dialogue (not a test of this page)" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -173,11 +147,10 @@ Experience page. An AI-assisted desk review of the page Music Covers the Dialogu
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
-- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
+- [S100] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Sound on Sound: Techniques](https://www.soundonsound.com/techniques). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S152] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

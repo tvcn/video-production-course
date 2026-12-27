@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.music-editing
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Music Editing: Let the Music Follow the Action'
 summary: Music does not run wall to wall; it enters, exits, and leaves space at the
-  turn.
+ turn.
 slug: music-editing
 aliases:
 - music-editing
@@ -17,9 +17,7 @@ canonical_path: /en/article/music-editing/
 status: published
 diagram: /images/diagrams/en/music-editing.svg
 diagram_alt: 'Structure diagram for Music Editing: Let the Music Follow the Action.'
-diagram_caption: 'Watch "Mark action points: door opens, turn, sit down." and "Bring
-  music in at the first point, change"; judge whether removing one shot makes the
-  scene faster rather than muddier.'
+diagram_caption: 'Read this Music Editing: Let the Music Follow the Action diagram from start to finish: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="music-editing-core">
-  <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
-  <figcaption>Watch "Mark action points: door opens, turn, sit down." and "Bring music in at the first point, change"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
+ <figcaption>Read this Music Editing: Let the Music Follow the Action diagram from start to finish: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
-  <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Comparison diagram of Music Editing: Let the Music Follow the Action and Cut Points: Hand Off Information, Action, Eye Line and Sound.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Music does not run wall to wall here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Comparison diagram of Music Editing: Let the Music Follow the Action and Cut Points: Hand Off Information, Action, Eye Line and Sound.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Music does not run wall to wall here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Do not cut picture to the beat from the start. Make the story work, then lay the music
+<p><strong>Music does not run wall to wall; it enters, exits, and leaves space at the turn.</strong></p>
 
-Conclusion:Music does not run wall to wall; it enters, exits, and leaves space at the turn.
+## Cut the story first, then the music
 
-<p><strong>Cut the story first, then the music</strong></p>
 <p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track's sections when needed instead of chopping picture to fit.</p><p>Use phrases and rests as transitions: half a beat before the chorus, pull music before the bridge. Do not cut on every beat.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Mark the action beats: door opens, turn, sit | Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first |
-| Field conditions | Field practice: Mark action points: door opens, turn, sit down | Do not fill every gap with music; without an exit, the entrance has no power |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first.</p>
+<ul><li>Do not fill every gap with music; without an exit, the entrance has no power</li></ul>
 
-## Do this
-
-<p>In a 45-second scene music runs from the first second to the last: the audience hears the mood but does not see the action. Music is not emotional glue. Mark 3 action points (a door opens, a turn, a sit-down) and let the music enter, change and exit once each.</p>
+## How to do it
 
 <ol><li>Watch 45 seconds muted and mark 3 action points</li><li>Lay 1 temp music track with an entrance, change and exit at the 3 points</li><li>Duck music 6-10 dB under 2 dialogue lines</li><li>Leave 1 breath of 3-4 seconds after the turn with ambience alone</li><li>Play once with music off and once with music on</li><li>Replace the temp with the final cue and remark the 3 points</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 45-second scene with 3 action points (door opens, turn, sit-down), music entering at the first, changing at the second and exiting at the third, plus 1 breath of 3-4 seconds, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Watch 45 seconds muted and mark 3 action points | 3 points marked with 0 beats guessed from the temp track |
-| 2 | Lay 1 temp music track with an entrance, change and exit at the 3 points | 3 changes aligned to 3 actions with 0 entries before the action |
-| 3 | Duck music 6-10 dB under 2 dialogue lines | 2 lines with 0 lost words and 0 midrange fights |
-| 4 | Leave 1 breath of 3-4 seconds after the turn with ambience alone | 1 unscored passage with 0 dropouts in the room tone |
-| 5 | Play once with music off and once with music on | 2 passes with all 3 actions intact and 0 emotions explained by music |
-| 6 | Replace the temp with the final cue and remark the 3 points | 3 changes still aligned with 0 edit points moved |
-
-Failure contrast: if step 2 scores all 45 seconds, 0 breaths remain and the audience hears mood instead of action. Return to 3 points with 1 change each and keep a 3-4 second passage unscored.
-Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words, 1 breath of 3-4 seconds and 0 edit points moved after replacement; if music has to explain an action, recut the action first.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 45, 3, 1, 3, 4, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Music is not emotional glue. | Mark action points: door opens, turn, sit down. | Bring music in at the first point, change at the second, and exit at the third | Music has at least one clear entrance, change, and exit. |
-| Do not fill every gap with music; without an exit, the entrance has no power | Leave one breath without music and let ambience take over. | Check 1 is only staged ("Music has at least one clear entrance, change, and exit | The three action points line up with musical changes instead of arbitrary beats |
-| Music does not run wall to wall; | Do not cut picture to the beat from the start. Make the story work, then lay the music | Do not fill every gap with music; without an exit, the entrance has no power | The silent passage works on ambience alone and does not feel like a dropout |
+<p>Short test run for "Music Editing: Let the Music Follow the Action", not a real client record: start with Watch 45 seconds muted and mark 3 action points; continue with Lay 1 temp music track with an entrance, change and exit at the 3 points; land on Duck music 6-10 dB under 2 dialogue lines. Then verify Music has at least one clear entrance, change, and exit. If "Music Editing: Let the Music Follow the Action" fails, return to the controlling step and rerun.</p>
 
 ## Failure and fix
 
@@ -113,15 +80,12 @@ Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words,
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Music has at least one clear entrance, change, and exit.</li><li><strong>2.</strong> The three action points line up with musical changes instead of arbitrary beats.</li><li><strong>3.</strong> The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Music has at least one clear entrance, change, and exit. | Pass / fail, with date |
+| Check 2 | The three action points line up with musical changes instead of arbitrary beats. | Pass / fail, with date |
+| Check 3 | The silent passage works on ambience alone and does not feel like a dropout. | Pass / fail, with date |
 
-<ul><li>Music has at least one clear entrance, change, and exit.</li><li>The three action points line up with musical changes instead of arbitrary beats.</li><li>The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Mark action points: door opens, turn, sit down.". Note one timecode and one difference before keeping it.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Music is not wallpaper; it breathes with the action. When it enters and leaves matters more than the track itself.</p>
 ### Find the accents first
@@ -151,12 +115,9 @@ Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words,
 </figure>
 
 <!-- SOURCES_START -->
-Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Boom Operator: Follow the Action, Not the Line](https://shoot.tvcn.org/en/article/boom-operator/) downstream and [Foley: Steps, Cloth, Doors](https://post.tvcn.org/en/article/foley/) sideways.
-
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut the story first, then the music" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check terminology and method against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

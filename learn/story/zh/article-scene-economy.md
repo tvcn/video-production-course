@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/article-scene-economy-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：6 场戏、3 个区角、2 天、2 套灯光。复算：6 场 ÷ 3 区角 = 每区角 2 场；第 1 天 4 场、第 2 天 2 场共 6 场；每区角只换 1 件道具或 1 盏灯，共 6 次变化。复测：核对 6 场基准照，区角与时间标记一致。
+设定：6 场戏、3 个区角、2 天、2 套灯光。复算：6 场 ÷ 3 区角 = 每区角 2 场；第 1 天 4 场、第 2 天 2 场共 6 场；每区角只换 1 件道具或 1 盏灯，共 6 次变化。复测：核对 6 场基准照，区角与时间标记一致。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 小成本场景经济中 6 场戏拍到第 2 天漏了 1 场 | 通告按剧本顺序排 | 改成按区角顺序并核对 6 场勾选 |
@@ -72,14 +72,7 @@ content_type: practical-guide
 
 <figure data-media-id="story-article-scene-economy-deep-check">
   <img src="/images/diagrams/zh/story-article-scene-economy-check-zh.svg" width="1280" height="720" alt="小成本场景经济：1 个空间拍 6 场戏的 3 个条件 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“小成本场景经济中 6 场戏拍到第 2 天漏了 1 场”，优先动作是“通告按剧本顺序排”，验证时看“改成按区角顺序并核对 6 场勾选”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 场戏分配到 3 个区角、每区角 2 场”作为第一项，配合“在平面图上划出 3 个区角：窗边区、桌边区、门边区，每个区角固定 1 个主机位。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 6 场戏分配到 3 个区角、每区角 2 场
@@ -91,29 +84,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../tool-read-through-check/">剧本围读检查工具：90 分钟读完并记 3 类问题</a> · <a href="../case-short-drama-pilot/">案例拆解：2 分钟竖屏短剧首集的 3 次钩子</a>
-<p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 1 个室内空间、6 场戏、2 天（确认方式：区角表和拍摄顺序表） |
-| 设备与环境 | 在平面图上划出 3 个区角：窗边区、桌边区、门边区 |
-| 观测结果 | 6 场戏分配到 3 个区角、每区角 2 场 |
-| 失效条件 | 症状：窗外光线变化太大；原因：没有记录拍摄时刻；修复：按同一时段拍完窗边区 2 场。 |
-
-<figure class="article-photo" data-media-id="photo-story-continuing-tradition-of-script-writing-among-the-han" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-400.webp 640w, /assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp" alt="小成本场景经济：1 个空间拍 6 场戏的 3 个条件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：小成本场景经济：1 个空间拍 6 场戏的 3 个条件。 <span class="media-credit">摄影：Gary Todd from Xinzheng, China · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-800.webp" alt="小成本场景经济：1 个空间拍 6 场戏的 3 个条件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="778" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：小成本场景经济：1 个空间拍 6 场戏的 3 个条件。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《小成本场景经济：1 个空间拍 6 场戏的 3 个条件》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

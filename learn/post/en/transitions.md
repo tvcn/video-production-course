@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.transitions
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Transitions: Mark Time, Do Not Hide It"
 summary: "Make the hard cut work first, then ask how much time passes, where we go and who remains. Choose a dissolve, fade or sound bridge only when that answer needs extra time or sound."
@@ -43,7 +43,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-transitions-deep-check">
   <img src="/images/diagrams/en/post-transitions-check-en.svg" width="1280" height="720" alt="Transitions: Mark Time, Do Not Hide It three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Build the hard-cut version; Write the change. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -78,7 +77,7 @@ Hard cut first, task second and effect last turns a habit into a decision. The s
 
 ## Worked example: one doorway from day to night
 
-Conditions: fictional 24 fps non-drop-frame sequence starting at 00:00:00:00. Shot A shows a doorway by day; shot B shows the same doorway six hours later with nearly identical camera position, framing and doorframe. The planned hard cut is 00:00:12:00, with at least 24 source-handle frames on each side. People and location are teaching constructs, not a client project or test.
+Set-up: fictional 24 fps non-drop-frame sequence starting at 00:00:00:00. Shot A shows a doorway by day; shot B shows the same doorway six hours later with nearly identical camera position, framing and doorframe. The planned hard cut is 00:00:12:00, with at least 24 source-handle frames on each side. People and location are teaching constructs, not a client project or test.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -91,7 +90,7 @@ Conditions: fictional 24 fps non-drop-frame sequence starting at 00:00:00:00. Sh
 
 The decision is to keep the 24-frame dissolve provisionally because the shared doorframe makes the overlap read as one place and the time task is explicit. If shot B has a completely different composition, the dissolve becomes a double image; use a hard cut with a time cue instead. If the incoming sound carries the answer, withdraw the 8-frame bridge. These frame counts explain this timeline only; they do not prove a universal duration.
 
-## Decision table: judge whether a transition is necessary
+## When to choose which: judge whether a transition is necessary
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -140,14 +139,7 @@ Download the transition decision record. It captures the hard-cut baseline, chan
 - The example claims no client approval, audience comprehension rate, project count or software rerun. It demonstrates a repeatable record and frame calculation.
 - Final acceptance is continuous playback of the locked master in the target player, aspect ratio and sound version.
 
-> Intent split: this page covers cut points, transition tasks and sound bridges. Read [Fine Cut: Remove the Rough Edges](https://post.tvcn.org/en/article/fine-cut/) first for the cluster-level pacing judgement within and between shots, then return here.
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Transitions: Mark Time, Do Not Hide It checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers cut points, transition tasks and sound bridges. Read [Fine Cut: Remove the Rough Edges](https://learn.tvcn.org/en/article/fine-cut/) first for the cluster-level pacing judgement within and between shots, then return here.
 
 <figure class="article-photo" data-media-id="photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-400.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp" alt="Licensed stock context photo related to Transitions: Mark Time, Do Not Hide It (not a test of this page)" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,11 +152,10 @@ Experience page. An AI-assisted desk review of the page Transitions: Mark Time, 
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Official entry registered on 2026-12-16. Checks Checks ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
-- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Covers editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->
-

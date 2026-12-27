@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-camera-lens-kit/
 status: published
 diagram: /images/diagrams/en/deep-camera-lens-kit.svg
 diagram_alt: 'Decision map for Camera and lens kit: one body, three lenses: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Mirrorless for Video: Heat, Rolling Shutter, Crop on the left: set the input with A thirty-minute 4K 25p run logs temperature or warnings, act with Rolling shutter on the railing is visible and described, and accept with The 4K 60p crop has a before-and-after angle comparison. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'The diagram lays out Camera and lens kit: one body, three lenses as a working sequence: first, Record 4K 25p continuously for thirty minutes and check temperature or warnings every five minutes; next, Pan across a railing once and describe the rolling shutter in observable terms, for example vertical bars slanting in the middle, not a slight wobble.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -35,42 +35,31 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often. This page joins Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
-  <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Decision map for Camera and lens kit: one body, three lenses: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Mirrorless for Video: Heat, Rolling Shutter, Crop on the left: set the input with A thirty-minute 4K 25p run logs temperature or warnings, act with Rolling shutter on the railing is visible and described, and accept with The 4K 60p crop has a before-and-after angle comparison. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Decision map for Camera and lens kit: one body, three lenses: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: settle the camera-and-lens combination before the shoot, and leave a record another person can use to build the same framing. Conclusion: set the input with a thirty-minute 4K 25p run logging temperature or warnings, run one minimal action with rolling shutter on the railing visible and described, and judge hand-off with a before-and-after angle comparison at 4K 60p. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
+<p><strong>set the input with a thirty-minute 4K 25p run logging temperature or warnings, run one minimal action with rolling shutter on the railing visible and described, and judge hand-off with a before-and-after angle comparison at 4K 60p. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
+<p>settle the camera-and-lens combination before the shoot, and leave a record another person can use to build the same framing.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Mirrorless for Video: Heat, Rolling Shutter, Crop | Single page, material list and on-site record | Do not test for three minutes; overheating often appears around m… |
-| Intermediate result of Prime Lens: Move Your Feet | Single page, sample or project file | Do not stay glued to the tripod; the prime's value is making you … |
-| Hand-off gate of Zoom Lens: Convenience Has a Cost | Single page and a third review | Do not check center sharpness only; edges and backlight expose a … |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not test for three minutes; overheating often appears around m</li><li>Do not stay glued to the tripod; the prime's value is making you</li><li>Do not check center sharpness only; edges and backlight expose a</li></ul>
 
 ## How to do it
 
-1. Record 4K 25p continuously for thirty minutes and check temperature or warnings every five minutes.
-2. Pan across a railing once and describe the rolling shutter in observable terms, for example vertical bars slanting in the middle, not a slight wobble.
-3. Record ten seconds at 4K 25p and ten at 4K 60p from the same position; compare what disappears at each edge.
-4. Put the tripod away and shoot the same person from two positions two metres apart at the same focal length; describe the change in background and perspective.
-5. Shoot the zoom at its widest setting and against light; adopt it only if the edges hold up.
-6. Archive the body, lenses, format, crop and any overheat time so the next person can build the same combination.
+<ol><li>Record 4K 25p continuously for thirty minutes and check temperature or warnings every five minutes.</li><li>Pan across a railing once and describe the rolling shutter in observable terms, for example vertical bars slanting in the middle, not a slight wobble.</li><li>Record ten seconds at 4K 25p and ten at 4K 60p from the same position; compare what disappears at each edge.</li><li>Put the tripod away and shoot the same person from two positions two metres apart at the same focal length; describe the change in background and perspective.</li><li>Shoot the zoom at its widest setting and against light; adopt it only if the edges hold up.</li><li>Archive the body, lenses, format, crop and any overheat time so the next person can build the same combination.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN exercise, not a client case or a measurement. The object is one body, one prime and one zoom, recorded at 4K 25p and 4K 60p for a continuous 30 min, with a two-metre change of position.
+Set-up: a TVCN exercise, not a client case or a measurement. The object is one body, one prime and one zoom, recorded at 4K 25p and 4K 60p for a continuous 30 min, with a two-metre change of position.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -81,19 +70,7 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 | 5 | Shoot the zoom wide open and against light | The edges are acceptable before the lens is adopted; centre sharpness alone is not enough |
 | 6 | Archive body, lens, format, crop and overheat time; have someone rebuild it | They build the same combination and get the same framing |
 
-Failure contrast: if the recording stops around minute twenty at step 1, return to a thirty-minute 4K 25p run logging temperature or warnings. Log the stop time and settings, change one variable such as format or recording interval, then run the full 30 min again. Do not move on to lens testing after merely surviving minute twenty, or every later comparison rests on an unreliable body.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 6, 30, 1, 2, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Fine for three minutes but it overheats and stops at twenty | Record 30 minutes of 4K 25p at the project format and log temperature and warnings | Return to the Mirrorless for Video: Heat, Rolling Shutter, Crop page | Thirty minutes with no stop, or the warning time is logged |
-| A prime on a tripod still gives no framing choices | Force yourself to move and change position instead of staying on the tripod | Isolate position alone in a 10-minute test | Two positions on the same scene show a visibly different angle |
-| A zoom is sharp at center but soft at the edges and backlit | Check the edges at the widest setting and into backlight before using it | Compare with a prime at the same position | Edges and backlight are acceptable, not just the center |
-| The next person cannot assemble the same body-and-lens kit | Complete the body, lens, format and crop record | Agree a same-condition check and walk through it | They independently assemble the same kit and reproduce the framing |
+What goes wrong: if the recording stops around minute twenty at step 1, return to a thirty-minute 4K 25p run logging temperature or warnings. Log the stop time and settings, change one variable such as format or recording interval, then run the full 30 min again. Do not move on to lens testing after merely surviving minute twenty, or every later comparison rests on an unreliable body.
 
 ## Failure and fix
 
@@ -121,8 +98,8 @@ Failure contrast: if the recording stops around minute twenty at step 1, return 
 ## Boundaries
 
 <figure data-media-id="deep-camera-lens-kit-checks">
-  <img src="/images/diagrams/en/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="Camera and lens kit diagram: mount coverage, focal assignment, and weight backup.">
-  <figcaption>Three camera and lens kit checks: mount and coverage, focal lengths by task, and total weight with a backup plan.</figcaption>
+ <img src="/images/diagrams/en/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="Camera and lens kit diagram: mount coverage, focal assignment, and weight backup.">
+ <figcaption>Three camera and lens kit checks: mount and coverage, focal lengths by task, and total weight with a backup plan.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015" data-image-nature="licensed-photo">
@@ -136,13 +113,10 @@ Failure contrast: if the recording stops around minute twenty at step 1, return 
 </figure>
 
 <!-- SOURCES_START -->
-Read [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
-
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check terminology and method against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check terminology and method against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check terminology and method against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

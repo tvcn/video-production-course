@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.talk.talking-head
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Talking Head: Make One 60-Second Idea Verifiable"
 summary: "Lock one claim, one proof and one action, then divide 60 seconds into speakable blocks; cut the second example when over time and accept the film through sound, proof and phone review."
@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/talking-head.svg
 diagram_alt: "A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out."
-diagram_caption: "Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage."
+diagram_caption: 'This figure maps Talking Head: Make One 60-Second Idea Verifiable in order — Write a claim card: who watches, what they remember, what proves it and what they do next; then Rewrite the copy as spoken blocks. Each block carries only a claim, reason, example, turn or action.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,28 +42,28 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="talking-head-core">
-  <img src="/images/diagrams/en/talking-head.svg" width="1280" height="720" alt="A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out.">
-  <figcaption>Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage.</figcaption>
+ <img src="/images/diagrams/en/talking-head.svg" width="1280" height="720" alt="A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out.">
+ <figcaption>This figure maps Talking Head: Make One 60-Second Idea Verifiable in order — Write a claim card: who watches, what they remember, what proves it and what they do next; then Rewrite the copy as spoken blocks. Each block carries only a claim, reason, example, turn or action.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="dialogue-core">
-  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of talking head and the dialogue third-object strategy.">
-  <figcaption>Compare the third-object strategy in <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue</a>: check whether the single viewpoint can be carried by one visible action rather than adjectives, then remove the sentence here and see whether the information survives; if meaning disappears, add evidence instead of forcing the line.</figcaption>
+ <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of talking head and the dialogue third-object strategy.">
+ <figcaption>Compare the third-object strategy in <a href="https://learn.tvcn.org/en/article/dialogue/">Dialogue</a>: check whether the single viewpoint can be carried by one visible action rather than adjectives, then remove the sentence here and see whether the information survives; if meaning disappears, add evidence instead of forcing the line.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Production route
 
-Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiable" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiable" from idea to a deliverable file. At each stage for Talking Head, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Talking Head: Make One 60-Second Idea Verifiable](https://formats.tvcn.org/en/article/talking-head/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Talking Head: Make One 60-Second Idea Verifiable](https://learn.tvcn.org/en/article/talking-head/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Talking Head Template: One Claim, Three Proofs, One Action](https://learn.tvcn.org/en/article/talking-head-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 ## Start with the answer
 
@@ -110,7 +110,7 @@ The designed total is 60 seconds. Use the read-through record to cut an overlong
 
 The following recasts that task shape as a hypothetical calculation, not a client review. It has no client, budget, test audience or completion data. The compatibility heading prevents the old block from being injected again; every duration is a design budget until confirmed by a real read.
 
-Conditions: one speaker, one 60-second horizontal talking head, one cleared screen recording and three keyword cards. The core claim is that jump cuts should remove pauses rather than appear every two seconds. No extra equipment, performer or location is introduced.
+Set-up: one speaker, one 60-second horizontal talking head, one cleared screen recording and three keyword cards. The core claim is that jump cuts should remove pauses rather than appear every two seconds. No extra equipment, performer or location is introduced.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -122,10 +122,7 @@ Conditions: one speaker, one 60-second horizontal talking head, one cleared scre
 
 Final decision: use C and reallocate its blocks from the real read. If the first example still cannot prove the claim, replace the proof. If the speaker depends on the screen for two complete takes, change the cards or prompt method before adding cameras. Completion here means checkable structure, sound and evidence, not a claimed completion rate.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 1, 45, 75, 30, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -184,14 +181,10 @@ Download the [60-second talking-head production and acceptance record](../../../
 </figure>
 
 <!-- SOURCES_START -->
-Read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Tutorial Structure](https://formats.tvcn.org/en/article/tutorial-structure/) sideways.
-
-## Sources / Experience note
+## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used as a reminder to check publishing rules; it is not a talking-head writing, read-through or completion standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for publishing limits; it does not prove sentence length, cut frequency or timing effects. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for publishing limits; it does not prove sentence length, cut frequency or timing effects.
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for pre-delivery upload checks; it is not an audio, framing or audience-test specification. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- The workflow and 60-second example are method illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size or performance data.
 
 <!-- SOURCES_END -->
-

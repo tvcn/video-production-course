@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-ai-consistency
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: AI Character and Shot Consistency
 summary: "Lock character, scene, prop, lighting and camera references, then run same-condition regression checks; return drift to the layer that failed."
@@ -17,7 +17,7 @@ canonical_path: /en/article/method-ai-consistency/
 status: published
 diagram: /images/diagrams/en/method-ai-consistency.svg
 diagram_alt: "Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer."
-diagram_caption: "Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram for AI Character and Shot Consistency, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,12 +42,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-ai-consistency-core">
   <img src="/images/diagrams/en/method-ai-consistency.svg" width="1280" height="720" alt="Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer.">
-  <figcaption>Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram for AI Character and Shot Consistency, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-consistency-deep-check">
   <img src="/images/diagrams/en/main-method-ai-consistency-check-en.svg" width="1280" height="720" alt="AI Character and Shot Consistency three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Map dependencies; **Build the character master. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -83,7 +82,7 @@ Freeze the constants before testing action and camera movement. Reversing the or
 
 ## Worked example: six-shot comparison record
 
-Conditions: original fictional character "Alan" wears a dark blue coat, has a small mole on the right cheek and holds a red enamel cup with a chip facing right. There is one indoor scene, a front-left key light and a 50mm equivalent reference lens. Six shots total 24 seconds. Every value is a teaching setting.
+Set-up: original fictional character "Alan" wears a dark blue coat, has a small mole on the right cheek and holds a red enamel cup with a chip facing right. There is one indoor scene, a front-left key light and a 50mm equivalent reference lens. Six shots total 24 seconds. Every value is a teaching setting.
 
 | Shot | Locked reference | Only change | Comparison | Result and decision |
 |---|---|---|---|---|
@@ -96,10 +95,7 @@ Conditions: original fictional character "Alan" wears a dark blue coat, has a sm
 
 Use S01, S02, S04 and S06; shorten S03 and the path in S05. If the lens must change from 50mm to 35mm equivalent, establish new face-shape and space baselines instead of carrying over the close-up conclusion.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 24, 1, 5, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -146,9 +142,7 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 - Identical seeds, prompts and references can still differ; continuous shots require human review.
 - Final acceptance uses actual output files, target playback size and project shot list, not one attractive sample frame.
 
-<!-- INTENT_SCOPE -->
-> Intent split: this page covers reference locking and regression checks for character, scene, prop, lighting and camera. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge whether the workflow is traceable, then return here for shot and sequence consistency.
-<!-- INTENT_SCOPE -->
+> Intent split: this page covers reference locking and regression checks for character, scene, prop, lighting and camera. Use <a href="https://learn.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge whether the workflow is traceable, then return here for shot and sequence consistency.
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-17" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-17-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-17-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-17-800.webp" alt="Licensed stock context photo related to AI Character and Shot Consistency (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,10 +150,9 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

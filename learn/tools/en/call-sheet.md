@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.producing.call-sheet
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Call Sheet: One Page, One Plan"
 summary: "Separate call from roll, make every address navigable, assign an owner and requirements to each time block, then use version numbers, change records and receipts to keep everyone on the same plan."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/call-sheet.svg
 diagram_alt: "A call sheet combines arrival information, time blocks and version changes; every change returns to the current version and reaches affected people."
-diagram_caption: "Check whether the left-hand arrival block gets a first-timer to the correct entrance, whether each middle time block has an owner and requirements, and whether the right-hand version record keeps everyone on one plan; repair the missing block. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'The diagram lays out Call Sheet: One Page, One Plan as a working sequence: first, Lock the inputs: confirm date, location access, cast and key crew availability, required shots, transport and venue limits; next, Set hard times first: call, venue access, roll, moves, lunch, venue close and estimated wrap.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,17 +41,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="call-sheet-core">
-  <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="A call sheet combines arrival information, time blocks and version changes; every change returns to the current version and reaches affected people.">
-  <figcaption>Check whether the left-hand arrival block gets a first-timer to the correct entrance, whether each middle time block has an owner and requirements, and whether the right-hand version record keeps everyone on one plan; repair the missing block. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="A call sheet combines arrival information, time blocks and version changes; every change returns to the current version and reaches affected people.">
+ <figcaption>The diagram lays out Call Sheet: One Page, One Plan as a working sequence: first, Lock the inputs: confirm date, location access, cast and key crew availability, required shots, transport and venue limits; next, Set hard times first: call, venue access, roll, moves, lunch, venue close and estimated wrap.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="path-producing-core">
-  <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Comparison diagram of a call sheet and the producing path stop line.">
-  <figcaption>Compare the six plans and shoot stop line in <a href="https://tvcn.org/en/article/path-producing/">the Producing Path</a>: check whether call time, address, entrance, contact and time blocks point to one version, then verify the change receipt here; a sheet with times but no owners still uses the wrong plan.</figcaption>
+ <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Comparison diagram of a call sheet and the producing path stop line.">
+ <figcaption>Compare the six plans and shoot stop line in <a href="https://tvcn.org/en/article/path-producing/">the Producing Path</a>: check whether call time, address, entrance, contact and time blocks point to one version, then verify the change receipt here; a sheet with times but no owners still uses the wrong plan.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to make crew, cast, locations and transport act on one executable plan for the day. A call sheet needs three blocks: arrival, execution and synchronisation. Arrival information contains call time, a navigable address, entrance and on-site contact. Time blocks state who does what, when and with which requirements. Version and change records identify the live version and everyone affected. Call time is not roll time, and a group-chat message does not replace an updated call sheet.
 
@@ -92,7 +92,7 @@ Hard constraints come before time blocks, and time blocks come before release. T
 
 ## Worked example
 
-Conditions: this teaching setup is a four-person unit, two locations and four cast members for one day. Location A is an interior interview and location B is a park exterior. Assume usable light ends at 17:00, a move needs 30 minutes and the last exterior take is planned before 16:20. All names, addresses and times are fictional.
+Set-up: this teaching setup is a four-person unit, two locations and four cast members for one day. Location A is an interior interview and location B is a park exterior. Assume usable light ends at 17:00, a move needs 30 minutes and the last exterior take is planned before 16:20. All names, addresses and times are fictional.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -106,7 +106,7 @@ Conditions: this teaching setup is a four-person unit, two locations and four ca
 
 The decision is to use V2 and treat the exterior pack-down deadline as fixed. If weather triggers the fallback, cancel the park exterior and use the confirmed indoor alternative rather than keeping two conflicting plans. If cast arrive late, shoot material that does not depend on them, then move affected blocks; do not compress the safety briefing or travel time.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Download and duplicate the [call sheet and change record template](../../../asse
 | Time | Scene or task | People and departments | Owner | Requirements | Completion signal |
 |---|---|---|---|---|---|
 | Teaching example: 08:00 | Interview at A | Cast A, camera and sound | Producer | Venue open, lavaliers tested | Three interviews recorded and backed up |
-|  |  |  |  |  |  |
+| | | | | | |
 
 ## Limits
 
@@ -156,8 +156,6 @@ Download and duplicate the [call sheet and change record template](../../../asse
 - Evacuation, medical, fire and special-equipment safety must be confirmed by the project's designated leads under venue and local requirements. The template does not prove compliance.
 - Do not distribute unrelated identity documents, health details or home addresses. Share contact details only to the extent the project requires.
 - Weather, sunset, traffic and availability change. All times and places here are teaching assumptions, with no client or real-project data. On-site confirmation and the current version govern.
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-800.webp" alt="Licensed stock context photo related to Call Sheet: One Page, One Plan (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,17 +167,11 @@ Download and duplicate the [call sheet and change record template](../../../asse
 <figcaption>Stock/documentary context photo, not a test of this page: Call Sheet: One Page, One Plan. <span class="media-credit">Photo: Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Map](https://tools.tvcn.org/en/article/budget-map/) sideways.
+## References and further reading
 
-## Sources / Experience note
-
-- [S41] [Writers Guild of America: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere.
 - [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-28. Used to remind producers to confirm contracts, privacy and location rights under applicable law and project documents. It does not directly prescribe these fields. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [OSHA: Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — Accessed 2026-11-28. Supports emergency-plan elements such as reporting, evacuation routes, accountability, rescue duties and contacts. This page borrows field logic and does not claim the rule applies at every shoot location.
 
-Experience note: this is a coordination method, not data extracted from a client call sheet. People, places, dates and times are teaching assumptions. Emergency, contract and privacy requirements must be reviewed against the actual site and applicable rules.
-
 <!-- SOURCES_END -->
-

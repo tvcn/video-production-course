@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.production.camera-height
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Camera-Height Record: Measure Eye Level Before Offsetting"
 summary: "Control viewpoint with the vertical difference between the optical axis and the subject's eyes. Measure a seated eye line, capture a level baseline, then use distance and offset angle to evaluate high or low placements."
@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/camera-height.svg
 diagram_alt: "Side-view camera-height diagram: the subject's eyes form a baseline, low, level and high cameras show offsets, and a decision strip puts level before offset"
-diagram_caption: "Compare the optical axis with eye level, not the top of the camera or the operator's height. Capture a level baseline before retaining an offset for a relationship task. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Follow the arrows for The Camera-Height Record: Measure Eye Level Before Offsetting: begin with Hold the subject in the working posture and measure eye height above the floor. Record standing, seated and post-action heights rather than estimating; move on to Mark the optical axis and place the camera on the same horizontal reference.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,13 +40,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="camera-height-core">
-  <img src="/images/diagrams/en/camera-height.svg" width="1280" height="720" alt="Side-view camera-height diagram: the subject's eyes form a baseline, low, level and high cameras show offsets, and a decision strip puts level before offset">
-  <figcaption>The diagram compares the optical axis with the eye line. The sign of the offset identifies viewpoint direction only; it does not guarantee that a person becomes larger, smaller or carries a particular emotion. Framing, distance, lens and context decide the result. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/camera-height.svg" width="1280" height="720" alt="Side-view camera-height diagram: the subject's eyes form a baseline, low, level and high cameras show offsets, and a decision strip puts level before offset">
+ <figcaption>Follow the arrows for The Camera-Height Record: Measure Eye Level Before Offsetting: begin with Hold the subject in the working posture and measure eye height above the floor. Record standing, seated and post-action heights rather than estimating; move on to Mark the optical axis and place the camera on the same horizontal reference.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-camera-height-deep-check">
-  <img src="/images/diagrams/en/shoot-camera-height-check-en.svg" width="1280" height="720" alt="The Camera-Height Record: Measure Eye Level Before Offsettin three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Hold the subject in the working posture and…; Mark the optical axis and place the camera on…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/shoot-camera-height-check-en.svg" width="1280" height="720" alt="The Camera-Height Record: Measure Eye Level Before Offsettin three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -89,7 +88,7 @@ When the relationship changes, let height change for a reason during the action.
 
 ## Worked example
 
-Conditions: this is a calculation scenario, not a client project or a measurement. The interviewee sits with eyes 1.20 metres above the floor. The camera is 2.00 metres away horizontally, using a 50 mm lens and a fixed frame. The initial optical axis is 1.35 metres high. The task is a natural exchange without an interrogation feel.
+Set-up: this is a calculation scenario, not a client project or a measurement. The interviewee sits with eyes 1.20 metres above the floor. The camera is 2.00 metres away horizontally, using a 50 mm lens and a fixed frame. The initial optical axis is 1.35 metres high. The task is a natural exchange without an interrogation feel.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -102,7 +101,7 @@ Conditions: this is a calculation scenario, not a client project or a measuremen
 
 The final decision is to keep the 1.20 m level setup unless the director explicitly requires a relationship offset. If the interviewee stands, eye height changes and the camera must be measured again. If the location cannot preserve 2.00 m, recalculate the angle rather than moving the camera by eye.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -152,10 +151,6 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 - The 1.20 m, 2.00 m, 50 mm and angles in the example are calculation conditions, not TVCN measurements or quotas.
 - Final acceptance uses the target frame, viewing size and continuous playback. Specialised supports and elevated positions require separate safety assessment.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp" alt="Licensed stock context photo related to The Camera-Height Record: Measure Eye Level Before Offsetting (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Camera-Height Record: Measure Eye Level Before Offsetting. <span class="media-credit">Photo: BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -166,17 +161,11 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 <figcaption>Stock/documentary context photo, not a test of this page: The Camera-Height Record: Measure Eye Level Before Offsetting. <span class="media-credit">Photo: ŠJů · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
-
-## Sources / Further reading
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only; it does not directly prove audience emotional responses to camera height. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only. The geometry and examples here are not measured results from that camera. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene. · No public snapshot (checked 2026-12-16)
-
-This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene. This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
 
 <!-- SOURCES_END -->
-

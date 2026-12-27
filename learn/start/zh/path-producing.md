@@ -38,12 +38,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="path-producing-core">
   <img src="/images/diagrams/zh/path-producing.svg" width="1280" height="720" alt="范围、预算、排期、人员、许可和风险共同形成开拍红线；红线未通过就停拍或重排，通过后才进入拍摄、交付和复盘。">
-  <figcaption>先看六项计划是否都有负责人和确认日期，再看开拍红线是否允许执行；许可缺失、预算越界或关键岗位空缺时先修正计划，不靠现场临时加人加钱硬撑。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>先看六项计划是否都有负责人和确认日期，再看开拍红线是否允许执行；许可缺失、预算越界或关键岗位空缺时先修正计划，不靠现场临时加人加钱硬撑。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="budget-map-core">
   <img src="/images/diagrams/zh/budget-map.svg" width="1280" height="720" alt="制片路径与预算分配图四块比例的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/budget-map/">预算分配图</a>的四块比例：看“哪一块缓冲不能动”，再回本页核制片路径的排期与风险；只写制片流程没有预算边界。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/budget-map/">预算分配图</a>的四块比例：看“哪一块缓冲不能动”，再回本页核制片路径的排期与风险；只写制片流程没有预算边界。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,7 +82,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学设定。一个四人小组用两个拍摄日完成一条 90 秒主片、一条 30 秒竖版和一种语言字幕，交付周期为 14 个日历日。总预算为 100 个成本单位，仅用于相对演算，不对应货币或真实报价。人物、场地和结果均为虚构。
+设定：以下为教学设定。一个四人小组用两个拍摄日完成一条 90 秒主片、一条 30 秒竖版和一种语言字幕，交付周期为 14 个日历日。总预算为 100 个成本单位，仅用于相对演算，不对应货币或真实报价。人物、场地和结果均为虚构。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -97,7 +97,7 @@ content_type: practical-guide
 
 最终决定是按 14 日计划和 100 单位上限执行，但开拍前仍以红线证据为准。若第 3 日器材未确认，先启用已报价的替代设备或延期，不挪用应急以外资金假装解决；若客户新增第二语言字幕，先重算后期和确认时间；若两天拍摄变成三天，必须同步修改预算、人员和交付日。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -158,23 +158,11 @@ content_type: practical-guide
 - 合同、劳动、税务、保险、隐私、许可和安全要求因地区与项目而异。本文不提供法律意见，也不能替代专业审核和现场安全方案。
 - 最终以签署文件、有效许可、实际支出、拍摄记录、母版文件和接收回执验收；任何计划值都不能当作已经发生的事实。
 
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《制片与项目管理》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 43 行、勾选检查项 11 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

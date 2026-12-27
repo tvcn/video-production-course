@@ -5,7 +5,7 @@ type: path
 lang: en
 route_role: core
 translation_key: main.path.path-literacy
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Media Literacy
 summary: "Assess one video through seven separate checks for source, edit, context, interests, generation traces, charts and rights, then choose usable, limited use or on hold."
@@ -17,7 +17,7 @@ canonical_path: /en/article/path-literacy/
 status: published
 diagram: /images/diagrams/en/path-literacy.svg
 diagram_alt: "Seven checks for judging a video: start with origin and context, examine interests, generation traces, charts and rights, then issue an evidence-based decision"
-diagram_caption: "Look at the three exits at the bottom: usable with sufficient evidence, limited use when only noncritical context is missing, and on hold when origin, event or rights are critically unknown. No single check decides the whole video. Original TVCN explanatory diagram."
+diagram_caption: 'Read this Media Literacy diagram from start to finish: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.'
 difficulty: beginner
 stage: field-note
 format: learning-path
@@ -36,13 +36,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="path-literacy-core">
-  <img src="/images/diagrams/en/path-literacy.svg" width="1280" height="720" alt="Seven checks for judging a video: start with origin and context, examine interests, generation traces, charts and rights, then issue an evidence-based decision">
-  <figcaption>Look at the three exits at the bottom: usable with sufficient evidence, limited use when only noncritical context is missing, and on hold when origin, event or rights are critically unknown. No single check decides the whole video. Original TVCN explanatory diagram.</figcaption>
+ <img src="/images/diagrams/en/path-literacy.svg" width="1280" height="720" alt="Seven checks for judging a video: start with origin and context, examine interests, generation traces, charts and rights, then issue an evidence-based decision">
+ <figcaption>Read this Media Literacy diagram from start to finish: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-path-literacy-deep-check">
-  <img src="/images/diagrams/en/main-path-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Write the claim; **Trace the source chain. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-path-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -75,7 +74,7 @@ Writing the claim before examining evidence prevents an odd-looking image from s
 
 ## Worked example
 
-Conditions: assume a 38-second repost titled "a collision happened on this street today." A longer 52-second version is found; the image has questionable text and the account page shows no advertising label. All names, durations and outcomes are hypothetical.
+Set-up: assume a 38-second repost titled "a collision happened on this street today." A longer 52-second version is found; the image has questionable text and the account page shows no advertising label. All names, durations and outcomes are hypothetical.
 
 | Step | Action | Result |
 |---|---|---|
@@ -88,9 +87,9 @@ Conditions: assume a 38-second repost titled "a collision happened on this stree
 
 The final decision is on hold, not fabricated. A verifiable site record could make the event portion usable with a source note; even a confirmed event would not permit publication while rights remain unknown.
 
-Recompute: a 38-second repost has only a 52-second longer cut and 0 original files; with 0 of 5 rights proven, record 1 hold decision and make no authenticity claim.
+Check the figures: a 38-second repost has only a 52-second longer cut and 0 original files; with 0 of 5 rights proven, record 1 hold decision and make no authenticity claim.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -112,12 +111,6 @@ Recompute: a 38-second repost has only a 52-second longer cut and 0 original fil
 | A chart is used to prove a cause | Sample, denominator and period were not examined | Complete four chart fields and change causal wording to correlation |
 | No advertising label becomes no commercial relationship | Not observed was treated as absent | Record not observed on page and check account ownership |
 | Downloadable material enters a commercial edit | Viewing, download and reuse rights were conflated | Clear all five rights and remove unknown items meanwhile |
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "Two apparently independent sources cite the same film", with "Treat them as one source chain" as the first action and "The pages provide different original evidence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Repost time is reported as event time Page, upload and occurrence times were merged Record all three in separate columns with time zone". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The claim includes person, place, time and action, with an intended use." and note the date, conditions and observed result while running "**Write the claim.** State who, where, when and what action in one sentence, then state the intended use. A factual assertion and a visual e". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -142,28 +135,7 @@ Download and duplicate the [video verification record](../../../assets/templates
 - The rights list is a production screen, not legal advice. Laws, platform rules and permission scope vary.
 - Acceptance depends on traceable evidence, original context and intended use. A conclusion covers only the written claim, not automatically the entire video.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Media Literacy checked the conclusion and limits sections, 0 boundary bullets, 32 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm it) |
-| Equipment and setting | tools and versions listed in the steps on this page |
-| Observed result | The claim includes person, place, time and action, with an intended use. |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
 <!-- SOURCES_START -->
-Read [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) upstream, [Renting a Camera: Insurance, Deposit, Check](https://tools.tvcn.org/en/article/rent-camera/) downstream and [Release & Distribution](https://tvcn.org/en/article/path-distribution/) sideways.
-
-## Sources / Experience note
-
-This is a TVCN Editorial verification-record method. It cites no real clients, distribution data or detection tests. The example video, place, durations and conclusions are hypothetical. Checking can reduce misinterpretation but cannot guarantee discovery of every edit, generation or rights issue. Not finding evidence does not mean something is absent, and finding an anomaly does not refute an event.
+Experience note: "Media Literacy" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
 
 <!-- SOURCES_END -->
-

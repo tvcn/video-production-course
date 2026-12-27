@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="location-scout-core">
   <img src="/images/diagrams/zh/location-scout.svg" width="1280" height="720" alt="勘景六项条件流程图：许可、电力、噪声、通道、天气与替代场地逐项产生证据，任何关键项失败就修复或停拍。">
-  <figcaption>先看左侧六项条件，再看中间的证据与负责人，最后看右侧通过、修复或停拍；缺证据的条件不能直接开机。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先看左侧六项条件，再看中间的证据与负责人，最后看右侧通过、修复或停拍；缺证据的条件不能直接开机。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-location-scout-deep-check">
   <img src="/images/diagrams/zh/tools-location-scout-check-zh.svg" width="1280" height="720" alt="勘景：把六项开工条件变成证据 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**冻结输入**；**确认授权链**。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -94,7 +93,7 @@ content_type: practical-guide
 
 最终决定是采用商铺室内机位，外摆只作不依赖同期声的空镜；若替代房间在同一时段也有持续交通噪声，应改期或改用可控室内，而不是相信后期降噪能恢复全部对白。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -145,8 +144,6 @@ content_type: practical-guide
 - 短时录音不能代表全天噪声，预报不能代表现场天气；最终以拍摄日实测和场地方要求为准。
 - 本页不提供法律意见，不替代许可、保险或应急预案；所有项目、金额、时长和结果均为教学设定。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-sony-camera-long-life-battery-52276161454" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-400.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1098" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -157,15 +154,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

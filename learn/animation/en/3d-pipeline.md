@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.3d.3d-pipeline
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The 3D Pipeline: Blockout to Render"
 summary: "Move one 3D shot through five handoff gates: lock versions and output first, then approve blockout, layout, assets and rigging, animation, and lighting and render; includes a constructed 96-frame example, decision table and downloadable record."
@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/3d-pipeline.svg
 diagram_alt: "A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery."
-diagram_caption: "Check that every gate leaves an inspectable handoff, then follow the failure arrow to the earliest affected gate. Do not hide failed timing or composition with more render samples; freeze delivery only after every gate passes. Original TVCN process diagram, not a software screenshot."
+diagram_caption: 'Read this The 3D Pipeline: Blockout to Render diagram from start to finish: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,17 +42,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="3d-pipeline-core">
-  <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery.">
-  <figcaption>Check that every gate leaves an inspectable handoff, then follow the failure arrow to the earliest affected gate. Do not hide failed timing or composition with more render samples; freeze delivery only after every gate passes. Original TVCN process diagram, not a software screenshot.</figcaption>
+ <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery.">
+ <figcaption>Read this The 3D Pipeline: Blockout to Render diagram from start to finish: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
-  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of the 3D pipeline and the four animation QC gates.">
-  <figcaption>Compare the four gates in <a href="https://animation.tvcn.org/en/article/deep-animation-qc/">Animation QC</a>: check whether a failed gate changes only one variable, then match the handoffs across blockout, layout, assets, animation and render; skipped handoffs widen rework.</figcaption>
+ <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of the 3D pipeline and the four animation QC gates.">
+ <figcaption>Compare the four gates in <a href="https://learn.tvcn.org/en/article/deep-animation-qc/">Animation QC</a>: check whether a failed gate changes only one variable, then match the handoffs across blockout, layout, assets, animation and render; skipped handoffs widen rework.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to move one 3D shot from a timing and composition draft to reproducible final output while leaving the next artist the current version, dependencies and unresolved issues. Lock software, shot specifications and output conditions first. Then pass five gates: blockout, layout, assets and rigging, animation, and lighting and render. Each gate accepts an explicit handoff, not a general sense that the shot looks close.
 
@@ -148,7 +148,7 @@ Listing handoffs before scheduling production prevents a team from moving files 
 
 Exercise disclosure: the shot, versions, frame numbers and settings below demonstrate the method. They are not a client case, render-speed result or software benchmark.
 
-Conditions: shot SH014 shows a character pushing a card across a table to the right and stopping; 4 seconds, 24 fps, 96 frames, 1920 × 1080; locked side-view camera. The exercise environment is written as Blender 4.2 LTS with Cycles CPU, delivering an EXR sequence to After Effects. Card contact with the table edge occurs at f48 and the card stops at f96.
+Set-up: shot SH014 shows a character pushing a card across a table to the right and stopping; 4 seconds, 24 fps, 96 frames, 1920 × 1080; locked side-view camera. The exercise environment is written as Blender 4.2 LTS with Cycles CPU, delivering an EXR sequence to After Effects. Card contact with the table edge occurs at f48 and the card stops at f96.
 
 | Step | Calculation or action | Verifiable result |
 |---|---|---|
@@ -162,10 +162,7 @@ Conditions: shot SH014 shows a character pushing a card across a table to the ri
 
 Final decision: mark SH014 v004 deliverable only after rig, action, lighting tests and the short output all pass. If contact at f48 moves earlier or the table edge changes, return to layout and animation. If higher final sampling changes only noise, return to render settings rather than changing the animation.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 14, 4, 24, 96, 1920, 1080 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -218,11 +215,9 @@ Final decision: mark SH014 v004 deliverable only after rig, action, lighting tes
 
 ## Go deeper: for people already shooting
 
-Carry the shot record into production with the animatic and retrospective. Read [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/article/animatic-pipeline/) when voice, timing or shot changes come first, [Animation Case: From Board to Final](https://animation.tvcn.org/article/animation-case/) to trace a shot from boards to final, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) to constrain character, event and change.
+Carry the shot record into production with the animatic and retrospective. Read [Animatic Pipeline: Voice, Timing, Board](https://learn.tvcn.org/article/animatic-pipeline/) when voice, timing or shot changes come first, [Animation Case: From Board to Final](https://learn.tvcn.org/article/animation-case/) to trace a shot from boards to final, and [Documentary Template: One Person, One Thing, One Change](https://learn.tvcn.org/article/documentary-template/) to constrain character, event and change.
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-animation-filming-machine-desk-top-2023-09-14" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-400.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp" alt="Licensed stock context photo related to The 3D Pipeline: Blockout to Render (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -234,16 +229,10 @@ Carry the shot record into production with the animatic and retrospective. Read 
 <figcaption>Stock/documentary context photo, not a test of this page: The 3D Pipeline: Blockout to Render. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-To see why the pipeline is split into these gates, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
-
 ## References and further reading
 
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-Method note: the five gates, handoffs and record fields are a reusable TVCN constructed exercise. No client-project or render count is claimed. Frame counts come from arithmetic; settings and filenames are examples. Record actual versions, dependencies, problems and retests for each project.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

@@ -48,32 +48,24 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：中段至少有一个计划外的人或事
+<p><strong>旅拍 Vlog 先给一个去这里的理由，再拍好看；没有理由，风景只是屏保。</strong></p>
 
-结论：旅拍 Vlog 先给一个去这里的理由，再拍好看；没有理由，风景只是屏保。
+## 先给地方一个理由，再给风景
 
-<p><strong>先给地方一个理由，再给风景</strong></p>
 <p>中段至少有一个计划外的人或事；结尾要有一个可看见的小改变，哪怕只是决定留下吃一顿饭。改变只发生在旁白里，观众不信。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：开头 10 秒给一个具体理由：朋友在这家店等我；不要用航拍开场 | Vlog 不是流水账。每个段落都要回答“为什么现在拍这个”；回答不了，就删 |
-| 现场条件 | 现场做法：开头 10 秒给一个具体理由，比如朋友在这家店等我 | 别从头到尾配音乐；环境声才是地方。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>Vlog 不是流水账。每个段落都要回答“为什么现在拍这个”；回答不了，就删。</p>
+<ul><li>别从头到尾配音乐；环境声才是地方。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>开头 10 秒给一个具体理由：朋友在这家店等我；不要用航拍开场。</p>
+## 操作步骤
 
 <ol><li>开头 10 秒给一个具体理由，比如朋友在这家店等我。</li><li>让一个人做一件具体的事，不要只拍航拍空镜。</li><li>留一个安静时刻，让环境声自己说话。</li></ol>
 
 ## 完整例子
 
-条件：综合样片与公开案例，不是单一客户项目。1 条 60 秒旅拍 Vlog：开头 10 秒给去这家店的具体理由，中段 1 个计划外的人或事，1 段无配乐环境声，结尾 1 个可见的小改变；预览 MacBook Pro M1 / iPhone 13。
+设定：综合样片与公开案例，不是单一客户项目。1 条 60 秒旅拍 Vlog：开头 10 秒给去这家店的具体理由，中段 1 个计划外的人或事，1 段无配乐环境声，结尾 1 个可见的小改变；预览 MacBook Pro M1 / iPhone 13。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -87,40 +79,14 @@ content_type: practical-guide
 
 最终决定：理由 10 秒内可说、中段 1 处计划外、结尾 1 个可见改变，3 条都过才成立；任一段回答不了“为什么现在拍这个”就删。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、60、10、1、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| Vlog 不是流水账 | 开头 10 秒给一个具体理由，比如朋友在这家店等我。 | 让一个人做一件具体的事，不要只拍航拍空镜。 | 前 10 秒能说出去这个地方的具体理由。 |
-| 别从头到尾配音乐；环境声才是地方。 | 留一个安静时刻，让环境声自己说话。 | 只做到“前 10 秒能说出去这个地方的具体理由”的形式 | 片中至少有一个人做一件可看见的事，不只是风景。 |
-| 旅拍 Vlog 先给一个去这里的理由 | 中段至少有一个计划外的人或事 | 别从头到尾配音乐；环境声才是地方。 | 有一段时间没有配乐，能听到现场环境声。 |
-
-## 失败与修复
-
-<p>别从头到尾配音乐；环境声才是地方。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-vlog.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“前 10 秒能说出去这个地方的具体理由”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“片中至少有一个人做一件可看见的事，不只是风景”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别从头到尾配音乐；环境声才是地方。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/vlog-structure-record.zh.md" download>下载旅拍 Vlog 结构：先给一个地方的理由工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 前 10 秒能说出去这个地方的具体理由。</li><li><strong>2.</strong> 片中至少有一个人做一件可看见的事，不只是风景。</li><li><strong>3.</strong> 有一段时间没有配乐，能听到现场环境声。</li></ul>
 
 <ul><li>前 10 秒能说出去这个地方的具体理由。</li><li>片中至少有一个人做一件可看见的事，不只是风景。</li><li>有一段时间没有配乐，能听到现场环境声。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开头 10 秒给一个具体理由，比如朋友在这家店等我”和“让一个人做一件具体的事，不要只拍航拍空镜”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 旅拍不是风景合集，是一个人在一个地方做一件事，最后有一个变化。</p>
 ### 地点先给理由
@@ -137,8 +103,6 @@ content_type: practical-guide
 <ul><li>开场先说为什么来</li><li>今天有一个具体任务</li><li>地点有可变条件</li><li>五段结构完整</li><li>意外是人物反应不是事故</li><li>安静时刻不配大段旁白</li><li>离开回答开头的问题</li><li>每个地点有主镜头和细节</li><li>转场用动作或声音</li><li>音乐不盖环境声</li></ul><p>旅拍不是去过哪里，是今天在那里做成了什么。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-audio-mixer-tesla" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-audio-mixer-tesla-400.webp 640w, /assets/media/derived/photo-formats-audio-mixer-tesla-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-audio-mixer-tesla-800.webp" alt="旅拍 Vlog 结构：先给一个地方的理由 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：旅拍 Vlog 结构：先给一个地方的理由。 <span class="media-credit">摄影：Jan Kameníček · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -149,16 +113,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：旅拍 Vlog 结构：先给一个地方的理由。 <span class="media-credit">摄影：Faisal Akram from Dhaka, Bangladesh · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [爱迪生 Kinetoscope：一个人看的电影](https://context.tvcn.org/article/edison-kinetoscope/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)。
-
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「先给地方一个理由，再给风景」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-
-

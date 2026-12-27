@@ -20,8 +20,8 @@ tools: [edit, sound]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/zh/edit-pacing.svg
-diagram_alt: 节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。"
-diagram_caption: 先看每镜提出和回答什么问题，再决定删、切、留；短镜头集中后要用反应镜头呼吸，A/B 两版保持声音一致。图中为 TVCN 原创决策示意，不是实际剪辑界面。"
+diagram_alt: '节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。'
+diagram_caption: '把这张图当作《节奏不是快，是观众什么时候想听下一句》的路线图：关掉旁白和临时音乐看一遍。在每个想快进、想回头看或不知道人物为何行动的时间点做标记，只记时间码和观众缺失的信息，不先改切点；随后，给每镜写一行“问题—回答—新问题”。例如“钥匙在哪里—口袋是空的—是否落在厨房”；写不出新增信息的镜头进入重复候选区。各阶段如何衔接，箭头已经标清。'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,12 +42,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="edit-pacing-core">
   <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。">
-  <figcaption>先看每镜提出和回答什么问题，再决定删、切、留；短镜头集中后要用反应镜头呼吸，A/B 两版保持声音一致。图中为 TVCN 原创决策示意，不是实际剪辑界面。</figcaption>
+  <figcaption>把这张图当作《节奏不是快，是观众什么时候想听下一句》的路线图：关掉旁白和临时音乐看一遍。在每个想快进、想回头看或不知道人物为何行动的时间点做标记，只记时间码和观众缺失的信息，不先改切点；随后，给每镜写一行“问题—回答—新问题”。例如“钥匙在哪里—口袋是空的—是否落在厨房”；写不出新增信息的镜头进入重复候选区。各阶段如何衔接，箭头已经标清。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
   <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="节奏不是快，是观众什么时候想听下一句与对白剪辑：让停顿说话的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“用问题、回答和新问题标注每镜，再删重复、切动作、留反应”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“用问题、回答和新问题标注每镜，再删重复、切动作、留反应”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -85,7 +85,7 @@ content_type: practical-guide
 
 ## 完整例子：40 秒雨夜找钥匙改为 31 秒
 
-条件：虚构场景，25 fps 非丢帧，00:00:00:00 起，6 个镜头；V0 是顺序组装版，S04 另有 3 秒未用句柄。核算 40−2−3−6+3−1=31 秒。
+设定：虚构场景，25 fps 非丢帧，00:00:00:00 起，6 个镜头；V0 是顺序组装版，S04 另有 3 秒未用句柄。核算 40−2−3−6+3−1=31 秒。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -100,10 +100,7 @@ content_type: practical-guide
 
 最终决定：总时长 31 秒、S03 重复信息删除、S04 有 1 处识别空间且 A/B 声音一致，4 条都过才定版；过关后复查字幕与对白 0 处错位。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 40、31、25、00、00、00 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -151,8 +148,7 @@ content_type: practical-guide
 - 示例没有声称客户试映、观众留存提升或软件实机复跑；31 秒只证明给定虚构素材的时长核算。
 - 官方软件文档用于核对时间线、修剪和播放术语，不证明本文的节奏规则必然带来更好效果。
 
-<p>同集群可先读<a href="https://post.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a>建立精修判断，再回到本页处理节奏。</p>
-<!-- INTENT_SCOPE -->
+<p>同集群可先读<a href="https://learn.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a>建立精修判断，再回到本页处理节奏。</p>
 
 ## 继续往下：给已经在拍的人
 
@@ -164,8 +160,6 @@ content_type: practical-guide
 
 取 30 秒素材，先按镜头自然结束点剪成基础版，再复制一版，只做一个动作切点或一个反应时长的修改。两版使用同一声音，连续播放并各写一句“观众何时知道下一步”。若无法指出信息差异，这次修改只是个人偏好，不应作为节奏结论。
 
-
-
 <figure class="article-photo" data-media-id="photo-post-film-editing-workstation" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-400.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Marcel Oosterwijk · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -176,10 +170,7 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)，下游读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)，横向读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)。
-
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和播放等操作术语；不用于证明删镜规则、反应时长或示例效果。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
@@ -187,4 +178,3 @@ content_type: practical-guide
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。用于核对剪辑页、代理和时间线功能术语；软件功能说明不是观众判断证据。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

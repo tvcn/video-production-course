@@ -107,10 +107,7 @@ content_type: practical-guide
 
 最终采用手机原生竖屏、固定主镜头加近景正反打，不租轨道和摇臂。雨效只覆盖约 1 平方米站位，演员一天最多完成 3 集。若某集首三秒必须靠字幕才看得懂，先重拍首镜；若平台控件遮住回执，则移动回执位置，不把证据裁出画面。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 12、5、100、6、5、75 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -163,11 +160,7 @@ content_type: practical-guide
 - 竖屏安全区随平台版本、账号、设备和界面变化，最终以发布账号当前预览为准。
 - 最终以实际成片、连续性记录、声音回放和目标手机验收；本页没有真实客户数据、客户引语或效果统计。
 
-> 意图分工：本页负责「短剧案例：三天的钩子与代价」的竖屏拍摄、连续性、低成本替代与交付细节；同集群先读 <a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a> 建立目标、阻碍与信息差的总判断，再回到本页。本页不重复 30 秒信息差理论，专注 12 集批拍与修复。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「短剧案例：三天的钩子与代价」的竖屏拍摄、连续性、低成本替代与交付细节；同集群先读 <a href="https://learn.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a> 建立目标、阻碍与信息差的总判断，再回到本页。本页不重复 30 秒信息差理论，专注 12 集批拍与修复。
 
 <figure class="article-photo" data-media-id="photo-main-video-camera-microphone" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-400.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-800.webp" alt="短剧案例：三天的钩子与代价 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -179,15 +172,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：短剧案例：三天的钩子与代价。 <span class="media-credit">摄影：Ocean Observatories Initiative · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

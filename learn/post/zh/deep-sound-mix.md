@@ -34,8 +34,8 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。 本页把「声音后期：从对白到终混的顺序」「响度：平台目标与真峰值」「Foley：脚步、衣服、门把手」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="deep-sound-mix-core">
@@ -45,40 +45,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
   <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="声音混音：对白、响度、拟音与对白剪辑：让停顿说话的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“混音不是把声音调大”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“混音不是把声音调大”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：在一次工作会话里把对白、响度测量和 Foley 接成闭环，交出一张写有平台目标、真峰值和对白可懂度的记录。
+<p><strong>整片积分响度按平台目标测，不凭耳朵猜；真峰值不超过 −1 dB，没有连续红区；对白仍然清楚，音乐和环境没有把动态压死。</strong></p>
+<p>在一次工作会话里把对白、响度测量和 Foley 接成闭环，交出一张写有平台目标、真峰值和对白可懂度的记录。</p>
 
-结论：整片积分响度按平台目标测，不凭耳朵猜；真峰值不超过 −1 dB，没有连续红区；对白仍然清楚，音乐和环境没有把动态压死。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>粗剪就铺满音乐，终混时对白被盖、降完又变平。</li><li>音乐不是遮羞布。对白不清，先修对白；环境不连续，先补底噪。把音乐留到最后，才有空间做真正的情绪</li><li>别把响度当竞争力；压限器压扁了，对白会更累</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 「声音后期：从对白到终混的顺序」的输入 | 对应单页、素材清单与现场记录 | 粗剪就铺满音乐，终混时对白被盖、降完又变平。 |
-| 「响度：平台目标与真峰值」的中间结果 | 对应单页、样片或工程文件 | 音乐不是遮羞布。对白不清，先修对白；环境不连续，先补底噪。把音乐留到最后，才有空间做真正的情绪 |
-| 「Foley：脚步、衣服、门把手」的交接判据 | 对应单页与第三次复核 | 别把响度当竞争力；压限器压扁了，对白会更累 |
-| 记录与回放 | 同一份记录表、同一组条件 | 只记结论不记条件，下一个人无法复做 |
-| 时间与设备 | 通告单、设备清单或工程版本 | 同时改两处，结果无法归因 |
+## 操作步骤
 
-本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。
-
-## 怎么做
-
-1. solo 对白听 1 遍，逐句标出听不清的 2 处并修掉。
-2. 补连续底噪跨过 1 个切点，只留环境声听 1 遍。
-3. 用表测积分响度与真峰值各 1 次，只调 1 处增益复测。
-4. 加音乐前留 1 处安静，再听 1 遍。
-5. 加脚步、衣服、门把手 3 类 Foley，按画面左右摆 1 次。
-6. 加环境后再听 1 遍，记录 2 处动态仍在。
+<ol><li>solo 对白听 1 遍，逐句标出听不清的 2 处并修掉。</li><li>补连续底噪跨过 1 个切点，只留环境声听 1 遍。</li><li>用表测积分响度与真峰值各 1 次，只调 1 处增益复测。</li><li>加音乐前留 1 处安静，再听 1 遍。</li><li>加脚步、衣服、门把手 3 类 Foley，按画面左右摆 1 次。</li><li>加环境后再听 1 遍，记录 2 处动态仍在。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。solo 对白 1 遍，1 个切点补底噪，响度与真峰值各测 1 次，3 类 Foley 按画面摆位。
+设定：TVCN 编写的演练，不是客户案例或实测。solo 对白 1 遍，1 个切点补底噪，响度与真峰值各测 1 次，3 类 Foley 按画面摆位。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -90,18 +76,6 @@ content_type: practical-guide
 | 6 | 加环境后再听 1 遍，记录 2 处动态 | 对白仍清楚，音乐环境没有把动态压死 |
 
 失败对照：第 3 步若真峰值连续红区，回到平台目标按表测积分响度与真峰值，只调 1 处增益再测 1 次。不要在粗剪就铺满音乐，那样对白被盖后再降音乐，动态就平了。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、1、3、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 粗剪就铺满音乐，终混时对白被盖、降完又变平 | 先修对白清晰度，音乐留到最后 | 只降音乐一版作对照 | 对白不用字幕也能听清 |
-| 环境声在切点断掉 | 补连续底噪跨过切点 | 只留环境声试听一遍 | 切点前后底噪不断 |
-| 响度靠耳朵猜，真峰值连续爆表 | 用表测积分响度与真峰值 | 只调一处增益复测 | 积分响度接近平台目标，真峰值不超过 -1 dB |
-| 音效与画面方向不符 | 按画面左右移动摆位 | 只修一个脚步声 | 观众能指出声音从哪边来 |
 
 ## 失败与修复
 
@@ -125,8 +99,6 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-sound-mix-record.zh.md" download>下载声音终混记录模板（Markdown）</a> 模板包含本页专属字段：solo 对白 2 处修整、1 个切点底噪、平台目标与真峰值 −1 dB 读数、音乐前 1 处安静、脚步/衣服/门把手 3 类 Foley、加环境后的 2 处动态。每份只记录可观察事实，不用「差不多」这类无法测量的结论。
 
-## 边界
-
 <figure class="article-photo" data-media-id="photo-post-a-studio-camera-g-rlitz-germany-1930-s-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-400.webp 640w, /assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-800.webp" alt="声音混音：对白、响度、拟音 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音混音：对白、响度、拟音。 <span class="media-credit">摄影：Спасимир (Spasimir Pilev) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -138,12 +110,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [色彩管线：管理、一级、LUT](https://post.tvcn.org/article/deep-color-pipeline/)。
-
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

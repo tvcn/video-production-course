@@ -43,7 +43,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-interview-questions-deep-check">
   <img src="/images/diagrams/zh/story-interview-questions-check-zh.svg" width="1280" height="720" alt="采访别问“你有什么感受”：把问题换成动作 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先写影片的一句问题；录制前确认用途、平台、地区、署名。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -60,7 +59,6 @@ content_type: practical-guide
 | 被访者与该决定的关系 | 预访、履历、公开资料 | 把局外人当成事件亲历者 |
 | 记忆可访问性 | 预访、日期与物件、语言习惯 | 连续追问造成压力，或把记不清说成撒谎 |
 | 同意与隐私边界 | 录制前说明、书面或录音确认、当地要求 | 只问“能拍吗”，没有确认平台、匿名和禁问话题 |
-| 现场时间与设备 | 通告、录音参数、耳机试听 | 问题清单太长，或环境声已损坏仍继续长答 |
 | 语言与字幕需要 | 被访者首选语言、翻译安排 | 用被访者不熟悉的语言追问复杂细节 |
 
 本页适合纪录片、人物短片和口述史采访。它不用于诱导性追问，不替代法律或伦理审查，也不把“细节越多越好”当成目标；涉及创伤、儿童、医疗或高风险秘密时应另设保护流程。
@@ -97,7 +95,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的复合示例，不是真实受访者或客户案例；主题为“为什么关闭经营十二年的社区修理铺”；一场 30 分钟访谈；一名被访者、一名采访者、一台主机和领夹麦；示例回答均为编写，只用于演示记录方式。
+设定：TVCN 编写的复合示例，不是真实受访者或客户案例；主题为“为什么关闭经营十二年的社区修理铺”；一场 30 分钟访谈；一名被访者、一名采访者、一台主机和领夹麦；示例回答均为编写，只用于演示记录方式。
 
 时间预算：同意与状态确认 3 分钟、背景暖场 4 分钟、关键场景 8 分钟、细节追问 7 分钟、事实核对 4 分钟、边界确认与收尾 4 分钟，合计 30 分钟。
 
@@ -121,10 +119,7 @@ content_type: practical-guide
 
 最终决定：候选段落以“翻价目牌—钥匙—邻居原话—未回头”为主线。若无法核对闭店日期，字幕只写已确认部分；若邻居姓名未获同意，就使用“邻居”并记录原因。示例时长是设计预算，不是采访一定得到的结果。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 30、3、4、8、7、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -184,11 +179,7 @@ content_type: practical-guide
 
 把“可记录”“可引用”“可公开”分成三个状态。能录制不等于能播出，能引用一个片段也不等于可以使用被访者的姓名、单位或家人信息。
 
-> 意图分工：本页负责「采访问题、细节追问与同意边界」的具体执行；同集群先读 [访谈结构：问题比机位重要](https://story.tvcn.org/article/interview-structure/) 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「采访问题、细节追问与同意边界」的具体执行；同集群先读 [访谈结构：问题比机位重要](https://learn.tvcn.org/article/interview-structure/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-t-te-t-te-production" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-400.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-800.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -200,15 +191,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Press Information Department · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [采访双机](https://tvcn.org/article/tool-card-interview-kit/)，下游读 [访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
+## 参考与延伸阅读
 
-## 参考与延伸阅读 / 经验说明
-
+- [S-EXT1] [SPJ：新闻职业道德规范](https://www.spj.org/ethicscode.asp) — 2026-12-27 核对。用于支撑《采访别问“你有什么感受”：把问题换成动作》中采访同意、准确、隐私与伤害原则相关表述；具体条款与参数以官方现行页面为准。
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对同意、公平、准确、隐私与伤害原则；不规定本页的问题句式、三秒停顿、30 分钟预算或具体采访结果。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - 经验边界：本页没有可披露的具名项目、真实受访者或实测样本。问题、回答、时长和候选结构用于演示可执行方法，不代表某一客户的采访结果。
 - 采用前应结合预访、被访者语言、现场声音、当地法律和制作方的同意流程重新设计；涉及敏感经历时，优先保护被访者的停止与复核权利。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-night-run
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: city night run (5km, one camera)"
 summary: "A teaching exercise, not a real race record: one camera, a 5km route and four safety checkpoints — practising low-light shooting, crew safety and a 90-second event recap."
@@ -47,7 +47,7 @@ With one camera, do not chase runners across the city. Hold four positions: star
 
 ## Exercise setup and limits
 
-Simulated scenario: a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -87,9 +87,8 @@ Simulated scenario: a 300-runner city night run with shared start/finish, a 5km 
 - [ ] All four checkpoints covered without blocking the course.
 - [ ] Crew wear reflective vests and count gear before leaving.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -97,4 +96,3 @@ Simulated scenario: a 300-runner city night run with shared start/finish, a 5km 
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

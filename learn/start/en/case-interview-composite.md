@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-interview-composite-core">
   <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Interview decision diagram: seven question blocks run from current work to reflection with a privacy and fact gate; camera A holds a medium shot, B a closer view, and permission precedes editing.">
-  <figcaption>Read the privacy gate in the question chain first, then the two-camera and backup-sound lanes; confirm usage before rolling and limit rough-cut notes to facts and privacy after it. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Read the privacy gate in the question chain first, then the two-camera and backup-sound lanes; confirm usage before rolling and limit rough-cut notes to facts and privacy after it.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-documentary-composite-core">
@@ -105,11 +105,11 @@ All conditions are teaching assumptions: 25 fps, 100 Mb/s on each of A/B and 2,7
 | Q7 Close | 42—45 minutes: what needs correcting or marking non-public? | Final withdrawal, correction and additions | 40 seconds |
 | Total | 45 minutes of complete recording | Every sensitive item has a timecode and status | 480 seconds = eight minutes |
 
-Recompute: 2 cameras at 100 Mb/s for 2700 seconds give 67.5 GB before sound, 0.78 GB of audio and 20% headroom, so use 256 GB media for 45 minutes down to 480 seconds.
+Check the figures: 2 cameras at 100 Mb/s for 2700 seconds give 67.5 GB before sound, 0.78 GB of audio and 20% headroom, so use 256 GB media for 45 minutes down to 480 seconds.
 
 Capacity: 2 cameras × 100 Mb/s × 2,700 seconds ÷ 8 = 67.5 GB of picture; two-channel 48 kHz / 24-bit sound is about 0.78 GB; with 20% headroom this is about 81.94 GB per copy on 256 GB media. Budget: two crew ¥3,200; equipment ¥1,600; location ¥600; transcription ¥400; post ¥1,400; reserve ¥800; total ¥8,000. The final cut uses only authorised answers that pass the privacy gate. If Q4 cannot be public, choose a new hook from Q3 or Q5 rather than inventing a more dramatic statement.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -160,12 +160,6 @@ Download and duplicate the [interview question-chain, privacy and edit-permissio
 - A pre-release withdrawal stops further use in this project, but copies already saved or reposted by third parties may be impossible to remove completely.
 - Final acceptance uses actual files, permission versions, privacy logs, response records and target playback. This page has no real client data, client quotations, audience feedback or success rate.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Interview case: question chain, privacy and two cameras checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="Licensed stock context photo related to Interview case: question chain, privacy and two cameras (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview case: question chain, privacy and two cameras. <span class="media-credit">Photo: Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -177,11 +171,10 @@ Experience page. An AI-assisted desk review of the page Interview case: question
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

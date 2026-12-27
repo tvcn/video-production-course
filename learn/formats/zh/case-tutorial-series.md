@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-tutorial-series-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：5 集、每集 3 分钟=180 秒、20/120/30/10 分段。复算：20 + 120 + 30 + 10 = 180 秒；5 集共 900 秒 = 15 分钟；每集 1 份练习文件共 5 份，加 5 个封面共 10 件附件。复测：抽查第 1 集与第 5 集，分段时长误差不超过 2 秒。
+设定：5 集、每集 3 分钟=180 秒、20/120/30/10 分段。复算：20 + 120 + 30 + 10 = 180 秒；5 集共 900 秒 = 15 分钟；每集 1 份练习文件共 5 份，加 5 个封面共 10 件附件。复测：抽查第 1 集与第 5 集，分段时长误差不超过 2 秒。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 5 集×3 分钟教程系列第 3 集超过 3 分钟 | 操作段录了 150 秒 | 剪掉重复点击，把操作段压回 120 秒 |
@@ -70,12 +70,6 @@ content_type: practical-guide
 - 症状：操作跳步；原因：剪辑删掉中间菜单；修复：补 1 段 5 秒过渡画面。
 - 症状：字幕挡住按钮；原因：字幕固定底部居中；修复：移到画面下方安全区并缩小字号。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“5 集×3 分钟教程系列第 3 集超过 3 分钟”，优先动作是“操作段录了 150 秒”，验证时看“剪掉重复点击，把操作段压回 120 秒”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：屏幕字太小；原因：录制分辨率只有 720p；修复：改录 1080p 并放大到 125%。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“5 集各 180 秒左右，总长 900 秒”作为第一项，配合“把 1 个完整操作拆成 5 个动作，每个动作写成 1 句可验收结果，再对应 1 集。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 5 集各 180 秒左右，总长 900 秒
 - [ ] 每集分段 20/120/30/10 秒且误差不超过 2 秒
@@ -86,29 +80,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-sports-highlight/">案例拆解：90 秒体育集锦的 6 段节奏与素材管理</a> · <a href="../path-first-format/">7 天选片型并拍第一条片学习路径</a>
-<p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 2 人小组、5 集、每集 3 分钟（确认方式：5 集共用片头与字幕样式） |
-| 设备与环境 | 把 1 个完整操作拆成 5 个动作 |
-| 观测结果 | 5 集各 180 秒左右，总长 900 秒 |
-| 失效条件 | 症状：屏幕字太小；原因：录制分辨率只有 720p；修复：改录 1080p 并放大到 125%。 |
-
-<figure class="article-photo" data-media-id="photo-formats-television-outside-broadcast-unit-8724322710" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-400.webp 640w, /assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-800.webp" alt="案例拆解：5 集×3 分钟教程系列的结构与交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：5 集×3 分钟教程系列的结构与交付。 <span class="media-credit">摄影：John K Thorne from Dor · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-800.webp" alt="案例拆解：5 集×3 分钟教程系列的结构与交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="690" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：5 集×3 分钟教程系列的结构与交付。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《案例拆解：5 集×3 分钟教程系列的结构与交付》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
 
 <!-- SOURCES_END -->
-

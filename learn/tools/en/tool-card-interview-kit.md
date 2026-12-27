@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: main.tool.tool-card-interview-kit
-translation_status: reviewed
+translation_status: ai_edited
 title: Interview Two-Camera Kit
 summary: 'Interview kit: A camera medium, B close, shotgun, backup lav; the edit gets
-  choices.'
+ choices.'
 slug: tool-card-interview-kit
 aliases:
 - tool-card-interview-kit
@@ -17,7 +17,7 @@ canonical_path: /en/article/tool-card-interview-kit/
 status: published
 diagram: /images/diagrams/en/tool-card-interview-kit.svg
 diagram_alt: 'Decision map for Interview Two-Camera Kit: minimum, working and insured tiers, then same-condition acceptance.'
-diagram_caption: 'Read from Minimum on the left: treat main camera on a medium shot, second camera on a wide; lav into the main, on-camera mic on the second as reference only as the delivery floor, add two manual-exposure bodies, two primes, two lavs plus a shotgun, two lights, timecode or a clap sync for working conditions, and use separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'Read this Interview Two-Camera Kit diagram from start to finish: Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,45 +31,32 @@ related: [main.tool.tool-card-lighting-kit, main.tool.tool-card-live-kit, contex
 source_kind: experience
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>Interview kit: A camera medium, B close, shotgun, backup lav; the edit gets choices. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="tool-card-interview-kit-core">
-  <img src="/images/diagrams/en/tool-card-interview-kit.svg" width="1280" height="720" alt="Decision map for Interview Two-Camera Kit: minimum, working and insured tiers, then same-condition acceptance.">
-  <figcaption>Read from Minimum on the left: treat main camera on a medium shot, second camera on a wide; lav into the main, on-camera mic on the second as reference only as the delivery floor, add two manual-exposure bodies, two primes, two lavs plus a shotgun, two lights, timecode or a clap sync for working conditions, and use separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/tool-card-interview-kit.svg" width="1280" height="720" alt="Decision map for Interview Two-Camera Kit: minimum, working and insured tiers, then same-condition acceptance.">
+ <figcaption>Read this Interview Two-Camera Kit diagram from start to finish: Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-tool-card-interview-kit-deep-check">
-  <img src="/images/diagrams/en/main-tool-card-interview-kit-check-en.svg" width="1280" height="720" alt="Interview Two-Camera Kit three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write Minimum as three condition rows; Run only the minimum tier for 20 minutes. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-tool-card-interview-kit-check-en.svg" width="1280" height="720" alt="Interview Two-Camera Kit three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task: in one 20-minute check, turn Interview Two-Camera Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
+<p><strong>give the two cameras different framings and a shared timecode, or the edit has no choices; add dual audio and sync records for working jobs; a third camera or backup recorder is only for critical interviews.</strong></p>
+<p>in one 20-minute check, turn Interview Two-Camera Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
-Conclusion: give the two cameras different framings and a shared timecode, or the edit has no choices; add dual audio and sync records for working jobs; a third camera or backup recorder is only for critical interviews.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Minimum | On-site sheet, material or equipment list | Do not set both cameras to the same framing; the edit has no choices |
-| Working | Project spec, delivery platform requirement | The delivery checklist was not ticked item by item |
-| Insured | Risk level, client or platform terms | The failure record was missing |
-| Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
-| Time and equipment | Call sheet, equipment list or project version | Changing several things at once prevents attribution |
+<ul><li>Do not set both cameras to the same framing; the edit has no choices</li><li>The delivery checklist was not ticked item by item</li><li>The failure record was missing</li></ul>
 
 ## How to do it
 
-1. Write Minimum as three condition rows: material, environment and acceptance.
-2. Run only the minimum tier for 20 minutes. Do not add Working yet.
-3. Add Working by ticking two manual-exposure bodies, two primes, two lavs plus a shotgun, two lights, timecode or a clap sync item by item and logging every failure.
-4. Decide on Insured by risk: high-risk or external delivery must check separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview.
-5. Change one variable per round; archive failed and successful versions together.
-6. Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.
+<ol><li>Write Minimum as three condition rows: material, environment and acceptance.</li><li>Run only the minimum tier for 20 minutes. Do not add Working yet.</li><li>Add Working by ticking two manual-exposure bodies, two primes, two lavs plus a shotgun, two lights, timecode or a clap sync item by item and logging every failure.</li><li>Decide on Insured by risk: high-risk or external delivery must check separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview.</li><li>Change one variable per round; archive failed and successful versions together.</li><li>Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.</li></ol>
 
 ## Worked example
 
@@ -79,18 +66,6 @@ Conclusion: give the two cameras different framings and a shared timecode, or th
 | 2 | Make baseline A using only the minimum tier | Continue only when every minimum item passes |
 | 3 | Make candidate B by adding two manual-exposure bodies, two primes, two lavs plus a shotgun, two lights, timecode or a clap sync | The two versions differ in one variable |
 | 4 | Check separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview when risk is high | Keep the change if every item can be ticked; otherwise revert |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Both cameras share one framing and the edit has no choice | Set A to mid-shot and B to close-up with a clear difference | Return to the basic sheet and move camera B first | Cut twice on the same line and the framings differ |
-| Shotgun and lav were mixed into one track and the guest turning broke it | Record shotgun and lav separately, each usable alone | Reposition the lav and rerun 30 seconds | Mute either track and the full sentence still reads |
-| The two cameras drift out of sync and the lips do not match | Clap before the take and check both timecodes | Use one handclap in sync sound as the alignment mark | The end of the same line lands within one frame on both tracks |
-| Another operator sets both cameras to the same image | Camera distance and framing were never written down | Have the other operator set up from the sheet in the same room | Both mid-shot and close-up cut together cleanly |
 
 ## Failure and fix
 
@@ -115,37 +90,10 @@ Conclusion: give the two cameras different framings and a shared timecode, or th
 
 ## Boundaries
 
-- This page only covers "Interview Two-Camera Kit"; it does not replace One-Light Kit, Live Streaming Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Interview Two-Camera Kit checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Write Minimum as three condition rows: material |
-| Observed result | A is mid-shot, B is close-up, clearly different |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-main-cherating-malaysia-filming-on-the-beach" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-400.webp 640w, /assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-800.webp" alt="Licensed stock context photo related to Interview Two-Camera Kit (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Interview Two-Camera Kit. <span class="media-credit">Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
 <!-- SOURCES_START -->
-Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.
-
-## Experience note
-
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Interview Two-Camera Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note: "Interview Two-Camera Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

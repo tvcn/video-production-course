@@ -35,7 +35,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="first-film-core">
   <img src="/images/diagrams/zh/first-film.svg" width="1280" height="720" alt="七天制作门：先锁题与分镜，再拍摄和粗剪，最后凭观众复述、声音检查与双设备播放决定是否交付">
-  <figcaption>看三道门：前三天不交素材就不开机，第五天不齐八格就不开剪，第七天三项验收不全就不发布；交付的是能播放的短片，不是素材堆。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
+  <figcaption>看三道门：前三天不交素材就不开机，第五天不齐八格就不开剪，第七天三项验收不全就不发布；交付的是能播放的短片，不是素材堆。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -73,7 +73,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：假设一位新手用手机，在自家客厅拍室友找钥匙；一位演员、一个地点、每天 1.5 小时、七天、1080p、无预算购机。以下是计划演算，不是实测成绩。
+设定：假设一位新手用手机，在自家客厅拍室友找钥匙；一位演员、一个地点、每天 1.5 小时、七天、1080p、无预算购机。以下是计划演算，不是实测成绩。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -85,7 +85,7 @@ content_type: practical-guide
 
 最终决定是交这条 65 秒版本，并在复盘里写“下次先拍结尾”。若观众说不清谁在找钥匙，回到第 2 格补一个拿包找东西的动作；若对白听不清，重录该镜，不用配乐掩盖。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -109,14 +109,7 @@ content_type: practical-guide
 
 <figure data-media-id="main-first-film-deep-check">
   <img src="/images/diagrams/zh/main-first-film-check-zh.svg" width="1280" height="720" alt="7 天第一条片 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“八格已齐但素材很多”，优先动作是“按分镜顺序先拼一版”，验证时看“时间线上每格只保留一个主镜头”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“成片时长可用播放器读出，且在 60–90 秒之间。”作为第一项，配合“**第 1 天：锁题。** 写 10 句“谁＋想做什么＋被什么挡住”，每句附一个能拍到的动作。只圈一句，并写出它的结尾动作；其余九句不再加入本片。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 
@@ -140,33 +133,7 @@ content_type: practical-guide
 - 手机拍摄不自动等于权利清晰；商业使用前仍需核对人物肖像、场地、音乐与素材授权。
 - 最终以目标播放设备上的完整文件验收；导出成功不等于观众看懂，也不等于可公开发布。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《7 天第一条片》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 30 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 每天连续可投入 1–2 小时（确认方式：对照七天日历，预留 7 小时剪辑与交付） |
-| 设备与环境 | 按本页步骤所列工具与版本 |
-| 观测结果 | 成片时长可用播放器读出，且在 60–90 秒之间。 |
-| 失效条件 | 条件变化或验收项对不上时失效 |
-
-<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-23" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-23-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-23-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-23-800.webp" alt="7 天第一条片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：7 天第一条片。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
 <!-- SOURCES_START -->
-上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)。
-
-## 经验说明
-
-本页是 TVCN 编辑部的练习流程，不引用客户项目、测试样本或第三方成绩。七天安排、八格结构和验收门槛用于约束练习范围；示例中的人物、时长与结果均为假设演算，不代表真实制作。正式制作须以现场试录、授权文件和目标交付规范复核。
+关于《7 天第一条片》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

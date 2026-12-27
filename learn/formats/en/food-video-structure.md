@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.food.food-video-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Food & Table Structure: Six Beats'
 summary: 'Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.'
 slug: food-video-structure
@@ -36,7 +36,6 @@ related: [formats.food.food-video-template, formats.interview.interview-breakdow
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="food-video-structure-core">
@@ -47,47 +46,33 @@ content_type: practical-guide
 
 ## Start with the answer
 
-Task:Food video is not a rotating platter.
-
-Conclusion:Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.
+<p><strong>Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>
-<p>Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
+<p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
-<p><strong>Six beats: one job per beat</strong></p>
+## Six beats: one job per beat
+
 <p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Ingredient close-up</li><li>Hands enter</li><li>Heat/time</li><li>First change</li><li>First bite</li><li>Aftertaste</li></ol>
 
-<p><strong>How to shoot it: six tasks</strong></p>
+## How to shoot it: six tasks
+
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Ingredient: macro, texture first</li><li>Hands: enter, wash/cut/sprinkle</li><li>Heat: pan edge/steam/oil sound</li><li>Change: same angle before/after</li><li>Bite: face reaction, not exaggeration</li><li>Aftertaste: empty plate/hand stops/ambience</li></ul>
 
-## Conditions
+## Field check
 
-Conditions: Food video is not a rotating platter.
-
-## Do this
-
-Ingredient close-up
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Ingredient close-up | Pass / fail, with date |
+| Check 2 | Hands enter | Pass / fail, with date |
+| Check 3 | Heat/time | Pass / fail, with date |
+| Check 4 | First change | Pass / fail, with date |
+| Check 5 | First bite | Pass / fail, with date |
+| Check 6 | Aftertaste | Pass / fail, with date |
 
 ## Worked example
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Ingredient close-up | Each of six beats is one clear sentence. |
-| 2 | Hands enter | Beat one is a problem/action, not a logo. |
-| 3 | Heat/time | At least one primary shot per beat. |
-| 4 | First change | Result has before/after or third party. |
-
-Recompute: split 60 seconds into 6 beats with 1 food close-up or hand action each; beat one carries 0 logos, and the result needs 1 visible change to pass.
-
-Worked example: a 45 second food video across 6 beats gives 7.5 seconds per beat; the first change must land by 10 seconds.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Food video is not a rotating platter. | Ingredient close-up | Hands enter | Each of six beats is one clear sentence. |
-| Food video is not a rotating platter. | Heat/time | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
-| Food video is not a rotating platter. | Food video is not a rotating platter. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
+<p>Dry-run example for "Food & Table Structure: Six Beats" (not a measurement): begin with Ingredient: macro, texture first; then Hands: enter, wash/cut/sprinkle; then Heat: pan edge/steam/oil sound. For this page, verify one pass signal: Ingredient close-up. For "Food & Table Structure: Six Beats", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -103,14 +88,7 @@ Worked example: a 45 second food video across 6 beats gives 7.5 seconds per beat
 
 <figure data-media-id="formats-food-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-food-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "Food video is not a rotating platter.", with "Ingredient close-up" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "1. Rotating platter first: the six beats become a display and the first change never happens. Move the camera to the pot or bowl and wait for one real change.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -127,12 +105,9 @@ The typical failure on this page is "1. Rotating platter first: the six beats be
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Food tabletop: template, structure, breakdown](https://formats.tvcn.org/en/article/deep-food-tabletop/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

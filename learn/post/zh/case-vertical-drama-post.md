@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-vertical-drama-post-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：2 分钟 = 120 秒、25fps、5 件交付。复算：120 秒 × 25fps = 3000 帧；竖屏 1080 × 1920 像素，需 1 条竖屏版；交付 5 件各 1 份，文件名统一 v1。复测：抽查母版与竖屏版字幕位置，均在底部安全区且不超过 2 行。
+设定：2 分钟 = 120 秒、25fps、5 件交付。复算：120 秒 × 25fps = 3000 帧；竖屏 1080 × 1920 像素，需 1 条竖屏版；交付 5 件各 1 份，文件名统一 v1。复测：抽查母版与竖屏版字幕位置，均在底部安全区且不超过 2 行。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 2 分钟竖屏短剧后期竖屏版字幕被裁 | 字幕放在画面下方 3% 处 | 移到下方 10% 安全区并重新导出 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 交付缺 SRT 字幕 | 只导了烧录字幕版 | 补 1 份 SRT 并核对 3000 帧时间轴 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。
 - 症状：导出体积过大；原因：码率设 20 Mbps；修复：按平台上限降到 10 Mbps 并复核清晰度。
 - 症状：封面字太小；原因：字号只有 40 像素；修复：主标题加到 90 像素以上再导出。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“2 分钟竖屏短剧后期竖屏版字幕被裁”，优先动作是“字幕放在画面下方 3% 处”，验证时看“移到下方 10% 安全区并重新导出”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“母版与竖屏版均 3000 帧、25fps、时长 120 秒”作为第一项，配合“先按 25fps 核对时间线总长 3000 帧，清理空轨和重复素材，再锁定画面不再改剪辑。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 母版与竖屏版均 3000 帧、25fps、时长 120 秒
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../tool-sound-deliver-check/">声音交付检查工具：3 条音轨与 3 个指标</a> · <a href="../tool-proxy-workflow-check/">代理流程检查工具：5 项确认不掉素材</a>
-<p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 2 分钟竖屏短剧、5 件交付（确认方式：平台规格表与 QC 清单） |
-| 设备与环境 | 先按 25fps 核对时间线总长 3000 帧 |
-| 观测结果 | 母版与竖屏版均 3000 帧、25fps、时长 120 秒 |
-| 失效条件 | 症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。 |
-
-<figure class="article-photo" data-media-id="photo-post-sdi-in" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sdi-in-400.webp 640w, /assets/media/derived/photo-post-sdi-in-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sdi-in-800.webp" alt="案例拆解：2 分钟竖屏短剧的后期交付包 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧的后期交付包。 <span class="media-credit">摄影：Timothée Cognard · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-post-before-and-after-image-of-photo-editing-on-three-per" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-400.webp 640w, /assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-800.webp" alt="案例拆解：2 分钟竖屏短剧的后期交付包 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1016" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧的后期交付包。 <span class="media-credit">摄影：Trinity77.jpg: Tim Colegrove derivative works: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《案例拆解：2 分钟竖屏短剧的后期交付包》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

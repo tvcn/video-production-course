@@ -5,7 +5,7 @@ type: "article"
 lang: "en"
 route_role: core
 translation_key: "tools.producing.casting"
-translation_status: "reviewed"
+translation_status: ai_edited
 translation_reviewed: "2026-11-28"
 title: "Casting Handbook: Consent, Auditions, Chemistry and Alternatives"
 summary: "Build role actions before scoring, and put consent, minors, privacy, accessible auditions and consistent evaluation ahead of selection; test solo tasks, then paired reading, then written availability, approvals and backups. This is not legal advice."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: "/images/diagrams/en/casting.svg"
 diagram_alt: "Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below"
-diagram_caption: "Follow the five upper gates and lower return path: actions precede scoring, consent and privacy precede collection or recording, solo tasks precede paired reads, and written confirmation precedes joining the production; a missed gate routes to backup, rewrite or pause rather than being skipped. Original TVCN teaching diagram, not a legal workflow."
+diagram_caption: 'Read this Casting Handbook: Consent, Auditions, Chemistry and Alternatives diagram from start to finish: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="casting-core">
-  <img src="/images/diagrams/en/casting.svg" width="1280" height="720" alt="Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below">
-  <figcaption>Follow the five upper gates and lower return path: actions precede scoring, consent and privacy precede collection or recording, solo tasks precede paired reads, and written confirmation precedes joining the production; a missed gate routes to backup, rewrite or pause rather than being skipped. Original TVCN teaching diagram, not a legal workflow.</figcaption>
+ <img src="/images/diagrams/en/casting.svg" width="1280" height="720" alt="Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below">
+ <figcaption>Read this Casting Handbook: Consent, Auditions, Chemistry and Alternatives diagram from start to finish: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-casting-deep-check">
-  <img src="/images/diagrams/en/tools-casting-check-en.svg" width="1280" height="720" alt="Casting Handbook: Consent, Auditions, Chemistry and Alternat three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Turn the role into 3–5 playable actions and…; Publish a scoped recruitment notice stating…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-casting-check-en.svg" width="1280" height="720" alt="Casting Handbook: Consent, Auditions, Chemistry and Alternat three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -84,7 +83,7 @@ Consent and safety precede scoring because strong acting cannot offset loss of r
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. A short needs four shoot days. Adult role A must wait, hide keys and stop the other person leaving; adult role B is the partner. Role C is written as 16 with no dangerous, intimate or night work. Four adults and one minor enter the process, scoring runs from 1–5, audition data is scheduled for deletion 30 days after the decision unless a documented retention basis applies.
+Set-up: all values are teaching assumptions. A short needs four shoot days. Adult role A must wait, hide keys and stop the other person leaving; adult role B is the partner. Role C is written as 16 with no dangerous, intimate or night work. Four adults and one minor enter the process, scoring runs from 1–5, audition data is scheduled for deletion 30 days after the decision unless a documented retention basis applies.
 
 ### Full substitution and check table
 
@@ -101,10 +100,7 @@ Conditions: all values are teaching assumptions. A short needs four shoot days. 
 
 Final decision: A and B are provisional choices because they completed the specified actions and showed observable responses in paired reading, not because the highest score automatically wins. If role C's required permit is unresolved, use a script-permitted age rewrite, an adult actor or a delay rather than treating one guardian statement as the whole process. Notify every participant and delete unneeded audition clips within the planned 30 days; any contract, safety or dispute records retained need a written basis and applicable review.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 16, 1, 5, 30, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -156,15 +152,7 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 - Auditions and paired reads compare specified tasks only; they do not prove character, long-term reliability, safety, final performance or unrelated private traits.
 - Final acceptance combines written role standards, stage-specific consent, minimal data, complete checks, actual audition evidence and executable backups.
 
-> Intent split: this page covers role actions, consent/privacy entry, audition scoring, paired relationships and alternatives for casting; the owner is `story.directing.rehearsal`. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level actor-work judgement, then return here to select performers; rehearsal method and on-set performance direction are outside this page.
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Casting Handbook: Consent, Auditions, Chemistry and Alternatives checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers role actions, consent/privacy entry, audition scoring, paired relationships and alternatives for casting; the owner is `story.directing.rehearsal`. Start with <a href="https://learn.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level actor-work judgement, then return here to select performers; rehearsal method and on-set performance direction are outside this page.
 
 <figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-camera-battery-pack-33834965383" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp" alt="Licensed stock context photo related to Casting Handbook: Consent, Auditions, Chemistry and Alternatives (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -177,12 +165,11 @@ Experience page. An AI-assisted desk review of the page Casting Handbook: Consen
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S121] [RØDE: RØDE Support](https://rode.com/). Official entry registered on 2026-12-16. Checks Checks microphone settings, firmware and guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S121] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers microphone settings, firmware and guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

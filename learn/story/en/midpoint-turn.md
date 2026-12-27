@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: story.story.midpoint-turn
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Midpoint Turn: Change the Method, Not the Goal'
 summary: The midpoint is not a plot twist; it is the character changing methods to
-  pursue the same want.
+ pursue the same want.
 slug: midpoint-turn
 aliases:
 - midpoint-turn
@@ -17,9 +17,7 @@ canonical_path: /en/article/midpoint-turn/
 status: published
 diagram: /images/diagrams/en/midpoint-turn.svg
 diagram_alt: 'Structure diagram for Midpoint Turn: Change the Method, Not the Goal.'
-diagram_caption: 'Watch "Use one A4: old method on the left," and "Write three concrete
-  actions per column that look"; judge whether the want can be said with one visible
-  action.'
+diagram_caption: 'Follow the arrows for Midpoint Turn: Change the Method, Not the Goal: begin with Write 1 goal line on A4 and keep it identical across the midpoint; move on to Fill the old column with 3 actions: wait, message, reread old photos.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="midpoint-turn-core">
-  <img src="/images/diagrams/en/midpoint-turn.svg" alt="Structure diagram for Midpoint Turn: Change the Method, Not the Goal.">
-  <figcaption>Watch "Use one A4: old method on the left," and "Write three concrete actions per column that look"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/midpoint-turn.svg" alt="Structure diagram for Midpoint Turn: Change the Method, Not the Goal.">
+ <figcaption>Follow the arrows for Midpoint Turn: Change the Method, Not the Goal: begin with Write 1 goal line on A4 and keep it identical across the midpoint; move on to Fill the old column with 3 actions: wait, message, reread old photos.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="three-act-core">
-  <img src="/images/diagrams/en/three-act.svg" width="1280" height="720" alt="Comparison diagram of Midpoint Turn: Change the Method, Not the Goal and Three Acts: Put the Character Against a Wall.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/three-act/">Three Acts: Put the Character Against a Wall</a>: check whether Act one establishes goal and trigger, then verify The midpoint is not a plot twist here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/three-act.svg" width="1280" height="720" alt="Comparison diagram of Midpoint Turn: Change the Method, Not the Goal and Three Acts: Put the Character Against a Wall.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/three-act/">Three Acts: Put the Character Against a Wall</a>: check whether Act one establishes goal and trigger, then verify The midpoint is not a plot twist here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Test it by writing "what he plans to do" before and after
+<p><strong>The midpoint is not a plot twist; it is the character changing methods to pursue the same want.</strong></p>
 
-Conclusion:The midpoint is not a plot twist; it is the character changing methods to pursue the same want.
+## Change the method, not the goal
 
-<p><strong>Change the method, not the goal</strong></p>
 <p>Test it by writing "what he plans to do" before and after. If both lines say "try harder," there is no turn. If the second line is a new action, the turn exists.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: On one page, put the old method on the left and the new method on the right | Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight |
-| Field conditions | Field practice: Use one A4: old method on the left, new method on the right, goal unchanged above | Do not make midpoint a twist; same goal, new method is the turn |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight.</p>
+<ul><li>Do not make midpoint a twist; same goal, new method is the turn</li></ul>
 
-## Do this
-
-<p>The midpoint changes the method, not the goal. One A4 page: 1 goal line unchanged, 3 filmable actions in the old column and 3 in the new column. A silent viewer should name the change in one pass.</p>
+## How to do it
 
 <ol><li>Write 1 goal line on A4 and keep it identical across the midpoint</li><li>Fill the old column with 3 actions: wait, message, reread old photos</li><li>Fill the new column with 3 actions: return the keys, switch off the phone, leave</li><li>Let the protagonist perform the turn alone without a new character or fact</li><li>Show it silently once and ask a viewer to name the method change</li><li>Trace the ending choice back to this turn</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 1 A4 sheet, 1 unchanged goal line, 3 filmable actions per column, 1 turn performed by the protagonist alone and 1 silent viewer, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Write 1 goal line on A4 and keep it identical across the midpoint | 1 goal line with 0 changes across 2 copies |
-| 2 | Fill the old column with 3 actions: wait, message, reread old photos | 3 actions with 0 abstract words |
-| 3 | Fill the new column with 3 actions: return the keys, switch off the phone, leave | 3 actions with 0 overlap with the old column |
-| 4 | Let the protagonist perform the turn alone without a new character or fact | 1 action triggers the turn with 0 outside help |
-| 5 | Show it silently once and ask a viewer to name the method change | 1 viewer names it with 0 I changed lines |
-| 6 | Trace the ending choice back to this turn | 1 cause-and-effect chain with 0 unmotivated decisions |
-
-Failure contrast: if step 2 fills both columns with trying harder, all 3 actions intensify the same method and 0 turn occurs. Replace the new column with 3 new actions and shoot 1 more pass.
-Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help and a silent viewer naming the new method; otherwise the midpoint has not turned.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not let a new character or a new piece of information make the decision | Use one A4: old method on the left, new method on the right, goal unchanged above | Write three concrete actions per column that look different on screen | The goal line is identical before and after midpoint; it is not swapped |
-| Do not make midpoint a twist; same goal, new method is the turn | Shoot the difference so the audience sees the method change, not hears "I changed | Check 1 is only staged ("The goal line is identical before and after midpoint | Each column has three filmable actions and the methods look different |
-| The midpoint is not a plot twist; | Test it by writing "what he plans to do" before and after | Do not make midpoint a twist; same goal, new method is the turn | Without dialogue, the audience can name what method changed. |
+<p>Short test run for "Midpoint Turn: Change the Method, Not the Goal", not a real client record: start with Write 1 goal line on A4 and keep it identical across the midpoint; continue with Fill the old column with 3 actions: wait, message, reread old photos; land on Fill the new column with 3 actions: return the keys, switch off the phone, leave. Then verify The goal line is identical before and after midpoint; it is not swapped. If "Midpoint Turn: Change the Method, Not the Goal" fails, return to the controlling step and rerun.</p>
 
 ## Failure and fix
 
@@ -113,15 +80,12 @@ Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help 
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The goal line is identical before and after midpoint; it is not swapped.</li><li><strong>2.</strong> Each column has three filmable actions and the methods look different.</li><li><strong>3.</strong> Without dialogue, the audience can name what method changed.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The goal line is identical before and after midpoint; it is not swapped. | Pass / fail, with date |
+| Check 2 | Each column has three filmable actions and the methods look different. | Pass / fail, with date |
+| Check 3 | Without dialogue, the audience can name what method changed. | Pass / fail, with date |
 
-<ul><li>The goal line is identical before and after midpoint; it is not swapped.</li><li>Each column has three filmable actions and the methods look different.</li><li>Without dialogue, the audience can name what method changed.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Use one A4: old method on the left," and "Write three concrete actions per column that look". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> The midpoint is not a twist. It is a change of method: the goal stays, the road is closed.</p>
 ### At the midpoint, ask about method
@@ -149,12 +113,9 @@ Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help 
 </figure>
 
 <!-- SOURCES_START -->
-Read [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) upstream, [Tutorial Template: Goal, Steps, Check](https://formats.tvcn.org/en/article/tutorial-template/) downstream and [Escalation: Same Wall, Higher Cost](https://story.tvcn.org/en/article/obstacle-escalation/) sideways.
-
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Change the method, not the goal" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Change the method, not the goal" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

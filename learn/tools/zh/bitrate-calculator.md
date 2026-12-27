@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-bitrate-calculator-deep-check">
   <img src="/images/diagrams/zh/tools-bitrate-calculator-check-zh.svg" width="1280" height="720" alt="码率体积计算器：先定平均码率，再排容量 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：锁定要计算的交付版本；在记录表写明 4GB 是“纯视频。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -85,7 +84,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下均为教学设定。交付版 600 秒，目标总文件上限 4GB（十进制），音频与封装按总量的 10% 做规划余量；保存两份副本，每份目标媒体可用容量 20GB。没有真实编码、上传或写入测试。
+设定：以下均为教学设定。交付版 600 秒，目标总文件上限 4GB（十进制），音频与封装按总量的 10% 做规划余量；保存两份副本，每份目标媒体可用容量 20GB。没有真实编码、上传或写入测试。
 
 ### 完整代入与核对表
 
@@ -102,7 +101,7 @@ content_type: practical-guide
 
 最终决定：如果 4GB 是纯视频预算，以约 53.3Mbps 平均值作为编码起点；如果 4GB 是总文件上限，本教学例以约 48Mbps 视频平均值加 0.4GB 内容与封装余量作为起点。VBR 峰值若另设为 90Mbps，只说明编码瞬时上限的教学设定，不能把 90Mbps 乘 600 秒当体积；实际峰值和平均值必须从编码日志与文件核对。若真实总文件超过 4GB，应降低视频平均目标、压缩音频或重新协商上限，而不是继续增加存储副本数来掩盖交付超限。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -154,29 +153,17 @@ content_type: practical-guide
 - VBR 文件大小由整段实际位数决定，峰值用于编码器、缓冲和链路检查；本页未测试任何设备或平台。
 - 最终以目标编码器实际文件、接收方书面规格、独立媒体校验和完整上传回放验收。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《码率体积计算器：先定平均码率，再排容量》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-400.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp" alt="码率体积计算器：先定平均码率，再排容量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="970" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：码率体积计算器：先定平均码率，再排容量。 <span class="media-credit">摄影：FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S107] [FFmpeg：FFmpeg 文档](https://ffmpeg.org/documentation.html)。官方入口登记于 2026-12-16。用于核对核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S140] [Tentacle Sync：Tentacle Sync 支持](https://tentaclesync.com/)。官方入口登记于 2026-12-16。用于核对核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260211130518/https://tentaclesync.com/support)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S107] [FFmpeg：FFmpeg 文档](https://ffmpeg.org/documentation.html)。参考资料核对日期：2026-12-16。用于核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S140] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-subtitle-bad"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "The Subtitles Are Hard to Read"
 summary: "Fix subtitle errors by aligning the timebase, breaking lines by meaning, checking names and numbers, clearing obstructions and reimporting; verify the actual export in the target player."
 slug: "method-subtitle-bad"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-subtitle-bad/"
 status: "published"
 diagram: "/images/diagrams/en/method-subtitle-bad.svg"
 diagram_alt: "Subtitle repair loop: align the timebase, break lines by meaning, verify names and numbers, check obstructions, reimport and review."
-diagram_caption: "Look at the timebase above, semantic line breaks and visual obstructions in the middle, and reimport playback below; identify whether the error is timing, text, layout or export instead of hiding it with smaller type."
+diagram_caption: 'This figure maps The Subtitles Are Hard to Read in order — **Record the reference; then **Check drift.** Locate a speech onset near the beginning, middle and end; compare caption onset. If error grows, address frame rate or proxies first.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -27,7 +27,7 @@ review_due: '2027-05-28'
 depth: deep
 deep_minutes: 9
 related: [main.method.method-thumbnail-weak, main.method.method-title-boring, context.history.16mm]
-source_kind: "experience"
+source_kind: experience
 test_context: "This page teaches subtitle repair. Timecodes, 25 fps, line widths, positions and character counts are teaching assumptions, not uniform platform rules or software and device measurements."
 known_failures: "Variable frame rate, start offsets, proxies, software versions and player rendering produce different results. Automatic recognition can alter names and numbers, while export may replace or stack old captions; review the target file."
 content_type: practical-guide
@@ -38,13 +38,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-subtitle-bad-core">
-  <img src="/images/diagrams/en/method-subtitle-bad.svg" width="1280" height="720" alt="Five-step subtitle diagram: timebase alignment, semantic line breaks, name and number checking, obstruction review and reimport playback.">
-  <figcaption>Look at the timebase above, semantic line breaks and visual obstructions in the middle, and reimport playback below; identify whether the error is timing, text, layout or export instead of hiding it with smaller type. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/method-subtitle-bad.svg" width="1280" height="720" alt="Five-step subtitle diagram: timebase alignment, semantic line breaks, name and number checking, obstruction review and reimport playback.">
+ <figcaption>This figure maps The Subtitles Are Hard to Read in order — **Record the reference; then **Check drift.** Locate a speech onset near the beginning, middle and end; compare caption onset. If error grows, address frame rate or proxies first.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-subtitle-bad-deep-check">
-  <img src="/images/diagrams/en/main-method-subtitle-bad-check-en.svg" width="1280" height="720" alt="The Subtitles Are Hard to Read three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Record the reference; **Check drift. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-subtitle-bad-check-en.svg" width="1280" height="720" alt="The Subtitles Are Hard to Read three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -96,10 +95,7 @@ Teaching conditions: a 25 fps sequence starts at 01:00:00:00. Speech begins at 0
 
 If only the ending error grows, it is not a uniform offset; continue checking variable frame rate, proxies and export conversion.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 25, 01, 00, 00, 00, 01 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -143,28 +139,7 @@ Download the [Subtitle Reference and Proofreading Record](../../assets/templates
 - Interface and accessibility requirements change; accept against the current player and delivery specification, not a universal character limit.
 - Automatic captions do not replace proofreading. Legal, medical or financial text needs appropriate professional verification.
 
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Sequence rate is known (confirm by: Project settings) |
-| Equipment and setting | **Record the reference.** Write sequence rate |
-| Observed result | Sequence, source and export timebases are recorded. |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-main-karen-loveland-directs-filming-of-a-movie-for-th" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-400.webp 640w, /assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp" alt="Licensed stock context photo related to The Subtitles Are Hard to Read (not a test of this page)" width="1280" height="816" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: The Subtitles Are Hard to Read. <span class="media-credit">Photo: Smithsonian Institution · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
-
 <!-- SOURCES_START -->
-Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [SRT Subtitles: Encoding, Timing, Punctuation](https://tools.tvcn.org/en/article/subtitle-srt/) downstream and [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) sideways.
-
-## Experience note
-
-There are no external sources. The method draws on four anonymous subtitle revision reviews where scripts, source media and target players were available. It covers timing, line breaks, names and numbers, obstructions and reimport only, excluding software comparisons, recognition-accuracy tests, uniform platform rules and legal copy review.
+Experience note: "The Subtitles Are Hard to Read" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
 
 <!-- SOURCES_END -->
-

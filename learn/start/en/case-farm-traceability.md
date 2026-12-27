@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-farm-traceability
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: farm traceability film (three sites, one day)"
 summary: "A teaching exercise, not a real company film: three sites in one day and five interview questions — turning traceability into a checkable process despite travel and weather."
@@ -34,7 +34,7 @@ sources:
 - S-W3C
 source_kind: sourced
 ---
-<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a cooperative needs a two-minute traceability film across a field, a sorting/packing shed and a cold store, with about 90 minutes total driving in one shoot day. Certifications and test data are fictional exercise inputs and must not be presented as real claims.</p>
+<p><strong>Worked example (simulated case):</strong> Simulated scenario: a cooperative needs a two-minute traceability film across a field, a sorting/packing shed and a cold store, with about 90 minutes total driving in one shoot day. Certifications and test data are fictional exercise inputs and must not be presented as real claims.</p>
 
 <figure class="article-diagram" data-media-id="case-farm-traceability-flow">
   <img src="/images/diagrams/en/case-farm-traceability.svg" width="1280" height="720" alt="Teaching exercise: farm traceability film (three sites, one day) teaching flow diagram">
@@ -87,9 +87,8 @@ Simulated scenario: a cooperative needs a two-minute traceability film across a 
 - [ ] Certification and test claims match real documents; fictional exercise data labelled.
 - [ ] Footage backed up before travel and continuity checked.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -97,4 +96,3 @@ Simulated scenario: a cooperative needs a two-minute traceability film across a 
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

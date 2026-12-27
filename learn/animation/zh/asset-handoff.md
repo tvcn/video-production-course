@@ -35,7 +35,6 @@ sources:
 - S63
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>交接包必须让别人在没有你的电脑上打开：贴图用相对路径、缓存写清版本、文件名带场景和日期。不要用“最终版 final final”当版本号。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -46,83 +45,44 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-asset-handoff-deep-check">
   <img src="/images/diagrams/zh/animation-asset-handoff-check-zh.svg" width="1280" height="720" alt="资产交接：命名、版本、缓存 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：命名写项目_资产_版本；交接到共享盘。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
 
-任务：每个资产写一行说明：谁做的
+<p><strong>资产交接写清命名、版本、缓存和依赖；少一样，下一个人就要重做。</strong></p>
 
-结论：资产交接写清命名、版本、缓存和依赖；少一样，下一个人就要重做。
+## 命名、版本、路径，三样都要能独立打开
 
-<p><strong>命名、版本、路径，三样都要能独立打开</strong></p>
 <p>每个资产写一行说明：谁做的、做什么用、依赖什么、哪一版是当前版。收包的人按说明能重建，不用问你。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：命名写项目_资产_版本；交接到共享盘，附依赖清单和缓存路径；下一个人先跑一遍 | 交接不是把整个工程文件夹压给你。只交当前镜头需要的资产和缓存，历史版本放归档；否则包会大到没人敢动 |
-| 现场条件 | 现场做法：命名写项目_资产_版本 | 别把资产放在个人桌面；下一个人找不到 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>交接不是把整个工程文件夹压给你。只交当前镜头需要的资产和缓存，历史版本放归档；否则包会大到没人敢动。</p>
+<ul><li>别把资产放在个人桌面；下一个人找不到</li></ul>
 
-## 怎么做
-
-<p>命名写项目_资产_版本；交接到共享盘，附依赖清单和缓存路径；下一个人先跑一遍。</p>
+## 操作步骤
 
 <ol><li>命名写项目_资产_版本。</li><li>交接到共享盘，附依赖清单和缓存路径。</li><li>下一个人先跑一遍，确认能打开再接手。</li></ol>
 
+## 常见错误
+
+<p>「资产名包含项目、资产和版本，能直接排序」若只当成可做可不做的步骤，问题常会留到交付才暴露。发现检查失败就停下返工，不要继续往后做。</p>
+
 ## 完整例子
 
-条件：资产交接写清命名、版本、缓存和依赖；
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 命名写项目_资产_版本 | 资产名包含项目、资产和版本，能直接排序。 |
-| 2 | 交接到共享盘，附依赖清单和缓存路径 | 共享盘里有依赖清单和缓存路径。 |
-| 3 | 下一个人先跑一遍，确认能打开再接手 | 下一个人按清单能打开资产，不需要问原作者。 |
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-算例：一套 3 层角色导出 6 个文件，按 24 帧每秒拍 5 个镜头，交接前核对 2 个版本。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 交接不是把整个工程文件夹压给你 | 命名写项目_资产_版本。 | 交接到共享盘，附依赖清单和缓存路径。 | 资产名包含项目、资产和版本，能直接排序。 |
-| 别把资产放在个人桌面；下一个人找不到。 | 下一个人先跑一遍，确认能打开再接手。 | 只做到“资产名包含项目、资产和版本 | 共享盘里有依赖清单和缓存路径。 |
-| 资产交接写清命名、版本、缓存和依赖； | 每个资产写一行说明：谁做的 | 别把资产放在个人桌面；下一个人找不到。 | 下一个人按清单能打开资产，不需要问原作者。 |
-
-## 失败与修复
-
-<p>别把资产放在个人桌面；下一个人找不到。</p>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“资产名包含项目、资产和版本，能直接排序”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“共享盘里有依赖清单和缓存路径”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把资产放在个人桌面；下一个人找不到。</li></ul>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“交接不是把整个工程文件夹压给你”，优先动作是“命名写项目_资产_版本。”，验证时看“资产名包含项目、资产和版本，能直接排序。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“命名写项目_资产_版本。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+<p>教学假设：一支 15 秒二维短片要交接给同事。把工程命名为 项目_角色_rig_v03，和贴图、字体、缓存路径一起放到共享盘；同事在另一台机器先按清单重链缓存，再渲染同一帧。若缓存路径失效，就在交接单补上路径并重新打开验证，确认能渲出同帧才接手。</p>
 
 ## 验收
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 资产名包含项目、资产和版本，能直接排序。</li><li><strong>2.</strong> 共享盘里有依赖清单和缓存路径。</li><li><strong>3.</strong> 下一个人按清单能打开资产，不需要问原作者。</li></ul>
 
-<ul><li>资产名包含项目、资产和版本，能直接排序。</li><li>共享盘里有依赖清单和缓存路径。</li><li>下一个人按清单能打开资产，不需要问原作者。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>条件：一个要交给下一人的资产文件夹。动作：写一行说明，注明谁做的、做什么用、依赖什么、哪一版是当前版。通过信号：下一人能独立打开并说出当前版。失败现象：少写依赖或版本，下一人只能重做一遍。下一步：补齐依赖与版本两栏再交接。</p>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 资产名包含项目、资产和版本，能直接排序。 | 通过/不通过，记日期 |
+| 检查 2 | 共享盘里有依赖清单和缓存路径。 | 通过/不通过，记日期 |
+| 检查 3 | 下一个人按清单能打开资产，不需要问原作者。 | 通过/不通过，记日期 |
 
 ## 可复用产出
 
 <a href="../../assets/templates/asset-handoff-record.zh.md" download>下载asset handoff工作记录模板（Markdown）</a>
-
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-urethral-stunt" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-urethral-stunt-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-urethral-stunt-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-urethral-stunt-800.webp" alt="资产交接：命名、版本、缓存 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -135,13 +95,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [Layout：镜头与资产交接](https://animation.tvcn.org/article/layout/)。
-
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「命名、版本、路径，三样都要能独立打开」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

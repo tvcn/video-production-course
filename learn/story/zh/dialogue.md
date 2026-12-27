@@ -42,7 +42,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-dialogue-subtext-core">
   <img src="/images/diagrams/zh/deep-dialogue-subtext.svg" width="1280" height="720" alt="对白写作第三件事策略与对白潜台词的对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/deep-dialogue-subtext/">对白潜台词</a>的单人也能演：看台词是否在谈第三件事、听者是否改变，再回本页核金句删掉后冲突是否还在；删句即塌说明台词在解释而不是争。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-dialogue-subtext/">对白潜台词</a>的单人也能演：看台词是否在谈第三件事、听者是否改变，再回本页核金句删掉后冲突是否还在；删句即塌说明台词在解释而不是争。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -96,7 +96,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的复合场景，不是客户案例或实测；一间办公室、一张桌子、一个文件夹、一扇门、两名演员；目标 45 秒；只做读稿与排练，不声称拍摄结果。
+设定：TVCN 编写的复合场景，不是客户案例或实测；一间办公室、一张桌子、一个文件夹、一扇门、两名演员；目标 45 秒；只做读稿与排练，不声称拍摄结果。
 
 一句话结果：周启想让林岚把报告读完再走，林岚想立刻离开；林岚已经碰到门把，周启必须决定是否松手。
 
@@ -122,7 +122,7 @@ content_type: practical-guide
 
 最终决定：采用 B 版第四句，因为它把抽象指责变成林岚可以执行的选择。若排练中林岚没有转身，或空页动作看不清，应改道具位置与停顿，不要继续加更有攻击性的台词。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -196,11 +196,7 @@ content_type: practical-guide
 - 文化背景、语言节奏、演员能力和影片类型会改变台词选择；儿童、亲密戏、危险动作和创伤题材需要额外专业支持。
 - 最终以完整场景的读稿、排练和目标设备回放验收，不以单句是否漂亮验收。
 
-> 意图分工：本页负责「对白、听者反应与场景转折」的具体执行；同集群先读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/) 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「对白、听者反应与场景转折」的具体执行；同集群先读 [欲望与赌注：输了会失去什么](https://learn.tvcn.org/article/want-stakes/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-easyhdr-preset-selective-color-blue" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-400.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp" alt="对白：让人物用嘴争，不用嘴解释 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -212,15 +208,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Megmegsmegs · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [影像前史：条件变成可执行检查](https://context.tvcn.org/article/deep-image-history/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+## 参考与延伸阅读
 
-## 参考与延伸阅读 / 经验说明
-
-- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界；不证明本页对白句式、45 秒预算或具体场景效果。 · 无公开快照（2026-12-16 查询）
+- [S-EXT1] [BBC Writersroom：剧本与对白写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《对白：让人物用嘴争，不用嘴解释》中对白如何承载人物目标与潜台词相关表述；具体条款与参数以官方现行页面为准。
+- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界；不证明本页对白句式、45 秒预算或具体场景效果。
 - 经验边界：本页提供的是可复用写作与排练方法，不声称来自具名客户、真实受访者或实验室测试。文中的办公室、人物、台词、时长与反应均为 TVCN 编写的演示条件。
 - 采用前应在自己的剧本、演员和片长条件下重新读稿；需要舞台训练、声音表演或特定戏剧体系时，另查对应专业资料。
 
 <!-- SOURCES_END -->
-

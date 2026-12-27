@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.food.food-video-breakdown
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Food & Table Breakdown: Six Beats in Practice'
 summary: 'Composite sample: break food & table into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.'
 slug: food-video-breakdown
@@ -45,55 +45,46 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="food-video-structure-core">
   <img src="/images/diagrams/en/food-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Food & Table Breakdown: Six Beats in Practice and Food & Table Structure: Six Beats.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/food-video-structure/">Food & Table Structure: Six Beats</a>: see how picture, sound and the pass line land in each of the six beats, then verify here that every segment of your own breakdown has a checkable action; listing dishes is not enough.</figcaption>
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/food-video-structure/">Food & Table Structure: Six Beats</a>: see how picture, sound and the pass line land in each of the six beats, then verify here that every segment of your own breakdown has a checkable action; listing dishes is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Production route
 
-Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" from idea to a deliverable file. At each stage for Food & Table Breakdown, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Food & Table Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/food-video-breakdown/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Food & Table Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/food-video-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Food & Table Breakdown: Six Beats in Practice](https://learn.tvcn.org/en/article/food-video-breakdown/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Food & Table Template: One Sheet to Shoot](https://learn.tvcn.org/en/article/food-video-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Composite sample: break food & table into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.</strong></p>
 
-Conclusion:Composite sample: break food & table into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+## Sample note: not a real client
 
-<p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: one bowl of beef noodles in a small shop. Not one real project; shop, people, and price are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
-<p><strong>Beat by beat: five columns</strong></p>
+## Beat by beat: five columns
+
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>Ingredient</td><td>Beef texture/noodle close-up</td><td>Knife/water</td><td>Texture first</td></tr><tr><td>00:08–00:20</td><td>Hands</td><td>Salt/noodles into pot</td><td>Hand sounds</td><td>Let hands work</td></tr><tr><td>00:20–00:35</td><td>Heat</td><td>Steam/oil at pan edge</td><td>Boil</td><td>Make heat visible</td></tr><tr><td>00:35–00:50</td><td>Change</td><td>Same angle raw/cooked</td><td>Sound softens</td><td>One change only</td></tr><tr><td>00:50–01:05</td><td>Bite</td><td>Noodles/soup/face</td><td>Chewing</td><td>No exaggeration</td></tr><tr><td>01:05–01:15</td><td>Aftertaste</td><td>Empty bowl/hand down</td><td>Ambience</td><td>No "delicious"</td></tr></tbody></table></div>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "Food & Table Breakdown: Six Beats in Practice"; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-## Conditions
+## How to do it
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page only covers "Food & Table Breakdown: Six Beats in Practice"; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
-| Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Do this
-
-Labeled composite, not a real client
+<ol><li>Mark the sample as a composite, not a real client project, and note the preview devices in the record.</li><li>Fill the beat sheet for "Food & Table Breakdown" beat by beat: time, picture, sound, duration and the pass line must agree in every row.</li><li>Check each worked-example number against the five-column sheet; replace any illustrative number or shot with your own footage before delivery.</li></ol>
 
 ## Worked example
 
-Conditions: a composite sample, not one real client project. A 75-second beef noodle film in six beats: 00:00-00:08 ingredient, 00:08-00:20 hand, 00:20-00:35 heat, 00:35-00:50 change, 00:50-01:05 eating, 01:05-01:15 aftertaste; previewed on MacBook Pro M1 / iPhone 13.
+Set-up: a composite sample, not one real client project. A 75-second beef noodle film in six beats: 00:00-00:08 ingredient, 00:08-00:20 hand, 00:20-00:35 heat, 00:35-00:50 change, 00:50-01:05 eating, 01:05-01:15 aftertaste; previewed on MacBook Pro M1 / iPhone 13.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -104,19 +95,8 @@ Conditions: a composite sample, not one real client project. A 75-second beef no
 | 5 | 00:50-01:05 eating: lift noodles, sip soup, react | 1 eating action in 15 seconds with an unrestrained reaction |
 | 6 | 01:05-01:15 aftertaste: empty bowl and hand set down | 10-second close with 0 "delicious" subtitles; beats sum to 75 seconds |
 
-Failure contrast: if step 4 only shows steam from the finished bowl with no raw-to-cooked process, viewers see no change. Add 1 continuous shot from pot to bowl with 1 same-angle before/after; do not replace the process with a "tasty" subtitle.
+What goes wrong: if step 4 only shows steam from the finished bowl with no raw-to-cooked process, viewers see no change. Add 1 continuous shot from pot to bowl with 1 same-angle before/after; do not replace the process with a "tasty" subtitle.
 Final decision: 6 beats summing to 75 seconds, 1 visible piece of evidence per beat and 0 key sounds such as slurping buried by music; reshoot any subtitle-only beat.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 75, 00, 00, 00, 08, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The film opens on a rotating platter of finished dishes | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| Every beat shows the finished state with no hand or heat | At least one before/after is checkable | Every beat shows the finished state with no hand or heat | Picture and sound serve the same job per beat. |
-| Composite sample: break food & table into six beats and read picture, sound, and the pass line beat by beat | Check picture, sound, duration and pass line beat by beat; keep a rollback version | Marked as a labeled composite of six beats, not a real client lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 
@@ -130,7 +110,6 @@ This page only covers "Food & Table Breakdown: Six Beats in Practice"
 
 <a href="../../assets/templates/food-video-breakdown-record.en.md" download>Download the food video breakdown work record (Markdown)</a>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: recipe or tutorial
@@ -154,12 +133,9 @@ This page only covers "Food & Table Breakdown: Six Beats in Practice"
 </figure>
 
 <!-- SOURCES_START -->
-Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

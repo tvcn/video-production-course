@@ -45,62 +45,34 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="exposure-core">
   <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="波形图：看曝光，不靠感觉与曝光三角：先把高光保住的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“波形图看亮度分布，不看画面好不好看”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“波形图看亮度分布，不看画面好不好看”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：把波形和斑马、示波器矢量一起看：波形管亮度
+<p><strong>波形图看亮度分布，不看画面好不好看；先保高光，再决定暗部留多少。</strong></p>
 
-结论：波形图看亮度分布，不看画面好不好看；先保高光，再决定暗部留多少。
+## 看分布，不只看一个峰值
 
-<p><strong>看分布，不只看一个峰值</strong></p>
 <p>把波形和斑马、示波器矢量一起看：波形管亮度，矢量管颜色，斑马管具体高光范围。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：人脸放在 55 到 65 IRE，天空压在 95 以下。波形顶到天花板时，先减一档光或加 ND，不要指望后期拉回来 | 波形不是构图和表演的裁判。逆光剪影、夜景和风格化低对比都可能“波形难看但画面成立”，最终仍要回放判断 |
-| 现场条件 | 现场做法：先把人脸放进 55 到 65 IRE 的区间 | 别让波形顶到天花板还指望后期拉回来；高光一死就救不回 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>波形不是构图和表演的裁判。逆光剪影、夜景和风格化低对比都可能“波形难看但画面成立”，最终仍要回放判断。</p>
+<ul><li>别让波形顶到天花板还指望后期拉回来；高光一死就救不回</li></ul>
 
-## 怎么做
-
-<p>波形管亮度，矢量管颜色，斑马管高光范围；三样一起看。先把人脸放进 55–65 IRE，天空压到 95 IRE 以下；顶到天花板就减 1 档光或加 ND，不指望后期拉回。</p>
+## 操作步骤
 
 <ol><li>波形图先把人脸放到 55–65 IRE。</li><li>把天空或窗户压到 95 IRE 以下。</li><li>斑马线设 95%，对照高光落在哪里。</li><li>矢量示波器核对肤色线。</li><li>若波形仍顶顶，减 1 档光或加 ND，回放 2 遍。</li><li>逆光剪影或夜景最终以回放判断。</li></ol>
 
+## 常见错误
+
+<p>「人脸落在 55 到 65 IRE，没有一片死白」这一项最容易被忽略，也是最常见的错误。若检查失败，先回到对应步骤找出原因，不要靠后期遮掩。</p>
+
 ## 完整例子
 
-条件：人脸 55–65 IRE、天空/窗 <95 IRE、斑马设 95%、矢量肤色线 1 条、减光或加 ND 后回放 2 遍的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 波形图先把人脸放到 55–65 IRE | 1 个人脸区间读数落在 55–65 IRE，0 处死白 |
-| 2 | 把天空或窗户压到 95 IRE 以下 | 高光保留 1 层细节，波形 0 处贴顶 |
-| 3 | 斑马线设 95%，对照高光落在哪里 | 1 处高光范围可指认，0 处靠猜 |
-| 4 | 矢量示波器核对肤色线 | 1 条肤色线，0 处偏色被亮度误判 |
-| 5 | 若波形仍顶顶，减 1 档光或加 ND，回放 2 遍 | 2 遍回放 0 处 clip，0 处靠高 ISO 硬撑 |
-| 6 | 逆光剪影或夜景最终以回放判断 | 2 类例外画面成立，0 处为波形牺牲表演 |
-
-失败对照：第 5 步若波形顶到天花板还指望后期拉回，高光 0 处可救；先减 1 档光或加 ND，回放 2 遍 0 clip 后再拍。
-
-最终决定：人脸 55–65 IRE、天空 <95 IRE、3 种工具交叉核对、减光后 2 遍 0 clip，4 条都过才算曝光成立；逆光剪影由回放决定。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 55、65、95、95、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 波形不是构图和表演的裁判 | 先把人脸放进 55 到 65 IRE 的区间。 | 再把天空或窗户压到 95 IRE 以下，保住细节。 | 人脸落在 55 到 65 IRE，没有一片死白。 |
-| 别让波形顶到天花板还指望后期拉回来；高光一死就救不回。 | 如果波形还顶到顶，减一档光或加 ND，不要指望后期拉回。 | 只做到“人脸落在 55 到 65 IRE | 天空或窗户在高光区仍有层次，波形没有贴顶。 |
-| 波形图看亮度分布 | 把波形和斑马、示波器矢量一起看：波形管亮度 | 别让波形顶到天花板还指望后期拉回来；高光一死就救不回。 | 出现过曝时先改光或加 ND，没有用高 ISO 硬撑。 |
+<p>教学假设：窗边人像。波形看人脸放到 55 到 65 IRE，天空或窗户压到 95 IRE 以下；斑马设 95% 对照高光；矢量核对肤色线；若波形顶顶，就减一档光或加 ND，回放确认高光有细节。</p>
 
 ## 失败与修复
 
@@ -110,19 +82,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/waveform-record.zh.md" download>下载波形图：看曝光，不靠感觉工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 人脸落在 55 到 65 IRE，没有一片死白。</li><li><strong>2.</strong> 天空或窗户在高光区仍有层次，波形没有贴顶。</li><li><strong>3.</strong> 出现过曝时先改光或加 ND，没有用高 ISO 硬撑。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 人脸落在 55 到 65 IRE，没有一片死白。 | 通过/不通过，记日期 |
+| 检查 2 | 天空或窗户在高光区仍有层次，波形没有贴顶。 | 通过/不通过，记日期 |
+| 检查 3 | 出现过曝时先改光或加 ND，没有用高 ISO 硬撑。 | 通过/不通过，记日期 |
 
-<ul><li>人脸落在 55 到 65 IRE，没有一片死白。</li><li>天空或窗户在高光区仍有层次，波形没有贴顶。</li><li>出现过曝时先改光或加 ND，没有用高 ISO 硬撑。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先把人脸放进 55 到 65 IRE 的区间”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 波形图不是装饰。它把“看着差不多”换成“高光有没有撞顶、肤色落在哪一段”。</p>
 ### 波形不是越亮越好
@@ -137,8 +104,6 @@ content_type: practical-guide
 <ul><li>先看高光有没有贴到波形顶部</li><li>再看肤色落在中间偏上还是偏下</li><li>最后才看整体亮度</li><li>同一场戏所有镜头曝光一致</li><li>换镜位后重新看一次波形</li><li>换镜头后重新看一次波形</li><li>没有波形就开斑马纹九十五</li><li>有伪色就用紫色或红色盯高光</li><li>开拍先拍三秒灰卡或白纸</li><li>回放看直方图最右侧有没有贴边</li></ul><p>波形不是让你变成技术员，是让你回放时不用骂自己。现场多看一眼，后期少救一小时。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp" alt="波形图：看曝光，不靠感觉 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：波形图：看曝光，不靠感觉。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -149,16 +114,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：波形图：看曝光，不靠感觉。 <span class="media-credit">摄影：Tisha Mukherjee · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)，横向读 [曝光三角：先把高光保住](https://shoot.tvcn.org/article/exposure/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「看分布，不只看一个峰值」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

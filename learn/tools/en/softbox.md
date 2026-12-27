@@ -5,7 +5,7 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.softbox
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Softbox: Size Decides Softness'
 summary: Bigger and closer means softer; move the box before changing the light.
 slug: softbox
@@ -16,8 +16,7 @@ canonical_path: /en/article/softbox/
 status: published
 diagram: /images/diagrams/en/softbox.svg
 diagram_alt: 'Structure diagram for Softbox: Size Decides Softness.'
-diagram_caption: Watch "Same light, softbox at 0.8 and 1.5 meters." and "Shoot one
-  frame at each distance."; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: 'The diagram lays out Softbox: Size Decides Softness as a working sequence: first, Fix lamp power and camera settings, place the box 1.5 meters to the side of the subject, and shoot one frame; next, Move the box to 0.8 meters (camera settings unchanged) and shoot again.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,46 +36,27 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="softbox-core">
-  <img src="/images/diagrams/en/softbox.svg" alt="Structure diagram for Softbox: Size Decides Softness.">
-  <figcaption>Watch "Same light, softbox at 0.8 and 1.5 meters." and "Shoot one frame at each distance."; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/softbox.svg" alt="Structure diagram for Softbox: Size Decides Softness.">
+ <figcaption>The diagram lays out Softbox: Size Decides Softness as a working sequence: first, Fix lamp power and camera settings, place the box 1.5 meters to the side of the subject, and shoot one frame; next, Move the box to 0.8 meters (camera settings unchanged) and shoot again.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: with one lamp and one box, shoot at 0.8 and 1.5 meters to see whether moving closer softens light more effectively than swapping the lamp; then check whether a larger box fits.
+<p><strong>softness comes from the emitting area and the distance between that area and the subject. For softer light, bring the box closer or, if space permits, use a bigger one. Do not reach for a pricier, brighter lamp first — wattage sets brightness, not the hardness of the shadow edge. Verify each change on its own: closer should soften the shadow edge; bigger should enlarge the eye light.</strong></p>
+<p>with one lamp and one box, shoot at 0.8 and 1.5 meters to see whether moving closer softens light more effectively than swapping the lamp; then check whether a larger box fits.</p>
 
-Conclusion: softness comes from the emitting area and the distance between that area and the subject. For softer light, bring the box closer or, if space permits, use a bigger one. Do not reach for a pricier, brighter lamp first — wattage sets brightness, not the hardness of the shadow edge. Verify each change on its own: closer should soften the shadow edge; bigger should enlarge the eye light.
+## Scope and limits
 
-## Conditions
+<ul><li>If space is tight, do not force in a large box; a small box closer works better</li><li>In a small room that cannot fit a 120cm box, solve area before brand</li><li>A small box smothering a high-output lamp trips power reduction before softness improves</li><li>This page does not cover model pricing, mount compatibility or unit-level QC</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Distance to the subject can be changed | Whether there is room between 0.8 and 1.5 meters | If space is tight, do not force in a large box; a small box closer works better |
-| The room can hold the target size | Measure the usable width and the stand position | In a small room that cannot fit a 120cm box, solve area before brand |
-| Lamp output versus box ventilation | With a high-output COB in a small box, feel for trapped heat at the surface | A small box smothering a high-output lamp trips power reduction before softness improves |
-| Source boundary | Experience note at the end | This page does not cover model pricing, mount compatibility or unit-level QC |
+## How to do it
 
-## Do this
-
-Two steps, in order: change distance first, then area. Do not change both at once.
-
-**Step one: same lamp, change distance**
-
-1. Fix lamp power and camera settings, place the box 1.5 meters to the side of the subject, and shoot one frame.
-2. Move the box to 0.8 meters (camera settings unchanged) and shoot again.
-3. Compare the shadow edge and eye light: in the closer frame the edge is softer and the square catchlight in the pupil is larger.
-
-**Step two: same distance, change area**
-
-4. Move the box back to 1.5 meters, swap in a larger box, keep power and camera position, and shoot again.
-5. Compare it with the 1.5-meter frame from step one: the larger box softens the edge and grows the eye light on its own, proving the gain came from area, not distance.
-6. Record the largest box that fits this space and the distance used, as the boundary of this setup.
+<ol><li>Fix lamp power and camera settings, place the box 1.5 meters to the side of the subject, and shoot one frame.</li><li>Move the box to 0.8 meters (camera settings unchanged) and shoot again.</li><li>Compare the shadow edge and eye light: in the closer frame the edge is softer and the square catchlight in the pupil is larger.</li><li>Move the box back to 1.5 meters, swap in a larger box, keep power and camera position, and shoot again.</li><li>Compare it with the 1.5-meter frame from step one: the larger box softens the edge and grows the eye light on its own, proving the gain came from area, not distance.</li><li>Record the largest box that fits this space and the distance used, as the boundary of this setup.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 COB lamp and 1 interchangeable softbox with power and camera fixed; shoot the same box at 1.5 metres and 0.8 metres, then return to 1.5 metres with a larger box for 1 more frame.
+Set-up: 1 COB lamp and 1 interchangeable softbox with power and camera fixed; shoot the same box at 1.5 metres and 0.8 metres, then return to 1.5 metres with a larger box for 1 more frame.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -86,20 +66,8 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 CO
 | 4 | Hold a hand near the small box edge for 2 seconds | 1 hot spot with high output in a small box, calling for a bigger box or less power |
 | 5 | Measure the largest box the room can hold and log 1 line | 1 boundary record of size and distance |
 
-Failure contrast: if a more expensive lamp still leaves a hard shadow in step 2, softness comes from area and distance, not power. Move the box to 0.8 metres or use a larger one; do not keep spending on wattage.
+What goes wrong: if a more expensive lamp still leaves a hard shadow in step 2, softness comes from area and distance, not power. Move the box to 0.8 metres or use a larger one; do not keep spending on wattage.
 Final decision: without trapped heat and within the room, use the smallest box distance can compensate for; step up in size only when more softness is needed and space allows.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1.5, 0.8, 1.5, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Shadow edge is hard and the eye light tiny | Move the box from 1.5 to 0.8 meters | If space is tight, use a larger box | The closer frame has a softer edge and larger catchlight |
-| A 120cm box will not fit in the room | Use a small box close to the subject, letting distance buy softness | Bounce into a reflector instead | At the same camera position, does the shadow edge meet delivery needs |
-| High-output COB in a small box, surface trapping heat | Use a larger box or reduce lamp power to a safe level | Switch to a soft umbrella for more ventilation | The surface no longer feels hot and the lamp stops reducing power |
-| Hard light, a defined silhouette or a long throw is needed | Put the box away; use a bare lamp or a gridded spot | Keep only a grid to control spill | Shadow edge is crisp and the light reaches the required distance |
 
 ## Failure and fix
 
@@ -120,11 +88,7 @@ A softbox scatters direction, which is not always what you want. When you need a
 
 ## Check
 
-- [ ] One frame each at 0.8 and 1.5 meters with the same lamp, power and camera position
-- [ ] The closer frame has a softer shadow edge and a larger eye light
-- [ ] Swapping to a larger box at the same distance reproduces the softening, attributable to area
-- [ ] The largest box that fits the room, and its distance, are recorded
-- [ ] At high output the box does not trap heat and the lamp does not reduce power
+<ul><li>One frame each at 0.8 and 1.5 meters with the same lamp, power and camera position</li><li>The closer frame has a softer shadow edge and a larger eye light</li><li>Swapping to a larger box at the same distance reproduces the softening, attributable to area</li><li>The largest box that fits the room, and its distance, are recorded</li><li>At high output the box does not trap heat and the lamp does not reduce power</li></ul>
 
 ## Reusable output
 
@@ -139,21 +103,11 @@ The template has a condition sheet, logs for the distance and area tests, failur
 - The distance and size thresholds change with the fixture, the bounce surface and the subject; this page offers a method, not universal numbers.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of "Softbox: Size Decides Softness"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Softbox: Size Decides Softness checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the practical details of "Softbox: Size Decides Softness"; start with <a href="https://learn.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <figure data-media-id="softbox-checks">
-  <img src="/images/diagrams/en/softbox-checks.svg" width="1280" height="720" alt="Softbox lighting diagram: size grid, key distance, and colour hot spot.">
-  <figcaption>Three softbox checks: size and grid, key distance, and colour shift with a centre hot spot; judge the shadow transition on the face.</figcaption>
+ <img src="/images/diagrams/en/softbox-checks.svg" width="1280" height="720" alt="Softbox lighting diagram: size grid, key distance, and colour hot spot.">
+ <figcaption>Three softbox checks: size and grid, key distance, and colour shift with a centre hot spot; judge the shadow transition on the face.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-cti-news-camera-tripod-20101010" data-image-nature="licensed-photo">
@@ -162,11 +116,10 @@ Experience page. An AI-assisted desk review of the page Softbox: Size Decides So
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

@@ -107,10 +107,7 @@ content_type: practical-guide
 
 最终采用三阶段软装、固定主光和一盏可移副灯，D1–D4 各完成三集。若某集主版本超时，先删重复反应，不删证据或交接；若摘要删掉证据后无法解释关系变化，应缩短其他反应，不能重写事实。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5、100、6、48、24、120 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -163,14 +160,6 @@ content_type: practical-guide
 - 批拍提高效率也放大错误；任何状态冲突都必须回到母版和相邻集修复，不能只在摘要里隐藏。
 - 最终以实际主版本、摘要、角色状态记录和目标账号当前预览验收；本页没有真实客户数据、客户引语或效果统计。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《竖屏系列案例：同一场景拍十二集》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 43 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-aerial-view-of-ramanaidu-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-400.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp" alt="竖屏系列案例：同一场景拍十二集 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：竖屏系列案例：同一场景拍十二集。 <span class="media-credit">摄影：Saiphani02 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -181,15 +170,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：竖屏系列案例：同一场景拍十二集。 <span class="media-credit">摄影：Popperipopp · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

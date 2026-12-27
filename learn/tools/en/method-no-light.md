@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-no-light
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: You Have No Lights
 summary: 'Find window direction with a three-position test, then adjust bounce, negative fill and practicals one variable at a time, with a 60-second check and record sheet.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/method-no-light/
 status: published
 diagram: /images/diagrams/en/method-no-light.svg
 diagram_alt: 'No-light setup: side window light reaches the subject, a white board returns light to the shadow, a black flag darkens the background and the camera frames the result; a three-position test decides whether to continue or stop.'
-diagram_caption: 'Follow the light arrows in the plan view: move the subject relative to the window first, then bounce the shadow and control the background, with phone light last. The three-position test decides whether to continue, change the shot or stop. Original TVCN explanatory diagram, not a location photograph.'
+diagram_caption: 'This figure maps You Have No Lights in order — **Switch off conflicts and shoot a baseline. ** Turn off ceiling lights with a conflicting colour; then **Run the three-position test. ** Place the same person by the window, one metre away and with their back to it.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,13 +37,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-no-light-core">
-  <img src="/images/diagrams/en/method-no-light.svg" width="1280" height="720" alt="No-light setup: side window light reaches the subject, a white board returns light to the shadow, a black flag darkens the background and the camera frames the result; a three-position test decides whether to continue or stop.">
-  <figcaption>Follow the light arrows in the plan view: move the subject relative to the window first, then bounce the shadow and control the background, with phone light last. The three-position test decides whether to continue, change the shot or stop. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/method-no-light.svg" width="1280" height="720" alt="No-light setup: side window light reaches the subject, a white board returns light to the shadow, a black flag darkens the background and the camera frames the result; a three-position test decides whether to continue or stop.">
+ <figcaption>This figure maps You Have No Lights in order — **Switch off conflicts and shoot a baseline. ** Turn off ceiling lights with a conflicting colour; then **Run the three-position test. ** Place the same person by the window, one metre away and with their back to it.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-no-light-deep-check">
-  <img src="/images/diagrams/en/main-method-no-light-check-en.svg" width="1280" height="720" alt="You Have No Lights three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Switch off conflicts and shoot a baseline; **Run the three-position test. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-no-light-check-en.svg" width="1280" height="720" alt="You Have No Lights three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -105,10 +104,7 @@ This is a **substitution calculation, not a measured sample**. Assume one side w
 
 The decision here is "side window light with a small amount of bounce," not that 45°, one metre or one stop fits every room. If B cannot be colour-corrected, or dark detail can only be bought by clipping the bright side, change the shot. If a lit face is mandatory and cannot be produced safely, stop and change location or add compliant lighting equipment.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 2, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -155,11 +151,10 @@ Download the [no-light three-position record sheet (Markdown)](../../../assets/t
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

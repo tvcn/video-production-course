@@ -45,60 +45,48 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="food-video-structure-core">
   <img src="/images/diagrams/zh/food-video-structure.svg" width="1280" height="720" alt="美食桌面拉片：六个段落怎么落地与美食桌面结构：六个拍点的对照示意图。">
-  <figcaption>对照<a href="https://formats.tvcn.org/article/food-video-structure/">美食桌面结构：六个拍点</a>：看六拍的画面、声音与通过线怎么逐段落地；再回本页核自己的拆解是否每段都有可核对的动作，只列菜名不算。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/food-video-structure/">美食桌面结构：六个拍点</a>：看六拍的画面、声音与通过线怎么逐段落地；再回本页核自己的拆解是否每段都有可核对的动作，只列菜名不算。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「美食桌面拉片：六个段落怎么落地」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「美食桌面拉片：六个段落怎么落地」从想法做成可交付文件。按六个阶段推进「美食桌面拉片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [美食桌面拉片：六个段落怎么落地](https://formats.tvcn.org/article/food-video-breakdown/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [美食桌面模板：一张表拍完](https://formats.tvcn.org/article/food-video-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [美食桌面拉片：六个段落怎么落地](https://learn.tvcn.org/article/food-video-breakdown/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [美食桌面模板：一张表拍完](https://learn.tvcn.org/article/food-video-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
 
-任务：按顺序做，每一步都留下可复核的记录
+<p><strong>综合样例：把美食桌面拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。</strong></p>
 
-结论：综合样例：把美食桌面拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。
+## 样本说明：先别把它当真实客户
 
-按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
-
-<p><strong>样本说明：先别把它当真实客户</strong></p>
 <p>综合样例：一家小面馆的一碗牛肉面。不是单一真实项目；店铺、人物与价格均为合成示意。</p><p>拉片的目的不是背镜头，是看“每一拍靠什么成立”。如果你要交客户片，把示例里的数字、品牌、人物全部替换成你自己的素材与证据。</p>
 
-<p><strong>逐段拆解：五列对齐</strong></p>
+## 逐段拆解：五列对齐
+
 <p>先看时间，再看段落，最后看画面和声音是否服务同一个作用。任何一列对不上，这一段就会变成“好看但没用”。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>时间</th><th>段落</th><th>画面</th><th>声音</th><th>作用</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>食材</td><td>牛肉纹理/面条近景</td><td>刀/水</td><td>先给质感</td></tr><tr><td>00:08–00:20</td><td>手</td><td>撒盐/下面</td><td>手部声</td><td>让手做事</td></tr><tr><td>00:20–00:35</td><td>热</td><td>锅边蒸汽/油声</td><td>沸腾</td><td>让温度可见</td></tr><tr><td>00:35–00:50</td><td>变化</td><td>同角度生/熟对比</td><td>声音变柔</td><td>只给一个变化</td></tr><tr><td>00:50–01:05</td><td>入口</td><td>夹面/喝汤/表情</td><td>咀嚼</td><td>不夸张</td></tr><tr><td>01:05–01:15</td><td>余味</td><td>空碗/手放下</td><td>环境声</td><td>不喊好吃</td></tr></tbody></table></div>
 
-## 适用条件
+## 适用范围与边界
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：先确认设备、场景与验收条件 | 本页只解决「美食桌面拉片：六个段落怎么落地」这一个问题；不替代 美食桌面结构：六个拍点、美食桌面模板：一张表拍完、给演员调整：只给动词，不给形容词。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 |
-| 现场条件 | 现场做法：已标注“综合样例”，不冒充真实客户 | 现场条件变化时结论可能失效 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+<p>这一页只处理「美食桌面拉片：六个段落怎么落地」。如果你的问题其实是美食桌面结构：六个拍点、美食桌面模板：一张表拍完、给演员调整：只给动词，不给形容词，先读对应页面把前提解决，再回这里；不要把本页的步骤硬套到那些场景。</p>
 
-<p>本页只解决「美食桌面拉片：六个段落怎么落地」这一个问题；不替代 美食桌面结构：六个拍点、美食桌面模板：一张表拍完、给演员调整：只给动词，不给形容词。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p>
+## 操作步骤
 
-## 怎么做
-
-1. 00:00–00:08 食材近景：面条断面与汤面热气同框——看到「8 秒里 1 处断面与 1 处热气可见」才算通过。
-2. 00:08–00:20 手：撒盐与下面——看到「12 秒里 1 次真实手部动作，不是摆盘跳剪」才算通过。
-3. 00:20–00:35 热：锅边蒸汽与油声——看到「15 秒里 1 处温度可见，油声独立可闻」才算通过。
-4. 00:35–00:50 变化：同角度生到熟——看到「15 秒里 1 次连续变化，观众能指出前后」才算通过。
-5. 00:50–01:05 入口：夹面、喝汤、表情——看到「15 秒里 1 次入口动作，表情不夸张」才算通过。
+<ol><li>00:00–00:08 食材近景：面条断面与汤面热气同框——看到「8 秒里 1 处断面与 1 处热气可见」才算通过。</li><li>00:08–00:20 手：撒盐与下面——看到「12 秒里 1 次真实手部动作，不是摆盘跳剪」才算通过。</li><li>00:20–00:35 热：锅边蒸汽与油声——看到「15 秒里 1 处温度可见，油声独立可闻」才算通过。</li><li>00:35–00:50 变化：同角度生到熟——看到「15 秒里 1 次连续变化，观众能指出前后」才算通过。</li><li>00:50–01:05 入口：夹面、喝汤、表情——看到「15 秒里 1 次入口动作，表情不夸张」才算通过。</li></ol>
 
 ## 完整例子
 
-条件：综合样例，不是单一客户项目。1 碗牛肉面 75 秒短片，六拍 00:00–00:08 食材、00:08–00:20 手、00:20–00:35 热、00:35–00:50 变化、00:50–01:05 入口、01:05–01:15 余味；预览 MacBook Pro M1 / iPhone 13。
+设定：综合样例，不是单一客户项目。1 碗牛肉面 75 秒短片，六拍 00:00–00:08 食材、00:08–00:20 手、00:20–00:35 热、00:35–00:50 变化、00:50–01:05 入口、01:05–01:15 余味；预览 MacBook Pro M1 / iPhone 13。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -112,17 +100,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 失败对照：第 4 步若只拍成品热气、没有生到熟的过程，观众看不到变化；补 1 条下锅到出锅的连续镜头，保留 1 次同角度对比，不要靠“美味”字幕代替过程。
 
 最终决定：6 拍相加 75 秒、每拍 1 处可见证据、吸面声等现场声 0 处被音乐盖住，3 条都过才保留；任一段只有字幕就补拍。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、75、00、00、00、08 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 把美食片当旋转托盘，只拍成品摆盘 | 已标注“综合样例”，不冒充真实客户 | 每段画面与声音服务同一作用 | 已标注“综合样例”，不冒充真实客户。 |
-| 每拍都是完成态，看不到手和热量的介入 | 至少一个前后对比可核对 | 把画面当菜单，声音没有服务同一拍 | 每段画面与声音服务同一作用。 |
-| 综合样例：把美食桌面拆成六拍 | 按“画面—声音—时长—通过线”逐拍核对，每拍留可回退版本 | 按六拍综合样例标注，不冒充真实客户实测 | 至少一个前后对比可核对。 |
 
 ## 失败与修复
 
@@ -140,9 +117,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 <a href="../../assets/templates/food-video-breakdown-record.zh.md" download>下载food video breakdown工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> 这一节不重复前面的做法，只补三个东西：两种条件、一个反例、一个可复用模型；读完能判断什么时候换做法。</p>
 ### 条件 A：食谱/教程型
@@ -166,12 +140,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [重量：落地的加速度](https://animation.tvcn.org/article/weight/)，横向读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)。
-
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

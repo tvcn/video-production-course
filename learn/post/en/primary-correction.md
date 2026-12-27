@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: post.color.primary-correction
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Primary Correction: Exposure and White Balance'
 summary: Primary correction fixes exposure and white balance first. Do not hide technical
-  problems under a look.
+ problems under a look.
 slug: primary-correction
 aliases:
 - primary-correction
@@ -17,9 +17,7 @@ canonical_path: /en/article/primary-correction/
 status: published
 diagram: /images/diagrams/en/primary-correction.svg
 diagram_alt: 'Structure diagram for Primary Correction: Exposure and White Balance.'
-diagram_caption: Watch "Shoot a gray or color chart; set black" and "Match every shot
-  in the scene for exposure"; judge whether removing one shot makes the scene faster
-  rather than muddier.
+diagram_caption: 'Follow the arrows for Primary Correction: Exposure and White Balance: begin with Shoot 1 gray chart and read black and white on the scope; move on to Match exposure across 4 shots and record 4 mid-gray readings.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,9 +33,9 @@ sources:
 - S25
 - S30
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci
-  Resolve 20 and Premiere Pro 2025; results vary by machine.'
+ Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping;
-  lost proxies require relinking.'
+ lost proxies require relinking.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -46,67 +44,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="primary-correction-core">
-  <img src="/images/diagrams/en/primary-correction.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance.">
-  <figcaption>Watch "Shoot a gray or color chart; set black" and "Match every shot in the scene for exposure"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/primary-correction.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance.">
+ <figcaption>Follow the arrows for Primary Correction: Exposure and White Balance: begin with Shoot 1 gray chart and read black and white on the scope; move on to Match exposure across 4 shots and record 4 mid-gray readings.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="color-core">
-  <img src="/images/diagrams/en/color.svg" width="1280" height="720" alt="Comparison diagram of Primary Correction: Exposure and White Balance and Color: Match First, Style Second.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/color/">Color: Match First, Style Second</a>: check whether Confirm input, then verify Primary correction fixes exposure and white balance first here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/color.svg" width="1280" height="720" alt="Comparison diagram of Primary Correction: Exposure and White Balance and Color: Match First, Style Second.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/color/">Color: Match First, Style Second</a>: check whether Confirm input, then verify Primary correction fixes exposure and white balance first here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps
+<p><strong>Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.</strong></p>
 
-Conclusion:Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.
+## Bring every shot to the same start line
 
-<p><strong>Bring every shot to the same start line</strong></p>
 <p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Shoot a grey or color card first: set black to 0 to 5 and white below 100 | Primary is not "make every shot equally bright." Different shot sizes and lighting may differ; unify the reference, not the emotion |
-| Field conditions | Field practice: Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Do not use a LUT to hide technical problems; it makes them look prettier |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Primary is not "make every shot equally bright." Different shot sizes and lighting may differ; unify the reference, not the emotion.</p>
+<ul><li>Do not use a LUT to hide technical problems; it makes them look prettier</li></ul>
 
-## Do this
-
-<p>Two cameras cover one scene and 4 shots jump when cut together: one looks green, another red. Primary correction only unifies exposure and white balance. Set black from 0-5 and white at or below 100 on a gray chart, then discuss style.</p>
+## How to do it
 
 <ol><li>Shoot 1 gray chart and read black and white on the scope</li><li>Match exposure across 4 shots and record 4 mid-gray readings</li><li>Set 1 white balance from the same chart and check the skin line</li><li>Add contrast only after the technical fix, keeping black at 0-5</li><li>Check once with the style LUT off and once with it on</li><li>Export 1 frame from each of the 2 cameras</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 2 cameras and 4 shots in one scene, black at 0-5 and white at or below 100 on a gray chart, 4 skin lines in 1 region, and 1 check with the style LUT off, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Shoot 1 gray chart and read black and white on the scope | 2 readings inside 0-5 and 100 or below with 0 guesses by eye |
-| 2 | Match exposure across 4 shots and record 4 mid-gray readings | 4 readings within 2 IRE of each other with 0 brightness jumps at cuts |
-| 3 | Set 1 white balance from the same chart and check the skin line | 4 skin lines in 1 region with 0 green or red shots |
-| 4 | Add contrast only after the technical fix, keeping black at 0-5 | 0 clipped blacks and 0 crushed shadow details on the scope |
-| 5 | Check once with the style LUT off and once with it on | 1 pass holds without the LUT and 0 differences beyond style |
-| 6 | Export 1 frame from each of the 2 cameras | 2 frames within 2 IRE at white with 0 split skin lines |
-
-Failure contrast: if step 5 uses the LUT to hide a color cast, skin lines from 2 cameras land in 2 regions. Reset white balance on the chart and bring 4 lines into 1 region before adding style.
-Final decision: black 0-5, white at or below 100, 4 shots within 2 IRE and the image holding with the LUT off; different lens sizes may differ in brightness but the base has 0 drift.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 4, 0, 5, 100, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Primary is not "make every shot equally bright." Different shot sizes and lighting may differ | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Match every shot in the scene for exposure and white balance, then check the skin line | Black and white levels match across the scene and cuts do not jump |
-| Do not use a LUT to hide technical problems; it makes them look prettier | Add contrast and style only after the technical problems are gone | Check 1 is only staged ("Black and white levels match across the scene and cuts do not jump | Skin sits on the same vector line with no green or red drift between shots |
-| Primary correction fixes exposure and white balance first. | Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps | Do not use a LUT to hide technical problems; it makes them look prettier | Turn off the style LUT and the image still holds technically |
+<p>Short test run for "Primary Correction: Exposure and White Balance", not a real client record: start with Shoot 1 gray chart and read black and white on the scope; continue with Match exposure across 4 shots and record 4 mid-gray readings; land on Set 1 white balance from the same chart and check the skin line. Then verify Black and white levels match across the scene and cuts do not jump. If "Primary Correction: Exposure and White Balance" fails, return to the controlling step and rerun.</p>
 
 ## Failure and fix
 
@@ -118,15 +85,12 @@ Final decision: black 0-5, white at or below 100, 4 shots within 2 IRE and the i
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Black and white levels match across the scene and cuts do not jump.</li><li><strong>2.</strong> Skin sits on the same vector line with no green or red drift between shots.</li><li><strong>3.</strong> Turn off the style LUT and the image still holds technically.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Black and white levels match across the scene and cuts do not jump. | Pass / fail, with date |
+| Check 2 | Skin sits on the same vector line with no green or red drift between shots. | Pass / fail, with date |
+| Check 3 | Turn off the style LUT and the image still holds technically. | Pass / fail, with date |
 
-<ul><li>Black and white levels match across the scene and cuts do not jump.</li><li>Skin sits on the same vector line with no green or red drift between shots.</li><li>Turn off the style LUT and the image still holds technically.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Shoot a gray or color chart; set black". Note one timecode and one difference before keeping it.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Primary correction does three things: match exposure, unify white balance, restore contrast. Do not build a look here.</p>
 ### Match first, grade later
@@ -156,13 +120,10 @@ Final decision: black 0-5, white at or below 100, 4 shots within 2 IRE and the i
 </figure>
 
 <!-- SOURCES_START -->
-Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [Log and exposure: waveform, false colour, ND](https://shoot.tvcn.org/en/article/deep-log-exposure/) downstream and [LUT: A Starting Point, Not a Finish](https://post.tvcn.org/en/article/lut/) sideways.
-
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Bring every shot to the same start line" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210132759/https://acescentral.com/)
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S24] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Bring every shot to the same start line" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check terminology and method against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check terminology and method against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

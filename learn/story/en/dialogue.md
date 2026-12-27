@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.dialogue
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Dialogue: Let Them Fight with Words, Not Explain"
 summary: "Rewrite dialogue as playable contest: mark both wants and the turn, move backstory into action, then use listener response and matched reads to decide what stays."
@@ -24,7 +24,7 @@ authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/dialogue.svg
 diagram_alt: "Dialogue decision flow: competing wants meet through a third subject, listener response creates the turn, and cost tests whether the line works."
-diagram_caption: "Read each character's want on the left, then the surface subject, the line that changes the listener, and the action that follows; rewrite lines with no response or cost. Original TVCN process diagram, not a set photograph."
+diagram_caption: 'The diagram lays out Dialogue: Let Them Fight with Words, Not Explain as a working sequence: first, Write the outcome in one sentence: who wants the other person to do what, who refuses, and who pays; next, Give A and B one objective and one obstacle each. Use a completable verb, such as ''make Lin finish the letter,'' rather than ''feel anxious.''.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 sources:
@@ -37,13 +37,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="dialogue-core">
-  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Dialogue decision flow: competing wants meet through a third subject, listener response creates the turn, and cost tests whether the line works.">
-  <figcaption>Read each character's want on the left, then the surface subject, the line that changes the listener, and the action that follows; rewrite lines with no response or cost. Original TVCN process diagram, not a set photograph.</figcaption>
+ <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Dialogue decision flow: competing wants meet through a third subject, listener response creates the turn, and cost tests whether the line works.">
+ <figcaption>The diagram lays out Dialogue: Let Them Fight with Words, Not Explain as a working sequence: first, Write the outcome in one sentence: who wants the other person to do what, who refuses, and who pays; next, Give A and B one objective and one obstacle each. Use a completable verb, such as 'make Lin finish the letter,' rather than 'feel anxious.'.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-dialogue-subtext-core">
-  <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Comparison diagram of dialogue writing and one-person dialogue subtext.">
-  <figcaption>Compare the one-person version in <a href="https://story.tvcn.org/en/article/deep-dialogue-subtext/">Dialogue Subtext</a>: check whether the line talks about a third thing and whether the listener changes, then remove the best line here and see whether the conflict survives; if the scene collapses, the line explains instead of fights.</figcaption>
+ <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Comparison diagram of dialogue writing and one-person dialogue subtext.">
+ <figcaption>Compare the one-person version in <a href="https://learn.tvcn.org/en/article/deep-dialogue-subtext/">Dialogue Subtext</a>: check whether the line talks about a third thing and whether the listener changes, then remove the best line here and see whether the conflict survives; if the scene collapses, the line explains instead of fights.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -97,7 +97,7 @@ They discuss keys but fight over who may enter. "Did you eat?" can mean "Why did
 
 ## Worked example
 
-Conditions: a composite scene written by TVCN, not a client case or measured test; one office, a table, a document folder, a door and two actors; target duration 45 seconds; read-through and rehearsal only, with no claimed filmed result.
+Set-up: a composite scene written by TVCN, not a client case or measured test; one office, a table, a document folder, a door and two actors; target duration 45 seconds; read-through and rehearsal only, with no claimed filmed result.
 
 One-sentence outcome: Zhou wants Lin to finish the report before leaving; Lin wants to end the conversation. Lin touches the handle and Zhou must decide whether to release the report.
 
@@ -123,7 +123,7 @@ Sample lines:
 
 Final decision: use B's fourth line because it gives Lin a concrete choice instead of an abstract accusation. If Lin does not turn in rehearsal, or the blank page cannot be seen, change prop placement and pause timing rather than adding more hostile words.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -201,11 +201,7 @@ If every clever line can be deleted without damage, it displays the writer rathe
 
 The method applies to conflict dialogue. Information, ritual, play and intimate scenes may use a different function; judge them by their scene purpose rather than forcing a fight into every line.
 
-> Intent split: this page covers dialogue, listener response and scene turns; read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) first for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-
+> Intent split: this page covers dialogue, listener response and scene turns; read [Want and Stakes: What Does Losing Cost?](https://learn.tvcn.org/en/article/want-stakes/) first for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-story-easyhdr-preset-selective-color-blue" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-400.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp" alt="Licensed stock context photo related to Dialogue: Let Them Fight with Words, Not Explain (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -217,15 +213,10 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue: Let Them Fight with Words, Not Explain. <span class="media-credit">Photo: Megmegsmegs · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways and [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream.
+## References and further reading
 
-## Sources / Experience note
-
-- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results. · No public snapshot (checked 2026-12-16)
-- Experience boundary: this page offers a reusable writing and rehearsal method and does not claim named clients, real interview subjects or laboratory tests. The office, people, lines, durations and responses are composite demonstrations written by TVCN.
-- Retest the method with the reader's own script, actors and duration. Use specialist material for theatre training, vocal performance or a specific dramatic tradition.
+- [S-EXT1] [BBC Writersroom: script and dialogue writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the how dialogue carries objectives and subtext statements in "Dialogue: Let Them Fight with Words, Not Explain"; follow the current official page for exact terms and values.
+- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results.
 
 <!-- SOURCES_END -->
-

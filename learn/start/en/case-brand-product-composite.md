@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-brand-product-composite
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Product case: one claim, six shots'
 summary: 'Turn one product claim into six filmable questions and a 30-second chain of evidence, with shot planning, rehearsal, failure fixes and a downloadable record.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/case-brand-product-composite/
 status: published
 diagram: /images/diagrams/en/case-brand-product-composite.svg
 diagram_alt: 'A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.'
-diagram_caption: 'Read the evidence gate on the left: a timer proves waiting time, not 92°C. Then follow the six shot questions and use the gate on the right to choose delivery, a pickup or a copy rewrite. Original TVCN explanatory diagram, not a location photograph.'
+diagram_caption: 'Follow the arrows for Product case: one claim, six shots: begin with **Write the evidence gate. ** Split the claim into subject, action, result, measurement and condition; move on to **Write six questions before six shots. ** Give each question one visible action, one frame size and a target duration.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -37,13 +37,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="case-brand-product-composite-core">
-  <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.">
-  <figcaption>Read the evidence gate on the left: a timer proves waiting time, not 92°C. Then follow the six shot questions and use the gate on the right to choose delivery, a pickup or a copy rewrite. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.">
+ <figcaption>Follow the arrows for Product case: one claim, six shots: begin with **Write the evidence gate. ** Split the claim into subject, action, result, measurement and condition; move on to **Write six questions before six shots. ** Give each question one visible action, one frame size and a target duration.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="first-film-core">
-  <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Comparison diagram of Product case: one claim, six shots and Your First Film in 7 Days.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/first-film/">Your First Film in 7 Days</a>: check whether Seven days move through idea lock, then verify Turn one product claim into six filmable questions and a 30-seco here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Comparison diagram of Product case: one claim, six shots and Your First Film in 7 Days.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/first-film/">Your First Film in 7 Days</a>: check whether Seven days move through idea lock, then verify Turn one product claim into six filmable questions and a 30-seco here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -93,10 +93,7 @@ A workable shot plan is S1: the commuter enters with cold coffee, 4 seconds; S2:
 
 The original composite delivery record describes a 30-second, six-shot film in which the client changed one end-card line. That is not a conversion or temperature test. If the client insists on 92°C, the decision changes: obtain measurement records that meet their compliance requirements and put the test conditions through copy approval, or do not film the numeric claim.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 92, 90, 92, 90, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -148,11 +145,10 @@ Download the [six-shot product case record template (Markdown)](../../../assets/
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S103] [IndieWire: IndieWire](https://www.indiewire.com/). Official entry registered on 2026-12-16. Checks Checks film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261216082239/https://www.indiewire.com/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S103] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

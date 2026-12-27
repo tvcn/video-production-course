@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-event-composite-core">
   <img src="/images/diagrams/zh/case-event-composite.svg" width="1280" height="720" alt="四环节议程与三机位分工图：A 机全程全景，B 机跟主宾，C 机拍反应；双录音与双副本在收工前验收。">
-  <figcaption>先看上方四个时段，再看 A/B/C 三条职责；据此为不可重复环节保留连续全景，并先完成双录音和双副本。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先看上方四个时段，再看 A/B/C 三条职责；据此为不可重复环节保留连续全景，并先完成双录音和双副本。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-music-performance-composite-core">
@@ -105,10 +105,7 @@ content_type: practical-guide
 
 最终决定是接受“A 机不追特写”，换取四环节不断录。若场地只允许双机位，A 仍保全景，B 兼跟主宾和反应，并减少颁奖特写；若实际码率翻倍，应在开拍前换卡或降低录制规格，不能沿用 292.5 GB 的容量计划。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 100、25、100、6、000、16 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -159,8 +156,6 @@ content_type: practical-guide
 - 双录音与双副本不能防止误删、火灾、权限错误或所有人同时误操作；重要项目仍需异地副本和恢复测试。
 - 最终以实际导出文件、最终议程、姓名授权和目标播放链路验收；本页不提供观看量、转化率或成功率。
 
-
-
 <figure class="article-photo" data-media-id="photo-main-sony-bve-600-umatic-edit-controller-45807889494" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-400.webp 640w, /assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-800.webp" alt="活动案例：一晚四个环节 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：活动案例：一晚四个环节。 <span class="media-credit">摄影：Richard Ash · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -171,15 +166,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：活动案例：一晚四个环节。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

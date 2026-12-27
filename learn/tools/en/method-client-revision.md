@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-client-revision
-translation_status: reviewed
+translation_status: ai_edited
 title: The Client Keeps Revising
 summary: Write the objective in one sentence and test every revision against it.
 slug: method-client-revision
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-client-revision/
 status: published
 diagram: /images/diagrams/en/method-client-revision.svg
 diagram_alt: Structure diagram for The Client Keeps Revising.
-diagram_caption: 'Watch "Put one line in the brief: "this film" and "Collect notes
-  in rounds, one category per round;"; judge whether the symptom can be restated as
-  one observable sentence.'
+diagram_caption: 'This figure maps The Client Keeps Revising in order — Put one line in the brief: ''this film makes whom do what,'' and get both sides to confirm; then Collect notes in rounds, one category per round; quote extra rounds beyond the contract.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,26 +39,26 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-client-revision-core">
-  <img src="/images/diagrams/en/method-client-revision.svg" alt="Structure diagram for The Client Keeps Revising.">
-  <figcaption>Watch "Put one line in the brief: "this film" and "Collect notes in rounds, one category per round;"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-client-revision.svg" alt="Structure diagram for The Client Keeps Revising.">
+ <figcaption>This figure maps The Client Keeps Revising in order — Put one line in the brief: 'this film makes whom do what,' and get both sides to confirm; then Collect notes in rounds, one category per round; quote extra rounds beyond the contract.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-delivery-risk-core">
-  <img src="/images/diagrams/en/deep-delivery-risk.svg" width="1280" height="720" alt="Comparison diagram of The Client Keeps Revising and Delivery Risk: From Master to Client Sign-Off.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a>: check whether Four links in the delivery chain Structure diagram: follow the o, then verify Write the objective in one sentence and test every revision agai here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-delivery-risk.svg" width="1280" height="720" alt="Comparison diagram of The Client Keeps Revising and Delivery Risk: From Master to Client Sign-Off.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a>: check whether Four links in the delivery chain Structure diagram: follow the o, then verify Write the objective in one sentence and test every revision agai here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:The contract states revision rounds and scope per round; new requests outside scope get a separate quote
+<p><strong>Write the objective in one sentence and test every revision against it.</strong></p>
 
-Conclusion:Write the objective in one sentence and test every revision against it.
+## Turn revisions into options, not infinity
 
-<p><strong>Turn revisions into options, not infinity</strong></p>
 <p>The contract states revision rounds and scope per round; new requests outside scope get a separate quote.</p>
 
-<p><strong>Write revisions as enforceable terms, not feelings</strong></p>
+## Write revisions as enforceable terms, not feelings
+
 <p>When a client says "it doesn't feel right," it is usually not taste. It is the absence of a shared test. Revision terms must answer three things: what changes, how many rounds, and when it is done.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Stage</th><th>Can change</th><th>Cannot change</th><th>Approval</th></tr></thead><tbody>
 <tr><td>Script / storyboard</td><td>Structure, lines, shot order</td><td>Approved locations and budget</td><td>Email reply "approved"</td></tr>
@@ -75,34 +73,28 @@ Conclusion:Write the objective in one sentence and test every revision against i
 <ul><li>"By the way" requests: an extra product close-up, an English version, a BTS cut.</li><li>The decision-maker changes: the original contact no longer approves; a new leader restarts notes.</li><li>Deliverables multiply: one film becomes three ratios, two languages and a social cut.</li></ul>
 <p>When any appears, send a one-page change order: new scope, new schedule, new cost. Start only after written approval.</p>
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Put one line in the brief: "this film makes whom do what," and get both sides to confirm" is not the main problem, start with "Collect notes in rounds, one category per round; quote extra rounds beyond the contract"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: The brief contains one line: "makes whom do what," confirmed by both sides. If check 2 (Notes arrive in rounds, one category per round) does not change, do not add gear or budget.</p>
 
-<p><strong>When not to use</strong></p>
-<p>This page only covers "The Client Keeps Revising"; it does not replace The Color Is Off, Continuity Broke, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## When not to use
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Write the goal in one sentence and check every revision against it | Do not hide scope creep behind "the client is always right." Professionalism is showing the cost of each choice, not unlimited compliance |
-| Field conditions | Field practice: "By the way" requests: an extra product close-up, an English version, a BTS cut | Do not accept every note under "the client is always right"; unlimited revisions sink the project. Boundary This page only covers "The Client Keeps Revising"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Do not hide scope creep behind "the client is always right." Professionalism is showing the cost of each choice, not unlimited compliance.</p>
+<ul><li>Do not accept every note under "the client is always right"; unlimited revisions sink the project. Boundary This page only covers "The Client Keeps Revising"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first</li></ul>
 
-## Do this
+## How to do it
 
-<p>Write the goal in one sentence and check every revision against it. Quote separately for scope creep.</p>
-
-<p>Endless client revisions: write the goal in one sentence, then judge every change against it.</p><ol><li>Put one line in the brief: "this film makes whom do what," and get both sides to confirm.</li><li>Collect notes in rounds, one category per round; quote extra rounds beyond the contract.</li><li>After each change, ask whether it makes the goal clearer or fuzzier.</li></ol>
+<ol><li>Put one line in the brief: "this film makes whom do what," and get both sides to confirm.</li><li>Collect notes in rounds, one category per round; quote extra rounds beyond the contract.</li><li>After each change, ask whether it makes the goal clearer or fuzzier.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 goal sentence, a 3-round revision cap, 1 category of notes per round, 1 out-of-scope change quote, and a contract naming 3 things (what changes, how many rounds, when it is done).
+Set-up: 1 goal sentence, a 3-round revision cap, 1 category of notes per round, 1 out-of-scope change quote, and a contract naming 3 things (what changes, how many rounds, when it is done).
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -112,18 +104,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 goal 
 | 4 | Put every request beyond 3 rounds into 1 change quote with scope and fee | Each new request has 1 quote and 0 rounds of unlimited free edits |
 | 5 | In final cut change only 3 types — typos, levels, end credits — and get 1 written sign-off on the watermarked version | 3 change types are confirmed one by one and 0 structural edits enter final cut |
 
-Failure contrast: If step 2 puts pacing and structure in the same 1 round, round 3 keeps overturning rounds 1 and 2. Split the 3 rounds into 3 note categories, take 1 per round and rerun the comparison.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 3, 1, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not hide scope creep behind "the client is always right | Put one line in the brief: "this film makes whom do what," and get both sides to confirm" is not the main problem, start with "Collect notes in rounds, one category per round | Collect notes in rounds, one category per round; quote extra rounds beyond the contract" | The brief contains one line: "makes whom do what," confirmed by both sides |
-| Do not accept every note under "the client is always right" | After each change, ask whether it makes the goal clearer or fuzzier | Do not accept every note under "the client is always right" | Notes arrive in rounds, one category per round. |
-| Write the objective in one sentence and test every revision against it | The contract states revision rounds and scope per round; new requests outside scope get a separate quote | This page only covers "The Client Keeps Revising"; it does not replace The Color Is Off, Continuity Broke, 16mm: Cinema Left the Theater | Extra rounds are quoted; revisions are not unlimited. |
+What goes wrong: If step 2 puts pacing and structure in the same 1 round, round 3 keeps overturning rounds 1 and 2. Split the 3 rounds into 3 note categories, take 1 per round and rerun the comparison.
 
 ## Failure and fix
 
@@ -141,9 +122,8 @@ Failure contrast: If step 2 puts pacing and structure in the same 1 round, round
 
 ## Check
 
-<ul><li>The brief contains one line: "makes whom do what," confirmed by both sides.</li><li>Notes arrive in rounds, one category per round.</li><li>Extra rounds are quoted; revisions are not unlimited.</li><li>Apply the The Client Keeps Revising check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Client Keeps Revising exercise so another person can repeat it.</li></ul>
+<ul><li>The brief contains one line: "makes whom do what," confirmed by both sides.</li><li>Notes arrive in rounds, one category per round.</li><li>Extra rounds are quoted; revisions are not unlimited.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Endless revisions are usually an unlocked brief, not a bad client. Turn spoken opinions into one page.</p>
 ### Lock the brief
@@ -166,13 +146,10 @@ Failure contrast: If step 2 puts pacing and structure in the same 1 round, round
 </figure>
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [How to Get the First Client](https://tvcn.org/en/article/method-first-client/) sideways.
-
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Turn revisions into options, not infinity" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 <!-- SOURCES_END -->
-

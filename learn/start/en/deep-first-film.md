@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-first-film/
 status: published
 diagram: /images/diagrams/en/deep-first-film.svg
 diagram_alt: 'Decision map for First film: first film, first idea, career: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from first-film on the left: set the input with One sentence names who wants what and what blocks them, act with The three test shots cut together without voice-over, and accept with Unshootable settings are gone; what remains fits one location. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'This figure maps First film: first film, first idea, career in order — Compress the idea to 1 sentence: who wants what and what blocks them; have a third reader name the protagonist and the obstacle; then Shoot only 3 action shots and cut them in causal order; muted playback must still show who acted first.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -35,48 +35,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>A first film is not proof that you can shoot; it is one finishable project that earns the next chance. This page joins first-film, You Only Have a Vague Idea and Career & Clients into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-first-film-core">
-  <img src="/images/diagrams/en/deep-first-film.svg" width="1280" height="720" alt="Decision map for First film: first film, first idea, career: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from first-film on the left: set the input with One sentence names who wants what and what blocks them, act with The three test shots cut together without voice-over, and accept with Unshootable settings are gone; what remains fits one location. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-first-film.svg" width="1280" height="720" alt="Decision map for First film: first film, first idea, career: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="method-first-client-core">
-  <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Comparison diagram of First film: first film, first idea, career and How to Get the First Client.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-first-client/">How to Get the First Client</a>: check whether Move on only when the current gate has inspectable evidence Evid, then verify A first film is not proof that you can shoot here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Comparison diagram of First film: first film, first idea, career and How to Get the First Client.">
+ <figcaption>This figure maps First film: first film, first idea, career in order — Compress the idea to 1 sentence: who wants what and what blocks them; have a third reader name the protagonist and the obstacle; then Shoot only 3 action shots and cut them in causal order; muted playback must still show who acted first.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: compress a vague idea into a shootable sentence and hand off a record where 3 shots connect and 1 location suffices.
+<p><strong>set the input with "one sentence names who wants what and what blocks them", check the action with "3 test shots cut together without voice-over", and judge hand-off with "unshootable settings are gone; what remains fits 1 location". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
+<p>compress a vague idea into a shootable sentence and hand off a record where 3 shots connect and 1 location suffices.</p>
 
-Conclusion: set the input with "one sentence names who wants what and what blocks them", check the action with "3 test shots cut together without voice-over", and judge hand-off with "unshootable settings are gone; what remains fits 1 location". If any one fails, repair that point; do not hide it inside the longer chain.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for first-film | Single page, material list and on-site record | Do not start with backstory and world-building; a setting you can… |
-| Intermediate result of You Only Have a Vague Idea | Single page, sample or project file | Only the result is kept, not the condition |
-| Hand-off gate of Career & Clients | Single page and a third review | A first film is not proof that you can shoot; it is one finishable project that earns the next chance. |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not start with backstory and world-building; a setting you can</li><li>Only the result is kept, not the condition</li><li>A first film is not proof that you can shoot; it is one finishable project that earns the next chance.</li></ul>
 
 ## How to do it
 
-1. Compress the idea to 1 sentence: who wants what and what blocks them; have a third reader name the protagonist and the obstacle.
-2. Shoot only 3 action shots and cut them in causal order; muted playback must still show who acted first.
-3. Delete as many external settings as the script lists and keep actions that fit 1 location; the call sheet names 1 place only.
-4. Cut the film to 60 seconds and ship 1 finished cut in 1 weekend to earn the next chance.
-5. Archive the sentence, 3-shot order, 1 location and the deadline so someone can reproduce the version.
+<ol><li>Compress the idea to 1 sentence: who wants what and what blocks them; have a third reader name the protagonist and the obstacle.</li><li>Shoot only 3 action shots and cut them in causal order; muted playback must still show who acted first.</li><li>Delete as many external settings as the script lists and keep actions that fit 1 location; the call sheet names 1 place only.</li><li>Cut the film to 60 seconds and ship 1 finished cut in 1 weekend to earn the next chance.</li><li>Archive the sentence, 3-shot order, 1 location and the deadline so someone can reproduce the version.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a measurement. The idea is 1 sentence, only 3 action shots are filmed, the call sheet has 1 location and the film runs 60 seconds.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -86,19 +72,7 @@ Conditions: TVCN-written drill, not a client case or a measurement. The idea is 
 | 4 | Cut to 60 seconds, ship 1 cut in 1 weekend | A clear deadline and the cut reaches the recipient |
 | 5 | Attach sentence, 3-shot order, 1 location and deadline | Another person reproduces the version without asking |
 
-Failure contrast: if the 3 shots lose causality when muted in step 2, return to "cut together without voice-over" and reshoot the 1 middle shot at another location. Do not write backstory and world-building first; that leaves 1 shootable scene at roll time.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 3, 1, 60, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Backstory and world-building fill the page but there is no scene to shoot | Compress the idea to one sentence: who wants what, and what blocks them | Return to first-film and delete only the settings that cannot be shot | A third reader can name the protagonist and the obstacle from one sentence |
-| Three test shots only make sense with voice-over | Shoot three action shots and cut them in causal order | Reshoot the middle shot at another location | Muted playback still shows who acted first |
-| The script lists five locations but only one is available | Drop unshootable settings and keep actions that fit one location | Restage the key action with objects on a table | The call sheet names one location and no more than three shots |
-| The first film tries to prove skill and never ships | Finish one weekend-scale project that earns the next chance | Cut it to 60 seconds and deliver a single final file | The cut has a delivery date and reached the named recipient |
+What goes wrong: if the 3 shots lose causality when muted in step 2, return to "cut together without voice-over" and reshoot the 1 middle shot at another location. Do not write backstory and world-building first; that leaves 1 shootable scene at roll time.
 
 ## Failure and fix
 
@@ -121,8 +95,6 @@ Failure contrast: if the 3 shots lose causality when muted in step 2, return to 
 
 <a href="../../assets/templates/deep-first-film-record.en.md" download>Download the first-film record template (Markdown)</a> Page-specific fields: 1 sentence of want and obstacle, causal order of 3 action shots, 1 location with no more than 3 shots, 60-second runtime and deadline, causal readability on muted playback. Record only observable facts, not "feels disjointed".
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-main-camera-large-studio-camera" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-camera-large-studio-camera-400.webp 640w, /assets/media/derived/photo-main-camera-large-studio-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-camera-large-studio-camera-800.webp" alt="Licensed stock context photo related to First film: first film, first idea, career (not a test of this page)" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: First film: first film, first idea, career. <span class="media-credit">Photo: Rakesh.5suthar · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -134,13 +106,10 @@ Failure contrast: if the 3 shots lose causality when muted in step 2, return to 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Six Things to Write Down Before Your First Shoot Day](https://tools.tvcn.org/en/article/first-shoot-day/) downstream and [Client career: career, first client, quote](https://tvcn.org/en/article/deep-client-career/) sideways.
-
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check terminology and method against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 <!-- SOURCES_END -->
-

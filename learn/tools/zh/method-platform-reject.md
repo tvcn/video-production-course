@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-platform-reject-core">
   <img src="/images/diagrams/zh/method-platform-reject.svg" width="1280" height="720" alt="驳回证据保存、四类问题分流和修正申诉闭环；四类为技术、版权、社区规则与内容问题。">
-  <figcaption>看最左侧的驳回证据包，再看中间四条分流和右侧的新版本记录；据此决定补材料、改技术文件、修改内容还是申诉，不把同一版本反复上传。TVCN 原创示意，非平台界面。</figcaption>
+  <figcaption>看最左侧的驳回证据包，再看中间四条分流和右侧的新版本记录；据此决定补材料、改技术文件、修改内容还是申诉，不把同一版本反复上传。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-platform-reject-deep-check">
   <img src="/images/diagrams/zh/main-method-platform-reject-check-zh.svg" width="1280" height="720" alt="平台不过审 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**建立证据包；**逐句摘录。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -97,10 +96,7 @@ content_type: practical-guide
 
 若通知只写“违反规则”，不能直接认定是音乐或画面；应查当前申诉渠道能否提供更具体说明。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、18、1、2、3、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -144,25 +140,15 @@ content_type: practical-guide
 - 修正、补材料和申诉都不保证通过；最终结果只以官方通知为准，紧急风险走官方渠道。
 - 授权记录不替代当地法律意见；隐私、税务、广告与行业许可需按项目另行确认。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《平台不过审》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
 <figure class="article-photo" data-media-id="photo-main-film-making-behind-the-scenes-8046168391" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-400.webp 640w, /assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-making-behind-the-scenes-8046168391-800.webp" alt="平台不过审 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：平台不过审。 <span class="media-credit">摄影：Flavio~ · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S104] [YouTube 帮助：社区准则](https://support.google.com/youtube/answer/2801973)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

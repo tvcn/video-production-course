@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.voice-over
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Voice-Over: Do Not Summarize What the Picture Already Says"
 summary: "Use a silent-picture test to decide which voice-over lines stay: retain only necessary information the picture cannot supply or a character's biased judgment, then identify the speaker, timing and recording version."
@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="voice-over-core">
   <img src="/images/diagrams/en/voice-over.svg" width="1280" height="720" alt="Voice-over decision diagram: watch the picture silently, separate visible information, unavailable facts and character judgment, then delete, rewrite or retain and verify speaker and recording version.">
-  <figcaption>Start with the silent picture on the left. Delete what it already shows, add only necessary missing facts and retain judgments tied to a speaker. Then check who speaks, when and which recording version to use. Do not narrate what can be filmed. Original TVCN explanatory diagram, not a set photograph.</figcaption>
+  <figcaption>Start with the silent picture on the left. Delete what it already shows, add only necessary missing facts and retain judgments tied to a speaker. Then check who speaks, when and which recording version to use. Do not narrate what can be filmed.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-voice-over-deep-check">
   <img src="/images/diagrams/en/story-voice-over-check-en.svg" width="1280" height="720" alt="Voice-Over: Do Not Summarize What the Picture Already Says three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Number every voice-over line and write what…; Label each line as visible repetition. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -89,7 +88,7 @@ Timing tests whether information exceeds the shot capacity. It does not require 
 
 ## Worked example
 
-Conditions: a 45-second workflow calculation written by TVCN, not a client project, recording test or audience study. The picture shows a person receive a key on a rainy night, pause at a door and choose not to enter. Voice-over should establish only that the key came from a missing brother and that the person distrusts what it implies.
+Set-up: a 45-second workflow calculation written by TVCN, not a client project, recording test or audience study. The picture shows a person receive a key on a rainy night, pause at a door and choose not to enter. Voice-over should establish only that the key came from a missing brother and that the person distrusts what it implies.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -109,7 +108,7 @@ Sample voice-over:
 
 Final decision: keep two lines and remove an emotion summary such as "he stood at the door regretting it." If silent picture already makes the choice not to enter clear, shorten line two further. If picture and props cannot establish the key's origin, line one is necessary. Thirteen seconds is a demonstration budget; recalculate for the actor's actual pace, shot length and subtitle version.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -163,11 +162,7 @@ The template covers line-by-line information classification, speaker and knowled
 
 This method applies to narration that can be revised against a stable picture. Live commentary, interactive narration and heavily improvised performance need a separate timing and approval process; do not apply the deletion test without preserving the event's real-time function.
 
-> Intent split: this page covers voice-over information gaps, perspective and recording versions. Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) first for the character's objective, then return here.
-
-<!-- INTENT_SCOPE -->
-
-
+> Intent split: this page covers voice-over information gaps, perspective and recording versions. Read [Want and Stakes: What Does Losing Cost?](https://learn.tvcn.org/en/article/want-stakes/) first for the character's objective, then return here.
 
 <figure class="article-photo" data-media-id="photo-story-students-from-christ-university-acting-for-a-short-t" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-400.webp 640w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-800.webp" alt="Licensed stock context photo related to Voice-Over: Do Not Summarize What the Picture Already Says (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -179,14 +174,10 @@ This method applies to narration that can be revised against a stable picture. L
 <figcaption>Stock/documentary context photo, not a test of this page: Voice-Over: Do Not Summarize What the Picture Already Says. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
+## References and further reading
 
-## Sources / Experience note
-
-- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect. · No public snapshot (checked 2026-12-16)
-- Experience boundary: this page offers a reusable revision and recording process. It claims no client case, actor audition, audience study or laboratory test. Every example result is an expected acceptance signal. Retest with the actual script, picture, performer and target device.
+- [S-EXT1] [BBC Writersroom: narration and script writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the what narration should carry and how to write it statements in "Voice-Over: Do Not Summarize What the Picture Already Says"; follow the current official page for exact terms and values.
+- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect.
 
 <!-- SOURCES_END -->
-

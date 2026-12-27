@@ -49,7 +49,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-copyright-chain-core">
   <img src="/images/diagrams/zh/deep-copyright-chain.svg" width="1280" height="720" alt="发布前检查与版权链使用期限、地域、修改轮次的对照示意图。">
-  <figcaption>对照<a href="https://context.tvcn.org/article/deep-copyright-chain/">版权链</a>的使用期限、地域与修改轮次：看授权证据能否覆盖发布清单的阻断项，再回本页核十二项是否都有证据后再私密上传；勾满格子不等于权利清楚。</figcaption>
+  <figcaption>对照<a href="https://his.tvcn.org/article/deep-copyright-chain/">版权链</a>的使用期限、地域与修改轮次：看授权证据能否覆盖发布清单的阻断项，再回本页核十二项是否都有证据后再私密上传；勾满格子不等于权利清楚。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -107,7 +107,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：假设一条 90 秒产品短片，发布到 16:9 平台，成片为 1080p、25 fps、立体声；有两名出镜者、一首授权音乐和一套已许可字体，不使用 AI 生成画面。客户书面声音目标假设为 −16 LUFS-I、真峰值不高于 −1 dBTP；这是演示目标，不声称是平台统一要求。
+设定：假设一条 90 秒产品短片，发布到 16:9 平台，成片为 1080p、25 fps、立体声；有两名出镜者、一首授权音乐和一套已许可字体，不使用 AI 生成画面。客户书面声音目标假设为 −16 LUFS-I、真峰值不高于 −1 dBTP；这是演示目标，不声称是平台统一要求。
 
 | 组别与编号 | 检查动作 | 假设结果与证据 |
 |---|---|---|
@@ -126,10 +126,7 @@ content_type: practical-guide
 
 决定：12 项全部有关键证据才公开。如果第 7 项在黑场处发现 12 帧意外黑屏，应暂停发布，回到导出文件修复并重做技术 1–4，而不是只在发布页重新上传同一文件。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 90、16、9、108、25、16 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -178,8 +175,6 @@ content_type: practical-guide
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-circa-lighting-console-imgp9066" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-400.webp 640w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp" alt="发布前 12 项检查：别在最后一小时翻车 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：发布前 12 项检查：别在最后一小时翻车。 <span class="media-credit">摄影：Glogger · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -190,19 +185,15 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：发布前 12 项检查：别在最后一小时翻车。 <span class="media-credit">摄影：W.carter · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
-
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 来源库访问日期 2026-11-26。用于核对“先查授权”中版权保护与权利范围的背景；具体许可仍以合同和适用法律为准。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源库访问日期 2026-11-26。用于核对肖像、隐私、合同与场地权利的法律背景；不替代针对具体项目的法律意见。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 来源库访问日期 2026-11-26。用于核对版权、误导内容与披露的平台规则入口；发布前仍需查看当前条款。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 来源库访问日期 2026-11-26。用于说明不同平台对生成内容与商业披露可能有不同要求；不把单一平台规则推广到所有地区。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 来源库访问日期 2026-11-26。用于说明不同平台对生成内容与商业披露可能有不同要求；不把单一平台规则推广到所有地区。
 - [S27] [ITU-R BS.1770：响度与真峰值](https://www.itu.int/rec/R-REC-BS.1770/en) — 来源库访问日期 2026-11-27。用于核对“再查技术”中响度和真峰值测量术语；具体目标值由客户或平台书面给出。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。用于核对画面、帧率、码率和音频编码检查项；不是所有平台的统一交付标准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 来源库访问日期 2026-11-26。用于说明平台 QC 与交付要求需要按具体去处核对；Netflix 规格不直接套用于普通网络发布。 · 无公开快照（2026-12-16 查询）
+- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 来源库访问日期 2026-11-26。用于说明平台 QC 与交付要求需要按具体去处核对；Netflix 规格不直接套用于普通网络发布。
 
 <!-- SOURCES_END -->
-

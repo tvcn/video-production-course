@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-portfolio-empty
-translation_status: reviewed
+translation_status: ai_edited
 title: You Have No Portfolio
 summary: 'Make three 30-second proof films: a person, an object, a story.'
 slug: method-portfolio-empty
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-portfolio-empty/
 status: published
 diagram: /images/diagrams/en/method-portfolio-empty.svg
 diagram_alt: Structure diagram for You Have No Portfolio.
-diagram_caption: 'Watch "Each film proves one skill: portrait interview, product"
-  and "Shoot with the same settings to show consistent"; judge whether the symptom
-  can be restated as one observable sentence.'
+diagram_caption: 'The diagram lays out You Have No Portfolio as a working sequence: first, Each film proves one skill: portrait interview, product texture, or narrative turn; next, Shoot with the same settings to show consistent quality.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,26 +39,26 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-portfolio-empty-core">
-  <img src="/images/diagrams/en/method-portfolio-empty.svg" alt="Structure diagram for You Have No Portfolio.">
-  <figcaption>Watch "Each film proves one skill: portrait interview, product" and "Shoot with the same settings to show consistent"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-portfolio-empty.svg" alt="Structure diagram for You Have No Portfolio.">
+ <figcaption>The diagram lays out You Have No Portfolio as a working sequence: first, Each film proves one skill: portrait interview, product texture, or narrative turn; next, Shoot with the same settings to show consistent quality.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="path-history-core">
-  <img src="/images/diagrams/en/path-history.svg" width="1280" height="720" alt="Comparison diagram of You Have No Portfolio and Image History.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/path-history/">Image History</a>: check whether Four steps select works, then verify Make three 30-second proof films: a person, an object, a story here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/path-history.svg" width="1280" height="720" alt="Comparison diagram of You Have No Portfolio and Image History.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/path-history/">Image History</a>: check whether Four steps select works, then verify Make three 30-second proof films: a person, an object, a story here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A portfolio is not a pile of films; it is three lines: problem, action, result
+<p><strong>Make three 30-second proof films: a person, an object, a story.</strong></p>
 
-Conclusion:Make three 30-second proof films: a person, an object, a story.
+## With no portfolio, make three small signed deliverables
 
-<p><strong>With no portfolio, make three small signed deliverables</strong></p>
 <p>A portfolio is not a pile of films; it is three lines: problem, action, result. Clients want to see whether you solve their problem.</p>
 
-<p><strong>A credible portfolio without clients</strong></p>
+## A credible portfolio without clients
+
 <p>A portfolio is not a client list; it is evidence of the problems you can solve. Without commercial work, fill it with three types: self-initiated films, shot reconstructions and process records. Each proves a different capability.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Type</th><th>Proves</th><th>Minimum delivery</th></tr></thead><tbody>
 <tr><td>Self-initiated short</td><td>Story, directing, editing</td><td>One 60-second film + one-page intent</td></tr>
@@ -73,34 +71,28 @@ Conclusion:Make three 30-second proof films: a person, an object, a story.
 <ul><li>Client films without permission, clear faces of passersby, uncleared music.</li><li>A duty list that says "shot and edited" with no judgment.</li><li>Team work presented as solo; naming your role is more credible, not less.</li></ul>
 <p>Put three strongest projects on the first page, not twenty. Give each a reason to watch: a 30-second cut, a technical breakdown or a one-page review. Label self-initiated work as self-initiated; never imply a commercial commission.</p>
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Each film proves one skill: portrait interview, product texture, or narrative turn" is not the main problem, start with "Shoot with the same settings to show consistent quality"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: Three thirty-second proof films: a person, an object, and a story. If check 2 (They share one setting so quality is consistent) does not change, do not add gear or budget.</p>
 
-<p><strong>When not to use</strong></p>
-<p>This page only covers "You Have No Portfolio"; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## When not to use
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Make three thirty-second films: people, objects, and one story | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed |
-| Field conditions | Field practice: Problem: who hit what specific problem, in one sentence | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers "You Have No Portfolio"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p>
+<ul><li>Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers "You Have No Portfolio"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first</li></ul>
 
-## Do this
+## How to do it
 
-<p>Make three thirty-second films: people, objects, and one story. One skill per film.</p>
-
-<p>No portfolio: make three thirty-second proof films. Show you can shoot a person, an object, and a story.</p><ol><li>Each film proves one skill: portrait interview, product texture, or narrative turn.</li><li>Shoot with the same settings to show consistent quality.</li><li>Add one page per film: goal, method, result, failure.</li></ol>
+<ol><li>Each film proves one skill: portrait interview, product texture, or narrative turn.</li><li>Shoot with the same settings to show consistent quality.</li><li>Add one page per film: goal, method, result, failure.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 thirty-second capability films (people, products and 1 clear story), 1 shared parameter set, and 1 teardown page per film with 4 items (goal, method, result, failure point).
+Set-up: 3 thirty-second capability films (people, products and 1 clear story), 1 shared parameter set, and 1 teardown page per film with 4 items (goal, method, result, failure point).
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -110,18 +102,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 thirt
 | 4 | Write 3 lines per film: problem, action, result | 3 films each have 3 lines and a client can name the problem solved |
 | 5 | Ask 1 stranger to watch 3 films and name the capability each proves | 1 viewer names all 3 correctly and 0 need verbal explanation |
 
-Failure contrast: If step 2 uses a different parameter set for each film, quality swings. Standardise on 1 set, reshoot 1 of the 3 as a sample, then complete 3 teardown pages.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 1, 1, 1, 4, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or narrative turn" is not the main problem, start with "Shoot with the same settings to show consistent quality" | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a story |
-| Do not use a travel montage as a portfolio; the client cannot see what you can do | Add one page per film: goal, method, result, failure. | Do not use a travel montage as a portfolio; the client cannot see what you can do | They share one setting so quality is consistent. |
-| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is three lines: problem, action, result | This page only covers "You Have No Portfolio"; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater | Each has a one-page breakdown: goal, method, result, failure. |
+What goes wrong: If step 2 uses a different parameter set for each film, quality swings. Standardise on 1 set, reshoot 1 of the 3 as a sample, then complete 3 teardown pages.
 
 ## Failure and fix
 
@@ -139,9 +120,8 @@ Failure contrast: If step 2 uses a different parameter set for each film, qualit
 
 ## Check
 
-<ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li><li>Apply the You Have No Portfolio check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Have No Portfolio exercise so another person can repeat it.</li></ul>
+<ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> An empty portfolio is not a lack of clients. It is a lack of three complete cases that prove you can deliver.</p>
 ### Make three complete films
@@ -164,13 +144,10 @@ Failure contrast: If step 2 uses a different parameter set for each film, qualit
 </figure>
 
 <!-- SOURCES_START -->
-Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [Scopes: Black, White, Skin](https://post.tvcn.org/en/article/scopes/) downstream and [You Have No Lights](https://tvcn.org/en/article/method-no-light/) sideways.
-
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no portfolio, make three small signed deliverables" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.table-read
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Table Read: Listen for Three Problems Only'
 summary: 'A table read tracks three problems only: unclear, boring, out of character.
-  Do not turn it into a seminar.'
+ Do not turn it into a seminar.'
 slug: table-read
 aliases:
 - table-read
@@ -17,9 +17,7 @@ canonical_path: /en/article/table-read/
 status: published
 diagram: /images/diagrams/en/table-read.svg
 diagram_alt: 'Structure diagram for Table Read: Listen for Three Problems Only.'
-diagram_caption: 'Watch "Use three sticky notes: blue for confusing, red" and "Discuss
-  at most three notes per act; do"; judge whether the want can be said with one visible
-  action.'
+diagram_caption: 'Follow the arrows for Table Read: Listen for Three Problems Only: begin with Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character; move on to Ask what the character wants, then which line feels fake.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +39,32 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="table-read-core">
-  <img src="/images/diagrams/en/table-read.svg" alt="Structure diagram for Table Read: Listen for Three Problems Only.">
-  <figcaption>Watch "Use three sticky notes: blue for confusing, red" and "Discuss at most three notes per act; do"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/table-read.svg" alt="Structure diagram for Table Read: Listen for Three Problems Only.">
+ <figcaption>Follow the arrows for Table Read: Listen for Three Problems Only: begin with Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character; move on to Ask what the character wants, then which line feels fake.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="dialogue-core">
-  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Table Read: Listen for Three Problems Only and Dialogue: Let Them Fight with Words, Not Explain.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify A table read tracks three problems only: unclear here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Table Read: Listen for Three Problems Only and Dialogue: Let Them Fight with Words, Not Explain.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify A table read tracks three problems only: unclear here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:After the read ask what they think the character wants, then which line felt most false
+<p><strong>A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.</strong></p>
 
-Conclusion:A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.
+## A table read logs three kinds of problem
 
-<p><strong>A table read logs three kinds of problem</strong></p>
 <p>After the read ask what they think the character wants, then which line felt most false. Those answers beat praise.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Hand out three colors: blue for confusing, red for boring, yellow for false character | A table read is not a performance review. Do not rewrite a line because someone read it flat; first decide whether the line or the reading is the problem |
-| Field conditions | Field practice: Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>A table read is not a performance review. Do not rewrite a line because someone read it flat; first decide whether the line or the reading is the problem.</p>
+<ul><li>Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day</li></ul>
 
-## Do this
-
-<p>A table read tracks 3 problems only: blue for confusing, red for boring, yellow for out of character. Discuss at most 3 notes per act and fix only the repeat note; log the rest for the next round.</p>
+## How to do it
 
 <ol><li>Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character</li><li>Ask what the character wants, then which line feels fake</li><li>Discuss at most 3 notes per act and do not rewrite every line</li><li>Count the 1 issue raised more than once</li><li>Fix only that 1 issue and log the rest for the next round</li><li>Ask 1 reader who was absent to read the revised page</li></ol>
-
-## Worked example
-
-Conditions: a composite drill of 3-colour notes, 3 acts with at most 3 notes each, 6 readers, 2 questions, 1 repeated issue fixed, 8 notes logged and 1 fresh reader, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character | 3 types in 3 colours with 0 mixed discussions |
-| 2 | Ask what the character wants, then which line feels fake | 2 questions answered by 6 readers with 0 missed points |
-| 3 | Discuss at most 3 notes per act and do not rewrite every line | 3 acts capped at 3 points each with 0 line rewrites |
-| 4 | Count the 1 issue raised more than once | 1 repeated error found in 2 checks |
-| 5 | Fix only that 1 issue and log the rest for the next round | 1 change made with 8 points logged |
-| 6 | Ask 1 reader who was absent to read the revised page | 1 fresh test with 0 repeated errors |
-
-Failure contrast: if step 3 rewrites 10 pages line by line in one night, everything is thrown out the next day. Return to 3 notes per act, fix 1 repeated issue and log the other 8.
-Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 repeat problems in a fresh read; a flat reading is not automatically a line problem.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 3, 3, 6, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A table read is not a performance review. | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Discuss at most three notes per act; do not rewrite line by line | Three problem types are separated by color and not mixed in discussion |
-| Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | After the read, fix only the repeat note and log the rest for the next round | Check 1 is only staged ("Three problem types are separated by color and not mixed in discussion | No act discusses more than three notes and no line-by-line rewrite happens |
-| A table read tracks three problems only: unclear | After the read ask what they think the character wants, then which line felt most false | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | Only one repeated problem is changed after the read; the rest are logged |
 
 ## Failure and fix
 
@@ -113,15 +76,12 @@ Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 rep
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three problem types are separated by color and not mixed in discussion.</li><li><strong>2.</strong> No act discusses more than three notes and no line-by-line rewrite happens.</li><li><strong>3.</strong> Only one repeated problem is changed after the read; the rest are logged.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Three problem types are separated by color and not mixed in discussion. | Pass / fail, with date |
+| Check 2 | No act discusses more than three notes and no line-by-line rewrite happens. | Pass / fail, with date |
+| Check 3 | Only one repeated problem is changed after the read; the rest are logged. | Pass / fail, with date |
 
-<ul><li>Three problem types are separated by color and not mixed in discussion.</li><li>No act discusses more than three notes and no line-by-line rewrite happens.</li><li>Only one repeated problem is changed after the read; the rest are logged.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Use three sticky notes: blue for confusing, red" and "Discuss at most three notes per act; do". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: pre-casting read
@@ -140,12 +100,9 @@ Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 rep
 </figure>
 
 <!-- SOURCES_START -->
-Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Monologue: Give It a Listener and a Block](https://story.tvcn.org/en/article/monologue/) sideways.
-
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A table read logs three kinds of problem" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A table read logs three kinds of problem" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

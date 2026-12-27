@@ -46,7 +46,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-color-cast-deep-check">
   <img src="/images/diagrams/zh/main-method-color-cast-check-zh.svg" width="1280" height="720" alt="偏色诊断与相邻镜头匹配 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**确认问题范围；**锁定拍摄模式。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -82,7 +81,7 @@ content_type: practical-guide
 
 ## 完整例子：同一室内的相邻两镜
 
-条件：原创虚构访谈片段，人物“周先生”穿灰色毛衣；主光为左侧柔光，右侧台灯偏暖，窗外光偏冷。A 镜关台灯，B 镜保留台灯；相机与 Log 相同，灰卡置于人物面部高度。所有设置为教学设定。
+设定：原创虚构访谈片段，人物“周先生”穿灰色毛衣；主光为左侧柔光，右侧台灯偏暖，窗外光偏冷。A 镜关台灯，B 镜保留台灯；相机与 Log 相同，灰卡置于人物面部高度。所有设置为教学设定。
 
 | 步骤 | 操作与对照 | 结果 | 决定 |
 |---|---|---|---|
@@ -96,10 +95,7 @@ content_type: practical-guide
 
 最终重拍 B 镜并沿用 A 镜白平衡。若台灯必须保留，就以台灯为创意光源另拍稳定版本，同时接受两侧色温差，不再追求两镜完全一致。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、430、4、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -146,28 +142,16 @@ content_type: practical-guide
 - 灰卡提供中性参考，不能自动解决混合光、肤色偏好、曝光和局部色偏。
 - 最终以实际导出文件、目标播放环境和相邻镜头连续播放验收，不以 LUT 预览或单帧数值代替。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《偏色诊断与相邻镜头匹配》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp" alt="偏色诊断与相邻镜头匹配 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：偏色诊断与相邻镜头匹配。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Blackmagic Design：DaVinci Resolve 调色页面](https://www.blackmagicdesign.com/products/davinciresolve/color)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

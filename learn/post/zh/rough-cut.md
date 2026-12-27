@@ -43,7 +43,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="rough-cut-core">
   <img src="/images/diagrams/zh/rough-cut.svg" width="1280" height="720" alt="粗剪决策图：一句话故事检验镜头目的，重复镜头进入删除或保留判断，每次修改记录源时间码与新时间线位置。">
-  <figcaption>先问镜头是否提供因果或新信息，再决定保留、裁剪、移动或删除；每次删改都写清源时间码，避免用转场掩盖结构缺口。图中为 TVCN 原创决策示意，不是实际剪辑界面。</figcaption>
+  <figcaption>先问镜头是否提供因果或新信息，再决定保留、裁剪、移动或删除；每次删改都写清源时间码，避免用转场掩盖结构缺口。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -122,54 +122,9 @@ content_type: practical-guide
 
 <figure data-media-id="post-rough-cut-deep-check">
   <img src="/images/diagrams/zh/post-rough-cut-check-zh.svg" width="1280" height="720" alt="粗剪：先让片子成立 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“”，优先动作是“”，验证时看“”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状 / 真正原因 / 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“[ ] 一句话故事只有一位主角、一个主要目标和一个核心阻力。”作为第一项，配合“写一句话故事。用“谁想要什么，但因为什么阻力，必须做什么”描述全片；出现第二个主角目标时先合并或删减，不急着摆镜头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
-<h2>验收清单</h2>
-<ul>
-<li>[ ] 一句话故事只有一位主角、一个主要目标和一个核心阻力。</li>
-<li>[ ] 每个保留镜头都能说出新增的信息或因果作用。</li>
-<li>[ ] 看片者能复述主角想要什么、被什么挡住、最后发生什么。</li>
-<li>[ ] 删除或裁剪后没有跳切、空间方向错误和动作缺失。</li>
-<li>[ ] 结果与余波仍在，结尾没有只剩漂亮空镜。</li>
-<li>[ ] A/B 比较只改变一个结构变量，声音和画面版本一致。</li>
-<li>[ ] 每条修改都有版本、镜头、源时间码、新时间码和原因。</li>
-<li>[ ] 临时音乐没有掩盖结构问题，代理与原片可正常播放。</li>
-<li>[ ] 未解决事项已列出，结构版没有冒充精修完成版。</li>
-</ul>
-
-<h2>可复用产出</h2>
-<p>使用记录模板管理每一轮粗剪：先写一句话故事和版本条件，再填前后对比、删镜头判断与时间码日志。可复制检查表也能直接用于看片会。</p>
-<p><a href="../../assets/templates/rough-cut-record.zh.md" download>下载粗剪版本与删镜头记录模板（Markdown）</a></p>
-
-<h2>边界</h2>
-<ul>
-<li>“无意义镜头不超过三秒”不是通用标准。判断依据是信息是否变化和观众是否理解，动作戏、观察镜头与喜剧停顿需要不同处理。</li>
-<li>本页解决结构组装和删镜头，不替代精剪、调色、混音、字幕或声音设计。空间、视线和可及性问题超出结构范围时，应回到对应页面。</li>
-<li>时间码例子采用 25 fps 非丢帧。使用 23.976、29.97 或其他丢帧格式时，必须按工程实际设置重新记录，不能照抄秒数。</li>
-<li>本文没有声称完成客户试映或软件实机复跑；57 秒结果来自示例素材的减法，不证明任何影片都应剪到同一时长。</li>
-<li>官方软件文档只用于核对操作术语与功能入口，不证明某种剪辑方法必然更好；社区准则不作为创意方法来源。</li>
-</ul>
-<p>同集群可先读<a href="https://post.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a>建立精修判断，再回到本页处理结构。</p>
-<!-- INTENT_SCOPE -->
-
-<figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-post-splice-vision-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-## 决策表
+## 怎么选
 
 | 粗剪检查 | 保留条件 | 处理方式 |
 | --- | --- | --- |
@@ -178,14 +133,10 @@ content_type: practical-guide
 | 节奏拖沓 | 连续两段没有新信息 | 合并或删去一段 |
 
 <!-- SOURCES_START -->
-上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)。
+## 参考与延伸阅读
 
-<h2>参考与延伸阅读</h2>
-<ul>
-<li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html">Adobe：Premiere Pro 官方指南</a> — 2026-11-28 访问。用于核对时间线、序列、修剪和波纹编辑等操作术语；不用于证明本文删镜头规则或示例时长。</li>
-<li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac">Apple：Final Cut Pro 官方指南</a> — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的菜单和联动行为需单独复核。</li>
-<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve：官方文档</a> — 2026-11-28 访问。用于核对剪辑页、代理与时间线功能术语；不把软件功能说明当作观众判断证据。</li>
-</ul>
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和波纹编辑等操作术语；不用于证明本文删镜头规则或示例时长。
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的菜单和联动行为需单独复核。
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。用于核对剪辑页、代理与时间线功能术语；不把软件功能说明当作观众判断证据。 参考与延伸阅读
 
 <!-- SOURCES_END -->
-

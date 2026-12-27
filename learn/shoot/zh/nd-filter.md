@@ -45,59 +45,34 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="exposure-core">
   <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="ND 滤镜：白天大光圈怎么拍与曝光三角：先把高光保住的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“ND 滤镜不是压暗画面，是让白天也能开大光圈、保住景深”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“ND 滤镜不是压暗画面，是让白天也能开大光圈、保住景深”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：强 ND 可能带来红外偏色，黑色衣物变紫红
+<p><strong>ND 滤镜不是压暗画面，是让白天也能开大光圈、保住景深。</strong></p>
 
-结论：ND 滤镜不是压暗画面，是让白天也能开大光圈、保住景深。
+## ND 先算档位，再看红外
 
-<p><strong>ND 先算档位，再看红外</strong></p>
 <p>强 ND 可能带来红外偏色，黑色衣物变紫红；用带 IR 抑制的 ND，或拍色卡对比。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：正午、f/2.8、ISO 100，先用 6 档 ND。如果快门仍高于 1/50，再加 3 档 | ND 不能替代收光圈。景深需要 F1.4 时，ND 才有意义；需要 F8 时，先收光圈，再考虑 ND |
-| 现场条件 | 现场做法：正午、f/2.8、ISO 100，先用 6 档 ND | 别用 ND 压暗后不回调光圈或快门；可变 ND 也别一拧到最黑 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>ND 不能替代收光圈。景深需要 F1.4 时，ND 才有意义；需要 F8 时，先收光圈，再考虑 ND。</p>
+<ul><li>别用 ND 压暗后不回调光圈或快门；可变 ND 也别一拧到最黑</li></ul>
 
-## 怎么做
-
-<p>正午想保住 f/2.8 的景深，就先算档位：6 档 ND 不够再加 3 档，共 9 档。可变 ND 从最轻档起，每转 1 档回放 1 次；黑色衣物偏紫红时换 IR 抑制 ND。</p>
+## 操作步骤
 
 <ol><li>正午定 f/2.8、ISO 100，不加 ND 先测 1 次快门。</li><li>装 6 档 ND 后再测，光圈不动。</li><li>若快门仍高于 1/50，再加 3 档（共 9 档）。</li><li>可变 ND 从最轻档起，每转 1 档回放 1 次。</li><li>拍 1 张色卡并看黑色衣物。</li><li>回放检查高光与整体曝光。</li></ol>
 
+## 常见错误
+
+<p>若「白天大光圈下快门仍在 1/50 左右，没有为了曝光牺牲景深」没过关，别急着交付。先修正问题，再重做这一步；失败留到后期只会更贵。</p>
+
 ## 完整例子
 
-条件：正午、f/2.8、ISO 100、6 档 ND 起步、必要时再加 3 档共 9 档、可变 ND 每档回放 1 次、色卡对照 1 张的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 正午定 f/2.8、ISO 100，不加 ND 先测 1 次快门 | 1 组曝光参数，快门读数写进记录 |
-| 2 | 装 6 档 ND 后再测，光圈不动 | 快门回到 1/50 左右，光圈仍是 f/2.8 |
-| 3 | 若快门仍高于 1/50，再加 3 档（共 9 档） | 2 次测光后落在 1/50，档位 6 + 3 = 9 档可复算 |
-| 4 | 可变 ND 从最轻档起，每转 1 档回放 1 次 | 3 次回放，0 处十字暗纹 |
-| 5 | 拍 1 张色卡并看黑色衣物 | 黑衣 0 处紫红偏色，或换 IR 抑制 ND 重拍 1 张 |
-| 6 | 回放检查高光与整体曝光 | 高光 0 处爆，画面 0 处整体欠曝 |
-
-失败对照：第 4 步若把可变 ND 一拧到最黑，画面出现十字暗纹且后期救不回；退回最轻档，每转 1 档回放 1 次，0 处暗纹后再拍。
-
-最终决定：f/2.8 保住、快门回到 1/50、6 + 3 = 9 档可复算、3 次回放 0 暗纹且色卡 0 偏色，4 条都过才算 ND 用对；需要 f/8 时先收光圈。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| ND 不能替代收光圈 | 正午、f/2.8、ISO 100，先用 6 档 ND。 | 如果快门仍高于 1/50，再加 3 档，直到回到目标快门 | 白天大光圈下快门仍在 1/50 左右 |
-| 别用 ND 压暗后不回调光圈或快门 | 用可变 ND 时先拧到最轻档，再逐步加，避免十字暗纹。 | 只做到“白天大光圈下快门仍在 1/50 左右 | 可变 ND 没有出现十字暗纹或偏色。 |
-| ND 滤镜不是压暗画面 | 强 ND 可能带来红外偏色，黑色衣物变紫红 | 别用 ND 压暗后不回调光圈或快门 | 高光没有爆，画面也不是整体欠曝。 |
+<p>教学假设：正午户外 f/2.8、ISO 100。不加 ND 先测快门；装 6 档 ND 后再测且光圈不动；若快门仍高于 1/50，再加 3 档共 9 档；可变 ND 从最轻档逐档回放，避免暗角或偏色。</p>
 
 ## 失败与修复
 
@@ -107,19 +82,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/nd-filter-record.zh.md" download>下载ND 滤镜：白天大光圈怎么拍工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 白天大光圈下快门仍在 1/50 左右，没有为了曝光牺牲景深。</li><li><strong>2.</strong> 可变 ND 没有出现十字暗纹或偏色。</li><li><strong>3.</strong> 高光没有爆，画面也不是整体欠曝。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 白天大光圈下快门仍在 1/50 左右，没有为了曝光牺牲景深。 | 通过/不通过，记日期 |
+| 检查 2 | 可变 ND 没有出现十字暗纹或偏色。 | 通过/不通过，记日期 |
+| 检查 3 | 高光没有爆，画面也不是整体欠曝。 | 通过/不通过，记日期 |
 
-<ul><li>白天大光圈下快门仍在 1/50 左右，没有为了曝光牺牲景深。</li><li>可变 ND 没有出现十字暗纹或偏色。</li><li>高光没有爆，画面也不是整体欠曝。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“正午、f/2.8、ISO 100，先用 6 档 ND”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> ND 是白天的光圈保险。没有它，要么过曝，要么把光圈收到没有景深。</p>
 ### 先定快门，再定光圈
@@ -138,8 +108,6 @@ content_type: practical-guide
 <ul><li>先定快门再定光圈</li><li>算清楚总进光</li><li>可变 ND 先拧到最密</li><li>广角先试暗角</li><li>拍一张灰卡</li><li>两面擦干净滤镜</li></ul><p>ND 是让画面回到自然曝光的工具，不是让画面变暗的装饰。滤镜不是越贵越好，先确保它不偏色、不暗角。换镜头前后都看一眼。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-400.webp 640w, /assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-800.webp" alt="ND 滤镜：白天大光圈怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="878" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：ND 滤镜：白天大光圈怎么拍。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -150,16 +118,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：ND 滤镜：白天大光圈怎么拍。 <span class="media-credit">摄影：Everwest · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)，横向读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「ND 先算档位，再看红外」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

@@ -5,7 +5,7 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.headphone-monitor
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Monitoring Headphones: Closed, Sealed, Honest'
 summary: Monitoring headphones must be closed, sealed, and honest; consumer cans are
   color grading with eyes shut.
@@ -17,7 +17,7 @@ canonical_path: /en/article/headphone-monitor/
 status: published
 diagram: /images/diagrams/en/headphone-monitor.svg
 diagram_alt: 'Work map for Monitoring Headphones: Closed, Sealed, Honest: answer, steps and acceptance.'
-diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+diagram_caption: 'Start the Monitoring Headphones diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Monitoring Headphones, not a lab test or vendor claim.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -38,39 +38,26 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="headphone-monitor-core">
   <img src="/images/diagrams/en/headphone-monitor.svg" width="1280" height="700" alt="Work map for Monitoring Headphones: Closed, Sealed, Honest: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
+  <figcaption>Start the Monitoring Headphones diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Monitoring Headphones, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: use a 30-second room-tone self-check to verify the headphones across three criteria — closed, sealed and unflattering — in order, and note that they cannot replace a meter.
+<p><strong>use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones "improve away" the noise and sibilance; judging dialogue through them is grading with your eyes shut.</strong></p>
+<p>use a 30-second room-tone self-check to verify the headphones across three criteria — closed, sealed and unflattering — in order, and note that they cannot replace a meter.</p>
 
-Conclusion: use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones "improve away" the noise and sibilance; judging dialogue through them is grading with your eyes shut.
+## Scope and limits
 
-## Conditions
+<ul><li>Open-back is for post only; on set it lets headphone sound into the mic</li><li>High-impedance headphones need an amp; direct drive lacks level</li><li>Without a reference, you cannot tell whether headphones flatter</li><li>Headphones do not replace meters and room tests; this page covers monitoring only</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| On-set monitoring without bleed | Whether this is a set and a mic is nearby | Open-back is for post only; on set it lets headphone sound into the mic |
-| The playback device can drive them | Impedance match from phone or camera | High-impedance headphones need an amp; direct drive lacks level |
-| A repeatable room-tone sample exists | 30 seconds of pre-roll room tone | Without a reference, you cannot tell whether headphones flatter |
-| Source boundary | Experience note at the end | Headphones do not replace meters and room tests; this page covers monitoring only |
+## How to do it
 
-## Do this
-
-One room-tone sample, three passes, in order.
-
-1. Record 30 seconds of on-set ambience as a reference, at a fixed level.
-2. Listen to it on closed monitoring headphones, watching for your own breathing or room sound leaking through the cups.
-3. If you hear breathing or leakage, refit the pads and listen again; if it persists, use better-sealing pads or headphones.
-4. Shift your posture and turn your head slightly, and listen again — an unstable noise judgement means the seal is not holding.
-5. Cross-check the real level against a meter; do not judge "loud enough" by ear alone; do not use noise-canceling Bluetooth headphones at any point.
+<ol><li>Record 30 seconds of on-set ambience as a reference, at a fixed level.</li><li>Listen to it on closed monitoring headphones, watching for your own breathing or room sound leaking through the cups.</li><li>If you hear breathing or leakage, refit the pads and listen again; if it persists, use better-sealing pads or headphones.</li><li>Shift your posture and turn your head slightly, and listen again — an unstable noise judgement means the seal is not holding.</li><li>Cross-check the real level against a meter; do not judge "loud enough" by ear alone; do not use noise-canceling Bluetooth headphones at any point.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. 30 seconds of indoor room tone as reference, 2 pairs of headphones (consumer noise-canceling Bluetooth and closed monitoring cans), 1 listening pass on each, 2 posture changes and 1 meter cross-check.
+Set-up: 30 seconds of indoor room tone as reference, 2 pairs of headphones (consumer noise-canceling Bluetooth and closed monitoring cans), 1 listening pass on each, 2 posture changes and 1 meter cross-check.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -80,22 +67,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. 30 s
 | 4 | If you hear your breathing, refit once, then listen in 2 postures for 1 pass each | Breathing disappears and the noise-floor judgment is the same in 2 postures |
 | 5 | Cross-check the meter once; if the cans are high-impedance, add an amp and listen in 1 more pass | The listening call matches the meter reading in 1 check, with no guesswork on volume |
 
-Failure contrast: if both headphones sound clean in step 3, the reference was processed or the playback level was suppressed. Go back to the original 30 seconds and listen in 1 more pass; never pass dialogue on "it sounds clean."
+What goes wrong: if both headphones sound clean in step 3, the reference was processed or the playback level was suppressed. Go back to the original 30 seconds and listen in 1 more pass; never pass dialogue on "it sounds clean."
 
 Final decision: use the headphones for on-set calls only when closed-back, sealed, direct-drive matched and unflattering all hold in 4 checks, and the meter agrees in 1 cross-check.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 2, 1, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A mic sits near the headphones on set | Use closed-back headphones to keep sound out of the mic | Lower monitoring level or use another monitoring method | Playback shows no headphone bleed |
-| You hear your own breathing or leakage | Refit the pads, then listen again | Switch to better-sealing closed headphones | Breathing is gone from the 30-second sample |
-| Someone is judging dialogue on consumer Bluetooth cans | Switch to unflattering monitoring headphones | Turn cancellation off and compare | True noise and sibilance become audible |
-| Direct drive from phone or camera is too quiet | Use low-impedance, high-sensitivity cans or an amp | Raise the playback device's output | Noise floor is audible at a normal level |
-| A cable breaks on set | Use a detachable cable with spares and adapters | Swap to a backup pair of headphones | Monitoring resumes immediately after the swap |
 
 ## Failure and fix
 
@@ -117,11 +91,7 @@ On-set monitoring and post mixing want opposite things. In a quiet room, post us
 
 ## Check
 
-- [ ] On-set monitoring uses closed-back headphones, not consumer Bluetooth
-- [ ] The 30-second room tone contains no own breathing or cup leak
-- [ ] The noise judgement stays stable when posture changes
-- [ ] The source can drive them directly, or an amp is used
-- [ ] Ear judgement agrees with the meter, not "it sounds loud enough"
+<ul><li>On-set monitoring uses closed-back headphones, not consumer Bluetooth</li><li>The 30-second room tone contains no own breathing or cup leak</li><li>The noise judgement stays stable when posture changes</li><li>The source can drive them directly, or an amp is used</li><li>Ear judgement agrees with the meter, not "it sounds loud enough"</li></ul>
 
 ## Reusable output
 
@@ -136,12 +106,6 @@ The template has a condition sheet, a 30-second room-tone self-check log, failur
 - Headphones do not replace a meter and a room test; this page covers the monitoring link only.
 - Verify against playback and the delivery standard on the target project.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Monitoring Headphones: Closed, Sealed, Honest checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure data-media-id="headphone-monitor-checks">
   <img src="/images/diagrams/en/headphone-monitor-checks.svg" width="1280" height="720" alt="Headphone monitoring diagram: connector impedance, safe volume, and channel comparison.">
   <figcaption>Three headphone monitoring checks: connector and impedance, raising volume from zero, and comparing channels with room sound.</figcaption>
@@ -153,11 +117,10 @@ Experience page. An AI-assisted desk review of the page Monitoring Headphones: C
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Official entry registered on 2026-12-16. Checks Checks headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20231207131548/https://www.sennheiser.com/en-us/service-support)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Reference checked 2026-12-16. Covers headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->
-

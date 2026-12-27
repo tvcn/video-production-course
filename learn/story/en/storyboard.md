@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.storyboard.storyboard
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Shot Sheet: Turn One Line into Eight Shootable Shots"
 summary: "Break a one-sentence story into eight shots with distinct information jobs: define action and order before framing, movement, duration and sound, then check continuity, coverage priority and total time."
@@ -22,7 +22,7 @@ authors: ["TVCN Editorial"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/storyboard.svg
 diagram_alt: "Eight-shot storyboard flow: one sentence becomes information order, five fields and coverage checks, then space, goal, obstacle, reaction, action, cost, aftermath and close."
-diagram_caption: "Read how the sentence becomes eight panels across the top, then check the five fields and coverage on the right; resequence any panel that adds no information or cannot be shot. Original TVCN process diagram, not a set photograph."
+diagram_caption: 'The diagram lays out The Shot Sheet: Turn One Line into Eight Shootable Shots as a working sequence: first, Write the scene in one sentence: who wants what, what blocks them and what changes; next, Split the sentence into information order: space, goal, obstacle, reaction, action, cost, aftermath and close.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,13 +42,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="storyboard-core">
-  <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Eight-shot storyboard flow: one sentence becomes information order, five fields and coverage checks, then space, goal, obstacle, reaction, action, cost, aftermath and close.">
-  <figcaption>Read how the sentence becomes eight panels across the top, then check the five fields and coverage on the right; resequence any panel that adds no information or cannot be shot. Original TVCN process diagram, not a set photograph.</figcaption>
+ <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Eight-shot storyboard flow: one sentence becomes information order, five fields and coverage checks, then space, goal, obstacle, reaction, action, cost, aftermath and close.">
+ <figcaption>The diagram lays out The Shot Sheet: Turn One Line into Eight Shootable Shots as a working sequence: first, Write the scene in one sentence: who wants what, what blocks them and what changes; next, Split the sentence into information order: space, goal, obstacle, reaction, action, cost, aftermath and close.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-storyboard-deep-check">
-  <img src="/images/diagrams/en/story-storyboard-check-en.svg" width="1280" height="720" alt="The Shot Sheet: Turn One Line into Eight Shootable Shots three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the scene in one sentence; Split the sentence into information order. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/story-storyboard-check-en.svg" width="1280" height="720" alt="The Shot Sheet: Turn One Line into Eight Shootable Shots three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -98,7 +97,7 @@ Shot number sets order, framing states distance, image states what is seen, acti
 
 ## Worked example
 
-Conditions: a composite scene written by TVCN, not a client case or measured test; one old repair shop, a workbench, a desk lamp, an envelope and a key; one performer; target duration 38 seconds; one main camera with a prime lens, no motion control and no dependence on complex effects.
+Set-up: a composite scene written by TVCN, not a client case or measured test; one old repair shop, a workbench, a desk lamp, an envelope and a key; one performer; target duration 38 seconds; one main camera with a prime lens, no motion control and no dependence on complex effects.
 
 One-sentence story: on a rainy night, Lin finds a key her mother left, opens the repair shop and makes the desk lamp light for the first time.
 
@@ -130,7 +129,7 @@ Coverage decision:
 
 Final decision: use the eight-shot sheet with a designed duration of 38 seconds. If there is no room to move backward inside, make 06 a locked wide. If the lamp is not bright enough, complete the result through action and sound rather than assuming a fixture can produce a particular level. Confirm feasibility with an on-set test before shooting.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -195,8 +194,6 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 
 "Drawable" does not mean "shootable." Any shot requiring movement, waiting, coordination or prop changes must be walked with the actual people and equipment on location.
 
-
-
 <figure class="article-photo" data-media-id="photo-story-yashica-j-film-camera-1961" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-400.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp" alt="Licensed stock context photo related to The Shot Sheet: Turn One Line into Eight Shootable Shots (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Shot Sheet: Turn One Line into Eight Shootable Shots. <span class="media-credit">Photo: Dillan Payne · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -207,17 +204,10 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 <figcaption>Stock/documentary context photo, not a test of this page: The Shot Sheet: Turn One Line into Eight Shootable Shots. <span class="media-credit">Photo: Runner1616 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
+## References and further reading
 
-## Sources / Experience note
-
-### References and further reading
-
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here. · No public snapshot (checked 2026-12-16)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here.
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for moving-image and narrative context, not to verify on-set equipment, action outcomes or coverage thresholds here. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
-- Example boundary: the characters, location, eight shots, 38 seconds and coverage decisions were written by TVCN to demonstrate the method and do not represent one real project.
 
 <!-- SOURCES_END -->
-

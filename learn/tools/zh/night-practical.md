@@ -44,38 +44,30 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-low-light-core">
   <img src="/images/diagrams/zh/deep-low-light.svg" width="1280" height="720" alt="夜景实用光：曝光平衡与低照度拍摄：噪点、快门与实用光的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“夜景实用光先让画面里的灯成立，再用小灯补人脸”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“夜景实用光先让画面里的灯成立，再用小灯补人脸”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：拍一条回放，看暗部有没有色块和闪烁
+<p><strong>夜景实用光先让画面里的灯成立，再用小灯补人脸；两者亮度差太多，就会假。</strong></p>
 
-结论：夜景实用光先让画面里的灯成立，再用小灯补人脸；两者亮度差太多，就会假。
+## 夜景先保高光，再提暗部
 
-<p><strong>夜景先保高光，再提暗部</strong></p>
 <p>拍一条回放，看暗部有没有色块和闪烁；有，就加一点环境光或换更高宽容度模式，不要靠后期硬拉。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：让 practical 在画面里，亮度 30%；小灯从侧面补脸，背景保持暗 | 夜景不是把画面调亮。黑要黑得下去，灯要亮得起来；全画面灰亮，反而没有夜晚 |
-| 现场条件 | 现场做法：让 practical 留在画面里，亮度 30% | 别把整条街提亮；夜景一平，实用光就不成立了 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>夜景不是把画面调亮。黑要黑得下去，灯要亮得起来；全画面灰亮，反而没有夜晚。</p>
+<ul><li>别把整条街提亮；夜景一平，实用光就不成立了</li></ul>
 
-## 怎么做
-
-<p>让 practical 在画面里，亮度 30%；小灯从侧面补脸，背景保持暗。</p>
+## 操作步骤
 
 <ol><li>让 practical 留在画面里，亮度 30%。</li><li>小灯从侧面补脸。</li><li>背景保持暗，不要整体提亮。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测。1 条室内夜景回放，画面内 1 盏 practical 灯调到 30% 亮度，1 盏小灯从侧面补脸，背景保持暗；拍 10 秒回放检查暗部。
+设定：TVCN 编写的复合演练，不是客户案例或实测。1 条室内夜景回放，画面内 1 盏 practical 灯调到 30% 亮度，1 盏小灯从侧面补脸，背景保持暗；拍 10 秒回放检查暗部。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -89,40 +81,14 @@ content_type: practical-guide
 
 最终决定：practical 30% 不过曝、10 秒回放 0 色块 0 闪烁、背景保持暗，3 条都过才成立；任一条不过先修现场，不用后期补。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、30、1、10、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 夜景不是把画面调亮。黑要黑得下去，灯要亮得起来 | 让 practical 留在画面里，亮度 30%。 | 小灯从侧面补脸。 | 画面里的 practical 亮度约 30%，没有过曝。 |
-| 别把整条街提亮；夜景一平，实用光就不成立了。 | 背景保持暗，不要整体提亮。 | 只做到“画面里的 practical 亮度约 30% | 人脸由侧面小灯补，不是正面大平光。 |
-| 夜景实用光先让画面里的灯成立 | 拍一条回放，看暗部有没有色块和闪烁 | 别把整条街提亮；夜景一平，实用光就不成立了。 | 背景保持暗，整体没有变成白天。 |
-
-## 失败与修复
-
-<p>别把整条街提亮；夜景一平，实用光就不成立了。</p>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“画面里的 practical 亮度约 30%，没有过曝”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“人脸由侧面小灯补，不是正面大平光”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把整条街提亮；夜景一平，实用光就不成立了。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/night-practical-record.zh.md" download>下载夜景实用光：曝光平衡工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 画面里的 practical 亮度约 30%，没有过曝。</li><li><strong>2.</strong> 人脸由侧面小灯补，不是正面大平光。</li><li><strong>3.</strong> 背景保持暗，整体没有变成白天。</li></ul>
 
 <ul><li>画面里的 practical 亮度约 30%，没有过曝。</li><li>人脸由侧面小灯补，不是正面大平光。</li><li>背景保持暗，整体没有变成白天。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“让 practical 留在画面里，亮度 30%”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> 这一节不重复前面的做法，只补三个东西：两种条件、一个反例、一个可复用模型；读完能判断什么时候换做法。</p>
 ### 条件 A：街头/外景
@@ -135,8 +101,6 @@ content_type: practical-guide
 <p><strong>实用光 → 基准 → 补光 → 分离。</strong> 先找现场的光，再定曝光基准，再补脸/动作，最后分离轮廓。四步按顺序，不要先架大灯。</p><p>每场夜戏拍一张“光位图”：实用光在哪、人物在哪、补光在哪、背景分离在哪。图比记忆可靠，换机位时不会丢方向。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-filming-at-the-caff-florian-venice-231397094" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-400.webp 640w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp" alt="夜景实用光：曝光平衡 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：夜景实用光：曝光平衡。 <span class="media-credit">摄影：KlipschFan · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -147,15 +111,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：夜景实用光：曝光平衡。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [偏色诊断与相邻镜头匹配](https://tvcn.org/article/method-color-cast/)，下游读 [夜景内景：一盏 practical 怎么撑](https://shoot.tvcn.org/article/night-interior/)，横向读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)。
-
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「夜景先保高光，再提暗部」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-
-

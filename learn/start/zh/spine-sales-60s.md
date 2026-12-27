@@ -29,19 +29,16 @@ sources: [S97, S100, S102]
 related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, formats.ad.product-ad, tools.calculator.subtitle-cps]
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 名主播 + 1 名剪辑，1 件保温杯，1 天直播回放，60 秒竖版带货短片，6 段 5+10+15+15+10+5 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 
 <!-- DIAGRAM_START -->
 
 ## 先看结论
 
-任务：1 名主播和 1 名剪辑用 1 天直播回放完成 60 秒竖版带货短片，只保留 1 件保温杯的 1 个核心卖点「6 小时保温」和 1 个可复现演示。
+<p><strong>6 段按 5+10+15+15+10+5 秒相加为 60 秒；每段从直播回放取 2 条候选共 12 条，按 3-2-1 备份；只使用原直播里说过的价格与条件，任何促销信息以当天页面为准并加广告披露。</strong></p>
+<p>1 名主播和 1 名剪辑用 1 天直播回放完成 60 秒竖版带货短片，只保留 1 件保温杯的 1 个核心卖点「6 小时保温」和 1 个可复现演示。</p>
 
-结论：6 段按 5+10+15+15+10+5 秒相加为 60 秒；每段从直播回放取 2 条候选共 12 条，按 3-2-1 备份；只使用原直播里说过的价格与条件，任何促销信息以当天页面为准并加广告披露。
-
-## 适用条件
+## 适用范围与边界
 
 - 适用于 1 名主播 + 1 名剪辑、1 件商品、1 天直播回放的 60 秒竖版带货切片演练。
 - 必须有权使用直播回放画面与声音，并保留可核对的价格、规格与售后条件。
@@ -71,27 +68,14 @@ content_type: practical-guide
 
 复算：6 段分别 5 秒、10 秒、15 秒、15 秒、10 秒、5 秒，5+10+15+15+10+5=60 秒；每段 2 条候选共 12 条，按 3 份、2 种介质、1 份异地保存；保温演示从 95 摄氏度开始，6 小时后不低于 60 摄氏度，温差 35 摄氏度；字幕按每秒 4 字计算，60 秒不超过 240 字，其中价格条件至少占 1 行。
 
-## 怎么做
+## 操作步骤
 
-1. 第 1 天上午回看直播回放，把「6 小时保温」 Demonstration 和原话时间码标出来，列出 12 条候选切片。
-2. 按 5-10-15-15-10-5 秒写 6 段结构：钩子只用 1 句问题，演示与证据各占 15 秒，价格条件占 10 秒。
-3. 从回放截取 12 条候选，逐条核对原声上下文，去掉被剪断后改变原意的句子。
-4. 粗剪到 `sales60_v1-cut`，保留片头/片尾广告标识和价格条件字幕，导出 `sales60_v2-sub`。
-5. 检查 7 道交付门，导出唯一母版 `sales60_master`，把原直播时间码与切片对应写进 `delivery-manifest.md`。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 验证方式 |
-|---|---|---|
-| 直播原话只说「今天价」没有写期限 | 在字幕补当天页面可核对的条件或删掉价格段 | 价格与条件同屏且能指到当天页面 |
-| 演示画面里温度计读不清 | 换用另一条能看清读数的候选，不靠旁白代替证据 | 画面里能读到起始与 6 小时后温度 |
-| 切片删掉上下文后变成绝对化承诺 | 恢复原句条件，或把主张降为可演示的保温效果 | 字幕与原直播上下文一致 |
-| 原回放声音被背景音乐盖住 | 降低配乐或静音，保留原声作证据 | 关键价格与演示段落原声清楚 |
+<ol><li>第 1 天上午回看直播回放，把「6 小时保温」 Demonstration 和原话时间码标出来，列出 12 条候选切片。</li><li>按 5-10-15-15-10-5 秒写 6 段结构：钩子只用 1 句问题，演示与证据各占 15 秒，价格条件占 10 秒。</li><li>从回放截取 12 条候选，逐条核对原声上下文，去掉被剪断后改变原意的句子。</li><li>粗剪到 `sales60_v1-cut`，保留片头/片尾广告标识和价格条件字幕，导出 `sales60_v2-sub`。</li><li>检查 7 道交付门，导出唯一母版 `sales60_master`，把原直播时间码与切片对应写进 `delivery-manifest.md`。</li></ol>
 
 ## 6 阶段作业表
 
 ### 阶段 1 · 任务边界（第 1 天上午）
-- 必读：[产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/)、[来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)。
+- 必读：[产品广告：把15秒做成问题、证据和一个动作](https://learn.tvcn.org/article/product-ad/)、[来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/)。
 - 动作：确定商品、1 个核心卖点「6 小时保温」和直播回放授权范围，列出禁止使用的口播。
 - 产物：`brief.md`：60 秒、6 段、1 件商品、1 个卖点、授权范围。
 - 模板字段：`client-brief` 的商品 / 卖点 / 受众 / 限制四栏。
@@ -102,7 +86,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 2 · 结构设计（第 1 天上午）
-- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)、[产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/)。
+- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/)、[产品广告：把15秒做成问题、证据和一个动作](https://learn.tvcn.org/article/product-ad/)。
 - 动作：把 6 段分配到 S01–S06，按 5-10-15-15-10-5 分配秒数，给每段标 2 个原直播时间码。
 - 产物：`shot-sheet.csv`（6 行）+ `structure.md`。
 - 模板字段：`shot-list` 的段号 / 原时间码 / 卖点 / 秒数四栏。
@@ -113,7 +97,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 3 · 开机准备（切片前）
-- 必读：[音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)、[场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)。
+- 必读：[音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/)、[场地许可：纸要写什么](https://his.tvcn.org/article/location-release/)。
 - 动作：导出直播回放原文件，核对授权、音乐和商品页面截图日期，锁定竖版画幅。
 - 产物：`prep-checklist.md` + 回放授权与当天价格页截图。
 - 模板字段：`music` 的曲目 / 授权范围 / 平台 / 证据栏。
@@ -128,7 +112,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 4 · 拍摄/截取（第 1 天下午）
-- 必读：[拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)、[3-2-1 备份：文件至少存三份](https://tools.tvcn.org/article/backup-3-2-1/)。
+- 必读：[拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/)、[3-2-1 备份：文件至少存三份](https://learn.tvcn.org/article/backup-3-2-1/)。
 - 动作：从回放为每段截取 2 条候选共 12 条，标原直播时间码；保留原声，不用生成画面补证据。
 - 产物：`shoot-log.md` + `sales60_S01_t01.mp4` … `sales60_S06_t02.mp4`。
 - 模板字段：`call-sheet` 的段号 / 原时间码 / 条次 / 备份位置。
@@ -139,7 +123,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 5 · 后期（第 1 天下午）
-- 必读：[字幕：让静音观看也能读懂](https://post.tvcn.org/article/subtitles/)、[字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/)。
+- 必读：[字幕：让静音观看也能读懂](https://learn.tvcn.org/article/subtitles/)、[字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/)。
 - 动作：按 6 段拼到 `sales60_v1-cut`，加竖版字幕、广告标识与价格条件，导出 `sales60_v2-sub`。
 - 产物：`edit-handoff.md` + 字幕文件。
 - 模板字段：`subtitle-cps` 的时间码 / 字数 / 读速栏。
@@ -163,7 +147,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 6 · 交付复盘（第 1 天下午）
-- 必读：[交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
+- 必读：[交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
 - 动作：导出唯一母版 `sales60_master`，派生竖版、封面和字幕版，填写原回放时间码对照与交付清单。
 - 产物：`delivery-manifest.md` + `review.md`。
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
@@ -180,13 +164,10 @@ content_type: practical-guide
 ## 三级练习（同一保温杯与 S01–S06）
 
 ### L1 照做（10 分钟）
-<p><strong>10 分钟练习：</strong>条件：本页固定的 60 秒 6 段结构和直播回放。动作：按 5+10+15+15+10+5 秒截取 6 段，导出 10 秒样片。通过信号：6 段相加 60 秒，演示段能读到温度。失败现象：演示只有主播口述没有读数画面。下一步：换一条读到温度计的候选，重截 S03。</p>
 
 ### L2 换一个变量（20 分钟）
-<p><strong>10 分钟练习：</strong>条件：保留 60 秒和 6 段，只把 S04 证据从温度计换成杯壁水珠对比。动作：重截 S04 两条，其余段号时间码不变。通过信号：S04 为 15 秒且能看到可比较的现象。失败现象：新证据画面看不清对比物。下一步：换一条焦距更近的候选，重截 S04。</p>
 
 ### L3 迁移到自己的素材（45 分钟）
-<p><strong>10 分钟练习：</strong>条件：用自己直播回放和 1 件商品。动作：按本页模板写 `sales60-trace.csv`，每段写原时间码、卖点、2 条候选文件名。通过信号：6 段都能回溯原回放，价格条件有 1 行字幕。失败现象：某段找不到原回放时间码。下一步：回到原回放重新定位，找不到就删掉该段并缩短时长。</p>
 
 ## 交付门（缺一不可）
 
@@ -206,30 +187,14 @@ content_type: practical-guide
 
 模板含 6 段秒数、原直播时间码追踪、价格条件核对与 6 项验收；每次演练复制一份。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“直播原话只说「今天价」没有写期限”，优先动作是“在字幕补当天页面可核对的条件或删掉价格段”，验证时看“价格与条件同屏且能指到当天页面”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“失败现象：S05 价格句没有期限与数量条件，观众会理解成长期有效。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 5+10+15+15+10+5 秒相加为 60 秒”作为第一项，配合“第 1 天上午回看直播回放，把「6 小时保温」 Demonstration 和原话时间码标出来，列出 12 条候选切片。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
-- [ ] 6 段 5+10+15+15+10+5 秒相加为 60 秒
-- [ ] 每段 2 条共 12 条候选，3-2-1 备份完成
-- [ ] 温度演示画面可读到起始与 6 小时后读数
-- [ ] 价格与条件同屏，未剪掉原直播限定
-- [ ] 广告披露可见，静音观看能理解卖点
-- [ ] 母版、字幕版、封面与回执名称带版本号
 
-## 参考与延伸阅读 / 经验说明
+<ul><li>6 段 5+10+15+15+10+5 秒相加为 60 秒</li><li>每段 2 条共 12 条候选，3-2-1 备份完成</li><li>温度演示画面可读到起始与 6 小时后读数</li><li>价格与条件同屏，未剪掉原直播限定</li><li>广告披露可见，静音观看能理解卖点</li><li>母版、字幕版、封面与回执名称带版本号</li></ul>
 
-- 方法判据来自 [产品广告](https://formats.tvcn.org/article/product-ad/)、[分镜表](https://story.tvcn.org/article/storyboard/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/)；平台规则以原页登记为准。
+## 参考与延伸阅读
+
+- 方法判据来自 [产品广告](https://learn.tvcn.org/article/product-ad/)、[分镜表](https://learn.tvcn.org/article/storyboard/) 与 [字幕 CPS](https://learn.tvcn.org/article/subtitle-cps/)；平台规则以原页登记为准。
 - 60 秒、6 段、95→60 摄氏度与 12 条候选是演练数据，不对应真实商品检测或销售结果。
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《贯通主干：60 秒直播切片带货短片》做了一次桌面复核：核对结论、适用条件、固定数据、6 阶段作业表、10 处图解、6 项验收与记录模板是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <figure class="article-photo" data-media-id="photo-main-behind-the-scene" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scene-400.webp 640w, /assets/media/derived/photo-main-behind-the-scene-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scene-800.webp" alt="贯通主干：60 秒直播切片带货短片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -237,13 +202,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

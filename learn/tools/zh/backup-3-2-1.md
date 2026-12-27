@@ -45,32 +45,24 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：每份都要能读：随机抽一个文件回放，核对文件名和时长
+<p><strong>3-2-1 备份当天做完：三份、两种介质、一份异地；拖到明天，素材就可能没了。</strong></p>
 
-结论：3-2-1 备份当天做完：三份、两种介质、一份异地；拖到明天，素材就可能没了。
+## 三份、两种介质、一份异地，当天做完
 
-<p><strong>三份、两种介质、一份异地，当天做完</strong></p>
 <p>每份都要能读：随机抽一个文件回放，核对文件名和时长；只看到“拷贝完成”不算备份。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：当天拷卡到 SSD，再拷到另一块硬盘，最后传 NAS 或云；三份完成再格式化卡 | RAID 不是备份，同步盘也不是备份。误删会同步删除，勒索软件会加密整组。至少保留一份离线、只读或版本化的副本 |
-| 现场条件 | 现场做法：当天拷卡到 SSD | 别把“明天再备份”当计划；卡一丢，三份都来不及。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>RAID 不是备份，同步盘也不是备份。误删会同步删除，勒索软件会加密整组。至少保留一份离线、只读或版本化的副本。</p>
+<ul><li>别把“明天再备份”当计划；卡一丢，三份都来不及。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>当天拷卡到 SSD，再拷到另一块硬盘，最后传 NAS 或云；三份完成再格式化卡。</p>
+## 操作步骤
 
 <ol><li>当天拷卡到 SSD。</li><li>再拷到另一块硬盘。</li><li>最后传 NAS 或云，三份完成再格式化卡。</li></ol>
 
 ## 完整例子
 
-条件：3-2-1 备份当天做完：3 份、2 种介质、1 份异地；每份都要能读——从 3 份各随机抽 1 个文件回放，核对文件名与时长 2 项；只看到"拷贝完成"不算备份。
+设定：3-2-1 备份当天做完：3 份、2 种介质、1 份异地；每份都要能读——从 3 份各随机抽 1 个文件回放，核对文件名与时长 2 项；只看到"拷贝完成"不算备份。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -85,40 +77,14 @@ content_type: practical-guide
 
 最终决定：3 份、2 种介质、1 份异地且各读出 1 个文件，才算备份；RAID 与同步盘计 0 份。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、2、1、3、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| RAID 不是备份，同步盘也不是备份 | 当天拷卡到 SSD。 | 再拷到另一块硬盘。 | 当天完成三份拷贝，文件数一致。 |
-| 别把“明天再备份”当计划；卡一丢，三份都来不及。 | 最后传 NAS 或云，三份完成再格式化卡。 | 只做到“当天完成三份拷贝 | 使用两种介质，其中一份在异地或云端。 |
-| 3-2-1 备份当天做完：三份、两种介质、一份异地； | 每份都要能读：随机抽一个文件回放，核对文件名和时长 | 别把“明天再备份”当计划；卡一丢，三份都来不及。 | 卡格式化发生在三份确认之后。 |
-
-## 失败与修复
-
-<p>别把“明天再备份”当计划；卡一丢，三份都来不及。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-backup-3-2-1.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“当天完成三份拷贝，文件数一致”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“使用两种介质，其中一份在异地或云端”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把“明天再备份”当计划；卡一丢，三份都来不及。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/backup-3-2-1-record.zh.md" download>下载3-2-1 备份：当天做完工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 当天完成三份拷贝，文件数一致。</li><li><strong>2.</strong> 使用两种介质，其中一份在异地或云端。</li><li><strong>3.</strong> 卡格式化发生在三份确认之后。</li></ul>
 
 <ul><li>当天完成三份拷贝，文件数一致。</li><li>使用两种介质，其中一份在异地或云端。</li><li>卡格式化发生在三份确认之后。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“当天拷卡到 SSD”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 备份不是把文件拖进另一块盘，是确保明天还能打开、还能导出。</p>
 ### 当天备份流程
@@ -133,12 +99,7 @@ content_type: practical-guide
 <ul><li>先确认卡上素材能正常回放</li><li>拷到第一块工作盘</li><li>用校验工具比对文件数量和解码</li><li>改名为日期_项目_机位_卡号</li><li>拷到第二块备份盘</li><li>让其中一份离开这台机器</li><li>随机打开三个文件确认能播</li><li>确认两份都在，再格式化卡</li><li>把恢复步骤写在项目盘根目录</li><li>每月抽一个项目做一次恢复演练</li></ul><p>备份不是把文件拖过去，是确保明天还能打开、还能导出、还能交片。格式化卡之前，把两份备份各打开一次；能打开、能播放、能导出，才算备份完成。</p>
 <!-- DEEP_DIVE_END -->
 
-
-> 意图分工：本页负责「3-2-1 备份：当天做完」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「3-2-1 备份：当天做完」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-dolly-2008-07-20-1605z" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-400.webp 640w, /assets/media/derived/photo-tools-dolly-2008-07-20-1605z-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-800.webp" alt="3-2-1 备份：当天做完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,16 +111,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：3-2-1 备份：当天做完。 <span class="media-credit">摄影：Carlos Valenzuela Montuy · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [3-2-1 备份：从卡到异地](https://tools.tvcn.org/article/deep-backup-321/)。
-
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「三份、两种介质、一份异地，当天做完」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->
-
-

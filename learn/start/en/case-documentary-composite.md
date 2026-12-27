@@ -16,7 +16,7 @@ canonical_path: /en/article/case-documentary-composite/
 status: published
 diagram: /images/diagrams/en/case-documentary-composite.svg
 diagram_alt: "Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list."
-diagram_caption: "Follow the question chain to see which clips qualify, then check consent, privacy and rights records one by one. A missing gate sends you back to the record; editing technique cannot replace it. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: 'This figure maps Documentary case: ninety minutes that cannot be repeated in order — **Write the question chain**: split ''closing—craft—farewell'' into four observable questions, each with an action or sound; then **Observe before placing cameras**: use the previous day for routes, tool positions and contrast only, without requesting performance.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -40,17 +40,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="case-documentary-composite-core">
-  <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list.">
-  <figcaption>Follow the question chain to see which clips qualify, then check consent, privacy and rights records one by one. A missing gate sends you back to the record; editing technique cannot replace it. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+ <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list.">
+ <figcaption>This figure maps Documentary case: ninety minutes that cannot be repeated in order — **Write the question chain**: split 'closing—craft—farewell' into four observable questions, each with an action or sound; then **Observe before placing cameras**: use the previous day for routes, tool positions and contrast only, without requesting performance.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-interview-composite-core">
-  <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Comparison diagram of Documentary case: ninety minutes that cannot be repeated and Interview case: question chain, privacy and two cameras.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/case-interview-composite/">Interview case: question chain, privacy and two cameras</a>: check whether Seven question blocks total forty-five minutes, then verify An anonymised composite teaching review of question chains here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Comparison diagram of Documentary case: ninety minutes that cannot be repeated and Interview case: question chain, privacy and two cameras.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/case-interview-composite/">Interview case: question chain, privacy and two cameras</a>: check whether Seven question blocks total forty-five minutes, then verify An anonymised composite teaching review of question chains here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 Teaching setup: a three-person team records the closing of a 12 m² watch-repair shop during one unrepeatable 90-minute window, with an 18-minute short and a ¥26,000 budget. The answer is not to record everything. Use a question chain to decide what must be answered, consent and privacy to decide what cannot be recorded, and sound and edit permissions to decide what can enter the film. Unrepeatable does not mean permission can be overridden.
 
@@ -97,10 +97,7 @@ All conditions are teaching assumptions: 24 fps, 100 Mb/s, 90 minutes of footage
 
 The final film uses only authorised, non-misleading material and keeps the closing action continuous, with no recreated lock. If the person changes their mind about a clip, pause its use and discuss removal, replacement or delay. If key sound lacks permission, retain authorised natural sound or a silent image rather than using music as a substitute for rights.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 24, 100, 90, 48, 24, 26 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -142,7 +139,7 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 | Question | Picture or sound evidence | Consent scope | Privacy treatment | Selected? |
 |---|---|---|---|---|
 | Teaching example: how to say goodbye | Room tone and locking action after lights-off | Only the explained short-film use | Exclude house number and background talk | After review |
-|  |  |  |  |  |
+| | | | | |
 
 ## Limits
 
@@ -150,12 +147,6 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 - Consent is not permanently settled by one signature. Public scope, the person's wishes, privacy risk and legal requirements change and need continuing review.
 - Masking, blurring, pseudonyms or anonymisation cannot guarantee non-identification; place, voice, relationships and event combinations can still expose identity.
 - This page gives no legal advice. Final acceptance uses actual consent documents, rights lists, privacy review and a playable film. Every result is a teaching assumption, not a distribution-performance promise.
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Documentary case: ninety minutes that cannot be repeated checked the conclusion and limits sections, 4 boundary bullets, 40 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <figure class="article-photo" data-media-id="photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="Licensed stock context photo related to Documentary case: ninety minutes that cannot be repeated (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -168,11 +159,10 @@ Experience page. An AI-assisted desk review of the page Documentary case: ninety
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
+- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

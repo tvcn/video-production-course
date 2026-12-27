@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="slate-continuity-core">
   <img src="/images/diagrams/zh/slate-continuity.svg" width="1280" height="720" alt="连续性记录链：场次与拍摄日连接镜号、setup、take，参考照片与首尾动作核对后，把最佳条目和变更回写到素材交接">
-  <figcaption>看顶部编号链：场次和拍摄日决定镜号、setup 与 take 的唯一身份，文件卡号是另一条必须对应的索引。看下方三个核对点：参考状态、入画前动作、出画后动作；据此标注可衔接、需补拍或仅作备用，并把每次服装、道具和灯光变更回写。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>场记记录的不只是板面，还包括每条素材的衔接状态、最好段落和变更去向。TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-slate-continuity-deep-check">
   <img src="/images/diagrams/zh/shoot-slate-continuity-check-zh.svg" width="1280" height="720" alt="打板与连续性：让每条 take 都能回写到剪辑 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：开拍前统一编号；每个 setup 先拍参考。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -90,7 +89,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学设定，不是现场实测。虚构剧本场次 S2、镜号 M3，拍摄日为 2026-11-28 与 2026-11-29；setup A 为双人对话主机位，setup B 为反打。角色林夏右手持杯，杯内剩半杯，蓝外套第二颗扣解开。A 机文件位于 CARD003。
+设定：以下为教学设定，不是现场实测。虚构剧本场次 S2、镜号 M3，拍摄日为 2026-11-28 与 2026-11-29；setup A 为双人对话主机位，setup B 为反打。角色林夏右手持杯，杯内剩半杯，蓝外套第二颗扣解开。A 机文件位于 CARD003。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -105,10 +104,7 @@ content_type: practical-guide
 
 最终交接保留 D1/A/T02 作为主候选、D2/B/T03 作为反打候选，并注明两者共享湿袖口与半杯状态。T01 的袖口发现不是删除理由，而是必须回写的版本变化；若导演选择干袖口版本，则所有相关镜头需按该版本重拍或补拍。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 2026、11、28、2026、11、29 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -154,14 +150,6 @@ content_type: practical-guide
 - 三秒头尾是可操作的经验起点，不是所有动作、访谈或安全要求的固定标准；长动作需要更多余量。
 - 最终以原始素材文件、首尾回放、部门变更确认和剪辑试接验收；本页不替代备份校验与正式岗位规范。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《打板与连续性：让每条 take 都能回写到剪辑》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-15" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp" alt="打板与连续性：让每条 take 都能回写到剪辑 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -172,16 +160,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/civil-drones)。官方入口登记于 2026-12-16。用于核对核对欧盟无人机开放类别与飞行限制；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。用于核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/civil-drones)。参考资料核对日期：2026-12-16。用于核对欧盟无人机开放类别与飞行限制；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

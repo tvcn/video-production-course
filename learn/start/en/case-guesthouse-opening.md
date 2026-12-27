@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-guesthouse-opening
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: guesthouse opening, landscape and vertical at once"
 summary: "A teaching exercise, not a real opening commission: two aspect ratios, three rooms and ten shots to deliver a landscape film and vertical social cut in one visit."
@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Shoot landscape for space and vertical for detail: record 4K 16:9 with a protected 9:16 centre zone, while a phone captures vertical close-ups of windows, linen and breakfast across three rooms. Ten shots should follow the guest route, not pile up decor.
+Worked example: Shoot landscape for space and vertical for detail: record 4K 16:9 with a protected 9:16 centre zone, while a phone captures vertical close-ups of windows, linen and breakfast across three rooms. Ten shots should follow the guest route, not pile up decor.
 
 ## Exercise setup and limits
 
@@ -87,9 +87,8 @@ Simulated scenario: the day before opening a small guesthouse with three rooms, 
 - [ ] Each room has at least one use-action shot.
 - [ ] Both formats backed up by room and audio sync checked.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -97,4 +96,3 @@ Simulated scenario: the day before opening a small guesthouse with three rooms, 
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

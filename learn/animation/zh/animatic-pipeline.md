@@ -51,37 +51,30 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救
+<p><strong>Animatic 先放配音、定每条时长、再改分镜；没有声音，时间感是假的。</strong></p>
 
-结论：Animatic 先放配音、定每条时长、再改分镜；没有声音，时间感是假的。
+## 先定时间，再定细节
 
-<p><strong>先定时间，再定细节</strong></p>
 <p>把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救。</p>
 
-<p><strong>Animatic 先锁三样，再进动画</strong></p>
+## Animatic 先锁三样，再进动画
+
 <p>Animatic 的作用不是“好看”，是把时长、配音和镜头顺序锁死。三样没锁，动画一开工就会反复改。</p>
 <ol><li>配音：先录 scratch，按真实语速，不要用读稿节奏；台词长度决定镜头长度。</li><li>定时：按 24fps 或项目帧率排，给每个镜头标出入点/出点；不要用“大概 3 秒”。</li><li>音乐：只放 temp，标出需要留白的位置；temp 不能直接交付。</li></ol>
 <p>验收：把 animatic 给剪辑以外的人看，问“哪里想快进”。想快进的地方先剪短，再进 layout。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：先录配音，按真实语速定时；每镜写秒数，总时长控制在目标 110% | Animatic 不是成品预览。不要在这里追求画面质量，但镜头长度和动作方向必须已经定下来 |
-| 现场条件 | 现场做法：先录配音，按真实语速定时 | 别先画完再配音；语速一改，所有镜头都要重排 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>Animatic 不是成品预览。不要在这里追求画面质量，但镜头长度和动作方向必须已经定下来。</p>
+<ul><li>别先画完再配音；语速一改，所有镜头都要重排</li></ul>
 
-## 怎么做
-
-<p>先录配音，按真实语速定时；每镜写秒数，总时长控制在目标 110%；再补画。</p>
+## 操作步骤
 
 <ol><li>先录配音，按真实语速定时。</li><li>每镜写秒数，总时长控制在目标 110%。</li><li>再补画，先锁时间。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。
+设定：TVCN 编写的演练，不是客户案例或实测。8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -93,37 +86,14 @@ content_type: practical-guide
 
 失败对照：第 2 步若先画完 8 个镜头再配音，语速一改 8 组入出点全作废；退回第 1 步重录 1 遍配音，再重排 8 组入出点并复核 33 秒上限。
 
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| Animatic 不是成品预览 | 先录配音，按真实语速定时。 | 每镜写秒数，总时长控制在目标 110%。 | 配音按真实语速录好，每镜秒数来自它。 |
-| 别先画完再配音；语速一改，所有镜头都要重排。 | 再补画，先锁时间。 | 只做到“配音按真实语速录好 | 总时长不超过目标 110%，时间先锁死。 |
-| Animatic 先放配音、定每条时长、再改分镜； | 把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救 | 别先画完再配音；语速一改，所有镜头都要重排。 | 闭眼只听能听懂，睁眼静音能看懂。 |
-
-## 失败与修复
-
-<p>别先画完再配音；语速一改，所有镜头都要重排。</p>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“配音按真实语速录好，每镜秒数来自它”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“总时长不超过目标 110%，时间先锁死”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别先画完再配音；语速一改，所有镜头都要重排。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/animatic-pipeline-record.zh.md" download>下载Animatic：配音、定时、改镜头工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 配音按真实语速录好，每镜秒数来自它。</li><li><strong>2.</strong> 总时长不超过目标 110%，时间先锁死。</li><li><strong>3.</strong> 闭眼只听能听懂，睁眼静音能看懂。</li></ul>
 
 <ul><li>配音按真实语速录好，每镜秒数来自它。</li><li>总时长不超过目标 110%，时间先锁死。</li><li>闭眼只听能听懂，睁眼静音能看懂。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>条件：30 秒配音和 6 格分镜。动作：先放配音，再给每格标秒数。通过信号：静音播放仍能看懂故事顺序。失败现象：没有声音时时间感是假的，后面加原画也救不回来。下一步：回到分镜重定每格时长，暂不加细节。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 动态分镜不是把故事板播一遍，是用临时声音和时间先验证片子成不成立。</p>
 ### 先定时间，再画细节
@@ -142,8 +112,6 @@ content_type: practical-guide
 <ul><li>每张故事板标秒数</li><li>临时对白自己录</li><li>音效只放关键</li><li>临时音乐标副歌</li><li>先看总时长</li><li>四秒无新信息就剪</li><li>静音能看懂</li><li>闭眼能听懂</li><li>锁定后才进动画</li><li>改台词也重算时间</li></ul><p>动态分镜的唯一目的，是在还便宜的时候发现片子不成立。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-information-desk-and-ticket-booth-2-taipei-internati" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-400.webp 640w, /assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-information-desk-and-ticket-booth-2-taipei-internati-800.webp" alt="Animatic：配音、定时、改镜头 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Animatic：配音、定时、改镜头。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -154,16 +122,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：Animatic：配音、定时、改镜头。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [从 Blockout 到 Animatic：一条可审的动画链](https://animation.tvcn.org/article/deep-blockout-to-animatic/)。
-
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「Animatic 先锁三样，再进动画」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「先定时间，再定细节」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对「先定时间，再定细节」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-
-

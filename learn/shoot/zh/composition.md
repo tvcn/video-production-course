@@ -42,12 +42,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="composition-core">
   <img src="/images/diagrams/zh/composition.svg" width="1280" height="720" alt="人物偏左并向右看，前景、中景、背景分层；右侧给出主体、方向和画幅三项决策">
-  <figcaption>看左侧画框：主体在左，视线向右，留白不是空白。再看右侧三步：先排除主体竞争，再检查方向是否被堵，最后核对竖屏、字幕和画幅边界。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>看左侧画框：主体在左，视线向右，留白不是空白。再看右侧三步：先排除主体竞争，再检查方向是否被堵，最后核对竖屏、字幕和画幅边界。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="shot-size-core">
   <img src="/images/diagrams/zh/shot-size.svg" width="1280" height="720" alt="构图三秒测试与景别记录五种画幅的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/shot-size/">景别记录</a>的五种画幅：看主体、动作边界和字幕在同一构图里是否都留得住，再回本页核三秒测试里“先看哪里”是否唯一；留白只是空白时，构图没有完成任务。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/shot-size/">景别记录</a>的五种画幅：看主体、动作边界和字幕在同一构图里是否都留得住，再回本页核三秒测试里“先看哪里”是否唯一；留白只是空白时，构图没有完成任务。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -118,7 +118,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：这是流程演算示例，不是客户项目或实测。假设拍摄一段两人对话的 16:9 插入镜头，甲说话并向右看，乙静听；交付还要裁成 9:16。镜头为 50mm 全画幅，机位高度接近甲的眼高，甲距摄影机约 2.4m。目标是第一眼看到甲，第二眼看到乙的反应，右侧保留视线前方，底部预留字幕。
+设定：这是流程演算示例，不是客户项目或实测。假设拍摄一段两人对话的 16:9 插入镜头，甲说话并向右看，乙静听；交付还要裁成 9:16。镜头为 50mm 全画幅，机位高度接近甲的眼高，甲距摄影机约 2.4m。目标是第一眼看到甲，第二眼看到乙的反应，右侧保留视线前方，底部预留字幕。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -135,10 +135,7 @@ content_type: practical-guide
 
 假设人物位于三分交点，背景也有引导线，但背景灯比人物亮，人物没有动作。规则都满足了，第一眼仍可能落在灯上。先关灯或降低背景亮度，再给人物一个可辨认动作；不要仅把人物挪到中心。判断依据是观看顺序，不是网格重合。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 16、9、9、16、5、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -188,13 +185,7 @@ content_type: practical-guide
 - 外部设备资料只用于设备与制作术语背景，不证明某一构图规则能提升所有影片的效果。
 - 最终以目标设备、目标画幅和交付观看条件下的完整画面验收；本页不替代曝光、白平衡、灯光功率和镜头选择测试。
 
-> 意图分工：本页负责「构图、视线方向与画幅边界」的具体执行；同集群先读 [机位高度：蹲下比换镜头有用](https://shoot.tvcn.org/article/camera-height/) 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
-
-
+> 意图分工：本页负责「构图、视线方向与画幅边界」的具体执行；同集群先读 [机位高度：蹲下比换镜头有用](https://learn.tvcn.org/article/camera-height/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-400.webp 640w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -206,17 +197,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)。
-
-## 参考与延伸阅读 / 经验说明
-
-本文没有声称项目数量或现场次数；方法是可复用的拍摄流程，例子均为明确标注的演算示例。以下来源只支撑设备与制作语境，不把设备规格当作构图效果证据。
+## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头和灯光资料入口及本页相关设备术语；不是通用构图教程，也不验证本文的观看顺序结论。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景；不是独立构图测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。 · 无公开快照（2026-12-16 查询）
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.fashion.fashion-beauty-video-template
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Fashion & Beauty Template: One Sheet to Shoot'
 summary: 'A one-sheet fashion & beauty plan: six beats, picture, sound, duration, and pass line; fill it before rolling and run the set from it.'
 slug: fashion-beauty-video-template
@@ -47,6 +47,8 @@ content_type: practical-guide
 
 ## Failure and fix
 
+The failures below cover the most common ways Fashion & Beauty Template goes wrong; each symptom names its cause and the check that proves the fix.
+
 | Symptom | Real cause | Fix |
 |---|---|---|
 | The product appears before any texture or body action, so the film opens on a pack shot | The Material and Movement beats were swapped for the Product beat | Shoot the six rows in order; hold the product until the Product row, check "No product yet" on Movement |
@@ -59,16 +61,8 @@ content_type: practical-guide
 
 <h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who owns the material close-up and the light change and which source will be used; put those two rows first. After each row, note the texture actually captured. Archive the sheet with raw footage at wrap before any smoothing.</p><figure data-media-id="formats-fashion-beauty-video-template-deep-check">
   <img src="/images/diagrams/en/formats-fashion-beauty-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The typical failure on this page is "The product appears before any texture or body action, so the film opens on a pack shot The Material and Movement beats were swapped for the Product beat Shoot the six rows in order; hold the product until the Product ro". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Fashion & Beauty Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Fashion & Beauty Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
-
-<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the light change has at least two takes, and raw lip or fabric texture is preserved. Anything missing is a next-day pickup, not a job for the beauty filter.</p></p><h2>Check</h2><ul><li>One row per beat; material and attitude stay separate.</li><li>Picture names lip texture, fabric and light direction, not "premium."</li><li>Sound names application and ambience with a separate backup.</li><li>Pass line is judgeable, e.g. "lip texture visible in close-up."</li><li>Shoot the light-dependent row first.</li><li>Archive the sheet with raw texture footage at wrap.</li></ul>
-
-<section><h2>Boundary</h2><p>This page only covers "Fashion & Beauty Template: One Sheet to Shoot"; it does not replace Food & Table Breakdown: Six Beats in Practice, Food & Table Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
 
 <a href="../../assets/templates/fashion-beauty-video-template-record.en.md" download>Download the fashion beauty video template work record (Markdown)</a>
@@ -89,13 +83,21 @@ The typical failure on this page is "The product appears before any texture or b
 2. Mark the 3 mandatory beauty shots (face, hands, product) and time each to 2–4 seconds.
 3. Read the sheet aloud for 30 seconds and cut any beat that does not show the product or its result.
 
-<!-- SOURCES_START -->
-Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
+## Checks before rolling
 
+- [ ] Pass line met: Texture kept
+- [ ] Pass line met: No product yet
+- [ ] Pass line met: No pack rotation
+- [ ] Pass line met: Texture visible
+- [ ] Pass line met: No smoothing
+- [ ] Pass line met: No slogan
+- [ ] The sheet was sent to every crew member 24 hours before the shoot.
+- [ ] Every row can be cut together; if a pass line is only a style label, rewrite it as a visible test.
+
+<!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terms, method and boundaries against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check terms, method and boundaries against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

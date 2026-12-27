@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-continuity-break"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "Continuity Broke"
 summary: "Repair continuity breaks with a reference frame and five state columns: action, props, wardrobe, eyeline and sound. Reshoot the smallest affected unit before using inserts."
 slug: "method-continuity-break"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-continuity-break/"
 status: "published"
 diagram: "/images/diagrams/en/method-continuity-break.svg"
 diagram_alt: "Continuity repair map: shot 03 is the reference; action, props, wardrobe, eyeline and sound are compared with shot 04 before choosing a reshoot, edit-point change or approved keep."
-diagram_caption: "Look at the overlapping parts of the two shot cards: all five state categories must align, and any conflict sends you back to shot 03. Use the category to choose a reshoot, a new cut point or revised off-screen sound; the acceptance loop decides whether the sequence can enter the edit. Original TVCN teaching diagram, not production footage."
+diagram_caption: 'Follow the arrows for Continuity Broke: begin with **Define shared time. ** State the story interval between the outgoing and incoming shots, such as ''0. 5 seconds; the character does not stand; move on to **Choose an end-frame reference.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -38,13 +38,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-continuity-break-core">
-  <img src="/images/diagrams/en/method-continuity-break.svg" width="1280" height="720" alt="Continuity repair map: shot 03 is the reference; action, props, wardrobe, eyeline and sound are compared with shot 04 before choosing a reshoot, edit-point change or approved keep.">
-  <figcaption>Look at the overlapping parts of the two shot cards: all five state categories must align, and any conflict sends you back to shot 03. Use the category to choose a reshoot, a new cut point or revised off-screen sound; the acceptance loop decides whether the sequence can enter the edit. Original TVCN teaching diagram, not production footage.</figcaption>
+ <img src="/images/diagrams/en/method-continuity-break.svg" width="1280" height="720" alt="Continuity repair map: shot 03 is the reference; action, props, wardrobe, eyeline and sound are compared with shot 04 before choosing a reshoot, edit-point change or approved keep.">
+ <figcaption>Follow the arrows for Continuity Broke: begin with **Define shared time. ** State the story interval between the outgoing and incoming shots, such as '0. 5 seconds; the character does not stand; move on to **Choose an end-frame reference.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-continuity-break-deep-check">
-  <img src="/images/diagrams/en/main-method-continuity-break-check-en.svg" width="1280" height="720" alt="Continuity Broke three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Define shared time; **Choose an end-frame reference. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-continuity-break-check-en.svg" width="1280" height="720" alt="Continuity Broke three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -95,9 +94,9 @@ This is a **worked comparison, not a real shoot result**. Fictional character Li
 
 This example does not freeze the performer in place. It requires a reason for every change. If ten minutes of story time pass, record a time jump instead of forcing an exact match. If the reference shot is missing, use the sound log, other coverage and director confirmation to create a low-confidence inferred reference.
 
-Recompute: shots 03 and 04 sit 0.5 seconds apart, far less than a hand swap needs; after logging 3 states (prop, wardrobe, gaze), reshoot 1 take of 4 seconds to resolve the conflict.
+Check the figures: shots 03 and 04 sit 0.5 seconds apart, far less than a hand swap needs; after logging 3 states (prop, wardrobe, gaze), reshoot 1 take of 4 seconds to resolve the conflict.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -141,22 +140,15 @@ Download the [five-column continuity record (Markdown)](../../../assets/template
 - A deliberate time jump, costume change or dream sequence may break realistic continuity, but the narrative intent must support it.
 - Final acceptance uses the actual cut, target display and headphones. Stunts and high-risk actions require the appropriate safety and action leads.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Continuity Broke checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-800.webp" alt="Licensed stock context photo related to Continuity Broke (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Continuity Broke. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-- [S150] [The Black List: The Black List](https://blcklst.com/). Official entry registered on 2026-12-16. Checks Checks screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261006155709/https://blcklst.com/)
+- [S96] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S150] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

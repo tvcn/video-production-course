@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.exposure.waveform
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Waveform: Exposure You Can Measure'
 summary: The waveform measures brightness, not beauty. Protect highlights first, then
-  decide how much shadow to keep.
+ decide how much shadow to keep.
 slug: waveform
 aliases:
 - waveform
@@ -17,8 +17,7 @@ canonical_path: /en/article/waveform/
 status: published
 diagram: /images/diagrams/en/waveform.svg
 diagram_alt: 'Structure diagram for Waveform: Exposure You Can Measure.'
-diagram_caption: Watch "Place the face between 55 and 65 IRE." and "Bring the sky
-  or window below 95 IRE"; judge whether highlights, skin and sound survive together.
+diagram_caption: 'Read this Waveform: Exposure You Can Measure diagram from start to finish: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +40,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="waveform-core">
-  <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
-  <figcaption>Watch "Place the face between 55 and 65 IRE." and "Bring the sky or window below 95 IRE"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
+ <figcaption>Read this Waveform: Exposure You Can Measure diagram from start to finish: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="exposure-core">
-  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Waveform: Exposure You Can Measure and The Exposure Triangle: Protect the Highlights First.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify The waveform measures brightness, not beauty here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Waveform: Exposure You Can Measure and The Exposure Triangle: Protect the Highlights First.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify The waveform measures brightness, not beauty here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range
+<p><strong>The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.</strong></p>
 
-Conclusion:The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.
+## Read the distribution, not one peak
 
-<p><strong>Read the distribution, not one peak</strong></p>
 <p>Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Put the face at 55 to 65 IRE and keep the sky under 95 | The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work. Play it back |
-| Field conditions | Field practice: Place the face between 55 and 65 IRE | Do not let the waveform clip and plan to recover it later; clipped highlights are gone |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work. Play it back.</p>
+<ul><li>Do not let the waveform clip and plan to recover it later; clipped highlights are gone</li></ul>
 
-## Do this
-
-<p>Waveform reads brightness, vectorscope reads colour and zebras mark a highlight range. Place the face at 55-65 IRE, keep the sky below 95 IRE and cut a stop or add ND if the trace hits the ceiling.</p>
+## How to do it
 
 <ol><li>Place the face at 55-65 IRE on the waveform</li><li>Bring the sky or window below 95 IRE</li><li>Set zebras to 95 percent and check where highlights sit</li><li>Check the skin-tone line on the vectorscope</li><li>If the trace still clips, cut 1 stop or add ND and review twice</li><li>Judge backlit silhouettes and night scenes by playback in the end</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a face at 55-65 IRE, sky or window below 95 IRE, zebras at 95 percent, 1 skin-tone vector line and 2 review passes after cutting light or adding ND, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Place the face at 55-65 IRE on the waveform | 1 face reading lands at 55-65 IRE with 0 flat white patches |
-| 2 | Bring the sky or window below 95 IRE | 1 layer of highlight detail remains with 0 trace-on-ceiling frames |
-| 3 | Set zebras to 95 percent and check where highlights sit | 1 highlight range is locatable with 0 guesses |
-| 4 | Check the skin-tone line on the vectorscope | 1 skin line holds with 0 casts hidden by brightness |
-| 5 | If the trace still clips, cut 1 stop or add ND and review twice | 2 reviews show 0 clips with 0 high-ISO pushes |
-| 6 | Judge backlit silhouettes and night scenes by playback in the end | 2 exception types hold with 0 performance sacrificed for the scope |
-
-Failure contrast: if step 5 leaves the trace on the ceiling and plans to fix it later, 0 highlight detail can be recovered. Cut 1 stop or add ND, then review twice for 0 clips before shooting.
-Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0 clips in 2 reviews; backlit silhouettes are judged by playback.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 55, 65, 95, 95, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail survives | Skin sits between 55 and 65 IRE with no flat white patch |
-| Do not let the waveform clip and plan to recover it later | If the trace still clips, cut a stop of light or add ND | Check 1 is only staged ("Skin sits between 55 and 65 IRE with no flat white patch | Sky or window still holds detail and the trace does not sit on the ceiling |
-| The waveform measures brightness | Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range | Do not let the waveform clip and plan to recover it later | When exposure clips, light or ND changes first; ISO is not pushed to compensate |
+<p>Illustrative pass for "Waveform: Exposure You Can Measure": first Place the face at 55-65 IRE on the waveform; next Bring the sky or window below 95 IRE; finally Set zebras to 95 percent and check where highlights sit. Inspect the output against this pass signal: Skin sits between 55 and 65 IRE with no flat white patch. Fix the source step for "Waveform: Exposure You Can Measure" if the signal fails.</p>
 
 ## Failure and fix
 
@@ -113,15 +81,12 @@ Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Skin sits between 55 and 65 IRE with no flat white patch.</li><li><strong>2.</strong> Sky or window still holds detail and the trace does not sit on the ceiling.</li><li><strong>3.</strong> When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Skin sits between 55 and 65 IRE with no flat white patch. | Pass / fail, with date |
+| Check 2 | Sky or window still holds detail and the trace does not sit on the ceiling. | Pass / fail, with date |
+| Check 3 | When exposure clips, light or ND changes first; ISO is not pushed to compensate. | Pass / fail, with date |
 
-<ul><li>Skin sits between 55 and 65 IRE with no flat white patch.</li><li>Sky or window still holds detail and the trace does not sit on the ceiling.</li><li>When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the face between 55 and 65 IRE.". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> A waveform is not decoration. It turns "looks about right" into whether highlights clip and where skin sits.</p>
 ### Brighter is not better
@@ -147,13 +112,10 @@ Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) upstream, [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) downstream and [The Exposure Triangle: Protect the Highlights First](https://shoot.tvcn.org/en/article/exposure/) sideways.
-
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the distribution, not one peak" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check terminology and method against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check terminology and method against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

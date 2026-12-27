@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.lighting.ratio
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Lighting Ratio: Measure the Relationship Before You Shoot"
 summary: "Separate incident from reflected light, measure key and fill at the same position, then calculate their ratio. Verify contrast with distance, direction and test takes; a ratio does not guarantee a mood or skin result."
@@ -41,12 +41,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="ratio-core">
   <img src="/images/diagrams/en/ratio.svg" width="1280" height="720" alt="Lighting-ratio workflow: measure key and fill incident illuminance at one face position, use reflected measurement separately, then adjust distance with the inverse-square relationship">
-  <figcaption>Look at the metering position on the left and the two reading types in the middle: incident illuminance records light reaching the face, while reflected luminance also depends on the surface. Do not combine them as one ratio. Use the distance relationship on the right to move the fill in steps, then confirm shadow detail with a matched test take. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Do not mix incident and reflected readings. Lock the point and surface, measure key and fill separately, calculate the ratio, then verify shadow detail with a matched test take. Original TVCN diagram, not a measured setup.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-ratio-deep-check">
   <img src="/images/diagrams/en/shoot-ratio-check-en.svg" width="1280" height="720" alt="Lighting Ratio: Measure the Relationship Before You Shoot three-step field check diagram">
-  <figcaption>Compare these three checks before starting: State the shot task; Lock posture. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -91,7 +90,7 @@ If the shadow-side eyes or hand action disappear, reduce the ratio or add reflec
 
 ## Worked example
 
-Conditions: this is a teaching calculation, not an equipment measurement. Two fixtures are treated as point sources with equal rated output. The key is 1.50 m from the face point and aimed at it. Surface reflectance, background light and actual fixture distribution are excluded.
+Set-up: this is a teaching calculation, not an equipment measurement. Two fixtures are treated as point sources with equal rated output. The key is 1.50 m from the face point and aimed at it. Surface reflectance, background light and actual fixture distribution are excluded.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -105,7 +104,7 @@ Conditions: this is a teaching calculation, not an equipment measurement. Two fi
 
 The working decision is a fill distance of about 2.12 m, not a promised mood. With a large soft source the distance formula gives only a rough direction and must be replaced by readings. A tighter shot, head turn or brighter background also requires a fresh measurement and test take.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -162,11 +161,10 @@ Download the [lighting-ratio record template](../../../assets/templates/ratio-re
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->
-

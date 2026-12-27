@@ -34,8 +34,8 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>先看空间和时长，再看表演；blockout 与 animatic 是两道不同的审片门。 本页把「Blockout：先定比例和机位」「Animatic：配音、定时、改镜头」「建模：面数与轮廓」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
@@ -45,40 +45,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-animation-acting-core">
   <img src="/images/diagrams/zh/deep-animation-acting.svg" width="1280" height="720" alt="从 Blockout 到 Animatic：一条可审的动画链与动画表演：给角色一个意图的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“先看空间和时长，再看表演”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“先看空间和时长，再看表演”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：在一次工作会话里把盒子人比例、animatic 定时和建模轮廓接成闭环，交出一张有机位截图和镜头时长表的记录。
+<p><strong>盒子人能指认头、胸、骨盆三块比例；机位截图、焦距和 10 秒时长写进 animatic 首帧；先定配音再排镜头，低面数剪影吻合后才细分。任何一项对不上，就退回对应阶段修。</strong></p>
+<p>在一次工作会话里把盒子人比例、animatic 定时和建模轮廓接成闭环，交出一张有机位截图和镜头时长表的记录。</p>
 
-结论：盒子人能指认头、胸、骨盆三块比例；机位截图、焦距和 10 秒时长写进 animatic 首帧；先定配音再排镜头，低面数剪影吻合后才细分。任何一项对不上，就退回对应阶段修。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>别在机位没锁时做表演；一定返工</li><li>别先画完再配音；语速一改，所有镜头都要重排</li><li>别用细分救轮廓；剪影不对，面数再多也不像</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 「Blockout：先定比例和机位」的输入 | 对应单页、素材清单与现场记录 | 别在机位没锁时做表演；一定返工 |
-| 「Animatic：配音、定时、改镜头」的中间结果 | 对应单页、样片或工程文件 | 别先画完再配音；语速一改，所有镜头都要重排 |
-| 「建模：面数与轮廓」的交接判据 | 对应单页与第三次复核 | 别用细分救轮廓；剪影不对，面数再多也不像 |
-| 记录与回放 | 同一份记录表、同一组条件 | 只记结论不记条件，下一个人无法复做 |
-| 时间与设备 | 通告单、设备清单或工程版本 | 同时改两处，结果无法归因 |
+## 操作步骤
 
-本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。
-
-## 怎么做
-
-1. 用方盒定人高与门高，标出头、胸、骨盆 3 块比例，请人指认。
-2. 把机位截图、焦距与 10 秒时长写进 animatic 首帧，逐帧核对。
-3. 先收配音，再用 10 秒窗口试排 2 个镜头，语速改 1 次只改对应镜头。
-4. 把角色缩成黑影与 blockout 剪影叠图，停在低面数改轮廓 1 处。
-5. 剪影边界吻合后才细分，比较细分前后 2 张剪影是否同形。
-6. 附上时长表与机位截图，请接手人按表重排 1 遍。
+<ol><li>用方盒定人高与门高，标出头、胸、骨盆 3 块比例，请人指认。</li><li>把机位截图、焦距与 10 秒时长写进 animatic 首帧，逐帧核对。</li><li>先收配音，再用 10 秒窗口试排 2 个镜头，语速改 1 次只改对应镜头。</li><li>把角色缩成黑影与 blockout 剪影叠图，停在低面数改轮廓 1 处。</li><li>剪影边界吻合后才细分，比较细分前后 2 张剪影是否同形。</li><li>附上时长表与机位截图，请接手人按表重排 1 遍。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。盒子人分头、胸、骨盆 3 块，animatic 首帧锁 10 秒时长，低面数剪影与 blockout 叠图对照 2 张。
+设定：TVCN 编写的演练，不是客户案例或实测。盒子人分头、胸、骨盆 3 块，animatic 首帧锁 10 秒时长，低面数剪影与 blockout 叠图对照 2 张。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -89,18 +75,6 @@ content_type: practical-guide
 | 5 | 附时长表与机位截图，请接手人按表重排 1 遍 | 最终镜头与 blockout 机位一致，节奏与原版 1 致 |
 
 失败对照：第 2 步若首帧参数与截图差 1 项，回到 blockout 的固定机位，只改时间不改构图。不要先画完整镜头再配音，那样语速一改 10 秒窗口就要重排全部镜头。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、10、2、1、3、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 盒子人看不出头、胸、骨盆三块比例 | 先用方盒定人高与门高，再标出三块比例 | 只留剪影图判断，不看细节 | 不看注释能指认哪块是头、胸、骨盆，且门高与人物比例一致 |
-| 表演做完才发现机位和 10 秒时长没锁 | 把机位截图、焦距与时长写进 animatic 首帧 | 退回 blockout 机位，只改时间不改构图 | 逐帧核对时首帧参数与截图一致，时长没有漂 |
-| 先画完整镜头再配音，语速一改动全部重排 | 先收配音再排镜头，用 10 秒窗口试排 | 用临时配音排一遍，确认后替换正式音轨 | 语速变化只影响对应镜头，不需要重排全部 |
-| 剪影不对却一直加面数 | 停在低面数版本改轮廓，再谈细分 | 把角色缩成黑影与 blockout 剪影叠图 | 剪影边界吻合后才进入细分，细分不再改变形状 |
 
 ## 失败与修复
 
@@ -124,8 +98,6 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-blockout-to-animatic-record.zh.md" download>下载 Blockout 到 Animatic 记录模板（Markdown）</a> 模板包含本页专属字段：头/胸/骨盆 3 块比例、机位截图与焦距、10 秒首帧时长、配音后 10 秒窗口排 2 个镜头、低面数剪影 2 边吻合检查、时长表。每份只记录可观察事实，不用「差不多」这类无法复核的结论。
 
-## 边界
-
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-axial-skeleton" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-axial-skeleton-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-axial-skeleton-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-axial-skeleton-800.webp" alt="从 Blockout 到 Animatic：一条可审的动画链 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：从 Blockout 到 Animatic：一条可审的动画链。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -137,12 +109,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [动画软件：2D、3D、定格](https://tools.tvcn.org/article/animation-software/)，横向读 [动画 QC：从镜头到资产](https://animation.tvcn.org/article/deep-animation-qc/)。
-
 ## 参考与延伸阅读
 
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

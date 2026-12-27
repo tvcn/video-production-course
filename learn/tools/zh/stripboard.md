@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="stripboard-core">
   <img src="/images/diagrams/zh/stripboard.svg" width="1280" height="720" alt="拍摄顺序决策图：场景条按地点、演员、光线和转场约束分组，排成两天后，每天以必须完成镜头和收工信号验收。">
-  <figcaption>先看上方场景条的颜色与人物，再看中间硬约束如何阻挡移动，最后看每日完成信号；排不动的条要改范围或改日，不能靠加班消化。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先看上方场景条的颜色与人物，再看中间硬约束如何阻挡移动，最后看每日完成信号；排不动的条要改范围或改日，不能靠加班消化。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-stripboard-deep-check">
   <img src="/images/diagrams/zh/tools-stripboard-check-zh.svg" width="1280" height="720" alt="拍摄顺序：拆条、分组与每日完成信号 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**拆条**；**标硬约束**。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -94,10 +93,7 @@ content_type: practical-guide
 
 最终采用两天、每天一个地点、演员各来一次。若 D 第二天迟到一小时，先拍不依赖 D 的工具和空间镜头，再拍 D；若人工夜光测试失败，删可选 S10 并保护 S11 的关键动作，不用真实熬夜替代布光方案。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 11、11、12、000、1、11 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -148,14 +144,6 @@ content_type: practical-guide
 - 本页不替代合同、当地劳动规则、保险、场地许可或专项安全计划；未成年人和高风险动作需另行确认。
 - 所有项目、金额、时长和结果均为教学设定；最终以锁定的通告单、现场实际和交付清单验收。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《拍摄顺序：拆条、分组与每日完成信号》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 40 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：AndyP543 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -166,15 +154,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。用于核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
   <img src="/images/diagrams/zh/deep-blockout-to-animatic.svg" width="1280" height="720" alt="动画 QC 与 Blockout 到 Animatic 的关卡对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-blockout-to-animatic/">从 Blockout 到 Animatic</a>的关卡图：看“每道门是否留下可交接物”，再回到本页 QC 表核对版本、帧规格、色彩和依赖四项；只写“检查过”不算通过。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-blockout-to-animatic/">从 Blockout 到 Animatic</a>的关卡图：看“每道门是否留下可交接物”，再回到本页 QC 表核对版本、帧规格、色彩和依赖四项；只写“检查过”不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -75,7 +75,6 @@ content_type: practical-guide
 <p>先锁条件是为了把“软件坏了”与“场景本来如此”分开。Blender 的相对路径和文件兼容性说明支持先保存主文件、再整理链接资源、最后在目标版本重开的做法。[S62]</p>
 
 <h3>2. 在干净目录重开，验证依赖</h3>
-<ol>
 <li>断开原项目的网络映射和个人缓存路径，只挂载交付目录。</li>
 <li>打开复制件，查看丢失贴图、失效链接、缺失字体、插件和脚本提示。</li>
 <li>逐项打开依赖；对必须随项目交付的资源打包，对大型资源使用约定的相对路径。</li>
@@ -84,7 +83,6 @@ content_type: practical-guide
 <p>通过标准是下一位接收者仅凭交付目录和依赖清单即可重开。依赖修复后要重跑后续检查，因为替换贴图或脚本可能改变渲染结果。</p>
 
 <h3>3. 检查资产、绑定与极限姿势</h3>
-<ol>
 <li>对照批准版本，检查资产命名、比例、朝向、原点、材质和贴图色彩空间。</li>
 <li>播放整个帧范围，逐项检查关节塌陷、穿插、穿模、脚底滑动和约束失效。</li>
 <li>对关键动作做起始、中点、结束和受力最大四类姿势测试，保存带帧号的证据。</li>
@@ -93,7 +91,6 @@ content_type: practical-guide
 <p>绑定通过不等于动画通过；极限姿势通过也不代表全时间线没有穿插。两组检查都要记录。</p>
 
 <h3>4. 检查镜头、时间与运动</h3>
-<ol>
 <li>把当前摄影机、构图和关键动作与批准的 layout 或 animatic 对齐。</li>
 <li>按实际交付帧率播放，检查首帧、动作转折、接触帧和末帧。</li>
 <li>开启帧号烧录，比较镜头起止、动作节拍和下游代理的范围。</li>
@@ -101,7 +98,6 @@ content_type: practical-guide
 </ol>
 
 <h3>5. 渲染测试帧，再检查合成与输出</h3>
-<ol>
 <li>先渲首帧、动作中点、接触帧和末帧；确认构图、材质、灯光和色彩后再扩大范围。</li>
 <li>在目标色彩管理下比较测试帧与批准的参考，记录显示器或播放器条件。</li>
 <li>进入合成后检查帧解释、帧率、分辨率、alpha、色彩空间和层对齐。</li>
@@ -110,7 +106,6 @@ content_type: practical-guide
 <p>After Effects 的官方渲染与导出指南可用于核对输出模块、渲染队列和导出设置；它不规定动画的美学结果，实际色彩与运动仍要在目标链路上复核。[S59]</p>
 
 <h3>6. 记录、复测、冻结交付</h3>
-<ol>
 <li>每条问题写成镜头、版本、帧号、现象、原因、修复、复测结果和责任人。</li>
 <li>修复后重跑受影响关口及其下游关口；只测原失败帧不够。</li>
 <li>由第二位检查者按记录重开并复现，记录日期和使用的版本。</li>
@@ -189,7 +184,6 @@ content_type: practical-guide
 <p><a href="../../assets/templates/deep-animation-qc-record.zh.md" download>下载动画 QC 与交付记录模板（Markdown）</a>。模板包含条件与依赖、六道关口、失败修复、复测和交付清单；一场拍摄或一个镜头批次复制一份。</p>
 
 <h2 id="limits">边界</h2>
-<ul>
 <li>本文给出检查顺序和记录方法，不把某一软件版本固化为永久标准；升级后必须按版本文档复核。</li>
 <li>12 秒例子是构造演练。288 帧是算术结果，文件、资产和验收过程用于演示，不构成客户案例或性能基准。</li>
 <li>“复测前后各 12 帧”等范围是便于定位的现场建议，不是所有动作都适用的固定阈值。</li>
@@ -198,8 +192,6 @@ content_type: practical-guide
 </ul>
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-28" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp" alt="动画 QC：从镜头到资产 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -211,8 +203,7 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
-## 决策表
+## 怎么选
 
 | 验收维度 | 通过标准 | 常见返工原因 |
 | --- | --- | --- |
@@ -220,17 +211,11 @@ content_type: practical-guide
 | 变形体积 | 挤压拉伸时体积近似守恒 | 只改宽度不改高度 |
 | 交接记录 | 镜头编号、版本、问题单齐全 | 文件名写成 final 覆盖旧版 |
 
-
 <!-- SOURCES_START -->
-要回到这条 QC 链的上游，读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)；横向对照 [从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)；下游看 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+## 参考与延伸阅读
 
-<h2>参考与延伸阅读 / 方法依据</h2>
-<ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/5.3/files/blend/open_save.html">Blender 5.3 官方手册：Opening &amp; Saving</a>，以及 <a href="https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html">Compatibility</a>。2026-11-28 访问。支撑相对路径、外部依赖、文件移动和版本兼容段落；不支撑本页的验收阈值或渲染性能。</li>
-<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom 官方文档</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对 Harmony 场景、资产和导出术语；具体选项以项目锁定版本为准，不把文档当作动画审美标准。</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe After Effects 官方指南</a>，其中渲染与导出章节用于输出检查。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。支撑输出模块、渲染队列、导出和下游输出检查段落；不支撑本页构造演练的真实运行结果。</li>
-</ul>
-<p>经验说明：六道关口和记录字段是 TVCN 的可复用工作方法，不声称来自某一部客户项目。帧号抽查、相邻帧复测和双人重开是降低遗漏的操作建议，应按镜头风险调整。</p>
+- [S62] [Blender 5.3 官方手册：Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html)，以及 [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html)。2026-11-28 访问。支撑相对路径、外部依赖、文件移动和版本兼容段落；不支撑本页的验收阈值或渲染性能。
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对 Harmony 场景、资产和导出术语；具体选项以项目锁定版本为准，不把文档当作动画审美标准。
+- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)，其中渲染与导出章节用于输出检查。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。支撑输出模块、渲染队列、导出和下游输出检查段落；不支撑本页构造演练的真实运行结果。
 
 <!-- SOURCES_END -->
-

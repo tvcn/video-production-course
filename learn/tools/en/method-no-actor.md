@@ -5,10 +5,10 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-no-actor
-translation_status: reviewed
+translation_status: ai_edited
 title: You Cannot Find Actors
 summary: No actors? Shoot hands, backs, objects, and sound; a person can be complete
-  without a face.
+ without a face.
 slug: method-no-actor
 aliases:
 - method-no-actor
@@ -17,9 +17,7 @@ canonical_path: /en/article/method-no-actor/
 status: published
 diagram: /images/diagrams/en/method-no-actor.svg
 diagram_alt: Structure diagram for You Cannot Find Actors.
-diagram_caption: 'Watch "Break the character into four shootable parts: hands," and
-  "Find someone willing to do a real task:"; judge whether the symptom can be restated
-  as one observable sentence.'
+diagram_caption: 'This figure maps You Cannot Find Actors in order — Break the character into four shootable parts: hands, back, profile, shadow; then Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,75 +31,50 @@ related: [main.method.method-no-budget, main.method.method-no-coverage, context.
 source_kind: experience
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>Ask for three actions: enter, look for something, hear bad news. Give verbs, not adjectives. Watch whether the response is natural and repeatable. Someone who cannot repeat it will consume the whole day on set.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-no-actor-core">
-  <img src="/images/diagrams/en/method-no-actor.svg" alt="Structure diagram for You Cannot Find Actors.">
-  <figcaption>Watch "Break the character into four shootable parts: hands," and "Find someone willing to do a real task:"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-no-actor.svg" alt="Structure diagram for You Cannot Find Actors.">
+ <figcaption>This figure maps You Cannot Find Actors in order — Break the character into four shootable parts: hands, back, profile, shadow; then Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-no-actor-deep-check">
-  <img src="/images/diagrams/en/main-method-no-actor-check-en.svg" width="1280" height="720" alt="You Cannot Find Actors three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Break the character into four shootable parts; Find someone willing to do a real task. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-no-actor-check-en.svg" width="1280" height="720" alt="You Cannot Find Actors three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer
-
-Conclusion:No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
+<p><strong>No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.</strong></p>
 
 <p><strong>Do you need "real" or "trained"?</strong></p>
 <ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>
 
-<p><strong>When not to cast a non-actor</strong></p>
+## When not to cast a non-actor
+
 <p>Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer. Rewrite the scene or cast someone trained; do not force it on set.</p>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "You have hands, back, profile, and shadow shots" is not the main problem, start with "The non-actor performs a real task, not an emotion at the lens"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: You have hands, back, profile, and shadow shots. If check 2 (The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Shoot hands, backs, objects, and sound | This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own
 
-## Do this
+## How to do it
 
-<p>Shoot hands, backs, objects, and sound. Use voice-over or titles; a character can exist without a face.</p>
-
-<p>If you cannot cast an actor, shoot hands, backs, objects, and sound. Give a real person a real task instead of asking for emotion.</p><ol><li>Break the character into four shootable parts: hands, back, profile, shadow.</li><li>Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.</li><li>Record breath, footsteps, and room tone while they work; let sound fill in the person.</li></ol>
+<ol><li>Break the character into four shootable parts: hands, back, profile, shadow.</li><li>Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.</li><li>Record breath, footsteps, and room tone while they work; let sound fill in the person.</li></ol>
 
 ## Worked example
 
-Conditions: No actors?
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Real: job, age, physicality. Casting an actual worker often reads truer than casting an actor | You have hands, back, profile, and shadow shots. |
-| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
-| 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | Breath, footsteps, and room tone carry the character. |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Three auditions all felt "unnatural" — the role needed carrying things, not lines | Break the character into four shootable parts: hands, back, profile, shadow | Find someone willing to do a real task: cook, repair, walk | You have hands, back, profile, and shadow shots. |
-| Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | Record breath, footsteps, and room tone while they work; let sound fill in the person | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
-| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | Breath, footsteps, and room tone carry the character. |
+<p>Dry-run example for "You Cannot Find Actors" (not a measurement): begin with Break the character into four shootable parts: hands, back, profile, shadow; then Find someone willing to do a real task: cook, repair, walk. Give them a concrete job; then Record breath, footsteps, and room tone while they work; let sound fill in the person. Verify one pass signal: You have hands, back, profile, and shadow shots. For "You Cannot Find Actors", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -110,50 +83,21 @@ Conditions: No actors?
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own | A non-actor was asked to "play sad" and given emotion instead of action | Have them find keys or wait for the kettle — a concrete task replaces emotion |
-| This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We cannot find actors" was treated as a reason to stop | Break the role into four shootable parts: hands, back, profile, shadow |
 | Asking an untrained person to play complex emotion, or stopping because no actor showed up | Saying "he cannot act" without recording how he sounds while working | Record breath, footsteps and room tone; cast a real actor for complex crying or long speeches |
 
 ## Reusable output
 
 <a href="../../assets/templates/method-no-actor-record.en.md" download>Download the You Cannot Find Actors work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Three auditions all felt "unnatural" — the role needed carrying things, not lines", with "Break the character into four shootable parts: hands, back, profile, shadow" as the first action and "You have hands, back, profile, and shadow shots." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Break the character into four shootable parts: hands, back, profile, shadow.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
 
-<ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li><li>Apply the You Cannot Find Actors check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Cannot Find Actors exercise so another person can repeat it.</li></ul>
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page You Cannot Find Actors checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Break the character into four shootable parts: h |
-| Observed result | log each item in the acceptance checklist |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-400.webp 640w, /assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-800.webp" alt="Licensed stock context photo related to You Cannot Find Actors (not a test of this page)" width="1280" height="870" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: You Cannot Find Actors. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | You have hands, back, profile, and shadow shots. | Pass / fail, with date |
+| Check 2 | The non-actor performs a real task, not an emotion at the lens. | Pass / fail, with date |
+| Check 3 | Breath, footsteps, and room tone carry the character. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.
-
-## Experience note
-
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Find Actors", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note: "You Cannot Find Actors" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

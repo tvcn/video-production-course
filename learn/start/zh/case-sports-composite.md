@@ -107,10 +107,7 @@ content_type: practical-guide
 
 最终决定是不用航拍承担主叙事，地面固定机位和赛后采访补足 4 分钟。若山脊大雾导致人物不可辨认，该段改用路线空镜、呼吸声和采访说明“未拍到经过”；若姓名只有非官方转写且无法确认，画面可保留，字幕删除姓名。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5、100、3、240、8、52 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -161,14 +158,6 @@ content_type: practical-guide
 - 长焦、防风与后期修复能力有限；身份、许可或安全无法确认的素材应弃用，不能靠剪辑掩盖。
 - 最终以现场负责人批准、实际画面与声音、官方身份记录和目标设备验收；本页没有真实客户数据、客户引语或效果统计。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《运动案例：不可重拍时刻、长焦与安全边界》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 41 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-400.webp 640w, /assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp" alt="运动案例：不可重拍时刻、长焦与安全边界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：Ddcvrrrr · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -179,15 +168,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：NASA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

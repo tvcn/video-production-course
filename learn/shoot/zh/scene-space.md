@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="scene-space-core">
   <img src="/images/diagrams/zh/scene-space.svg" width="1280" height="720" alt="场景俯视测量图：五米乘四米房间内标出入口、人物、桌子、关键道具、两条视线、摄影机及通道尺寸">
-  <figcaption>看左下角坐标和房间内的五个标记：入口、人物、桌子、道具与机位都按同一地面坐标记录。量人物到入口的净通道，并沿两条视线检查桌子是否遮挡；据此移动家具或机位，而不是等试拍时才猜。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>人物、家具、入口、视线和机位共用一套坐标；先量净通道和遮挡，再安排叙事信息。TVCN 原创示意，不是现场图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-scene-space-deep-check">
   <img src="/images/diagrams/zh/shoot-scene-space-check-zh.svg" width="1280" height="720" alt="场景空间记录：把人物、家具、入口和视线量出来 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写三条观众信息；从房间左下角设原点。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -90,7 +89,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学设定，不是真实房间测量。房间 5.00 m × 4.00 m，左下角为 (0,0)；南墙中央门洞宽 0.90 m，向北内开。桌高 0.75 m，人物眼高 1.60 m。任务是让观众先看见人物，再看见桌上两只杯子，最后察觉通向卧室的门。
+设定：以下为教学设定，不是真实房间测量。房间 5.00 m × 4.00 m，左下角为 (0,0)；南墙中央门洞宽 0.90 m，向北内开。桌高 0.75 m，人物眼高 1.60 m。任务是让观众先看见人物，再看见桌上两只杯子，最后察觉通向卧室的门。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -104,10 +103,7 @@ content_type: practical-guide
 
 最终保留这套布局，但把一只杯子向桌边移动 0.10 m，确保近景可辨。若人物需要从桌子与东墙之间通过，应先测量该侧净宽；不足就移动桌子。若摄影机后移导致门被墙挡住，改机位而不是继续加道具。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5.00、4.00、0、0、0.90、0.75 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -152,14 +148,6 @@ content_type: practical-guide
 - 平面图不能表现表情、光色、镜头畸变或剪辑顺序；这些由目标画幅和前后镜头共同验收。
 - 建筑、电力、器材支撑和特殊效果安全不由本布局方法覆盖，必须由相应专业人员确认。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《场景空间记录：把人物、家具、入口和视线量出来》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studio-cargo-entrance" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：Hidalgo944 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -170,15 +158,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。官方入口登记于 2026-12-16。用于核对核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。用于核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

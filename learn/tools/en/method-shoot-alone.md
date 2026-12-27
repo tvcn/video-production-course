@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-shoot-alone
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: You Are Shooting Alone
 summary: Split solo work into continuous action with a locked camera, preset focus and separate sound; includes a complete cup-placement example, decision table, seven failure fixes and a shoot record.
@@ -17,7 +17,7 @@ canonical_path: /en/article/method-shoot-alone/
 status: published
 diagram: /images/diagrams/en/method-shoot-alone.svg
 diagram_alt: 'Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.'
-diagram_caption: Read the camera and action marks on the left to confirm the performer never has to operate the camera. The decision gate on the right continues only when one person can control focus, framing and sound; otherwise simplify or add help. Original TVCN explanatory diagram, not a location photograph.
+diagram_caption: 'The diagram lays out You Are Shooting Alone as a working sequence: first, **Write the shot as one filmable sentence. ** For example: ''The person enters from left, stops at the table and places the cup on the mark; next, **Block before placing equipment. ** Mark entry, action and stop with tape, then walk the route twice without equipment.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-shoot-alone-core">
-  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.">
-  <figcaption>Read the camera and action marks on the left to confirm the performer never has to operate the camera. The decision gate on the right continues only when one person can control focus, framing and sound; otherwise simplify or add help. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.">
+ <figcaption>The diagram lays out You Are Shooting Alone as a working sequence: first, **Write the shot as one filmable sentence. ** For example: 'The person enters from left, stops at the table and places the cup on the mark; next, **Block before placing equipment. ** Mark entry, action and stop with tape, then walk the route twice without equipment.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="call-sheet-core">
-  <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="Comparison diagram of solo shooting order and a call-sheet time column.">
-  <figcaption>Compare the time column in <a href="https://tools.tvcn.org/en/article/call-sheet/">Call Sheet</a>: check what one person does first on arrival, then match the solo shooting order here; treating the sheet as formality misses safety and backup.</figcaption>
+ <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="Comparison diagram of solo shooting order and a call-sheet time column.">
+ <figcaption>Compare the time column in <a href="https://learn.tvcn.org/en/article/call-sheet/">Call Sheet</a>: check what one person does first on arrival, then match the solo shooting order here; treating the sheet as formality misses safety and backup.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -100,10 +100,7 @@ This is a **substitution calculation, not a measured sample or client case**. Co
 
 The final decision is a locked camera with preset focus, not an unattended second camera. If rehearsal shows a long reach for the cup, a need to press record during the action or a focus plane that cannot cover the route, shorten the route, change the position or add an operator. The 500-frame result is arithmetic, not a device-performance measurement or an autofocus guarantee.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 2, 1, 0, 4, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,15 +151,10 @@ Download the [solo-shoot and backup record (Markdown)](../../../assets/templates
 <figcaption>Stock/documentary context photo, not a test of this page: You Are Shooting Alone. <span class="media-credit">Photo: Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Solo shooting still needs a blocking pass: read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) first.
-
-## Sources / Experience note
+## References and further reading
 
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used as a technical-documentation entry point for cameras, lenses and lighting, reminding readers to confirm recording, focus and exposure operation in the specific device manual. It is not a solo-shooting standard and does not prove performance on any model. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 access attempt failed during retrieval; the 2026-11-26 registration is retained and no same-day review is claimed. Used for privacy, consent and filming-risk principles. It supplies no camera settings and does not replace location permission. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- The workflow, coverage strategy and backup checks are a method synthesis, not a claim about TVCN project counts or client results. The hypothetical example contains no shoot, equipment-performance or audience-test data.
 
 <!-- SOURCES_END -->
-

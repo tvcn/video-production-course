@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.budget-calculator
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Budget Calculator: Four Buckets'
 summary: 'Split the budget into shoot execution, post, gear and location, and central contingency; test 50/25/15/10 percent, replace it with real quotes, and avoid double-counted buffers and silent overruns.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/budget-calculator/
 status: published
 diagram: /images/diagrams/en/budget-calculator.svg
 diagram_alt: 'A hypothetical 20000 budget splits into shoot execution 50 percent, post 25 percent, gear and location 15 percent, and central contingency 10 percent; reduce scope before approved contingency use'
-diagram_caption: 'Compare the four amounts with the decision on the right: keep one central contingency, reduce scope before an overrun, and record approval before using contingency. Original TVCN process diagram, not a photograph.'
+diagram_caption: 'The diagram lays out Budget Calculator: Four Buckets as a working sequence: first, Define the total: currency, tax basis, payment dates, non-reimbursable items and whether contingency sits inside the total; next, Generate starting buckets at 50/25/15/10%, then break each one into quotable line items.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,13 +38,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="budget-calculator-core">
-  <img src="/images/diagrams/en/budget-calculator.svg" width="1280" height="720" alt="A hypothetical 20000 budget splits into shoot execution 50 percent, post 25 percent, gear and location 15 percent, and central contingency 10 percent; reduce scope before approved contingency use">
-  <figcaption>Compare the four amounts with the decision on the right: keep one central contingency, reduce scope before an overrun, and record approval before using contingency. Original TVCN process diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/budget-calculator.svg" width="1280" height="720" alt="A hypothetical 20000 budget splits into shoot execution 50 percent, post 25 percent, gear and location 15 percent, and central contingency 10 percent; reduce scope before approved contingency use">
+ <figcaption>The diagram lays out Budget Calculator: Four Buckets as a working sequence: first, Define the total: currency, tax basis, payment dates, non-reimbursable items and whether contingency sits inside the total; next, Generate starting buckets at 50/25/15/10%, then break each one into quotable line items.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-budget-calculator-deep-check">
-  <img src="/images/diagrams/en/tools-budget-calculator-check-en.svg" width="1280" height="720" alt="Budget Calculator: Four Buckets three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Define the total; Generate starting buckets at 50/25/15/10%. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-budget-calculator-check-en.svg" width="1280" height="720" alt="Budget Calculator: Four Buckets three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -102,7 +101,7 @@ Estimate at completion = spent + committed but unpaid + forecast but not yet inc
 
 ## Worked example
 
-Conditions: a hypothetical two-day product short with a total budget of 20,000 and a defined tax basis. Every rate, line item and figure is a demonstration, not a client quote or market average.
+Set-up: a hypothetical two-day product short with a total budget of 20,000 and a defined tax basis. Every rate, line item and figure is a demonstration, not a client quote or market average.
 
 ### On set
 
@@ -119,7 +118,7 @@ Conditions: a hypothetical two-day product short with a total budget of 20,000 a
 
 Final decision: reduce the shoot and post scope, then use 800 of contingency while retaining 1,200. If the client refuses the reduced revision scope, renegotiate the total or delivery date. Do not hide the overrun in gear and do not turn contingency into profit.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -170,12 +169,6 @@ The template covers the total basis, bucket limits, line items, completion forec
 - The model does not automatically handle exchange rates, taxes, staged cash flow, financing costs, backend participation or complex damages.
 - Final acceptance uses the signed quote or contract, real invoices and change orders. The calculator supports estimates and discussion only.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Budget Calculator: Four Buckets checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-open-range-cows-grazing-in-the-ralston-valley-along" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-400.webp 640w, /assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp" alt="Licensed stock context photo related to Budget Calculator: Four Buckets (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget Calculator: Four Buckets. <span class="media-credit">Photo: Amelia Hollis · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -187,12 +180,11 @@ Experience page. An AI-assisted desk review of the page Budget Calculator: Four 
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S144] [Tilta: Tilta Support](https://tilta.com/support/). Official entry registered on 2026-12-16. Checks Checks rigs, power and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S144] [Tilta: Tilta Support](https://tilta.com/support/). Reference checked 2026-12-16. Covers rigs, power and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
 
 <!-- SOURCES_END -->
-

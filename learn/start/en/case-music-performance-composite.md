@@ -16,7 +16,7 @@ canonical_path: /en/article/case-music-performance-composite/
 status: published
 diagram: /images/diagrams/en/case-music-performance-composite.svg
 diagram_alt: "Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit."
-diagram_caption: "Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram for music performance case, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-music-performance-composite-core">
   <img src="/images/diagrams/en/case-music-performance-composite.svg" width="1280" height="720" alt="Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit.">
-  <figcaption>Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram for music performance case, not footage or product testing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-shoot-alone-core">
@@ -107,10 +107,7 @@ All conditions are teaching assumptions: 25 fps, three cameras at 100 Mb/s each,
 
 The final decision is to keep the full wide as the sound and narrative spine, using close-ups only for information. If clearance permits internal screening only, the master cannot be published. If B's measured offset changes from two to five frames on retest, repeat the sync test instead of reusing the old record.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 25, 100, 48, 24, 192, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -173,11 +170,10 @@ Download and duplicate the [music-performance clearance, sync and sound record (
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

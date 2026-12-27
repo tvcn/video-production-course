@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.audio.audio-position
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Audio Basics: Mic Position Beats Price"
 summary: "Choose a lavalier or boom around the actor's movement, then test turns, raised hands and sitting for direct sound, clothing noise and room sound; keep the camera-top mic as reference and record important dialogue twice."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/audio-position.svg
 diagram_alt: "Lavalier, boom and camera-top microphones sit at different distances from the mouth; choose around movement, test motion, record room tone and keep a second recording."
-diagram_caption: "Read the three positions on the left, then follow motion testing, room tone and a second recording on the right; favour a close, friction-free position for dialogue and use the camera-top mic only as reference. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Follow the arrows for Audio Basics: Mic Position Beats Price: begin with Name the primary source: who speaks, what moves at the same time, and which line cannot be lost; move on to Choose primary and backup paths. For a seated interview, start with one lavalier per person.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,17 +41,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="audio-position-core">
-  <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Lavalier, boom and camera-top microphones sit at different distances from the mouth; choose around movement, test motion, record room tone and keep a second recording.">
-  <figcaption>Read the three positions on the left, then follow motion testing, room tone and a second recording on the right; favour a close, friction-free position for dialogue and use the camera-top mic only as reference. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Lavalier, boom and camera-top microphones sit at different distances from the mouth; choose around movement, test motion, record room tone and keep a second recording.">
+ <figcaption>Follow the arrows for Audio Basics: Mic Position Beats Price: begin with Name the primary source: who speaks, what moves at the same time, and which line cannot be lost; move on to Choose primary and backup paths. For a seated interview, start with one lavalier per person.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="mix-dialogue-core">
-  <img src="/images/diagrams/en/mix-dialogue.svg" width="1280" height="720" alt="Comparison diagram of microphone position and dialogue-mixing gates.">
-  <figcaption>Compare the clarity-dynamics-masking gates in <a href="https://post.tvcn.org/en/article/mix-dialogue/">Dialogue Mixing</a>: check whether sleeve scrape and fridge noise fall after a mic move, then verify 30 seconds of room tone and three recordings can be cross-timed here; a position change without a logged variable is not acceptance.</figcaption>
+ <img src="/images/diagrams/en/mix-dialogue.svg" width="1280" height="720" alt="Comparison diagram of microphone position and dialogue-mixing gates.">
+ <figcaption>Compare the clarity-dynamics-masking gates in <a href="https://learn.tvcn.org/en/article/mix-dialogue/">Dialogue Mixing</a>: check whether sleeve scrape and fridge noise fall after a mic move, then verify 30 seconds of room tone and three recordings can be cross-timed here; a position change without a logged variable is not acceptance.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to keep speech intelligible and stable on the target playback device when the actor turns, raises a hand or sits down. Put the primary mic close to the mouth, on axis and clear of clothing friction, then play back the real movement before rolling. Do not use noise reduction as the first repair. A camera-top mic can capture space and reference sound, but it is rarely the only source for critical interior dialogue. Important dialogue needs an independent recording path, and every scene needs usable room tone.
 
@@ -92,7 +92,7 @@ This order captures the sound correctly before setting levels or processing it. 
 
 ## Worked example
 
-Conditions: this teaching setup is a two-person indoor interview. A stays mostly still but turns occasionally; B adjusts a sleeve. A uses a lavalier and B uses a boom, with camera reference audio also running. The recording format is 48 kHz, 24-bit, and a fridge runs continuously. Reproduce it with 30 seconds of room tone, 3 lavalier positions and 3 lines per position; change only 1 setup at a time. The results below demonstrate judgement; they are not measurements from any device or location.
+Set-up: this teaching setup is a two-person indoor interview. A stays mostly still but turns occasionally; B adjusts a sleeve. A uses a lavalier and B uses a boom, with camera reference audio also running. The recording format is 48 kHz, 24-bit, and a fridge runs continuously. Reproduce it with 30 seconds of room tone, 3 lavalier positions and 3 lines per position; change only 1 setup at a time. The results below demonstrate judgement; they are not measurements from any device or location.
 
 | Step | Action | Result |
 |---|---|---|
@@ -105,10 +105,7 @@ Conditions: this teaching setup is a two-person indoor interview. A stays mostly
 
 The final choice is B's chest-centre lavalier as primary, the boom for movement and backup, and camera sound only for sync reference. If B must walk and the costume cannot hide a lavalier, make the boom primary. If wind persists, change shelter and wind protection rather than moving closer again. If the primary suffers unrecoverable overload, use the independent backup and repeat the critical line.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 48, 24, 30, 3, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -151,7 +148,7 @@ Download and duplicate the [microphone position and recording template](../../..
 | Scene and person | Primary mic and position | Movement test | Noise and room tone | Backup file | Decision |
 |---|---|---|---|---|---|
 | Teaching example: S01 / B | Lavalier / chest centreline | Turn, raise hand and sit passed | Fridge; 30 seconds of room tone | Boom and camera reference | Lav primary, boom backup |
-|  |  |  |  |  |  |
+| | | | | | |
 
 ## Limits
 
@@ -159,10 +156,6 @@ Download and duplicate the [microphone position and recording template](../../..
 - Halving distance and gaining about 6 dB of direct sound is a free-field point-source approximation. Total noise, reverberation and perceived loudness need not change by 6 dB.
 - 32-bit float preserves a large digital recording range. It cannot restore uncaptured sound, analog overload, dropouts or damaged files.
 - No device or location was physically tested for this page. Examples are teaching assumptions. Actual manuals, recorded files, project specifications and target-device playback govern acceptance.
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-modern-mixing-console-32961446438" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-400.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp" alt="Licensed stock context photo related to Audio Basics: Mic Position Beats Price (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -174,18 +167,12 @@ Download and duplicate the [microphone position and recording template](../../..
 <figcaption>Stock/documentary context photo, not a test of this page: Audio Basics: Mic Position Beats Price. <span class="media-credit">Photo: Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Mixing](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Buy Audio First](https://tools.tvcn.org/en/article/buy-audio-first/) sideways.
-
-## Sources / Experience note
+## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology; it does not provide microphone placement rules or verify the examples. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used as an institutional reference for timecode, signal-chain and professional audio-video standards; it does not prescribe the distances on this page. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [Shure: SM87A User Guide](https://www.shure.com/en-US/docs/guide/SM87A) — Accessed 2026-11-28. Supports the effects of direction, distance, proximity effect and ambient noise on tone. It concerns one microphone and does not replace other model manuals.
 - [ZOOM: F3 Operation Manual](https://zoomcorp.com/manuals/f3-en/) — Accessed 2026-11-28. Supports the low-level resolution and digital-clipping recovery benefits of 32-bit float WAV. It does not prove that every device avoids analog overload.
 
-Experience note: this page separates acoustic approximations, public documentation and troubleshooting order. It contains no device, client or location measurements. Distances and examples are teaching assumptions and must be rechecked against the real movement, room and files.
-
 <!-- SOURCES_END -->
-

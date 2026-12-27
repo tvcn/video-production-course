@@ -39,7 +39,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-template-rig-checklist-deep-check">
   <img src="/images/diagrams/zh/animation-template-rig-checklist-check-zh.svg" width="1280" height="720" alt="绑定交付检查表：3 条骨骼链测试模板 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：在表里写清角色名、版本号和 3 ；依次摆出 5 个测试姿势。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -59,9 +58,9 @@ content_type: practical-guide
 <a href="../../assets/templates/template-rig-checklist-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：1 个角色、3 条骨骼链、5 个姿势。复算：3 条链 × 1 次重启后驱动 = 3 次复查；5 个姿势 × 2 项记录（动作和穿模）= 10 个检查格；交付 1 页表加 1 张拼图共 2 件。复测：重新打开工程后 3 条链根控制器均能选中。
+设定：1 个角色、3 条骨骼链、5 个姿势。复算：3 条链 × 1 次重启后驱动 = 3 次复查；5 个姿势 × 2 项记录（动作和穿模）= 10 个检查格；交付 1 页表加 1 张拼图共 2 件。复测：重新打开工程后 3 条链根控制器均能选中。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 绑定交付检查表中某条骨骼链权重丢失 | 控制器移动时网格不动 | 重新刷权重并重启工程复测 |
@@ -74,12 +73,6 @@ content_type: practical-guide
 - 症状：下蹲时膝盖外翻；原因：极向量目标未设置；修复：补 1 个膝盖极向量控制器再测。
 - 症状：测试拼图漏姿势；原因：只截了 4 个姿势；修复：补齐第 5 个姿势后再签字。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“绑定交付检查表中某条骨骼链权重丢失”，优先动作是“控制器移动时网格不动”，验证时看“重新刷权重并重启工程复测”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“表头含角色名、版本号和 3 条骨骼链”作为第一项，配合“在表里写清角色名、版本号和 3 条骨骼链名称，标出每条的根控制器。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 表头含角色名、版本号和 3 条骨骼链
 - [ ] 5 个测试姿势全部截图并标注检查部位
@@ -90,24 +83,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../template-mg-storyboard/">MG 动态分镜表：3 场景 4 图层模板</a> · <a href="../history-cel-to-digital/">从赛璐珞到数码上色：动画制作流程的 3 次迁移</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 1 个角色、3 条骨骼链（确认方式：绑定工程与控制器命名表） |
-| 设备与环境 | 在表里写清角色名、版本号和 3 条骨骼链名称 |
-| 观测结果 | 表头含角色名、版本号和 3 条骨骼链 |
-| 失效条件 | 症状：重新打开后控制器失效；原因：脚本未随工程打包；修复：把脚本嵌入工程并重新保存。 |
-
-<figure class="article-photo" data-media-id="photo-animation-storyboard-for-the-radio-adventures-of-dr-floyd" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-for-the-radio-adventures-of-dr-floyd-400.webp 640w, /assets/media/derived/photo-animation-storyboard-for-the-radio-adventures-of-dr-floyd-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-for-the-radio-adventures-of-dr-floyd-800.webp" alt="绑定交付检查表：3 条骨骼链测试模板 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：绑定交付检查表：3 条骨骼链测试模板。 <span class="media-credit">摄影：https://www.flickr.com/photos/tmray02/ · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《绑定交付检查表：3 条骨骼链测试模板》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

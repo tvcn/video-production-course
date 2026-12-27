@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: formats.publish.thumbnail
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Does the Cover Still Read at 200 Pixels?
 summary: "Choose one subject and a truthful promise, then test a 200-pixel-wide monochrome proof and required crops; use reproducible dimensions and recorded small-size checks, not taste or invented click data."
@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/thumbnail.svg
 diagram_alt: "Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications."
-diagram_caption: "Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data."
+diagram_caption: 'Read this Does the Cover Still Read at 200 Pixels? diagram from start to finish: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,13 +41,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="thumbnail-core">
-  <img src="/images/diagrams/en/thumbnail.svg" width="1280" height="720" alt="Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications.">
-  <figcaption>Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data. Original TVCN dimension and decision diagram, not a platform interface or test screenshot.</figcaption>
+ <img src="/images/diagrams/en/thumbnail.svg" width="1280" height="720" alt="Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications.">
+ <figcaption>Read this Does the Cover Still Read at 200 Pixels? diagram from start to finish: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-thumbnail-weak-core">
-  <img src="/images/diagrams/en/method-thumbnail-weak.svg" width="1280" height="720" alt="Comparison diagram of Does the Cover Still Read at 200 Pixels? and The Thumbnail Gets No Clicks.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-thumbnail-weak/">The Thumbnail Gets No Clicks</a>: see how the "nobody clicks" failure fixes subject and promise first, then verify here that the 200-pixel greyscale and crop checks were done; judging by the full-size image does not count.</figcaption>
+ <img src="/images/diagrams/en/method-thumbnail-weak.svg" width="1280" height="720" alt="Comparison diagram of Does the Cover Still Read at 200 Pixels? and The Thumbnail Gets No Clicks.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/method-thumbnail-weak/">The Thumbnail Gets No Clicks</a>: see how the "nobody clicks" failure fixes subject and promise first, then verify here that the 200-pixel greyscale and crop checks were done; judging by the full-size image does not count.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -89,7 +89,7 @@ content_type: practical-guide
 
 <h2>Worked example: a 1280×720 master becomes a 200-pixel proof</h2>
 
-Conditions: a fictional chair-restoration short with hands repairing a chair. The master is 1280×720, subject bounds x=470-810 and y=140-580, or 340×440 pixels. The words "A Chair Reborn" use 64-pixel type below the subject without covering the hands. All coordinates are teaching settings.
+Set-up: a fictional chair-restoration short with hands repairing a chair. The master is 1280×720, subject bounds x=470-810 and y=140-580, or 340×440 pixels. The words "A Chair Reborn" use 64-pixel type below the subject without covering the hands. All coordinates are teaching settings.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -100,7 +100,7 @@ Conditions: a fictional chair-restoration short with hands repairing a chair. Th
 | 5 | 1:1 crop x=280-1000 and 9:16 crop width=720×9÷16=405 | Subject sits 190 and about 32.5 pixels from crop edges; 1:1 is whole, 9:16 needs review |
 | 6 | Hide type once and show it once in the proof; ask 1 person to recall after 2 seconds | Subject and promise are each named, or the composition is changed |
 
-Failure contrast: if step 5 loses the subject in one of the crops, the design only considered 16:9. Compute the intersection of the 1:1 and 9:16 crop boxes and place the subject inside it or design separately; do not treat the 8% reference margin as a safe area.
+What goes wrong: if step 5 loses the subject in one of the crops, the design only considered 16:9. Compute the intersection of the 1:1 and 9:16 crop boxes and place the subject inside it or design separately; do not treat the 8% reference margin as a safe area.
 Final decision: deliver only when the subject survives both crops and a 2-second recall names the subject and promise; fix the composition first if either fails.
 
 <h2>Decision table</h2>
@@ -143,7 +143,6 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 <p><a href="../../../assets/templates/thumbnail-record.en.md" download>Download the thumbnail design and small-proof test record (Markdown)</a></p>
 
 <h2>Boundary</h2>
-<ul>
 <li>A 200-pixel width, an 8% reference margin and three to five words are working checks or starting points in this article, not mandatory platform rules.</li>
 <li>The 16:9, 1:1 and 9:16 previews cover common crop risks only. Current placement requirements, interface obstruction, compression and accessibility still need separate acceptance.</li>
 <li>No real click-through, retention or audience result is claimed. Preference, recognition and traffic are different measures and cannot replace one another.</li>
@@ -166,28 +165,9 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 </figure>
 
 <!-- SOURCES_START -->
-Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Platform Deliverables: One Master, Many Safe Areas](https://post.tvcn.org/en/article/platform-deliverables/) downstream and [Fashion & Beauty Structure: Six Beats](https://formats.tvcn.org/en/article/fashion-beauty-video-structure/) sideways.
+## References and further reading
 
-## Production route
-
-Follow these six stages to take "Does the Cover Still Read at 200 Pixels?" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
-
-| Stage | Required reading | Artifact |
-|---|---|---|
-| Set the brief | [Does the Cover Still Read at 200 Pixels?](https://formats.tvcn.org/en/article/thumbnail/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Fashion & Beauty Structure: Six Beats](https://formats.tvcn.org/en/article/fashion-beauty-video-structure/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-AI route:[AI route](https://ai.tvcn.org/en/deliver/) — decide what can be generated and label generated shots.
-
-<h2>References and further reading</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.</li>
-<li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube Community Guidelines</a> — Accessed 2026-11-28. Used as a reminder to check current publication rules; not a thumbnail design specification or evidence for dimensions, traffic or creative performance.</li>
-</ul>
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.
+- [S14] [YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-28. Used as a reminder to check current publication rules; not a thumbnail design specification or evidence for dimensions, traffic or creative performance. Follow these six stages to take "Does the Cover Still Read at 200 Pixels?" from idea to a deliverable file. At each stage for Does the Cover Still Read at 200 Pixels?, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery. | Stage | Required reading | Artifact | |---|---|---|
 
 <!-- SOURCES_END -->
-

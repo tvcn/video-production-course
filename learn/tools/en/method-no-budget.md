@@ -5,10 +5,10 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-no-budget
-translation_status: reviewed
+translation_status: ai_edited
 title: Your Budget Is Zero
 summary: Cut scale, not structure; a simple film you can finish beats a better one
-  you cannot.
+ you cannot.
 slug: method-no-budget
 aliases:
 - method-no-budget
@@ -17,9 +17,7 @@ canonical_path: /en/article/method-no-budget/
 status: published
 diagram: /images/diagrams/en/method-no-budget.svg
 diagram_alt: Structure diagram for Your Budget Is Zero.
-diagram_caption: Watch "Reduce the script to one or two locations" and "Use available
-  light, existing rooms, a phone, or"; judge whether the symptom can be restated as
-  one observable sentence.
+diagram_caption: 'The diagram lays out Your Budget Is Zero as a working sequence: first, Reduce the script to one or two locations and one or two characters; next, Use available light, existing rooms, a phone, or borrowed gear.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,23 +39,22 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-no-budget-core">
-  <img src="/images/diagrams/en/method-no-budget.svg" alt="Structure diagram for Your Budget Is Zero.">
-  <figcaption>Watch "Reduce the script to one or two locations" and "Use available light, existing rooms, a phone, or"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-no-budget.svg" alt="Structure diagram for Your Budget Is Zero.">
+ <figcaption>The diagram lays out Your Budget Is Zero as a working sequence: first, Reduce the script to one or two locations and one or two characters; next, Use available light, existing rooms, a phone, or borrowed gear.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-budget-control-core">
-  <img src="/images/diagrams/en/deep-budget-control.svg" width="1280" height="720" alt="Comparison diagram of Your Budget Is Zero and Budget Control: Quote, Reserve, Overrun.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-budget-control/">Budget Control: Quote, Reserve, Overrun</a>: check whether Three gates of budget control Structure diagram: follow the orde, then verify Cut scale, not structure here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-budget-control.svg" width="1280" height="720" alt="Comparison diagram of Your Budget Is Zero and Budget Control: Quote, Reserve, Overrun.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/deep-budget-control/">Budget Control: Quote, Reserve, Overrun</a>: check whether Three gates of budget control Structure diagram: follow the orde, then verify Cut scale, not structure here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Spend on what the audience feels most: sound, actors, one key prop
+<p><strong>Cut scale, not structure; a simple film you can finish beats a better one you cannot.</strong></p>
 
-Conclusion:Cut scale, not structure; a simple film you can finish beats a better one you cannot.
+## With no budget, change scale, not standards
 
-<p><strong>With no budget, change scale, not standards</strong></p>
 <p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p>
 
 <p><strong>Zero-budget projects start with what you will not do</strong></p>
@@ -73,34 +70,28 @@ Conclusion:Cut scale, not structure; a simple film you can finish beats a better
 <ul><li>A commercial brand that says "show us the result, then we'll talk money." That is a spec pitch, not a collaboration.</li><li>A project that asks you to front location, gear or talent costs. Zero budget is not zero cost.</li><li>Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder.</li></ul>
 <p>If you do it, sign a one-page memo: who contributes what, where the film can be used, how credit reads, and when it ends. A zero-budget project still needs a delivery date, or it never ends.</p>
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Locations and characters are reduced to one or two" is not the main problem, start with "The film is finished with available light, existing rooms, a phone, or borrowed gear"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: Locations and characters are reduced to one or two. If check 2 (The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget.</p>
 
-<p><strong>When not to use</strong></p>
-<p>This page only covers "Your Budget Is Zero"; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## When not to use
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Cut crowds, night exteriors, and vehicles | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines |
-| Field conditions | Field practice: A commercial brand that says "show us the result, then we'll talk money | Do not hide behind "we will shoot it when we have money." Make a version you can deliver now. Boundary This page only covers "Your Budget Is Zero"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p>
+<ul><li>Do not hide behind "we will shoot it when we have money." Make a version you can deliver now. Boundary This page only covers "Your Budget Is Zero"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first</li></ul>
 
-## Do this
+## How to do it
 
-<p>Cut crowds, night exteriors, and vehicles. Rewrite with one room, two people, one prop.</p>
-
-<p>With zero budget, cut scale, not structure. A simple story you can finish beats a better story you cannot afford to shoot.</p><ol><li>Reduce the script to one or two locations and one or two characters.</li><li>Use available light, existing rooms, a phone, or borrowed gear.</li><li>Spend what is left on sound and a meal for the crew; finishing is the priority.</li></ol>
+<ol><li>Reduce the script to one or two locations and one or two characters.</li><li>Use available light, existing rooms, a phone, or borrowed gear.</li><li>Spend what is left on sound and a meal for the crew; finishing is the priority.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. A 0-yuan budget, 3 boundaries (no rented gear, no paid actors, no location shoot), a script cut to 1–2 scenes and 1–2 people, 1 key prop, and 1 spend on sound plus 1 meal.
+Set-up: A 0-yuan budget, 3 boundaries (no rented gear, no paid actors, no location shoot), a script cut to 1–2 scenes and 1–2 people, 1 key prop, and 1 spend on sound plus 1 meal.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -110,18 +101,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. A 0-yua
 | 4 | Spend the saved money on 1 sound pass and 1 meal | Sound is clear, 1 meal happens and the film is deliverable |
 | 5 | Close with a 1-page process record: timeline, risk sheet and final cut | All 3 showcase items exist and 0 projects stop half-shot |
 
-Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot finish. Cut back to 1–2 scenes and 1–2 people, keep 1 key prop and walk the process once more.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 0, 3, 1, 2, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Low cost is not roughness. | Reduce the script to one or two locations and one or two characters | Use available light, existing rooms, a phone, or borrowed gear. | Locations and characters are reduced to one or two. |
-| Do not hide behind "we will shoot it when we have money | Spend what is left on sound and a meal for the crew | Do not hide behind "we will shoot it when we have money | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
-| Cut scale | Spend on what the audience feels most: sound, actors, one key prop | This page only covers "Your Budget Is Zero"; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater | Sound is clean, the crew ate, and the film can be delivered |
+What goes wrong: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot finish. Cut back to 1–2 scenes and 1–2 people, keep 1 key prop and walk the process once more.
 
 ## Failure and fix
 
@@ -139,9 +119,8 @@ Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot fini
 
 ## Check
 
-<ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li><li>Apply the Your Budget Is Zero check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Your Budget Is Zero exercise so another person can repeat it.</li></ul>
+<ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Zero budget is not waiting for money. It is turning constraints into rules so the film works without gear.</p>
 ### Cut what you cannot afford
@@ -162,13 +141,10 @@ Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot fini
 </figure>
 
 <!-- SOURCES_START -->
-Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) sideways.
-
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no budget, change scale, not standards" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 <!-- SOURCES_END -->
-

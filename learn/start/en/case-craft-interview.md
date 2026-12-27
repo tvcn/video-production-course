@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-craft-interview
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: craft artisan interview (two cameras)"
 summary: "A teaching exercise, not a real interviewee record: two cameras, 90 minutes and eight questions — keeping audio, hand craft and dignity intact in a noisy workshop."
@@ -34,7 +34,7 @@ sources:
 - S-W3C
 source_kind: sourced
 ---
-<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise.</p>
+<p><strong>Worked example (simulated case):</strong> Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise.</p>
 
 <figure class="article-diagram" data-media-id="case-craft-interview-flow">
   <img src="/images/diagrams/en/case-craft-interview.svg" width="1280" height="720" alt="Teaching exercise: craft artisan interview (two cameras) teaching flow diagram">
@@ -86,9 +86,8 @@ Simulated scenario: a woodblock New Year print maker works in a 25-square-metre 
 - [ ] Each of the eight questions yields at least one concrete detail or date.
 - [ ] Obtain consent for the interviewee and works, and state the intended use.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -96,4 +95,3 @@ Simulated scenario: a woodblock New Year print maker works in a 25-square-metre 
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

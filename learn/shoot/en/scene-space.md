@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.production.scene-space
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Scene-Space Record: Measure People, Furniture, Entrances and Sightlines"
 summary: "Choose three audience messages, then measure people, furniture, entrances, sightlines and camera positions. Use clear widths, occlusion and eyelines to prove the space works instead of counting props."
@@ -41,12 +41,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="scene-space-core">
   <img src="/images/diagrams/en/scene-space.svg" width="1280" height="720" alt="Measured scene plan: a five-by-four-metre room marks the entrance, person, table, key props, two sightlines, camera and clearances">
-  <figcaption>Look at the coordinate origin at lower left and the five room markers: entrance, person, table, prop and camera share one ground coordinate system. Measure the clear route from person to entrance and walk both sightlines to test table occlusion; move furniture or camera accordingly rather than guessing during a take. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>People, furniture, entrance, sightlines and camera share one coordinate system. Measure clear paths and occlusion before arranging story information. Original TVCN diagram, not a location plan.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-scene-space-deep-check">
   <img src="/images/diagrams/en/shoot-scene-space-check-en.svg" width="1280" height="720" alt="Scene-Space Record: Measure People, Furniture, Entrances and three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write three audience messages in priority…; Set an origin at the room&#x27;s lower-left corner. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -91,7 +90,7 @@ The route from entrance to chair decides whether furniture can stay. Camera and 
 
 ## Worked example
 
-Conditions: this is a teaching setup, not a real room measurement. The room is 5.00 m × 4.00 m with origin (0,0) at lower left. A 0.90 m opening is centred on the south wall and swings inward. The table is 0.75 m high and the person's eye height is 1.60 m. The audience should see the person, then two cups, then notice a bedroom door.
+Set-up: this is a teaching setup, not a real room measurement. The room is 5.00 m × 4.00 m with origin (0,0) at lower left. A 0.90 m opening is centred on the south wall and swings inward. The table is 0.75 m high and the person's eye height is 1.60 m. The audience should see the person, then two cups, then notice a bedroom door.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -105,10 +104,7 @@ Conditions: this is a teaching setup, not a real room measurement. The room is 5
 
 Keep this layout but move one cup 0.10 m toward the table edge so it remains identifiable in a closer shot. If the person must pass between table and east wall, measure that clear width first and move the table if it is insufficient. If backing the camera up makes the door disappear behind a wall, change the camera position rather than adding props.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5.00, 4.00, 0, 0, 0.90, 0.75 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -164,11 +160,10 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Reference checked 2026-12-16. Covers work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-ngo-annual-report
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：公益机构年报片（同意与伦理）"
 summary: "教学演练，非真实受益人案例：4 场采访、2 天拍摄、6 项同意书，练习在公益传播中避免苦难奇观，让受益人保有表达边界。"
@@ -88,9 +88,8 @@ source_kind: sourced
 - [ ] 所有项目数字标注统计周期与来源。
 - [ ] 背景音乐和旧素材均有可用授权。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -98,4 +97,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

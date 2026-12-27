@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.camera-move
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Camera Movement: Ask Why Before How"
 summary: "Turn camera movement into a verifiable change in information or emotion: choose follow, reveal or pressure, plan the start and stop, compare a locked-off version, and keep a shot record."
@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/camera-move.svg
 diagram_alt: "Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop."
-diagram_caption: "Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off."
+diagram_caption: 'Read this Camera Movement: Ask Why Before How diagram from start to finish: Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -37,13 +37,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="camera-move-core">
-  <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop.">
-  <figcaption>Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off. Original TVCN explanatory diagram, not a set photograph.</figcaption>
+ <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop.">
+ <figcaption>Read this Camera Movement: Ask Why Before How diagram from start to finish: Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-camera-move-deep-check">
-  <img src="/images/diagrams/en/shoot-camera-move-check-en.svg" width="1280" height="720" alt="Camera Movement: Ask Why Before How three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the task in two columns; Choose one primary move. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/shoot-camera-move-check-en.svg" width="1280" height="720" alt="Camera Movement: Ask Why Before How three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -87,7 +86,7 @@ Keep the final composition long enough for the audience to read the new informat
 
 ## Worked example
 
-Conditions: a workflow calculation written by TVCN, not a client project or equipment test. Assume a six-second corridor reveal at 24 fps, totaling 144 frames. At the start the camera sees only a door gap and a hand; at the end it sees evidence on a table. The path is about 1.2 m, the route is clear and delivery is 16:9.
+Set-up: a workflow calculation written by TVCN, not a client project or equipment test. Assume a six-second corridor reveal at 24 fps, totaling 144 frames. At the start the camera sees only a door gap and a hand; at the end it sees evidence on a table. The path is about 1.2 m, the route is clear and delivery is 16:9.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -100,7 +99,7 @@ Conditions: a workflow calculation written by TVCN, not a client project or equi
 
 Final decision: keep the moving version if it reveals the evidence without losing the hand action and the stop remains readable. If the locked-off end already explains the information more clearly, remove the move. If the path cannot be repeated safely, use two locked-off shots. The frame counts and speed are demonstration budgets; recalculate them for the action, equipment and actual frames.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,14 +153,7 @@ The template covers movement purpose, start and end composition, frame budget, p
 
 This method applies when a path can be rehearsed and a complete action can be repeated. Unrepeatable events, hazardous action and changing crowds need a separate safety and coverage plan; do not force a complex move merely to use this checklist.
 
-> Intent split: this page covers movement purpose, path, timing and stopping. Read [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) first for the cluster-level movement method, then return here.
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why Before How checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers movement purpose, path, timing and stopping. Read [Stabilizer: Walk Like You Mean It](https://learn.tvcn.org/en/article/stabilizer/) first for the cluster-level movement method, then return here.
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp" alt="Licensed stock context photo related to Camera Movement: Ask Why Before How (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -174,11 +166,10 @@ Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Reference checked 2026-12-16. Covers work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

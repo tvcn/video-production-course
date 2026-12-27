@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.deep-course-video
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Course Video: Make Them Learn, Not Just Finish'
 summary: 'A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.'
 slug: deep-course-video
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-course-video/
 status: published
 diagram: /images/diagrams/en/deep-course-video.svg
 diagram_alt: 'Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.'
-diagram_caption: 'Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.'
+diagram_caption: 'This figure maps Course Video: Make Them Learn, Not Just Finish in order — Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes; then Demonstrate first: the first thirty seconds show the result done right; then explain why.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,48 +38,39 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-course-video-core">
-  <img src="/images/diagrams/en/deep-course-video.svg" alt="Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.">
-  <figcaption>Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.</figcaption>
+ <img src="/images/diagrams/en/deep-course-video.svg" alt="Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.">
+ <figcaption>This figure maps Course Video: Make Them Learn, Not Just Finish in order — Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes; then Demonstrate first: the first thirty seconds show the result done right; then explain why.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="vertical-drama-core">
-  <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="Comparison diagram of Course Video: Make Them Learn, Not Just Finish and Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a>: check whether The vertical frame at left places the face in the upper third an, then verify A course video is not a spoken textbook here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="Comparison diagram of Course Video: Make Them Learn, Not Just Finish and Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a>: check whether The vertical frame at left places the face in the upper third an, then verify A course video is not a spoken textbook here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing
+<p><strong>A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.</strong></p>
 
-Conclusion:A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know "protect the highlights" but do not know which button on their camera shows the waveform.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Doable goal:</strong> "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red".</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes.</li><li>Demonstrate first: the first thirty seconds show the result done right; then explain why.</li><li>One action per lesson: exposure, sound and composition stay separate; do not pack three new concepts into one lesson.</li><li>Put practice inside: at the key moment, a caption says "pause and do it once", with three checkpoints.</li><li>Give a check: a three-line table where the learner marks done, not done or stuck; the next lesson starts from stuck.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each |
-| Field conditions | Field practice: Doable goal: "understand exposure" cannot be checked | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each.</p>
 
-## Do this
-
-Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can
-
 ## Worked example
 
-Conditions: a composite drill of a 5-lesson photography course at 12 minutes each, not a client case. Lesson 1 is exposure: the learner opens the waveform on their own camera and adjusts 1 stop within 10 minutes; a 30-second opening demo, 3 checkpoints and a 3-row acceptance sheet.
+Set-up: a composite drill of a 5-lesson photography course at 12 minutes each, not a client case. Lesson 1 is exposure: the learner opens the waveform on their own camera and adjusts 1 stop within 10 minutes; a 30-second opening demo, 3 checkpoints and a 3-row acceptance sheet.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -89,19 +80,8 @@ Conditions: a composite drill of a 5-lesson photography course at 12 minutes eac
 | 4 | Add a "pause and do it once" prompt with 3 checkpoints | 3 checkpoints each hold 1 judgeable action and the learner does 1 |
 | 5 | Learner fills 3 rows: done / not done / where stuck | 3 rows are filled the same day and the next lesson starts where they stuck |
 
-Failure contrast: if step 1 says "understand exposure," the learner still cannot name the button after watching. Rewrite it as the 1 action of opening the waveform and adjusting 1 stop, then verify with 3 rows; do not prove teaching with slide counts.
+What goes wrong: if step 1 says "understand exposure," the learner still cannot name the button after watching. Rewrite it as the 1 action of opening the waveform and adjusting 1 stop, then verify with 3 rows; do not prove teaching with slide counts.
 Final decision: a doable goal, in-video practice and judgeable acceptance in 3 checks; if any fails, stop and redo that item instead of lecturing all 5 lessons and assigning homework.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 12, 1, 1, 10, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This structure suits skill courses: camera, editing, sound, software. | Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can | Practice inside the video: does the video ask the learner to pause and do it once | Every learner can state the doable goal of the lesson. |
-| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red" | Reading slides: the teacher finishes the deck, the learner copies the concepts, nobody does anything once | The video contains at least one pause-and-practice moment, and the learner actually does it |
-| A course video is not a spoken textbook. | A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing | No error demo: only the right answer is shown, so the learner cannot locate a fault on their own device | The learner can judge pass or fail without asking the teacher |
 
 ## Failure and fix
 
@@ -113,11 +93,10 @@ Final decision: a doable goal, in-video practice and judgeable acceptance in 3 c
 
 ## Check
 
-<ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li><li>Apply the Course Video: Make Them Learn, Not Just Finish check to one new case and write down the evidence.</li></ul>
+<ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Course Video in two different conditions, then gives a counterexample and a reusable model. For Course Video, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: self-paced online
 <p>Self-paced online has no teacher nearby, so the course must design the environment too. Assume the most common camera, software and version; give both menu path and shortcut for every operation to survive version differences. The exercise must fit in ten minutes and cannot require a set, an actor or a location.</p><p>Online courses overestimate hand skill: the teacher thinks "open the waveform" is obvious; the learner cannot find it. Keep the finger or cursor on the button for two seconds and put the button name in the subtitle; do not sweep through menus.</p>
 ### Condition B: in-person workshop
@@ -139,12 +118,9 @@ Final decision: a doable goal, in-video practice and judgeable acceptance in 3 c
 </figure>
 
 <!-- SOURCES_START -->
-Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [Live & Podcast Structure: Six Beats](https://formats.tvcn.org/en/article/live-podcast-structure/) sideways.
+## References and further reading
 
-## Further reading
-
-- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
-- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

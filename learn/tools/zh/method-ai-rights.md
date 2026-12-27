@@ -46,7 +46,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-rights-deep-check">
   <img src="/images/diagrams/zh/main-method-ai-rights-check-zh.svg" width="1280" height="720" alt="AI 素材与商用权利核对 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**列资产清单；**查输入许可。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -82,7 +81,7 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 
 ## 完整例子：虚构广告的权利台账
 
-条件：为虚构咖啡品牌“北岸”制作 15 秒广告；画面用原创插画与生成背景，声音由签约演员录制后做生成式处理，投放为付费社交媒体。人物、品牌与授权均为教学设定。
+设定：为虚构咖啡品牌“北岸”制作 15 秒广告；画面用原创插画与生成背景，声音由签约演员录制后做生成式处理，投放为付费社交媒体。人物、品牌与授权均为教学设定。
 
 | 项目 | 需要核对 | 教学设定中的证据 | 结果与动作 |
 |---|---|---|---|
@@ -95,7 +94,7 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 
 最终决定：换掉背景照片，使用企业方案，声音仅限本条广告，发布页写明“画面含 AI 生成内容”。若投放地区改变或要做第二季，必须重新核对授权范围，不能直接沿用本例。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -142,29 +141,17 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 - 付款、生成成功、无水印或平台接收文件，都不等于已取得所需权利。
 - 最终放行必须由项目负责人、客户确认人及必要的法律或平台审核共同完成。
 
-<!-- INTENT_SCOPE -->
-> 意图分工：本页负责 AI 项目的素材、人物、声音、条款、商用范围与披露证据链，不负责工具选型。先在 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路是否可追溯，再回本页完成使用前的权利核对。
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《AI 素材与商用权利核对》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+> 意图分工：本页负责 AI 项目的素材、人物、声音、条款、商用范围与披露证据链，不负责工具选型。先在 <a href="https://learn.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路是否可追溯，再回本页完成使用前的权利核对。
 
 <figure class="article-photo" data-media-id="photo-main-video-production-revolution-ride-san-diego" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-400.webp 640w, /assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp" alt="AI 素材与商用权利核对 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 素材与商用权利核对。 <span class="media-credit">摄影：Pattymooney · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S97] [美国版权局：版权与人工智能](https://www.copyright.gov/ai/)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

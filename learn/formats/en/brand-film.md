@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: formats.brand.brand-film
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Brand Film: Make Them Believe One Sentence"
 summary: "Turn a brand stance into an arguable sentence, then prove it through human action, visible results and a rights-cleared evidence chain; the 90-second teaching example invents no client outcomes."
@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/brand-film.svg
 diagram_alt: "Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence."
-diagram_caption: "Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans."
+diagram_caption: 'Follow the arrows for Brand Film: Make Them Believe One Sentence: begin with Write the stance and objection. State what the brand chooses to stand by, then write who might disagree; move on to Convert the stance into action. List what the person does extra, refuses or gives up.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,27 +41,27 @@ content_type: practical-guide
 
 ## Production route
 
-Follow these six stages to take "Brand Film: Make Them Believe One Sentence" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Brand Film: Make Them Believe One Sentence" from idea to a deliverable file. At each stage for Brand Film, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Brand Film: Make Them Believe One Sentence](https://learn.tvcn.org/en/article/brand-film/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Brand Film Template: Stance, Evidence, Landing](https://learn.tvcn.org/en/article/brand-film-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 ## Diagram
 
 <figure class="article-diagram" data-media-id="brand-film-core">
-  <img src="/images/diagrams/en/brand-film.svg" width="1280" height="720" alt="Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence.">
-  <figcaption>Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans. Original TVCN process diagram, not a client film or factory record.</figcaption>
+ <img src="/images/diagrams/en/brand-film.svg" width="1280" height="720" alt="Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence.">
+ <figcaption>Follow the arrows for Brand Film: Make Them Believe One Sentence: begin with Write the stance and objection. State what the brand chooses to stand by, then write who might disagree; move on to Convert the stance into action. List what the person does extra, refuses or gives up.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="product-ad-core">
-  <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="Comparison diagram of Brand Film: Make Them Believe One Sentence and Product Ad: Build 15 Seconds from Problem, Proof and One Action.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/product-ad/">Product Ad: Build 15 Seconds from Problem, Proof and One Action</a>: check whether The upper timeline allocates 3 seconds to problem, then verify Turn a brand stance into an arguable sentence here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="Comparison diagram of Brand Film: Make Them Believe One Sentence and Product Ad: Build 15 Seconds from Problem, Proof and One Action.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/product-ad/">Product Ad: Build 15 Seconds from Problem, Proof and One Action</a>: check whether The upper timeline allocates 3 seconds to problem, then verify Turn a brand stance into an arguable sentence here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -103,7 +103,7 @@ Follow these six stages to take "Brand Film: Make Them Believe One Sentence" fro
 
 <h2>Worked example: a 90-second repair-brand film</h2>
 
-Conditions: a fictional brand, Renew Wood, with the stance "repair what can be repaired; be clear when it cannot." 1 repairer, 1 bench and 2 shoot days, targeting 90 seconds with no narration. The object is 1 wooden chair; results show restored structure and continued use, not lifespan, environmental or satisfaction claims.
+Set-up: a fictional brand, Renew Wood, with the stance "repair what can be repaired; be clear when it cannot." 1 repairer, 1 bench and 2 shoot days, targeting 90 seconds with no narration. The object is 1 wooden chair; results show restored structure and continued use, not lifespan, environmental or satisfaction claims.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -114,7 +114,7 @@ Conditions: a fictional brand, Renew Wood, with the stance "repair what can be r
 | 5 | Verify result 01:10-01:24: recheck the joint and sit on the chair | 14 seconds hold 1 sit test with only visible states |
 | 6 | Return to the person 01:24-01:30: put the chair back, continue work, then 2-second end card | 6 seconds plus a 2-second card; 12+16+20+22+14+6=90 seconds |
 
-Failure contrast: if step 4 keeps the product centred with close-ups cutting the action, the product became the protagonist. Delete staged shots and let the product enter 1 real use during repair or handover; do not prove the stance with logo duration.
+What goes wrong: if step 4 keeps the product centred with close-ups cutting the action, the product became the protagonist. Delete staged shots and let the product enter 1 real use during repair or handover; do not prove the stance with logo duration.
 Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each has 1 nameable piece of evidence and no quantified claim; reshoot any beat that carries only a subtitle statement.
 
 <h2>Decision table</h2>
@@ -156,7 +156,6 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 <p><a href="../../../assets/templates/brand-film-record.en.md" download>Download the brand-film stance and evidence record (Markdown)</a></p>
 
 <h2>Boundary</h2>
-<ul>
 <li>The 90-second runtime, two shoot days and every action are fictional calculations, not proof of an optimal brand-film duration or budget.</li>
 <li>Repairability describes a choice in the example, not a durability, environmental, safety or commercial-effect promise. Actual claims need brand and compliance approval.</li>
 <li>No real client spend, return, satisfaction or playback data is reported and no audience test is claimed.</li>
@@ -181,13 +180,9 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) sideways.
+## References and further reading
 
-<h2>References and further reading</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.</li>
-<li>[S42] <a href="https://www.khanacademy.org/partner-content/pixar">Pixar in a Box: Storytelling</a> — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices; not a source for brand strategy, pricing or marketing performance.</li>
-</ul>
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices; not a source for brand strategy, pricing or marketing performance. References and further reading
 
 <!-- SOURCES_END -->
-

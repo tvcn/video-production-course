@@ -40,16 +40,16 @@ content_type: practical-guide
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「品牌片：先让人相信一句话」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「品牌片：先让人相信一句话」从想法做成可交付文件。按六个阶段推进「品牌片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [品牌片：先让人相信一句话](https://learn.tvcn.org/article/brand-film/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [品牌片模板：主张、证据、落点](https://learn.tvcn.org/article/brand-film-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -57,12 +57,12 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 <figure class="article-diagram" data-media-id="brand-film-core">
   <img src="/images/diagrams/zh/brand-film.svg" width="1280" height="720" alt="品牌片证据链：主张经过可拍性、人物动作、阻力与代价、产品证据、结果核验和权利检查，最后落到一个动作；任何一环缺失就退回重写或补证。">
-  <figcaption>看顶部从主张到证据的五个环节，再看底部三个退出条件；主张不能变成动作、结果没有来源或权利不清时，不加口号掩盖，而是回到对应环节。图中为 TVCN 原创流程示意，不是客户成片或实际工厂记录。</figcaption>
+  <figcaption>看顶部从主张到证据的五个环节，再看底部三个退出条件；主张不能变成动作、结果没有来源或权利不清时，不加口号掩盖，而是回到对应环节。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="product-ad-core">
   <img src="/images/diagrams/zh/product-ad.svg" width="1280" height="720" alt="品牌片：先让人相信一句话与产品广告：把15秒做成问题、证据和一个动作的对照示意图。">
-  <figcaption>对照<a href="https://formats.tvcn.org/article/product-ad/">产品广告：把15秒做成问题、证据和一个动作</a>：看“上方15秒时间线分为3秒问题、7秒演示、3秒结果和2秒行动”，再回本页核“把品牌主张写成可被反对的一句话，再用人物动作、可见结果和权利清楚的证据链证明”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/product-ad/">产品广告：把15秒做成问题、证据和一个动作</a>：看“上方15秒时间线分为3秒问题、7秒演示、3秒结果和2秒行动”，再回本页核“把品牌主张写成可被反对的一句话，再用人物动作、可见结果和权利清楚的证据链证明”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -104,7 +104,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 <h2>完整例子：90 秒手工维修品牌片</h2>
 
-条件：虚构品牌“续木”，主张“能修的先修，修不好也说明白”。1 位维修师、1 张工作台、2 个拍摄日，目标 90 秒无旁白；产品是 1 把待修木椅，只展示结构恢复与继续使用，不宣称寿命、环保或满意。
+设定：虚构品牌“续木”，主张“能修的先修，修不好也说明白”。1 位维修师、1 张工作台、2 个拍摄日，目标 90 秒无旁白；产品是 1 把待修木椅，只展示结构恢复与继续使用，不宣称寿命、环保或满意。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -160,7 +160,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 <p><a href="../../assets/templates/brand-film-record.zh.md" download>下载品牌片主张与证据记录表（Markdown）</a></p>
 
 <h2>边界</h2>
-<ul>
 <li>90 秒、两个拍摄日和全部动作均为虚构演算，不证明品牌片的最优时长或预算。</li>
 <li>“能修”只描述例中的工作选择，不构成耐用、环保、安全或商业效果承诺；实际主张必须由品牌与合规人员确认。</li>
 <li>本文没有真实客户投入、回报、满意度或播放数据，也不声称做过观众实测。</li>
@@ -185,13 +184,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)。
+## 参考与延伸阅读
 
-<h2>参考与延伸阅读</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、利益冲突和伤害等编辑原则；不是广告合规意见，也不证明本文的品牌片结构或案例有效。</li>
-<li>[S42] <a href="https://www.khanacademy.org/partner-content/pixar">Pixar in a Box：叙事课程</a> — 2026-11-28 访问。用于理解人物目标、阻碍和选择等叙事概念；不是品牌策略、报价或营销效果来源。</li>
-</ul>
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、利益冲突和伤害等编辑原则；不是广告合规意见，也不证明本文的品牌片结构或案例有效。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于理解人物目标、阻碍和选择等叙事概念；不是品牌策略、报价或营销效果来源。 参考与延伸阅读
 
 <!-- SOURCES_END -->
-

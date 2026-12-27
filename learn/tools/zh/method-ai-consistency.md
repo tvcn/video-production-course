@@ -46,7 +46,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-consistency-deep-check">
   <img src="/images/diagrams/zh/main-method-ai-consistency-check-zh.svg" width="1280" height="720" alt="AI 角色与镜头一致性 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**列镜头依赖；**做角色母版。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -82,7 +81,7 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 
 ## 完整例子：六镜短片的对照记录
 
-条件：原创虚构人物“阿岚”穿深蓝外套，右脸颊有一颗小痣，手持缺口朝右的红色搪瓷杯；单一室内场景，主光从左前侧照入，参考焦段 50mm，目标镜头六条、总长 24 秒。所有数值均为教学设定。
+设定：原创虚构人物“阿岚”穿深蓝外套，右脸颊有一颗小痣，手持缺口朝右的红色搪瓷杯；单一室内场景，主光从左前侧照入，参考焦段 50mm，目标镜头六条、总长 24 秒。所有数值均为教学设定。
 
 | 镜头 | 参考锁定 | 唯一变化 | 对照方法 | 结果与决定 |
 |---|---|---|---|---|
@@ -95,10 +94,7 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 
 最终采用 S01、S02、S04、S06，S03 改短动作，S05 缩短路径。若焦段必须从 50mm 改为 35mm，应重新建立脸型与空间基准，而不是直接沿用特写结论。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5、24、1、5、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -145,25 +141,17 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 - 种子、提示词和参考图相同仍可能产生差异，连续镜头必须保留人工复核。
 - 最终验收以实际输出文件、目标播放尺寸和项目分镜为准，不用单张漂亮样片代替全序列检查。
 
-<!-- INTENT_SCOPE -->
-> 意图分工：本页只解决角色、场景、道具、光线和镜头的参考锁定与回归检查。先在 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断工具链是否可追溯，再回本页处理单镜与连续镜头的一致性。
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页只解决角色、场景、道具、光线和镜头的参考锁定与回归检查。先在 <a href="https://learn.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断工具链是否可追溯，再回本页处理单镜与连续镜头的一致性。
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-17" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-17-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-17-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-17-800.webp" alt="AI 角色与镜头一致性 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 角色与镜头一致性。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [美国版权局：版权与人工智能](https://www.copyright.gov/ai/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

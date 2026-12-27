@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="shot-size-core">
   <img src="/images/diagrams/zh/shot-size.svg" width="1280" height="720" alt="景别决策图：同一人物信息任务对应五种画幅裁切，右侧用人物画幅占比、屏幕尺寸和观看距离说明信息可读性">
-  <figcaption>看左侧五幅裁切：每幅图上方写着观众必须获得的信息，远景保留门与路，特写只保留眼神。再看右侧的占比与观看条件，据此退后或前进、换画幅或改信息量，并在目标屏幕尺寸验证；不要只看“特写”这个名称。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先选要传达的信息，再检查画幅裁切与观看条件，最后才给景别命名。TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-shot-size-deep-check">
   <img src="/images/diagrams/zh/shoot-shot-size-check-zh.svg" width="1280" height="720" alt="景别记录：让信息、画幅裁切和观看距离一起成立 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：用一句话写信息任务；列出必须完整入画的边界。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -54,9 +53,7 @@ content_type: practical-guide
 
 用同一套构图做裁切实验：分别检查人物高度占比、手部是否入画、环境参照是否保留，以及字幕和平台裁切是否破坏信息。最后在目标屏幕尺寸和目标观看距离回放；手机上的特写可能读不清眼神，大银幕的远景也可能让人物过小。
 
-> 意图分工：本页负责景别选择、画幅裁切与观看距离的可执行细节；同集群先读 <a href="https://shoot.tvcn.org/article/camera-height/">机位高度记录：先量眼高，再决定偏移</a> 建立机位高度与人物视角关系的总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
+> 意图分工：本页负责景别选择、画幅裁切与观看距离的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/camera-height/">机位高度记录：先量眼高，再决定偏移</a> 建立机位高度与人物视角关系的总判断，再回到本页。
 
 ## 适用条件
 
@@ -94,7 +91,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学设定，不是设备实测。人物身高 1.70 m，双手垂在身体两侧；录制画幅 16:9，画面高 1080 像素。任务是让观众看见人物、门以及他握钥匙的右手。目标观看条件为 6 英寸手机竖屏，观众距屏约 40 cm；假设关键眼神在预览中已难以辨认，必须先保动作。
+设定：以下为教学设定，不是设备实测。人物身高 1.70 m，双手垂在身体两侧；录制画幅 16:9，画面高 1080 像素。任务是让观众看见人物、门以及他握钥匙的右手。目标观看条件为 6 英寸手机竖屏，观众距屏约 40 cm；假设关键眼神在预览中已难以辨认，必须先保动作。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -109,10 +106,7 @@ content_type: practical-guide
 
 最终选择较松的腰部以上构图，而不是最大特写。它让人物约占画面高度 55%，同时保住门和右手；若交付不要求竖屏，可重新评估较紧版本。若任务改为“只让观众读眼神”，才考虑特写，并删除同屏门与手的任务。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1.70、16、9、1080、6、40 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -158,14 +152,6 @@ content_type: practical-guide
 - 本文所有像素、比例和观看距离均为教学设定，没有指定摄影机、镜头或显示设备实测。
 - 最终以交付画幅在目标屏幕与观看距离下的可读性、动作完整性和前后镜头衔接验收；名称不保证观众感受。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《景别记录：让信息、画幅裁切和观看距离一起成立》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp" alt="景别记录：让信息、画幅裁切和观看距离一起成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -176,16 +162,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Martin Kraft · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。官方入口登记于 2026-12-16。用于核对核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。官方入口登记于 2026-12-16。用于核对核对英国无人机飞行与隐私边界；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。用于核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。参考资料核对日期：2026-12-16。用于核对英国无人机飞行与隐私边界；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
 <!-- SOURCES_END -->
-

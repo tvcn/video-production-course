@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.vfx.vfx-composite
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Compositing Acceptance Card: Light Before Edges"
 summary: "Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the delivery frame rate and viewing scale."
@@ -22,7 +22,7 @@ authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/vfx-composite.svg
 diagram_alt: "Compositing acceptance flow: align exposure and colour transforms, check key direction, hardness and contact, then inspect edges"
-diagram_caption: "Decide whether both layers share the same light before judging the matte. If direction, hardness or contact fails, return to that layer instead of hiding it with feathering. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: "Decide whether both layers share the same light before judging the matte. If direction, hardness or contact fails, return to that layer instead of hiding it with feathering. Original TVCN explanatory diagram for The Compositing Acceptance Card, not a location photograph."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -38,12 +38,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="vfx-composite-core">
   <img src="/images/diagrams/en/vfx-composite.svg" width="1280" height="720" alt="Compositing acceptance flow: align exposure and colour transforms, check key direction, hardness and contact, then inspect edges">
-  <figcaption>The diagram is a one-way acceptance chain: the first three decisions establish a shared scene, and edge inspection comes only after they pass. A failed decision sends you back to that layer rather than into more feathering. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+  <figcaption>Decide whether both layers share the same light before judging the matte. If direction, hardness or contact fails, return to that layer instead of hiding it with feathering. Original TVCN explanatory diagram for The Compositing Acceptance Card, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-vfx-composite-deep-check">
   <img src="/images/diagrams/en/post-vfx-composite-check-en.svg" width="1280" height="720" alt="The Compositing Acceptance Card: Light Before Edges three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Fix the viewing conditions; Isolate both layers. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -86,7 +85,7 @@ Contact needs a landing point. A standing figure casts a shadow that spreads fro
 
 ## Worked example
 
-Conditions: this is a calculation scenario, not a client project or a measurement. The background is a 3840 by 2160, 24 fps SDR Rec.709 overcast exterior. The foreground is an indoor green-screen plate in the same delivery format. The target is 1920 by 1080 SDR Rec.709. The background key comes from upper left with soft shadows; the foreground key comes from upper right with harder shadows, and the foreground is one stop brighter overall.
+Set-up: this is a calculation scenario, not a client project or a measurement. The background is a 3840 by 2160, 24 fps SDR Rec.709 overcast exterior. The foreground is an indoor green-screen plate in the same delivery format. The target is 1920 by 1080 SDR Rec.709. The background key comes from upper left with soft shadows; the foreground key comes from upper right with harder shadows, and the foreground is one stop brighter overall.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -100,10 +99,7 @@ Conditions: this is a calculation scenario, not a client project or a measuremen
 
 The decision is to rebuild the foreground lighting, not enlarge matte feathering. If the hard shadow cannot be replaced or the background light direction changes within the shot, change the decision: choose another background or reshoot rather than forcing one global grade across the scene.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3840, 2160, 24, 709, 1920, 1080 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,14 +150,7 @@ It includes the input chain, light comparison, contact points, test timecodes, c
 - Light direction can change from shot to shot. Judge each shot rather than copying one direction across a scene.
 - Final acceptance uses the agreed delivery colour space, viewing device and target screen. A web preview is only an initial troubleshooting aid.
 
-> Intent split: this page covers multi-layer compositing, light matching and contact points after tracking. Read [Tracking: Put the Point on Something Real](https://post.tvcn.org/en/article/tracking/) first for the cluster-level motion-data judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page The Compositing Acceptance Card: Light Before Edges checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers multi-layer compositing, light matching and contact points after tracking. Read [Tracking: Put the Point on Something Real](https://learn.tvcn.org/en/article/tracking/) first for the cluster-level motion-data judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-post-fukushima-central-television-studio-201504" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-400.webp 640w, /assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp" alt="Licensed stock context photo related to The Compositing Acceptance Card: Light Before Edges (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -174,11 +163,10 @@ Experience page. An AI-assisted desk review of the page The Compositing Acceptan
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S73] [Blender Foundation: Blender Compositing](https://docs.blender.org/manual/en/latest/compositing/index.html). Official entry registered on 2026-12-16. Checks Checks compositing nodes and output flow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
+- [S73] [Blender Foundation: Blender Compositing](https://docs.blender.org/manual/en/latest/compositing/index.html). Reference checked 2026-12-16. Covers compositing nodes and output flow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S110] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

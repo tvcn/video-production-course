@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.vlog.vlog-template
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Vlog Template: Go, Meet, Change'
 summary: Go, meet, change. The change can be small, but it must happen.
 slug: vlog-template
@@ -16,9 +16,7 @@ canonical_path: /en/article/vlog-template/
 status: published
 diagram: /images/diagrams/en/vlog-template.svg
 diagram_alt: 'Structure diagram for Vlog Template: Go, Meet, Change.'
-diagram_caption: Watch "Open with the reason for departure." and "Capture the person
-  or event encountered, letting surprise"; judge whether the reason given in the first
-  three seconds still holds at the end.
+diagram_caption: 'Read this Vlog Template: Go, Meet, Change diagram from start to finish: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,87 +35,52 @@ sources:
 - S14
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>A vlog template runs departure, encounter, change; the change can be small but must happen.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="vlog-template-core">
-  <img src="/images/diagrams/en/vlog-template.svg" alt="Structure diagram for Vlog Template: Go, Meet, Change.">
-  <figcaption>Watch "Open with the reason for departure." and "Capture the person or event encountered, letting surprise"; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+ <img src="/images/diagrams/en/vlog-template.svg" alt="Structure diagram for Vlog Template: Go, Meet, Change.">
+ <figcaption>Read this Vlog Template: Go, Meet, Change diagram from start to finish: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-vlog-template-deep-check">
-  <img src="/images/diagrams/en/formats-vlog-template-check-en.svg" width="1280" height="720" alt="Vlog Template: Go, Meet, Change three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Open with the reason for departure; Capture the person or event encountered. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/formats-vlog-template-check-en.svg" width="1280" height="720" alt="Vlog Template: Go, Meet, Change three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Reason: why this place, this time? One line.
+<p><strong>Go, meet, change. The change can be small, but it must happen.</strong></p>
+<p>Reason: why this place, this time? One line.</p>
 
-Conclusion:Go, meet, change. The change can be small, but it must happen.
+## A usable 60-second segment table
 
-<p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One "why I came" line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div>
 
-<p><strong>Fill three lines before rolling</strong></p>
+## Fill three lines before rolling
+
 <ul><li><strong>Reason:</strong> why this place, this time? One line.</li><li><strong>Unexpected:</strong> what might happen today? Write two options; do not force them.</li><li><strong>Change:</strong> what will the person do differently at the end?</li></ul>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Reason to go, someone or something met, one small change | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Reason: why this place, this time | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+<ul><li>Best for 60-second to 3-minute personal records, travel sketches and visit pieces; it does not replace a full documentary argument or an interview outline.</li><li>Start from a real outing and let the unexpected happen. If every turn is staged to a script, viewers will read it as acting.</li><li>The change has to land as visible action, such as sitting down to eat, turning back or handing something over. A voiceover saying "I learned something" is not a change.</li><li>Clear likeness, location and music permissions before filming faces, indoor spaces or using background music (see the licence guides on the resources site); this page covers structure only.</li></ul>
 
-## Do this
+## How to do it
 
-<p>Reason to go, someone or something met, one small change. The change can be deciding to stay for a meal.</p>
-
-<ol><li>Open with the reason for departure.</li><li>Capture the person or event encountered, letting surprise in.</li><li>Land on a small change, such as deciding to stay for a meal.</li></ol>
+<ol><li>Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots.</li><li>Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.</li><li>Land on a small change, such as deciding to stay for a meal, and prove it through action and a shift in space rather than a closing reflection.</li></ol>
 
 ## Worked example
 
-Conditions: change.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Reason: why this place, this time? One line | The opening states why the trip happens before scenery. |
-| 2 | Unexpected: what might happen today? Write two options; do not force them | The middle includes an unplanned person or event. |
-| 3 | Change: what will the person do differently at the end? | The ending shows a visible small change without voiceover finishing it |
-
-Recompute: a vlog in 60 seconds runs 3 sections (depart, encounter, change), gives the reason to go in the first 10 seconds, keeps 1 unplanned event in the middle, and lands 1 visible small change in the last 10 seconds.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| An aerial landscape opens the vlog and the reason for the trip is missing | Open with one line: why this place, this time | Start on the person already moving, with ambience under the line | The first five seconds state a reason, not a skyline |
-| The middle follows the plan only and nobody unexpected appears | Leave room for a real encounter: a question, a purchase or a refusal | Keep the unexpected sync sound in the cut | A named person or event enters between twenty and forty seconds |
-| Voice-over announces the change but the picture stays the same | End on a visible small decision, such as staying for a meal | Use the return action as the closing beat | The change happens on screen and no narrator finishes it |
-
-## Failure and fix
-
-<p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening states why the trip happens before scenery"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The middle includes an unplanned person or event enters"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "An aerial landscape opens the vlog and the reason for the trip is missing", with "Open with one line: why this place, this time" as the first action and "The first five seconds state a reason, not a skyline" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with the reason for departure.". If any of the three items does not match, return to step one and write down why.
+<p>Illustrative 60-second exercise, not a field test: a shooter visits a neighborhood morning market to film breakfast stalls and runs into a brief shower.</p>
+<ul><li>0–5s: walk into the alley carrying a cloth bag and say one line, "I want to see what this market looks like at six"; no drone shot first.</li><li>5–20s: pay for breakfast and keep the change and griddle sound; cover the beat with one medium shot plus a close-up of hands.</li><li>20–40s: the vendor drags a table inward; the shooter puts down the bag and helps lift the other end. Keep the unscripted exchange, with no narration over it.</li><li>40–55s: the shooter decides to sit and eat before leaving; cut from standing feet to sitting down with the bowl so the change reads as visible action.</li><li>55–60s: at the alley entrance, look back at the stall and say one line: "The rain stopped, and the table is still where it was."</li></ul>
+<p>Run the three checks below after export. If any check fails, return to the matching step and shoot it again; do not patch the gap with voiceover.</p>
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening states why the trip happens before scenery.</li><li><strong>2.</strong> The middle includes an unplanned person or event.</li><li><strong>3.</strong> The ending shows a visible small change without voiceover finishing it.</li></ul>
-
-<ul><li>The opening states why the trip happens before scenery.</li><li>The middle includes an unplanned person or event.</li><li>The ending shows a visible small change without voiceover finishing it.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Open with the reason for departure." and "Capture the person or event encountered, letting surprise", then answer: if one disappeared, would the film still hold?</p>
+| Check | Pass signal | Record |
+|---|---|---|
+| Opening reason | The first 5 seconds state why the trip happens, with a person or action before scenery. | Pass / fail, with date and timecode |
+| Middle surprise | An unplanned person or event enters between 20 and 40 seconds, with location sound kept. | Pass / fail, with date and timecode |
+| Ending change | A visible action changes between 40 and 60 seconds and voiceover does not sum it up. | Pass / fail, with date and timecode |
 
 ## Reusable output
 
@@ -134,13 +97,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Vlog Structure: Give the Place a Reason](https://formats.tvcn.org/en/article/vlog-structure/) sideways.
-
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

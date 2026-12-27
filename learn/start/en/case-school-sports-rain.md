@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-school-sports-rain
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: school sports day in rain (one camera)"
 summary: "A teaching exercise, not a real school record: one camera, two hours and nine shots — prioritising safety, story and gear in flat rain light and a busy field."
@@ -47,7 +47,7 @@ With one camera in rain, nine shots should form one emotional line: weather, sta
 
 ## Exercise setup and limits
 
-Simulated scenario: a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -91,9 +91,8 @@ Simulated scenario: a school athletics meet in steady drizzle with one camera, a
 - [ ] At least seven of nine shots usable and free of water drops.
 - [ ] Keep location sound and check the export on phone speakers.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -101,4 +100,3 @@ Simulated scenario: a school athletics meet in steady drizzle with one camera, a
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

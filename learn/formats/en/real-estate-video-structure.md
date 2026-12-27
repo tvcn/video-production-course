@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.real-estate.real-estate-video-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Real Estate & Space Structure: Six Beats'
 summary: Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.
 slug: real-estate-video-structure
@@ -36,7 +36,6 @@ related: [formats.real-estate.real-estate-video-template, formats.short-drama.sh
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="real-estate-video-structure-core">
@@ -47,48 +46,33 @@ content_type: practical-guide
 
 ## Start with the answer
 
-Task:Real-estate video is not a wide-angle building tour.
-
-Conclusion:Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.
+<p><strong>Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>
-<p>Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
+<p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
-<p><strong>Six beats: one job per beat</strong></p>
+## Six beats: one job per beat
+
 <p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Doorway problem</li><li>Spatial route</li><li>One function</li><li>One detail</li><li>Light/time</li><li>Leaving</li></ol>
 
-<p><strong>How to shoot it: six tasks</strong></p>
+## How to shoot it: six tasks
+
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Doorway: keys/shoes/parcel</li><li>Route: door to window in one move</li><li>Function: one action proves it (cook/storage)</li><li>Detail: hand/material/edge</li><li>Light: same room morning/evening</li><li>Leaving: lights off/door closes, one question left</li></ul>
 
-## Conditions
+## Field check
 
-Conditions: Real-estate video is not a wide-angle building tour.
-
-## Do this
-
-Doorway problem
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Doorway problem | Pass / fail, with date |
+| Check 2 | Spatial route | Pass / fail, with date |
+| Check 3 | One function | Pass / fail, with date |
+| Check 4 | One detail | Pass / fail, with date |
+| Check 5 | Light/time | Pass / fail, with date |
+| Check 6 | Leaving | Pass / fail, with date |
 
 ## Worked example
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Doorway problem | Each of six beats is one clear sentence. |
-| 2 | Spatial route | Beat one is a problem/action, not a logo. |
-| 3 | One function | At least one primary shot per beat. |
-| 4 | One detail | Result has before/after or third party. |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-Worked example: a 90 second listing film with 7 rooms gives 12.8 seconds per room; hold 3 seconds on the floor plan.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Real-estate video is not a wide-angle building tour. | Doorway problem | Spatial route | Each of six beats is one clear sentence. |
-| Real-estate video is not a wide-angle building tour. | One function | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
-| Real-estate video is not a wide-angle building tour. | Real-estate video is not a wide-angle building tour. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
+<p><strong>Teaching sample, not a real listing.</strong> A thirty-second rental walkthrough follows the six beats in order. Doorway: a hand hangs keys on a hook beside a pair of everyday shoes, so the viewer sees a life at the entrance rather than a building exterior. Route: one continuous move carries the camera from the door to the window, showing the kitchen and desk along the way so the layout can be understood without a floor plan. Function: the kettle switches on and steam rises while the camera holds on the counter — one action proves the kitchen works. Detail: a close-up shows the worn wooden handle on the cupboard, a lived-in detail that a wide shot would miss. Light and time: the window light changes across the counter as the afternoon passes, giving the room a readable orientation. Leaving: the same hand lifts the keys from the hook and the door closes. Run the field check against the six beats: doorway problem, spatial route, one function, one detail, light/time, and leaving — if any fails, return to the beat that owns it and fix the cause before sharing the cut.</p>
 
 ## Failure and fix
 
@@ -104,14 +88,7 @@ Worked example: a 90 second listing film with 7 rooms gives 12.8 seconds per roo
 
 <figure data-media-id="formats-real-estate-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-real-estate-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "Real-estate video is not a wide-angle building tour.", with "Doorway problem" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "1. Wide drone shot first: the viewer sees a building, not a resident. Replace beat one with a life problem at the door.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -128,12 +105,9 @@ The typical failure on this page is "1. Wide drone shot first: the viewer sees a
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Corporate Video Structure: Six Beats](https://formats.tvcn.org/en/article/corporate-video-structure/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

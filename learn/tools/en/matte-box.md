@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.matte-box
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Matte Box: Filters and Stray Light'
 summary: A matte box cuts stray light before holding filters; a cheap one can leak
-  and ruin the frame.
+ and ruin the frame.
 slug: matte-box
 aliases:
 - matte-box
@@ -17,9 +17,7 @@ canonical_path: /en/article/matte-box/
 status: published
 diagram: /images/diagrams/en/matte-box.svg
 diagram_alt: 'Structure diagram for Matte Box: Filters and Stray Light.'
-diagram_caption: Watch "Shoot black velvet in backlight and check the" and "Rotate
-  the filter and check for vignetting."; judge whether the spec maps to one concrete
-  shooting problem.
+diagram_caption: 'Follow the arrows for Matte Box: Filters and Stray Light: begin with Set up in backlight, aim at black velvet or a dark matte surface, and open the aperture to your shooting value; move on to Look from the side at the box edges and flag seams for any bright edge that does not belong in the frame.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,46 +35,27 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="matte-box-core">
-  <img src="/images/diagrams/en/matte-box.svg" alt="Structure diagram for Matte Box: Filters and Stray Light.">
-  <figcaption>Watch "Shoot black velvet in backlight and check the" and "Rotate the filter and check for vignetting."; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/matte-box.svg" alt="Structure diagram for Matte Box: Filters and Stray Light.">
+ <figcaption>Follow the arrows for Matte Box: Filters and Stray Light: begin with Set up in backlight, aim at black velvet or a dark matte surface, and open the aperture to your shooting value; move on to Look from the side at the box edges and flag seams for any bright edge that does not belong in the frame.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: with one piece of black velvet and one filter rotation, check separately whether the box leaks and whether the filter stage clips the corners, then decide if this rig is ready for the shoot.
+<p><strong>block first, insert filters second. Test for leaks by shooting black velvet in backlight and looking for any bright edge that does not belong in the frame. Test for vignetting at the widest focal length with the filter rotated a full turn, looking for clipped corners. The rig is ready only when both tests pass on their own — if one fails, fix that one first, rather than hiding it with a darker grade or a different filter.</strong></p>
+<p>with one piece of black velvet and one filter rotation, check separately whether the box leaks and whether the filter stage clips the corners, then decide if this rig is ready for the shoot.</p>
 
-Conclusion: block first, insert filters second. Test for leaks by shooting black velvet in backlight and looking for any bright edge that does not belong in the frame. Test for vignetting at the widest focal length with the filter rotated a full turn, looking for clipped corners. The rig is ready only when both tests pass on their own — if one fails, fix that one first, rather than hiding it with a darker grade or a different filter.
+## Scope and limits
 
-## Conditions
+<ul><li>On an overcast day a leak is invisible — run the test in backlight</li><li>Wide angle plus stacked filters clips corners most easily; test the widest first</li><li>A loose flag is itself a leak source, not a "filter problem"</li><li>This page does not cover a specific model's price, mount compatibility or unit-level QC</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Backlight, hard side light, or a direct source in frame | The light setup; whether light hits the lens directly | On an overcast day a leak is invisible — run the test in backlight |
-| Widest focal length and number of stacked filters | The lens's widest setting and how many filters you plan to load | Wide angle plus stacked filters clips corners most easily; test the widest first |
-| Whether the box, flags and top brow lock firmly | Latches and seams seated properly | A loose flag is itself a leak source, not a "filter problem" |
-| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, mount compatibility or unit-level QC |
+## How to do it
 
-## Do this
-
-Two independent tests with separate verdicts. Do not change both at once.
-
-**Test one: light leak**
-
-1. Set up in backlight, aim at black velvet or a dark matte surface, and open the aperture to your shooting value.
-2. Look from the side at the box edges and flag seams for any bright edge that does not belong in the frame.
-3. Seal the bright edge with black cloth or tape, reshoot at the same angle, and confirm the edge is gone.
-
-**Test two: vignetting**
-
-4. Load the filters you intend to use and zoom to the widest focal length (for a prime, use your widest lens).
-5. Rotate an adjustable polarizer or ND a full turn and watch the corners for vignetting that moves with the rotation.
-6. Add and remove filters one at a time; note at "how many filters + which focal length" the clipping starts. That is the boundary of this rig.
+<ol><li>Set up in backlight, aim at black velvet or a dark matte surface, and open the aperture to your shooting value.</li><li>Look from the side at the box edges and flag seams for any bright edge that does not belong in the frame.</li><li>Seal the bright edge with black cloth or tape, reshoot at the same angle, and confirm the edge is gone.</li><li>Load the filters you intend to use and zoom to the widest focal length (for a prime, use your widest lens).</li><li>Rotate an adjustable polarizer or ND a full turn and watch the corners for vignetting that moves with the rotation.</li><li>Add and remove filters one at a time; note at "how many filters + which focal length" the clipping starts. That is the boundary of this rig.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test. 1 zoom lens and 1 piece of black velvet shot in backlight by an indoor window; 1 polarizer rotated once in 2 passes at the widest setting, then 2 NDs rotated once more in 2 passes.
+Set-up: a TVCN composite exercise, not a client case or a lab test. 1 zoom lens and 1 piece of black velvet shot in backlight by an indoor window; 1 polarizer rotated once in 2 passes at the widest setting, then 2 NDs rotated once more in 2 passes.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -86,21 +65,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test. 1 zoom l
 | 4 | Load 1 polarizer at the widest setting and rotate it once while watching 4 corners | 2 frames show 0 darkening at 4 corners in 2 checks, or the angle is logged |
 | 5 | Add 2 NDs and rotate once more, logging the filter count and focal length where clipping starts | Clipping starts earlier with 2 filters, with 1 record of the critical setting |
 
-Failure contrast: if all 4 corners darken at one polarizer angle in step 4, the filter ring is too thick and clips the image circle at the widest setting. Drop back to 1 filter or use a thin ring and log the critical focal length; do not hide it by darkening in post.
+What goes wrong: if all 4 corners darken at one polarizer angle in step 4, the filter ring is too thick and clips the image circle at the widest setting. Drop back to 1 filter or use a thin ring and log the critical focal length; do not hide it by darkening in post.
 
 Final decision: 0 leaks after sealing and 0 clipped corners at the widest setting; only when both hold does the rig go on set. Otherwise remove a filter, switch to thin rings or use a lens hood.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 2, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A bright edge appears on backlit black velvet | Trace it to a specific seam and seal with cloth or tape | Replace the leaking box | Reshoot at the same angle; the edge disappears |
-| Corners darken at a certain polarizer angle, moving as it turns | Remove one filter, or switch to thinner filters | Use only at non-widest focal lengths | Add/remove filters; the vignetting shrinks as the stack thins |
-| Travel light, fast lens changes, or on a gimbal | Put the box away; use a lens hood and round filters | Keep only one thin ND | From bag to rolling takes no longer than a normal lens change |
-| "No leak" judged in soft overcast light | Move to backlight or hard side light and retest | Reproduce with a lamp from behind and to the side | No bright edge under hard light either |
 
 ## Failure and fix
 
@@ -121,11 +88,7 @@ A more expensive box is not automatically better. For light travel, fast lens ch
 
 ## Check
 
-- [ ] No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean
-- [ ] Filter rotated a full turn with no vignetting that follows the rotation
-- [ ] Note recorded for "how many filters + which focal length" starts the clipping
-- [ ] Before/after records exist for each fix (sealing, removing filters)
-- [ ] Decided whether this shoot is worth carrying the box (mobility cost)
+<ul><li>No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean</li><li>Filter rotated a full turn with no vignetting that follows the rotation</li><li>Note recorded for "how many filters + which focal length" starts the clipping</li><li>Before/after records exist for each fix (sealing, removing filters)</li><li>Decided whether this shoot is worth carrying the box (mobility cost)</li></ul>
 
 ## Reusable output
 
@@ -135,40 +98,17 @@ The template carries a condition sheet, logs for both tests, failure attribution
 
 ## Limits
 
-- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- This page on Matte Box draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
 - It does not cover a specific model's price, warranty, mount/firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Leaks and vignetting are two independent failures; this page tests them separately and does not carry a conclusion from one over to the other.
 - Devices, focal lengths and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
 <figure data-media-id="matte-box-checks">
-  <img src="/images/diagrams/en/matte-box-checks.svg" width="1280" height="720" alt="Matte box setup diagram: adapter fit, flag edges, and vignetting glare check.">
-  <figcaption>Three matte box setup checks: diameter and adapter, flag intrusion in frame, and vignetting or filter glare at the wide end.</figcaption>
+ <img src="/images/diagrams/en/matte-box-checks.svg" width="1280" height="720" alt="Matte box setup diagram: adapter fit, flag edges, and vignetting glare check.">
+ <figcaption>Three matte box setup checks: diameter and adapter, flag intrusion in frame, and vignetting or filter glare at the wide end.</figcaption>
 </figure>
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Set up in backlight |
-| Observed result | No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-
-
-<figure class="article-photo" data-media-id="photo-tools-microphone-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-studio-400.webp 640w, /assets/media/derived/photo-tools-microphone-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-studio-800.webp" alt="Licensed stock context photo related to Matte Box: Filters and Stray Light (not a test of this page)" width="1280" height="1050" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Matte Box: Filters and Stray Light. <span class="media-credit">Photo: Zzubnik · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
 
 <!-- SOURCES_START -->
-Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) sideways.
-
-## Experience note
-
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed focal lengths and filter combinations once in backlight and once in soft light; it covers the selection and use limits of "Matte Box: Filters and Stray Light", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and filter counts in the text are judgement examples, not measurements.
+Experience note: "Matte Box: Filters and Stray Light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

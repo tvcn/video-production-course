@@ -46,7 +46,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="mix-dialogue-core">
   <img src="/images/diagrams/zh/mix-dialogue.svg" width="1280" height="720" alt="话筒位置与对白混音清晰、动态、掩蔽三关的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/mix-dialogue/">对白混音</a>的清晰—动态—掩蔽三关：看话筒换位后袖口刮擦和冰箱声是否下降，再回本页核 30 秒房间声与三条录音能否交叉对时；位置变了却不记变量不算验收。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/mix-dialogue/">对白混音</a>的清晰—动态—掩蔽三关：看话筒换位后袖口刮擦和冰箱声是否下降，再回本页核 30 秒房间声与三条录音能否交叉对时；位置变了却不记变量不算验收。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -91,7 +91,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：教学设定为两人室内访谈，A 站定并偶尔转头，B 会抬手整理袖口；现场有持续冰箱声。A 用领夹，B 用枪麦，另开相机参考声；录音格式为 48 kHz、24-bit。复做时先录 30 秒房间声，再按 3 个位置（衣领外、胸口中线、再靠近 3 cm）各录 3 句，回放时一次只改 1 个变量。以下结果用于演示判断过程，不是任何设备或场地的实测。
+设定：教学设定为两人室内访谈，A 站定并偶尔转头，B 会抬手整理袖口；现场有持续冰箱声。A 用领夹，B 用枪麦，另开相机参考声；录音格式为 48 kHz、24-bit。复做时先录 30 秒房间声，再按 3 个位置（衣领外、胸口中线、再靠近 3 cm）各录 3 句，回放时一次只改 1 个变量。以下结果用于演示判断过程，不是任何设备或场地的实测。
 
 | 步骤 | 操作 | 结果 |
 |---|---|---|
@@ -104,10 +104,7 @@ content_type: practical-guide
 
 最终采用 B 的胸口中线领夹作为主麦，枪麦作为移动和备份，相机声只作同步参考。若人物需要大幅走动且服装无法隐藏领夹，改为枪麦主录；若风噪持续，先换遮挡位和防风，不继续靠近；若主麦出现不可恢复的爆音，启用独立备份并重拍关键句。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 48、24、30、3、3、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -159,10 +156,6 @@ content_type: practical-guide
 - 32-bit float 能保存较大的数字录音范围，但不能恢复没有拾取到的声音、模拟过载、断频或文件损坏。
 - 本页没有进行具体设备或场地实测；例子是教学设定。最终以实际话筒和录音机说明书、录制文件、项目规范与目标设备回放为准。
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-modern-mixing-console-32961446438" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-400.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp" alt="录音入门：话筒位置比设备贵更重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -173,18 +166,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [先买录音：麦克风、底噪与增益](https://tools.tvcn.org/article/buy-audio-first/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分响度、真峰值与现场电平术语；不提供话筒摆位标准，也不验证本页示例。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-28 访问。用于核对专业音视频标准与时间码、信号链术语入口；不直接规定本页领夹或枪麦距离。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [Shure：SM87A 用户指南](https://www.shure.com/en-US/docs/guide/SM87A) — 2026-11-28 访问。用于支持话筒指向、距离、近距离效应与环境噪声会影响音色；该页针对具体话筒，不能替代其他型号说明书。
 - [ZOOM：F3 操作手册](https://zoomcorp.com/manuals/f3-en/) — 2026-11-28 访问。用于说明 32-bit float WAV 在数字录音层面的低电平分辨率和数字削波恢复优势；不证明所有设备都能避免模拟过载。
 
-经验说明：本页把声学近似、公开文档和现场排障顺序分开。没有设备、客户或场地实测数据；所有距离和例子均为教学设定，须按实际动作、房间与文件重新验收。
-
 <!-- SOURCES_END -->
-

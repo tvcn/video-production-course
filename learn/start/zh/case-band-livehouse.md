@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-band-livehouse
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：独立乐队 Livehouse 多机位"
 summary: "教学演练，非真实演出记录：3 台机位、45 分钟演出、2 台录音机，练习在低照度高声压现场同时保住声音、舞台全景和主唱近景。"
@@ -75,6 +75,8 @@ source_kind: sourced
 
 ## 常见失败与改法
 
+下面逐条列出「教学演练」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
+
 - 低照度下把 ISO 拉爆导致噪点：先守住 f/2.8 与 1/50，接受高 ISO 并在后期降噪，不要开慢快门拖影。
 - 只看调音台录音，成片没有观众感：务必放 1 台录音机在舞台侧收房间声与合唱。
 - 三机位都对准主唱：提前分配任务，全景机不追星，游机只拍 5–10 秒短段方便后期切换。
@@ -86,9 +88,8 @@ source_kind: sourced
 - [ ] 主唱近景与舞台全景每首歌各有可用条。
 - [ ] 演出结束后先备份音频，再收机。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -96,4 +97,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

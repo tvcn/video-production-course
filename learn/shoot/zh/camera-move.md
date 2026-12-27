@@ -37,12 +37,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="camera-move-core">
   <img src="/images/diagrams/zh/camera-move.svg" width="1280" height="720" alt="运镜决策图：先判断运动要改变信息还是情绪，再从跟随、揭示、压迫中选一种，最后安排启动、移动和停止。">
-  <figcaption>看左侧三种运动分别改变什么，再看右侧的时间轴；一个镜头只选一种主运动，启动和停止都要留余量。若运动没有改变信息或情绪，改用固定机位。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>看左侧三种运动分别改变什么，再看右侧的时间轴；一个镜头只选一种主运动，启动和停止都要留余量。若运动没有改变信息或情绪，改用固定机位。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-camera-move-deep-check">
   <img src="/images/diagrams/zh/shoot-camera-move-check-zh.svg" width="1280" height="720" alt="运镜：先问为什么动，再问怎么动 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：用两栏写镜头任务；只选一种主运动。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -86,7 +85,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的流程演算示例，不是客户项目或器材实测。假设一条 6 秒走廊揭示镜头，24 fps，共 144 帧；摄影机在起点只能看见门缝和一只手，终点能看见桌上证据；移动路径约 1.2 m，现场无障碍，目标为 16:9。
+设定：TVCN 编写的流程演算示例，不是客户项目或器材实测。假设一条 6 秒走廊揭示镜头，24 fps，共 144 帧；摄影机在起点只能看见门缝和一只手，终点能看见桌上证据；移动路径约 1.2 m，现场无障碍，目标为 16:9。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -99,7 +98,7 @@ content_type: practical-guide
 
 最终决定：若移动版能在不丢失手部动作的情况下揭示证据，并且停止段可读，就保留；若固定终点版已把信息说得更清楚，删掉移动版。若路径无法安全重复，改为两个固定镜头。上述帧数和速度只是演示预算，应以人物动作、设备起停和实际画面重算。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -147,18 +146,7 @@ content_type: practical-guide
 - 镜头透视、人物步态、机身防抖、稳定器模式和后期剪辑都会改变判断；设备校准与安全规范须以对应说明书和现场风险为准。
 - 最终以目标画幅、完整动作回放和实际剪辑点验收；平滑不是唯一标准，信息清楚、情绪成立和起止可用同样重要。
 
-> 意图分工：本页负责运镜理由、路径、时间与停止；同集群先读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/) 建立运动方式与执行判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《运镜：先问为什么动，再问怎么动》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
+> 意图分工：本页负责运镜理由、路径、时间与停止；同集群先读 [稳定器：走路的节奏](https://learn.tvcn.org/article/stabilizer/) 建立运动方式与执行判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp" alt="运镜：先问为什么动，再问怎么动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -170,15 +158,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：运镜：先问为什么动，再问怎么动。 <span class="media-credit">摄影：Jasmin Hagendorfer · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。官方入口登记于 2026-12-16。用于核对核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。用于核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

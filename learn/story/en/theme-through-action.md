@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: story.story.theme-through-action
-translation_status: reviewed
+translation_status: ai_edited
 title: Theme Through Action, Not Speeches
 summary: Do not let a character speak the theme; make them choose under pressure and
-  reveal it.
+ reveal it.
 slug: theme-through-action
 aliases:
 - theme-through-action
@@ -17,9 +17,7 @@ canonical_path: /en/article/theme-through-action/
 status: published
 diagram: /images/diagrams/en/theme-through-action.svg
 diagram_alt: Structure diagram for Theme Through Action, Not Speeches.
-diagram_caption: 'Watch "Write one theme sentence the character will never" and "Design
-  a choice: they give up B for"; judge whether the want can be said with one visible
-  action.'
+diagram_caption: 'This figure maps Theme Through Action, Not Speeches in order — Write 1 theme sentence the character will never say; then Design a choice: give up B for A.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +39,32 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="theme-through-action-core">
-  <img src="/images/diagrams/en/theme-through-action.svg" alt="Structure diagram for Theme Through Action, Not Speeches.">
-  <figcaption>Watch "Write one theme sentence the character will never" and "Design a choice: they give up B for"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/theme-through-action.svg" alt="Structure diagram for Theme Through Action, Not Speeches.">
+ <figcaption>This figure maps Theme Through Action, Not Speeches in order — Write 1 theme sentence the character will never say; then Design a choice: give up B for A.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="character-arc-core">
-  <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Comparison diagram of Theme Through Action, Not Speeches and Character Arc: Not Better, Different Choices.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a>: check whether Under the same pressure to open on time, then verify Do not let a character speak the theme here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Comparison diagram of Theme Through Action, Not Speeches and Character Arc: Not Better, Different Choices.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a>: check whether Under the same pressure to open on time, then verify Do not let a character speak the theme here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept
+<p><strong>Do not let a character speak the theme; make them choose under pressure and reveal it.</strong></p>
 
-Conclusion:Do not let a character speak the theme; make them choose under pressure and reveal it.
+## Theme lands on a repeated action
 
-<p><strong>Theme lands on a repeated action</strong></p>
 <p>After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Write one theme sentence no character will say, then design a choice: they give up B for A | Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line |
-| Field conditions | Field practice: Write one theme sentence the character will never say | Do not summarize the theme in dialogue; let the choice expose the stance |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line.</p>
+<ul><li>Do not summarize the theme in dialogue; let the choice expose the stance</li></ul>
 
-## Do this
-
-<p>Never let a character speak the theme. Write 1 sentence they would never say, design a choice of A over B, shoot only the reach and the stop, and let 3 viewers read it in 1 pass.</p>
+## How to do it
 
 <ol><li>Write 1 theme sentence the character will never say</li><li>Design a choice: give up B for A</li><li>Shoot only the reach and the stop, 2 actions</li><li>Repeat the same action twice to build a thread</li><li>Ask 3 viewers to name the theme after 1 pass</li><li>Delete every theme line and play once more</li></ol>
-
-## Worked example
-
-Conditions: a composite drill of 1 unspoken theme, 1 A-over-B choice, 2 actions (reach and stop) each repeated twice and 3 viewers watching once, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Write 1 theme sentence the character will never say | 1 theme sentence spoken by 0 characters in the film |
-| 2 | Design a choice: give up B for A | A and B each named so viewers know what was lost |
-| 3 | Shoot only the reach and the stop, 2 actions | 2 actions with 0 explanatory lines |
-| 4 | Repeat the same action twice to build a thread | 2 repeats with 0 voice-over pointing at the theme |
-| 5 | Ask 3 viewers to name the theme after 1 pass | 3 viewers name the same theme with 0 captions needed |
-| 6 | Delete every theme line and play once more | 0 theme lines with the theme still holding |
-
-Failure contrast: if step 3 lets the character say the theme, viewers hear a conclusion instead of reading a choice. Delete the line, keep the reach and the stop, then ask 3 viewers again.
-Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repeated twice and 3 viewers reading it; the theme is proved by structure, not summary.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 2, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not let a character announce the theme. | Write one theme sentence the character will never say. | Design a choice: they give up B for A. | Nobody speaks the theme sentence; the choice carries it. |
-| Do not summarize the theme in dialogue; let the choice expose the stance | Shoot the reach and the stop; let the audience read the theme | Check 1 is only staged ("Nobody speaks the theme sentence, ask which action proves it | The choice has a clear A and B so the audience knows what was given up |
-| Do not let a character speak the theme; | After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept | Do not summarize the theme in dialogue; let the choice expose the stance | The last action is a reach or a stop, not an explanatory line |
 
 ## Failure and fix
 
@@ -113,15 +76,12 @@ Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repe
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Nobody speaks the theme sentence; the choice carries it.</li><li><strong>2.</strong> The choice has a clear A and B so the audience knows what was given up.</li><li><strong>3.</strong> The last action is a reach or a stop, not an explanatory line.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Nobody speaks the theme sentence; the choice carries it. | Pass / fail, with date |
+| Check 2 | The choice has a clear A and B so the audience knows what was given up. | Pass / fail, with date |
+| Check 3 | The last action is a reach or a stop, not an explanatory line. | Pass / fail, with date |
 
-<ul><li>Nobody speaks the theme sentence; the choice carries it.</li><li>The choice has a clear A and B so the audience knows what was given up.</li><li>The last action is a reach or a stop, not an explanatory line.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Write one theme sentence the character will never" and "Design a choice: they give up B for". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Theme is not a lesson a character says. It is the choice he keeps making under pressure.</p>
 ### Theme is a verb
@@ -144,12 +104,9 @@ Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repe
 </figure>
 
 <!-- SOURCES_START -->
-Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
-
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Theme lands on a repeated action" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Theme lands on a repeated action" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

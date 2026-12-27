@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.real-estate.real-estate-video-breakdown
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Real Estate & Space Breakdown: Six Beats in Practice'
 summary: 'Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.'
 slug: real-estate-video-breakdown
@@ -36,7 +36,6 @@ related: [formats.real-estate.real-estate-video-structure, formats.real-estate.r
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="real-estate-video-breakdown-core">
@@ -47,77 +46,38 @@ content_type: practical-guide
 
 ## Production route
 
-Follow these six stages to take "Real Estate & Space Breakdown: Six Beats in Practice" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Real Estate & Space Breakdown: Six Beats in Practice" from idea to a deliverable file. At each stage for Real Estate & Space Breakdown, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Real Estate & Space Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/real-estate-video-breakdown/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Real Estate & Space Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/real-estate-video-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Real Estate & Space Breakdown: Six Beats in Practice](https://learn.tvcn.org/en/article/real-estate-video-breakdown/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Real Estate & Space Template: One Sheet to Shoot](https://learn.tvcn.org/en/article/real-estate-video-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.</strong></p>
 
-Conclusion:Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+## Sample note: not a real client
 
-<p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: a 90 sqm old-apartment renovation. Not one real project; layout, people, and price are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
-<p><strong>Beat by beat: five columns</strong></p>
+## Beat by beat: five columns
+
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:10</td><td>Doorway</td><td>Keys/shoes/parcel</td><td>Lock/ambience</td><td>Life traces first</td></tr><tr><td>00:10–00:30</td><td>Route</td><td>Door→kitchen→window</td><td>Footsteps</td><td>One move, not chopped</td></tr><tr><td>00:30–00:50</td><td>Function</td><td>Cook/storage action</td><td>Pan/drawer</td><td>Prove one function</td></tr><tr><td>00:50–01:10</td><td>Detail</td><td>Hand on counter/edge</td><td>Material sound</td><td>Craft made tangible</td></tr><tr><td>01:10–01:30</td><td>Light</td><td>Same room day/dusk</td><td>Ambience shift</td><td>No filter crutch</td></tr><tr><td>01:30–01:40</td><td>Leaving</td><td>Lights off/door closes</td><td>Door</td><td>Leave one question</td></tr></tbody></table></div>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "Real Estate & Space Breakdown: Six Beats in Practice"; it does not replace Real Estate & Space Structure: Six Beats, Real Estate & Space Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-## Conditions
+## How to do it
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers "Real Estate & Space Breakdown: Six Beats in Practice"; it does not replace Real Estate & Space Structure: Six Beats, Real Estate & Space Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
-| Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Do this
-
-Labeled composite, not a real client
-
-## Worked example
-
-Conditions: composite sample of a 90 m² renovation; previewed on MacBook Pro M1 / iPhone 13; not a single real listing or sale.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Door problem | Beat one asks who lives here and where things go. |
-| 2 | Circulation | One continuous walk from entry to kitchen. |
-| 3 | One function | A counter detail matches a real action. |
-| 4 | Light/time | The natural-light hour matches the room orientation. |
-
-Recompute: cut the flat sample into 6 sections from 00:00 to 01:40, give 1 close shot every 15 seconds, and walk from door to kitchen in 1 shot.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The film opens on a wide of the facade with no one moving through | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| Each beat is only space with no change in flow or function | At least one before/after is checkable | Each beat is only space with no change in flow or function | Picture and sound serve the same job per beat. |
-| Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat | Check picture, sound, duration and pass line beat by beat; keep a rollback version | Marked as a labeled composite of six beats, not a real client lab test | At least one before/after is checkable. |
+<ol><li>Mark the sample as a composite, not a real client project, and note the preview devices in the record.</li><li>Fill the beat sheet for "Real Estate & Space Breakdown" beat by beat: time, picture, sound, duration and the pass line must agree in every row.</li><li>Check each worked-example number against the five-column sheet; replace any illustrative number or shot with your own footage before delivery.</li></ol>
 
 ## Failure and fix
 
 This page only covers "Real Estate & Space Breakdown: Six Beats in Practice"
-
-<figure data-media-id="formats-real-estate-video-breakdown-deep-check">
-  <img src="/images/diagrams/en/formats-real-estate-video-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
-</figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "The film opens on a wide of the facade with no one moving through", with "Labeled composite, not a real client" as the first action and "Labeled composite, not a real client." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 ## Check
 
@@ -126,6 +86,10 @@ The first decision-table row describes "The film opens on a wide of the facade w
 ## Reusable output
 
 <a href="../../assets/templates/real-estate-video-breakdown-record.en.md" download>Download the real estate video breakdown work record (Markdown)</a>
+
+<figure data-media-id="formats-real-estate-video-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-real-estate-video-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+</figure>
 
 <figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-1-400.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-1-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="944" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -138,12 +102,9 @@ The first decision-table row describes "The film opens on a wide of the facade w
 </figure>
 
 <!-- SOURCES_START -->
-Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

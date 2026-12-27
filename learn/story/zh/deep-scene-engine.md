@@ -34,8 +34,8 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>场景不是信息交换，而是一个人想要东西、被挡住、被迫改变。 本页把「场景序列：三场戏推一个变化」「欲望与赌注：输了会失去什么」「障碍升级：同一堵墙越收越紧」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="deep-scene-engine-core">
@@ -45,40 +45,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-silent-scene-core">
   <img src="/images/diagrams/zh/deep-silent-scene.svg" width="1280" height="720" alt="场景发动机：欲望、障碍、转折与无对白场景：不靠台词讲完一段的对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“场景不是信息交换，而是一个人想要东西、被挡住、被迫改变”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“场景不是信息交换，而是一个人想要东西、被挡住、被迫改变”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：在一次工作会话里把三场变化、当场赌注和障碍升级接成闭环，交出一张写有三场变化句、赌注和条件变化的记录。
+<p><strong>三场各有 1 句「从什么变成什么」；每场结尾都改变下一场的条件；同一堵墙只提高代价或缩短时间。删掉任意一场段落会断，而不是只少一点热闹。</strong></p>
+<p>在一次工作会话里把三场变化、当场赌注和障碍升级接成闭环，交出一张写有三场变化句、赌注和条件变化的记录。</p>
 
-结论：三场各有 1 句「从什么变成什么」；每场结尾都改变下一场的条件；同一堵墙只提高代价或缩短时间。删掉任意一场段落会断，而不是只少一点热闹。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>别让三场戏都在重复同一个信息；没有条件变化，段落推不动</li><li>别用人物小传代替一场戏；观众看不到过去，只能看到现在</li><li>别每次都换新障碍；不升级，压力就不会累积</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 「场景序列：三场戏推一个变化」的输入 | 对应单页、素材清单与现场记录 | 别让三场戏都在重复同一个信息；没有条件变化，段落推不动 |
-| 「欲望与赌注：输了会失去什么」的中间结果 | 对应单页、样片或工程文件 | 别用人物小传代替一场戏；观众看不到过去，只能看到现在 |
-| 「障碍升级：同一堵墙越收越紧」的交接判据 | 对应单页与第三次复核 | 别每次都换新障碍；不升级，压力就不会累积 |
-| 记录与回放 | 同一份记录表、同一组条件 | 只记结论不记条件，下一个人无法复做 |
-| 时间与设备 | 通告单、设备清单或工程版本 | 同时改两处，结果无法归因 |
+## 操作步骤
 
-本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。
-
-## 怎么做
-
-1. 给 3 场各写 1 句「从什么变成什么」。
-2. 每场写 1 句「如果这场输了，具体失去什么」。
-3. 在每场结尾写 1 条改变了下一场的条件。
-4. 保留同一障碍，在第 2、3 场各提高 1 次代价。
-5. 依次删掉 1 场，请人复述段落 3 次。
-6. 把条件变化表交给接手人，请他按表重排 3 场。
+<ol><li>给 3 场各写 1 句「从什么变成什么」。</li><li>每场写 1 句「如果这场输了，具体失去什么」。</li><li>在每场结尾写 1 条改变了下一场的条件。</li><li>保留同一障碍，在第 2、3 场各提高 1 次代价。</li><li>依次删掉 1 场，请人复述段落 3 次。</li><li>把条件变化表交给接手人，请他按表重排 3 场。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。3 场各 1 句变化、1 句赌注、1 条条件变化；同一障碍升级 2 次；删场复述 3 次。
+设定：TVCN 编写的演练，不是客户案例或实测。3 场各 1 句变化、1 句赌注、1 条条件变化；同一障碍升级 2 次；删场复述 3 次。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -90,18 +76,6 @@ content_type: practical-guide
 | 6 | 附条件变化表，请接手人按表重排 3 场 | 3 场顺序与条件 1 致，不需口头解释 |
 
 失败对照：第 3 步若删掉一场剧情照常走，说明每场没有改变下一场的条件，补写 1 条条件变化再删场重测 1 次。不要用人物小传代替当场赌注，观众要的是现在想要什么。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、1、1、1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 三场戏重复同一个信息，段落推不动 | 给每场写一句「从什么变成什么」 | 删掉中间那场看段落是否还成立 | 三场的变化能分别用一句话说出 |
-| 人物小传代替一场戏，观众不知道现在要什么 | 给每场写当场赌注：输了具体失去什么 | 只写一句「如果这场输了，X 没了」 | 不用背景介绍也能说出角色当场想要什么 |
-| 每场换新障碍，压力不累积 | 保留同一堵墙，只提高代价或缩短时间 | 用同一障碍写两版，只改代价 | 后一场的障碍比前一场更难退让 |
-| 接手人删掉一场后段落没断 | 给每场注明它改变了下一场的哪个条件 | 让对方只按条件表重排三场 | 删任一场都需要补写一场过渡 |
 
 ## 失败与修复
 
@@ -125,8 +99,6 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-scene-engine-record.zh.md" download>下载场景引擎记录模板（Markdown）</a> 模板包含本页专属字段：3 场各 1 句变化、3 句赌注、3 条条件变化、同一障碍的 2 次升级、删场复述 3 次结果、条件变化表。每份只记录可观察事实，不用「有戏」这类无法复核的结论。
 
-## 边界
-
 <figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2-800.webp" alt="场景发动机：欲望、障碍、转折 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="831" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场景发动机：欲望、障碍、转折。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -138,12 +110,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)。
-
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->
-

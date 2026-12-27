@@ -98,7 +98,7 @@ content_type: practical-guide
 
 以下沿用兼容标题，但改写为30秒假设例子；没有客户、预算、演员测试或观众数据。标题用于抑制旧复合案例再次注入，60秒旧结构不作为本页验收标准。
 
-条件：两位演员、一间已获许可的房间、一部原生竖屏拍摄设备、一张桌子和一把钥匙。甲要拿回钥匙，乙以“尾款未结”为由扣住；甲手里有付款回执，乙尚未看见。镜头只服务这一个信息差。
+设定：两位演员、一间已获许可的房间、一部原生竖屏拍摄设备、一张桌子和一把钥匙。甲要拿回钥匙，乙以“尾款未结”为由扣住；甲手里有付款回执，乙尚未看见。镜头只服务这一个信息差。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -111,10 +111,7 @@ content_type: practical-guide
 
 六段合计30秒。最终决定：保留单一信息差，以乙松手作为翻转。如果观看者只能说出“反转了”，却说不清钥匙为什么换手，就重排14–27秒的动作；如果平台控件遮住回执，就移动道具和机位，而不是裁掉乙的反应。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、10、30、60、1、0 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -173,29 +170,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [短剧：模板、结构、剧本](https://formats.tvcn.org/article/deep-short-drama/)。
-
-## 制作路线
-
-按下面 6 个阶段走完，就能把「竖屏短剧：把30秒双人戏做成一次关系翻转」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
-
-| 阶段 | 必读页 | 本阶段交出 |
-|---|---|---|
-| 任务边界 | [竖屏短剧：把30秒双人戏做成一次关系翻转](https://formats.tvcn.org/article/vertical-drama/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是否可生成，生成镜头逐镜标注。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于发布前核对限制；不是竖屏短剧结构或观众效果标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明30秒节奏、台词长度或翻转方法。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明30秒节奏、台词长度或翻转方法。
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代目标平台的安全区预览。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- 本页场景、时间分配和验收提问都是教学示例，不是TVCN项目复盘；没有客户、预算、样本量或效果数据。
 
 <!-- SOURCES_END -->
-

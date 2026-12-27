@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.conflict
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Conflict: Both Sides Need a Point"
 summary: "Define each goal, obstacle and cost, then remove workable options turn by turn. Escalation comes from heavier consequences, not louder delivery; end with an action that pays the cost."
@@ -22,7 +22,7 @@ authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/conflict.svg
 diagram_alt: "Four-part conflict diagram: opposing goals share an obstacle, options narrow, consequences escalate, and a final choice pays the cost."
-diagram_caption: "Look at how the two goals are blocked on the left, how options narrow in the middle, and how costs rise on the right. Use that sequence to remove turns that only raise volume and make every turn create a new irreversible consequence. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Follow the arrows for Conflict: Both Sides Need a Point: begin with Write one goal sentence per person. Use ''name + concrete result + reason''; reject unfilmable labels such as ''prove herself'' or ''restore dignity.''; move on to Define the shared obstacle.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="conflict-core">
-  <img src="/images/diagrams/en/conflict.svg" width="1280" height="720" alt="Four-part conflict diagram: opposing goals share an obstacle, options narrow, consequences escalate, and a final choice pays the cost.">
-  <figcaption>Look at how the two goals are blocked on the left, how options narrow in the middle, and how costs rise on the right. Use that sequence to remove turns that only raise volume and make every turn create a new irreversible consequence. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/conflict.svg" width="1280" height="720" alt="Four-part conflict diagram: opposing goals share an obstacle, options narrow, consequences escalate, and a final choice pays the cost.">
+ <figcaption>Follow the arrows for Conflict: Both Sides Need a Point: begin with Write one goal sentence per person. Use 'name + concrete result + reason'; reject unfilmable labels such as 'prove herself' or 'restore dignity.'; move on to Define the shared obstacle.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-conflict-deep-check">
-  <img src="/images/diagrams/en/story-conflict-check-en.svg" width="1280" height="720" alt="Conflict: Both Sides Need a Point three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write one goal sentence per person; Define the shared obstacle. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/story-conflict-check-en.svg" width="1280" height="720" alt="Conflict: Both Sides Need a Point three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Define goal and obstacle first, then narrow options, then pay with an action. Es
 
 ## Worked example: the spare key
 
-Conditions: from the original fictional short *Empty Table*: Lin He, her brother Lin Chuan and their father. All three are invented teaching characters. The scene stays at the family table from evening to door closing. Lin He wants to return a key their father gave her so she will stop holding cash for her brother; Lin Chuan wants to keep it because their father asked him to look after the shop. The landlord is outside and will collect the key and ledger in ten minutes. This is not a client story and no audience test was run.
+Set-up: from the original fictional short *Empty Table*: Lin He, her brother Lin Chuan and their father. All three are invented teaching characters. The scene stays at the family table from evening to door closing. Lin He wants to return a key their father gave her so she will stop holding cash for her brother; Lin Chuan wants to keep it because their father asked him to look after the shop. The landlord is outside and will collect the key and ledger in ten minutes. This is not a client story and no audience test was run.
 
 | Step | Writing action | Result |
 |---|---|---|
@@ -94,12 +93,9 @@ Conditions: from the original fictional short *Empty Table*: Lin He, her brother
 
 The ending is not "the sister wins." She stops unlimited liability and accepts the shame of exposing the family accounts; he keeps their father's shop but must face the debt that night. If the landlord postpones until tomorrow, turn three collapses. If Lin He secretly takes all the cash, her motive changes to seizure and the first two turns need rewriting.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
 Worked example: a 10 pages scene with 2 characters needs a new obstacle every 2 pages, so 5 obstacles before the turn.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,10 +143,7 @@ Download the conflict grid and escalation record. Duplicate it for each scene: f
 - No audience test, client validation or high-risk filming was performed; culture, genre and production scale require renewed judgment.
 - Final acceptance uses a readable script or filmable scene whose goal, obstacle, cost and closing action can be identified, not an external score.
 
-<!-- INTENT_SCOPE -->
-<section><h2>Scope</h2><p>This page handles goals, obstacles, costs and escalation within one scene. Start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for whole-story turns, then return here to fill the four boxes. Subtext, coverage and composition belong to their own pages; this page does not add camera parameters.</p></section>
-
-
+<section><h2>Scope</h2><p>This page handles goals, obstacles, costs and escalation within one scene. Start with <a href="https://learn.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for whole-story turns, then return here to fill the four boxes. Subtext, coverage and composition belong to their own pages; this page does not add camera parameters.</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-400.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp" alt="Licensed stock context photo related to Conflict: Both Sides Need a Point (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,14 +155,10 @@ Download the conflict grid and escalation record. Duplicate it for each scene: f
 <figcaption>Stock/documentary context photo, not a test of this page: Conflict: Both Sides Need a Point. <span class="media-credit">Photo: John Moffat · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
+## References and further reading
 
-## Sources and method note
-
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check the broad story-teaching idea of organizing problems around character goals and obstacles. Limit: it is not an experiment proving that two reasonable sides produce better conflict, and it does not validate the fictional characters, dialogue, result, audience comprehension or any minute ratio. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
-Method note: the four-box model, three-turn escalation and record are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates checkable causality only.
+- [S-EXT1] [BBC Writersroom: script and conflict writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the organising conflict through goals, obstacles and choices statements in "Conflict: Both Sides Need a Point"; follow the current official page for exact terms and values.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check the broad story-teaching idea of organizing problems around character goals and obstacles. Limit: it is not an experiment proving that two reasonable sides produce better conflict, and it does not validate the fictional characters, dialogue, result, audience comprehension or any minute ratio. Registry access date: 2026-11-26.
 
 <!-- SOURCES_END -->
-

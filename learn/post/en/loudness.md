@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.loudness
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Loudness: Platform Target and True Peak'
 summary: Deliver to the platform's loudness target and leave true-peak headroom. Loud
-  is not good.
+ is not good.
 slug: loudness
 aliases:
 - loudness
@@ -17,9 +17,7 @@ canonical_path: /en/article/loudness/
 status: published
 diagram: /images/diagrams/en/loudness.svg
 diagram_alt: 'Structure diagram for Loudness: Platform Target and True Peak.'
-diagram_caption: Watch "Mix to the platform target, commonly -14 LUFS." and "Set true
-  peak at -1 dB and leave"; judge whether removing one shot makes the scene faster
-  rather than muddier.
+diagram_caption: 'This figure maps Loudness: Platform Target and True Peak in order — Measure the 60-second mix once against the -14 LUFS target; then Measure again 30 seconds later and record 2 true-peak readings.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,9 +32,9 @@ sources:
 - S27
 - S35
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci
-  Resolve 20 and Premiere Pro 2025; results vary by machine.'
+ Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping;
-  lost proxies require relinking.'
+ lost proxies require relinking.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -45,67 +43,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="loudness-core">
-  <img src="/images/diagrams/en/loudness.svg" alt="Structure diagram for Loudness: Platform Target and True Peak.">
-  <figcaption>Watch "Mix to the platform target, commonly -14 LUFS." and "Set true peak at -1 dB and leave"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/loudness.svg" alt="Structure diagram for Loudness: Platform Target and True Peak.">
+ <figcaption>This figure maps Loudness: Platform Target and True Peak in order — Measure the 60-second mix once against the -14 LUFS target; then Measure again 30 seconds later and record 2 true-peak readings.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="sound-post-core">
-  <img src="/images/diagrams/en/sound-post.svg" width="1280" height="720" alt="Comparison diagram of Loudness: Platform Target and True Peak and Sound Post: Final Mix, Masters and the Receiving Chain.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/sound-post/">Sound Post: Final Mix, Masters and the Receiving Chain</a>: check whether The upper flow locks the premix, then verify Deliver to the platform's loudness target and leave true-peak he here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/sound-post.svg" width="1280" height="720" alt="Comparison diagram of Loudness: Platform Target and True Peak and Sound Post: Final Mix, Masters and the Receiving Chain.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/sound-post/">Sound Post: Final Mix, Masters and the Receiving Chain</a>: check whether The upper flow locks the premix, then verify Deliver to the platform's loudness target and leave true-peak he here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file
+<p><strong>Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.</strong></p>
 
-Conclusion:Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.
+## Dialogue first, platform target, true-peak headroom
 
-<p><strong>Dialogue first, platform target, true-peak headroom</strong></p>
 <p>Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Platforms often target -14 LUFS with a -1 dB true peak | Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader |
-| Field conditions | Field practice: Mix to the platform target, commonly -14 LUFS | Do not treat loudness as competition; a flattened limiter makes dialogue tiring |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader.</p>
+<ul><li>Do not treat loudness as competition; a flattened limiter makes dialogue tiring</li></ul>
 
-## Do this
-
-<p>A 60-second delivery sounds right in headphones but fails the platform check. Loudness is not pushing the fader up: set 1 read at -14 LUFS, leave 0.5-1 dB of margin below true peak, then confirm on a phone speaker.</p>
+## How to do it
 
 <ol><li>Measure the 60-second mix once against the -14 LUFS target</li><li>Measure again 30 seconds later and record 2 true-peak readings</li><li>Leave 0.5-1 dB of margin below -1 dBTP and export 1 master</li><li>Sample 2 dialogue passages and 1 music passage for short-term levels</li><li>Play once on a phone speaker, then read the meter again</li><li>If over target, return to dialogue and dynamics instead of the limiter</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 60-second web delivery at -14 LUFS, true peak at -1 dBTP with 0.5-1 dB of margin, 2 meter reads and 1 phone-speaker check, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Measure the 60-second mix once against the -14 LUFS target | 1 read lands within 1 LUFS of target with 0 guesses by ear |
-| 2 | Measure again 30 seconds later and record 2 true-peak readings | 2 readings at or below -1 dBTP with 0.5 dB or less between them |
-| 3 | Leave 0.5-1 dB of margin below -1 dBTP and export 1 master | 1 export at -1.5 to -2.0 dBTP with 0 seconds of continuous red |
-| 4 | Sample 2 dialogue passages and 1 music passage for short-term levels | 2 dialogue passages in the same range with 0 words masked by music |
-| 5 | Play once on a phone speaker, then read the meter again | 2 dialogue passages stay clear with 0 level breaches |
-| 6 | If over target, return to dialogue and dynamics instead of the limiter | limiter gain reduction stays at or under 1 dB with 0 flattened passages |
-
-Failure contrast: if step 3 slams the limiter to 0 dBTP, music flattens dialogue. Return to the -14 LUFS mix, leave 0.5-1 dB of margin and export 1 new master.
-Final decision: 2 reads within 1 LUFS of -14, 2 true-peak readings at or below -1 dBTP, 0.5-1 dB of margin and no more than 1 dB of limiter reduction; otherwise remix before delivery.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 14, 1, 0.5, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Louder is not better. | Mix to the platform target, commonly -14 LUFS. | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | Integrated loudness sits near the platform target, not guessed by ear |
-| Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Do not slam the limiter; go back to dialogue and dynamics | Check 1 is only staged ("Integrated loudness sits near the platform target, not guessed by ear | True peak stays at or below -1 dB with no continuous red |
-| Deliver to the platform's loudness target and leave true-peak headroom. | Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file | Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Dialogue stays clear and music or ambience does not flatten the dynamics |
+<p>Short test run for "Loudness: Platform Target and True Peak", not a real client record: start with Measure the 60-second mix once against the -14 LUFS target; continue with Measure again 30 seconds later and record 2 true-peak readings; land on Leave 0.5-1 dB of margin below -1 dBTP and export 1 master. Then verify Integrated loudness sits near the platform target, not guessed by ear. If "Loudness: Platform Target and True Peak" fails, return to the controlling step and rerun.</p>
 
 ## Failure and fix
 
@@ -117,15 +84,12 @@ Final decision: 2 reads within 1 LUFS of -14, 2 true-peak readings at or below -
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Integrated loudness sits near the platform target, not guessed by ear.</li><li><strong>2.</strong> True peak stays at or below -1 dB with no continuous red.</li><li><strong>3.</strong> Dialogue stays clear and music or ambience does not flatten the dynamics.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Integrated loudness sits near the platform target, not guessed by ear. | Pass / fail, with date |
+| Check 2 | True peak stays at or below -1 dB with no continuous red. | Pass / fail, with date |
+| Check 3 | Dialogue stays clear and music or ambience does not flatten the dynamics. | Pass / fail, with date |
 
-<ul><li>Integrated loudness sits near the platform target, not guessed by ear.</li><li>True peak stays at or below -1 dB with no continuous red.</li><li>Dialogue stays clear and music or ambience does not flatten the dynamics.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Mix to the platform target, commonly -14 LUFS.". Note one timecode and one difference before keeping it.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Loudness is not turning the volume up. It is making dialogue survive the platform, headphones, and a phone speaker.</p>
 ### LUFS is not a volume knob
@@ -151,12 +115,9 @@ Final decision: 2 reads within 1 LUFS of -14, 2 true-peak readings at or below -
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reject/) upstream, [Tutorial Template: Goal, Steps, Check](https://formats.tvcn.org/en/article/tutorial-template/) downstream and [Foley: Steps, Cloth, Doors](https://post.tvcn.org/en/article/foley/) sideways.
-
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dialogue first, platform target, true-peak headroom" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check terminology and method against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

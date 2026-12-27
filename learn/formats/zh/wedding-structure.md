@@ -47,32 +47,24 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：誓言保留原声，音乐退后
+<p><strong>婚礼片先保仪式和誓言，再谈慢动作和调色；仪式没拍到，风格救不回来。</strong></p>
 
-结论：婚礼片先保仪式和誓言，再谈慢动作和调色；仪式没拍到，风格救不回来。
+## 用一天的动作，不用婚纱静物
 
-<p><strong>用一天的动作，不用婚纱静物</strong></p>
 <p>誓言保留原声，音乐退后。观众要听清他们说了什么，而不是听一首歌。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：仪式用双机位：一台全景保流程，一台近景拍手和戒指；誓言全程不切慢动作 | 不要替新人写“永远幸福”。婚礼片可以温暖，但不能用旁白替他们总结人生；留一句他们自己的真话 |
-| 现场条件 | 现场做法：仪式用双机位：一台全景保流程，一台近景拍手和戒指 | 别用慢动作代替情绪；慢不等于深。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>不要替新人写“永远幸福”。婚礼片可以温暖，但不能用旁白替他们总结人生；留一句他们自己的真话。</p>
+<ul><li>别用慢动作代替情绪；慢不等于深。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>仪式用双机位：一台全景保流程，一台近景拍手和戒指；誓言全程不切慢动作。</p>
+## 操作步骤
 
 <ol><li>仪式用双机位：一台全景保流程，一台近景拍手和戒指。</li><li>誓言全程不切慢动作，先保完整。</li><li>再补一个安静的反应镜头。</li></ol>
 
 ## 完整例子
 
-条件：综合样片与公开案例，不是单一客户项目。1 场 90 秒婚礼片段：仪式双机位（1 台全景保流程、1 台近景拍手和戒指），誓言 40 秒全程原声不切慢动作，1 个安静反应镜头；预览 MacBook Pro M1 / iPhone 13。
+设定：综合样片与公开案例，不是单一客户项目。1 场 90 秒婚礼片段：仪式双机位（1 台全景保流程、1 台近景拍手和戒指），誓言 40 秒全程原声不切慢动作，1 个安静反应镜头；预览 MacBook Pro M1 / iPhone 13。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -86,40 +78,14 @@ content_type: practical-guide
 
 最终决定：仪式双机位 0 断口、誓言 40 秒完整可听、1 个真实反应镜头，3 条都过才成片；仪式没拍到就补拍，风格救不回来。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、90、1、1、40、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 不要替新人写“永远幸福” | 仪式用双机位：一台全景保流程，一台近景拍手和戒指。 | 誓言全程不切慢动作，先保完整。 | 仪式有全景主机位，流程没有断。 |
-| 别用慢动作代替情绪；慢不等于深。 | 再补一个安静的反应镜头。 | 只做到“仪式有全景主机位 | 誓言段完整，没有被慢动作或切歌打断。 |
-| 婚礼片先保仪式和誓言 | 誓言保留原声，音乐退后 | 别用慢动作代替情绪；慢不等于深。 | 至少有一个安静的反应镜头，不是摆拍笑脸。 |
-
-## 失败与修复
-
-<p>别用慢动作代替情绪；慢不等于深。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-wedding.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“仪式有全景主机位，流程没有断”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“誓言段完整，没有被慢动作或切歌打断”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别用慢动作代替情绪；慢不等于深。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/wedding-structure-record.zh.md" download>下载婚礼片结构：先保仪式，再谈风格工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 仪式有全景主机位，流程没有断。</li><li><strong>2.</strong> 誓言段完整，没有被慢动作或切歌打断。</li><li><strong>3.</strong> 至少有一个安静的反应镜头，不是摆拍笑脸。</li></ul>
 
 <ul><li>仪式有全景主机位，流程没有断。</li><li>誓言段完整，没有被慢动作或切歌打断。</li><li>至少有一个安静的反应镜头，不是摆拍笑脸。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“仪式用双机位：一台全景保流程，一台近景拍手和戒指”和“誓言全程不切慢动作，先保完整”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> 婚礼片不是全天流水账，是先保仪式，再用一个安静瞬间讲两个人的关系。</p>
 ### 先保仪式
@@ -147,27 +113,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [婚礼案例：誓言不能补拍](https://tvcn.org/article/case-wedding/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [婚礼模板：开场、仪式、祝福](https://formats.tvcn.org/article/wedding-template/)。
-
-## 制作路线
-
-按下面 6 个阶段走完，就能把「婚礼片结构：先保仪式，再谈风格」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
-
-| 阶段 | 必读页 | 本阶段交出 |
-|---|---|---|
-| 任务边界 | [婚礼片结构：先保仪式，再谈风格](https://formats.tvcn.org/article/wedding-structure/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [婚礼模板：开场、仪式、祝福](https://formats.tvcn.org/article/wedding-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-AI 对应路线：[AI 对应路线](https://ai.tvcn.org/travel/)——判断是否可生成，生成镜头逐镜标注。
-
 ## 参考与延伸阅读
 
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「用一天的动作，不用婚纱静物」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

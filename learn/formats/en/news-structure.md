@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.news.news-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'News Structure: Scene First, Verification Second'
 summary: Scene first, verification second. Background first loses the viewer.
 slug: news-structure
@@ -16,8 +16,7 @@ canonical_path: /en/article/news-structure/
 status: published
 diagram: /images/diagrams/en/news-structure.svg
 diagram_alt: 'Structure diagram for News Structure: Scene First, Verification Second.'
-diagram_caption: 'Watch "0–5 seconds: the scene." and "5–15 seconds: verification.";
-  judge whether the reason given in the first three seconds still holds at the end.'
+diagram_caption: 'This figure maps News Structure: Scene First, Verification Second in order — 0–5 seconds: the scene; then 5–15 seconds: verification.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,9 +31,9 @@ sources:
 - S83
 - S16
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook
-  Pro M1 / iPhone 13; not one real client project.'
+ Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform
-  length/spec changes expire templates.'
+ length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -43,39 +42,31 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="news-structure-core">
-  <img src="/images/diagrams/en/news-structure.svg" alt="Structure diagram for News Structure: Scene First, Verification Second.">
-  <figcaption>Watch "0–5 seconds: the scene." and "5–15 seconds: verification."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+ <img src="/images/diagrams/en/news-structure.svg" alt="Structure diagram for News Structure: Scene First, Verification Second.">
+ <figcaption>This figure maps News Structure: Scene First, Verification Second in order — 0–5 seconds: the scene; then 5–15 seconds: verification.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Each section answers one audience question.
+<p><strong>Scene first, verification second. Background first loses the viewer.</strong></p>
 
-Conclusion:Scene first, verification second. Background first loses the viewer.
+## Scene, verification, impact: one question per section
 
-<p><strong>Scene, verification, impact: one question per section</strong></p>
 <p>Each section answers one audience question. Separate "why it happened" from "what happens next" so the middle does not lose them.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Scene at 0 to 5, verification at 5 to 15, context and impact at 15 to 30 | Unverified information does not get a confident tone. Put "alleged" and "being verified" on screen or in the voice; do not edit uncertainty into certainty |
-| Field conditions | Field practice: 0–5 seconds: the scene | Do not pass secondhand footage off as scene; it destroys credibility. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Unverified information does not get a confident tone. Put "alleged" and "being verified" on screen or in the voice; do not edit uncertainty into certainty.</p>
+<ul><li>Do not pass secondhand footage off as scene; it destroys credibility. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article</li></ul>
 
-## Do this
+## How to do it
 
-<p>Scene at 0 to 5, verification at 5 to 15, context and impact at 15 to 30. Label sources on screen.</p>
-
-<p>News structure gives the scene first, verification second; background first loses the audience.</p><ol><li>0–5 seconds: the scene.</li><li>5–15 seconds: verification.</li><li>15–30 seconds: context and impact with source captions.</li></ol>
+<ol><li>0–5 seconds: the scene.</li><li>5–15 seconds: verification.</li><li>15–30 seconds: context and impact with source captions.</li></ol>
 
 ## Worked example
 
-Conditions: composite samples and public cases, not one real client project. A 30-second news item in 3 beats: 0-5 seconds the scene, 5-15 seconds verification, 15-30 seconds context and impact. Each beat answers 1 viewer question; unverified claims are marked "reportedly / being verified" and secondhand footage is corner-labelled.
+Set-up: composite samples and public cases, not one real client project. A 30-second news item in 3 beats: 0-5 seconds the scene, 5-15 seconds verification, 15-30 seconds context and impact. Each beat answers 1 viewer question; unverified claims are marked "reportedly / being verified" and secondhand footage is corner-labelled.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -85,25 +76,8 @@ Conditions: composite samples and public cases, not one real client project. A 3
 | 4 | Mark unverified information as "reportedly / being verified" | 1 uncertainty label where needed and 0 certain wording |
 | 5 | Separate "why" and "what next" into 2 beats | 2 questions each have 1 beat so viewers do not get lost |
 
-Failure contrast: if step 2 edits "reportedly" into a stated fact or uses secondhand footage as the scene, credibility is destroyed. Restore 1 uncertainty label and 1 source corner label and recheck that source's time record; do not turn uncertainty into certainty with editing.
+What goes wrong: if step 2 edits "reportedly" into a stated fact or uses secondhand footage as the scene, credibility is destroyed. Restore 1 uncertainty label and 1 source corner label and recheck that source's time record; do not turn uncertainty into certainty with editing.
 Final decision: 3 beats each answering 1 question, 1 checkable source in verification and 1 uncertainty label where needed; stop at any unverified beat.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 3, 0, 5, 5, 15 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Unverified information does not get a confident tone. | 0–5 seconds: the scene. | 5–15 seconds: verification. | The first five seconds are scene footage or sound, not an anchor talking |
-| Do not pass secondhand footage off as scene; it destroys credibility | 15–30 seconds: context and impact with source captions. | Check 1 is only staged ("The first five seconds are scene footage or sound, not an anchor talking | Verification names a source, time, and checkable record. |
-| Scene first | Each section answers one audience question. | Do not pass secondhand footage off as scene; it destroys credibility | Secondhand footage is corner-labeled so viewers can tell. |
-
-## Failure and fix
-
-<p>Do not pass secondhand footage off as scene; it destroys credibility.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-news.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first five seconds are scene footage or sound, not an anchor talking"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Verification names a source, time, and checkable record"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pass secondhand footage off as scene; it destroys credibility.</li></ul>
 
 ## Reusable output
 
@@ -111,15 +85,8 @@ Final decision: 3 beats each answering 1 question, 1 checkable source in verific
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first five seconds are scene footage or sound, not an anchor talking.</li><li><strong>2.</strong> Verification names a source, time, and checkable record.</li><li><strong>3.</strong> Secondhand footage is corner-labeled so viewers can tell.</li></ul>
-
 <ul><li>The first five seconds are scene footage or sound, not an anchor talking.</li><li>Verification names a source, time, and checkable record.</li><li>Secondhand footage is corner-labeled so viewers can tell.</li></ul>
 
-## Extend
-
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "0–5 seconds: the scene." and "5–15 seconds: verification.", then answer: if one disappeared, would the film still hold?</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> News starts with verifiable facts, then context. The image does not get to decide the conclusion.</p>
 ### Lead with the scene
@@ -147,12 +114,9 @@ Final decision: 3 beats each answering 1 question, 1 checkable source in verific
 </figure>
 
 <!-- SOURCES_START -->
-Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) sideways.
-
 ## References and further reading
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scene, verification, impact: one question per section" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

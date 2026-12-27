@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-podcast-vertical
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: video podcast and vertical clips"
 summary: "A teaching exercise, not a real episode: turn one 60-minute podcast into eight vertical clips — practising segment selection, separate audio, safe framing and caption checks."
@@ -47,7 +47,7 @@ A vertical clip is not a horizontal video cropped tall. Mark eight complete “q
 
 ## Exercise setup and limits
 
-Simulated scenario: one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -86,9 +86,8 @@ Simulated scenario: one 60-minute two-person talk episode with two dynamic mics 
 - [ ] Separate audio recorded; no noticeable lip-sync offset.
 - [ ] Watch each export muted and listen once on speakers.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -96,4 +95,3 @@ Simulated scenario: one 60-minute two-person talk episode with two dynamic mics 
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

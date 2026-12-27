@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.real-estate.real-estate-video-template
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Real Estate & Space Template: One Sheet to Shoot'
 summary: 'A one-sheet real estate & space plan: six beats, picture, sound, duration, and pass line; fill it before rolling and run the set from it.'
 slug: real-estate-video-template
@@ -47,6 +47,8 @@ content_type: practical-guide
 
 ## Failure and fix
 
+The failures below cover the most common ways Real Estate & Space Template goes wrong; each symptom names its cause and the check that proves the fix.
+
 | Symptom | Real cause | Fix |
 |---|---|---|
 | The walkthrough cuts every few steps, so the viewer cannot feel the size of the room | The Route beat was chopped into separate shots instead of one move | Walk door to window in a single move with footsteps; pass only if "Not chopped" holds |
@@ -59,16 +61,8 @@ content_type: practical-guide
 
 <h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who handles light/time and circulation and at what hour natural light works; put those two rows first. After each row, note the actual walk and hour. Archive the sheet with raw room footage at wrap.</p><figure data-media-id="formats-real-estate-video-template-deep-check">
   <img src="/images/diagrams/en/formats-real-estate-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The typical failure on this page is "The walkthrough cuts every few steps, so the viewer cannot feel the size of the room The Route beat was chopped into separate shots instead of one move Walk door to window in a single move with footsteps; pass only if "N". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Real Estate & Space Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Real Estate & Space Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
-
-<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, circulation has at least two natural-light takes, and the detail matches the living question. Anything missing is a next-day pickup, not a rendering.</p></p><h2>Check</h2><ul><li>One row per beat; circulation and function stay separate.</li><li>Picture names the door, the walk and the counter, not "open plan."</li><li>Sound names footsteps and room tone with a separate backup.</li><li>Pass line is judgeable, e.g. "the walk is one continuous shot."</li><li>Shoot the time-dependent row first.</li><li>Archive the sheet, walk footage and hour record at wrap.</li></ul>
-
-<section><h2>Boundary</h2><p>This page only covers "Real Estate & Space Template: One Sheet to Shoot"; it does not replace Short Drama Breakdown: One Turn in Thirty Seconds, Short Drama Template: A Hook Every Thirty Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
 
 <a href="../../assets/templates/real-estate-video-template-record.en.md" download>Download the real estate video template work record (Markdown)</a>
@@ -89,13 +83,21 @@ The typical failure on this page is "The walkthrough cuts every few steps, so th
 2. Mark 3 selling features (light, space, storage) and give each one its own beat.
 3. Read the sheet for 30 seconds and cut any room that does not move the route forward.
 
-<!-- SOURCES_START -->
-Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
+## Checks before rolling
 
+- [ ] Pass line met: Life traces
+- [ ] Pass line met: Not chopped
+- [ ] Pass line met: One function proven
+- [ ] Pass line met: Craft tangible
+- [ ] Pass line met: No filter
+- [ ] Pass line met: Question left
+- [ ] The sheet was sent to every crew member 24 hours before the shoot.
+- [ ] Every row can be cut together; if a pass line is only a style label, rewrite it as a visible test.
+
+<!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terms, method and boundaries against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check terms, method and boundaries against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

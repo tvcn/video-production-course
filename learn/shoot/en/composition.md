@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.composition
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Composition: Tell the Eye Where to Look"
 summary: "Set one narrative subject before using thirds: then manage eyeline, spatial layers and the delivery frame. Includes an executable method, worked example, decision table and field record."
@@ -24,7 +24,7 @@ authors: ["TVCN Tech Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/composition.svg
 diagram_alt: "A person stands left of centre and looks right; foreground, middle and background are separated, with three subject, direction and frame decisions"
-diagram_caption: "Look at the left frame: the subject sits left, the eyeline runs right, and lead room is not empty waste. Then follow the three decisions: remove subject competition, check blocked direction, and verify vertical, subtitle and frame limits."
+diagram_caption: 'This figure maps Composition: Tell the Eye Where to Look in order — Write ''who does what, and what should the audience learn?; then Capture or pause one complete action and record the first, second and third look.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,13 +42,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="composition-core">
-  <img src="/images/diagrams/en/composition.svg" width="1280" height="720" alt="A person stands left of centre and looks right; foreground, middle and background are separated, with three subject, direction and frame decisions">
-  <figcaption>Look at the left frame: the subject sits left, the eyeline runs right, and lead room is not empty waste. Then follow the three decisions: remove subject competition, check blocked direction, and verify vertical, subtitle and frame limits. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/composition.svg" width="1280" height="720" alt="A person stands left of centre and looks right; foreground, middle and background are separated, with three subject, direction and frame decisions">
+ <figcaption>This figure maps Composition: Tell the Eye Where to Look in order — Write 'who does what, and what should the audience learn?; then Capture or pause one complete action and record the first, second and third look.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="shot-size-core">
-  <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Comparison diagram of the composition three-second test and five shot sizes.">
-  <figcaption>Compare the five frame sizes in <a href="https://shoot.tvcn.org/en/article/shot-size/">Shot-Size Record</a>: check whether the subject, action boundary and captions all survive one composition, then return here to see whether the three-second test leaves a single first look; empty space is not a direction.</figcaption>
+ <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Comparison diagram of the composition three-second test and five shot sizes.">
+ <figcaption>Compare the five frame sizes in <a href="https://learn.tvcn.org/en/article/shot-size/">Shot-Size Record</a>: check whether the subject, action boundary and captions all survive one composition, then return here to see whether the three-second test leaves a single first look; empty space is not a direction.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -119,7 +119,7 @@ Ask three people who did not dress the set to pause on the same frame and answer
 
 ## Worked example
 
-Conditions: this is a calculation and process example, not a client project or test. Assume a 16:9 insert from a two-person dialogue. A speaks while looking right; B listens. The delivery also requires a 9:16 crop. Use a 50mm full-frame lens, camera near A's eye height and A about 2.4m from the camera. The goal is A first, B's reaction second, open space ahead of A's gaze and a reserved subtitle strip.
+Set-up: this is a calculation and process example, not a client project or test. Assume a 16:9 insert from a two-person dialogue. A speaks while looking right; B listens. The delivery also requires a 9:16 crop. Use a 50mm full-frame lens, camera near A's eye height and A about 2.4m from the camera. The goal is A first, B's reaction second, open space ahead of A's gaze and a reserved subtitle strip.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -136,10 +136,7 @@ Final decision: keep the setup only if both landscape and vertical preserve A's 
 
 Assume the person sits on a thirds intersection and the background has leading lines, but a lamp is brighter and the person does nothing. The rules are met while the lamp may still win the first look. Lower or switch off the lamp, then give the person a readable action; do not merely centre them. The viewing order, not grid alignment, is the test.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 16, 9, 9, 16, 5, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -189,13 +186,7 @@ Ask who drives the moment, where they are going, how many layers remain and what
 - External equipment documentation supports device and production terminology only; it does not prove that one composition rule improves every film.
 - Final acceptance uses the target device, target frame and delivery viewing conditions. This page does not replace exposure, white-balance, lamp-power or lens-selection tests.
 
-> Intent split: this page covers composition, eyeline and frame boundaries; read [Camera Height: Lower Before You Change Lenses](https://shoot.tvcn.org/en/article/camera-height/) first for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-
-
-
+> Intent split: this page covers composition, eyeline and frame boundaries; read [Camera Height: Lower Before You Change Lenses](https://learn.tvcn.org/en/article/camera-height/) first for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-400.webp 640w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp" alt="Licensed stock context photo related to Composition: Tell the Eye Where to Look (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -207,17 +198,11 @@ Ask who drives the moment, where they are going, how many layers remain and what
 <figcaption>Stock/documentary context photo, not a test of this page: Composition: Tell the Eye Where to Look. <span class="media-credit">Photo: Ank kumar · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Scene Description](https://story.tvcn.org/en/article/scene-description/) upstream, [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream and [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) sideways.
-
-## Sources / Experience note
-
-No project count or number of field sessions is claimed. The method is a reusable shooting workflow and every example is explicitly labelled as a calculation example. These sources support equipment and production context only, not composition-effect claims.
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and related equipment terminology; it is not a general composition tutorial and does not verify the viewing-order conclusions here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for device and delivery-frame review; it is not an independent composition test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to confirming delivery-frame conditions in an example; it does not prove any subject-position percentage. · No public snapshot (checked 2026-12-16)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to confirming delivery-frame conditions in an example; it does not prove any subject-position percentage.
 
 <!-- SOURCES_END -->
-

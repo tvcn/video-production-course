@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-shop-anniversary-zero-budget
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: neighbourhood shop anniversary film (phone, zero budget)"
 summary: "A teaching exercise, not a paid commission: one phone, one afternoon and six close-ups for a 30-second vertical anniversary film — practising natural light, phone mounting and one clear message."
@@ -47,7 +47,7 @@ Thirty seconds should say one thing: this shop still bakes on site every day. Bu
 
 ## Exercise setup and limits
 
-Simulated brief: a neighbourhood bakery open for five years, one owner available on the anniversary, shoot window 14:00–17:00. Kit is limited to one phone, a mini tripod, a sheet of white paper as a reflector and a lens cloth; budget zero. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example: Simulated brief: a neighbourhood bakery open for five years, one owner available on the anniversary, shoot window 14:00–17:00. Kit is limited to one phone, a mini tripod, a sheet of white paper as a reflector and a lens cloth; budget zero. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -88,9 +88,8 @@ Simulated brief: a neighbourhood bakery open for five years, one owner available
 - [ ] Shoot at least two takes per close-up and three for key actions.
 - [ ] Check vertical safe zones before export; keep text off the edges.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -98,4 +97,3 @@ Simulated brief: a neighbourhood bakery open for five years, one owner available
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

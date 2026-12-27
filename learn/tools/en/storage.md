@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.workflow.storage
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Media Management: Back Up Today, Name for Finding"
 summary: "Create three retained copies on the shoot day, verify and restore from backup before formatting a card, and name files by date, project, scene, camera and card; includes capacity math, decision tables and a record template."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/storage.svg
 diagram_alt: "A card is copied to a work drive, offline drive and off-site copy before verification and restore tests authorise card formatting"
-diagram_caption: "Read the release gate on the right: format the card only after verification and restore both pass; otherwise keep the card and rebuild the copies. Original TVCN process diagram, not a photograph."
+diagram_caption: 'This figure maps Media Management: Back Up Today, Name for Finding in order — Stop writes before wrap: confirm the last clip has finished writing, then record card ID, file count and total size; then Make three retained copies: card to work drive, work drive to offline drive, and offline drive to an off-site drive or cloud.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,13 +40,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="storage-core">
-  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="A card is copied to a work drive, offline drive and off-site copy before verification and restore tests authorise card formatting">
-  <figcaption>Read the release gate on the right: format the card only after verification and restore both pass; otherwise keep the card and rebuild the copies. Original TVCN process diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="A card is copied to a work drive, offline drive and off-site copy before verification and restore tests authorise card formatting">
+ <figcaption>This figure maps Media Management: Back Up Today, Name for Finding in order — Stop writes before wrap: confirm the last clip has finished writing, then record card ID, file count and total size; then Make three retained copies: card to work drive, work drive to offline drive, and offline drive to an off-site drive or cloud.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-backup-321-core">
-  <img src="/images/diagrams/en/deep-backup-321.svg" width="1280" height="720" alt="Comparison diagram of media storage and three independent 3-2-1 copies.">
-  <figcaption>Compare the three independent copies in <a href="https://tools.tvcn.org/en/article/deep-backup-321/">3-2-1 Backup</a>: check whether the working disk, offline disk and off-site copy can each be restored, then verify here that all three pass before the card is formatted; copied is not recoverable.</figcaption>
+ <img src="/images/diagrams/en/deep-backup-321.svg" width="1280" height="720" alt="Comparison diagram of media storage and three independent 3-2-1 copies.">
+ <figcaption>Compare the three independent copies in <a href="https://learn.tvcn.org/en/article/deep-backup-321/">3-2-1 Backup</a>: check whether the working disk, offline disk and off-site copy can each be restored, then verify here that all three pass before the card is formatted; copied is not recoverable.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -112,7 +112,7 @@ Budget audio, proxies, graphics, project caches and variable-bitrate peaks separ
 
 ## Worked example
 
-Conditions: a hypothetical two-day shoot with two cameras recording 480 minutes each per day; camera A at 200 Mbps and camera B at 100 Mbps; three retained copies; 20% planning headroom. Every number below is demonstration arithmetic, not a measured project.
+Set-up: a hypothetical two-day shoot with two cameras recording 480 minutes each per day; camera A at 200 Mbps and camera B at 100 Mbps; three retained copies; 20% planning headroom. Every number below is demonstration arithmetic, not a measured project.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -125,7 +125,7 @@ Conditions: a hypothetical two-day shoot with two cameras recording 480 minutes 
 
 Decision: a nominal 4 TB medium at each destination is sufficient for this demonstration, with one work, one offline and one off-site. Before buying, still check usable capacity, sustained write and file system. Adding a 400 Mbps camera for the same time adds 1,440 GB per day of originals, so the plan must be recalculated rather than reused unchanged.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -174,8 +174,6 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-400.webp 640w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp" alt="Licensed stock context photo related to Media Management: Back Up Today, Name for Finding (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Media Management: Back Up Today, Name for Finding. <span class="media-credit">Photo: Tony Webster · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -186,15 +184,11 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 <figcaption>Stock/documentary context photo, not a test of this page: Media Management: Back Up Today, Name for Finding. <span class="media-credit">Photo: TCExplorer · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) upstream, [DIT Data Handoff](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [3-2-1 Backup](https://tools.tvcn.org/en/article/deep-backup-321/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive"; it does not set naming rules, copy counts or card-release decisions. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic: URSA Mini Pro 12K Specifications](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Source-registry access date 2026-11-26. Supports the instruction to obtain bitrate and recording mode from the specific device specification; the example is not claimed as a measurement from that camera. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->
-

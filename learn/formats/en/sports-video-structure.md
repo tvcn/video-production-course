@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.sports.sports-video-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Sports Film Structure: Six Beats'
 summary: A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.
 slug: sports-video-structure
@@ -36,7 +36,6 @@ related: [formats.sports.sports-video-template, formats.talk.talking-head, story
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sports-video-structure-core">
@@ -47,48 +46,33 @@ content_type: practical-guide
 
 ## Start with the answer
 
-Task:A sports film is not a slow-motion highlight.
-
-Conclusion:A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.
+<p><strong>A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>
-<p>A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
+<p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
-<p><strong>Six beats: one job per beat</strong></p>
+## Six beats: one job per beat
+
 <p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Before the start</li><li>First failure</li><li>Repeat training</li><li>Breaking point</li><li>Result</li><li>Aftermath</li></ol>
 
-<p><strong>How to shoot it: six tasks</strong></p>
+## How to shoot it: six tasks
+
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Before: hands/shoes/breath close-up</li><li>Failure: same action, louder sound</li><li>Training: locked-off repetition</li><li>Breaking point: close-up + slower, no slow-mo abuse</li><li>Result: finish/scoreboard/body reaction</li><li>Aftermath: sit down/leave the track</li></ul>
 
-## Conditions
+## Field check
 
-Conditions: A sports film is not a slow-motion highlight.
-
-## Do this
-
-Before the start
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Before the start | Pass / fail, with date |
+| Check 2 | First failure | Pass / fail, with date |
+| Check 3 | Repeat training | Pass / fail, with date |
+| Check 4 | Breaking point | Pass / fail, with date |
+| Check 5 | Result | Pass / fail, with date |
+| Check 6 | Aftermath | Pass / fail, with date |
 
 ## Worked example
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Before the start | Each of six beats is one clear sentence. |
-| 2 | First failure | Beat one is a problem/action, not a logo. |
-| 3 | Repeat training | At least one primary shot per beat. |
-| 4 | Breaking point | Result has before/after or third party. |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-Worked example: a 60 second match recap with 12 shots averages 5 seconds per shot; replay the scoring play for 4 seconds.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A sports film is not a slow-motion highlight. | Before the start | First failure | Each of six beats is one clear sentence. |
-| A sports film is not a slow-motion highlight. | Repeat training | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
-| A sports film is not a slow-motion highlight. | A sports film is not a slow-motion highlight. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
+<p>Dry-run example for "Sports Film Structure: Six Beats" (not a measurement): begin with Before: hands/shoes/breath close-up; then Failure: same action, louder sound; then Training: locked-off repetition. For this page, verify one pass signal: Before the start. For "Sports Film Structure: Six Beats", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -100,14 +84,7 @@ Worked example: a 60 second match recap with 12 shots averages 5 seconds per sho
 
 <figure data-media-id="formats-sports-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-sports-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "A sports film is not a slow-motion highlight.", with "Before the start" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -124,12 +101,9 @@ The typical failure on this page is "Skipping the input and scope check in step 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Fashion & Beauty Structure: Six Beats](https://formats.tvcn.org/en/article/fashion-beauty-video-structure/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

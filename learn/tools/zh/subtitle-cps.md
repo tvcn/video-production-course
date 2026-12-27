@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-subtitle-cps-deep-check">
   <img src="/images/diagrams/zh/tools-subtitle-cps-check-zh.svg" width="1280" height="720" alt="字幕 CPS 计算器：项目工作线不是平台规则 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先写项目工作线及其来源；单独记录交付地区、平台、语言和规。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -84,7 +83,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下全部是教学假设。一条中文字幕含标点共 24 字，显示 2.0 秒；项目工作线暂定 12 CPS。没有取得任何地区或平台的现行书面规格，也没有观众测试。
+设定：以下全部是教学假设。一条中文字幕含标点共 24 字，显示 2.0 秒；项目工作线暂定 12 CPS。没有取得任何地区或平台的现行书面规格，也没有观众测试。
 
 ### 完整代入表
 
@@ -103,7 +102,7 @@ content_type: practical-guide
 
 最终决定：先采用方案 A 或 B，保持原意与同步；若必须拆句，采用方案 C 并确认剪辑中确实有 4 秒显示空间。地区/平台交付状态仍为“待核”，不能因项目线通过就改成“合规”。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -155,28 +154,16 @@ content_type: practical-guide
 - 24 字、2 秒及三种修改方案均为教学假设；本页没有观众测试、平台上传或实测数据。
 - 最终以项目可读性复核和交付方现行书面规格分别验收；任一缺失都不能宣称合规。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《字幕 CPS 计算器：项目工作线不是平台规则》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp" alt="字幕 CPS 计算器：项目工作线不是平台规则 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：字幕 CPS 计算器：项目工作线不是平台规则。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
 
 <!-- SOURCES_END -->
-

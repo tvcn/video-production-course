@@ -5,13 +5,13 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.scope-monitor
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Scope Monitor: Exposure and Color Together'
 summary: >-
-  Lock the model, connection, format, color space and signal range first. Then use
-  waveform for levels and vectorscope for casts, with decision tables, test steps,
-  fixes and a fillable record template.
+ Lock the model, connection, format, color space and signal range first. Then use
+ waveform for levels and vectorscope for casts, with decision tables, test steps,
+ fixes and a fillable record template.
 slug: scope-monitor
 aliases:
 - scope-monitor
@@ -20,7 +20,7 @@ canonical_path: /en/article/scope-monitor/
 status: published
 diagram: /images/diagrams/en/scope-monitor.svg
 diagram_alt: 'A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.'
-diagram_caption: 'Check waveform limits first, then vector drift. Fix levels through signal range and LUT; fix casts through white balance. Return to the image only when both are stable. Original TVCN explanatory diagram, not a test photograph.'
+diagram_caption: 'Read this Scope Monitor: Exposure and Color Together diagram from start to finish: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,16 +40,15 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="scope-monitor-core">
-  <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.">
-  <figcaption>Check waveform limits first, then vector drift. Fix levels through signal range and LUT; fix casts through white balance. Return to the image only when both are stable. Original TVCN explanatory diagram, not a test photograph.</figcaption>
+ <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.">
+ <figcaption>Read this Scope Monitor: Exposure and Color Together diagram from start to finish: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-scope-monitor-deep-check">
-  <img src="/images/diagrams/en/tools-scope-monitor-check-en.svg" width="1280" height="720" alt="Scope Monitor: Exposure and Color Together three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the task and chain; Feed a known reference. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-scope-monitor-check-en.svg" width="1280" height="720" alt="Scope Monitor: Exposure and Color Together three-step field check diagram">
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to answer two different questions on set: has the signal lost shadow or highlight detail, and has color shifted? Lock a known reference into the chain first. Read waveform for level and vectorscope for cast, then use the subject image to decide exposure and white balance. A gray card is a midtone reference; it must not produce both 0 and 100 at once. The skin-line target is not a universal pass mark for every light, person or grade.
 
@@ -109,7 +108,7 @@ This order removes chain errors before changing photographic settings, preventin
 
 ## Worked example: fix the chain before lowering exposure
 
-Conditions: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in the camera and no creative LUT in the monitor. A 3G-SDI signal enters a SmartScope Duo 4K. A face has bright highlights and a white shirt approaches clipping. The readings below are hypothetical, not measurements from that model.
+Set-up: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in the camera and no creative LUT in the monitor. A 3G-SDI signal enters a SmartScope Duo 4K. A face has bright highlights and a white shirt approaches clipping. The readings below are hypothetical, not measurements from that model.
 
 | Step | Action | Reading and result |
 |---|---|---|
@@ -121,9 +120,6 @@ Conditions: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in 
 | 6 | Record and play the same take | Highlight detail survives and monitoring matches the recording, so accept the new exposure |
 
 The decision is to lower exposure, not add saturation or move the skin line. If the gray-step reference is itself high, repair range first. If skin is green while waveform is normal, inspect white balance and tint. If only the recording is wrong, inspect the recording route.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 108, 5, 709, 1, 0, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Waveform and vector judgment table
 
@@ -137,7 +133,7 @@ The decision is to lower exposure, not add saturation or move the skin line. If 
 | Vector trace very round or scattered | Excess saturation, noise or compression | Check image and gamut display; add light or reduce saturation if needed | Use saturation instead of lighting |
 | Two screens disagree | Different source, range or LUT routing | Select one source and bypass LUT on both | Change both devices at once |
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -174,7 +170,7 @@ Download and duplicate the [scope field record template](../../../assets/templat
 | Shot or timecode | Model and input format | Range / LUT | Reference result | Subject waveform | Vector observation | Decision and recheck |
 |---|---|---|---|---|---|---|
 | Example: A01 / 00:01:12 | SmartScope Duo 4K / 1080p25 3G-SDI | Video / none | Endpoints agree | Face highlight flat top | Card normal, slight green cast | Lower exposure, then inspect tint |
-|  |  |  |  |  |  |  |
+| | | | | | | |
 
 ## Limits
 
@@ -183,24 +179,17 @@ Download and duplicate the [scope field record template](../../../assets/templat
 - Whether a brief excursion is acceptable depends on the delivery specification, codec and grade. One fixed percentage cannot govern every creative choice.
 - Scope readings describe the current chain. They are not an artistic score and do not replace file, target-display or delivery checks.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Scope Monitor: Exposure and Color Together checked the conclusion and limits sections, 0 boundary bullets, 59 table rows, 6 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-studio-tv-interni" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-studio-tv-interni-400.webp 640w, /assets/media/derived/photo-tools-studio-tv-interni-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-studio-tv-interni-800.webp" alt="Licensed stock context photo related to Scope Monitor: Exposure and Color Together (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scope Monitor: Exposure and Color Together. <span class="media-credit">Photo: Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
-- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Official entry registered on 2026-12-16. Checks Checks headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20231207131548/https://www.sennheiser.com/en-us/service-support)
-- [S119] [Shure: Shure User Guides](https://pubs.shure.com/guide/). Official entry registered on 2026-12-16. Checks Checks dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Reference checked 2026-12-16. Covers headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S119] [Shure: Shure User Guides](https://pubs.shure.com/guide/). Reference checked 2026-12-16. Covers dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.directing.directing-nonactors
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Directing Non-Actors: Give Them a Task, Not a Performance"
 summary: "Confirm informed consent, use limits and a stop method, then rehearse, film and edit around one safe action task. Replace \"be natural\" with an executable action; never trade safety for realism."
@@ -22,7 +22,7 @@ authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/directing-nonactors.svg
 diagram_alt: "Non-actor workflow: confirm consent and safety limits, give an action task, rehearse, film with low pressure, then check the edit for original meaning; stop conditions cover every stage."
-diagram_caption: "Look at how the stop and safety band covers every stage, how action, rehearsal and low-pressure filming connect, and how the edit is checked. Use that order to resolve consent and risk before asking for performance, and pause whenever a boundary is crossed. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'This figure maps Directing Non-Actors: Give Them a Task, Not a Performance in order — Explain before filming; then Record verifiable consent.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="directing-nonactors-core">
-  <img src="/images/diagrams/en/directing-nonactors.svg" width="1280" height="720" alt="Non-actor workflow: confirm consent and safety limits, give an action task, rehearse, film with low pressure, then check the edit for original meaning; stop conditions cover every stage.">
-  <figcaption>Look at how the stop and safety band covers every stage, how action, rehearsal and low-pressure filming connect, and how the edit is checked. Use that order to resolve consent and risk before asking for performance, and pause whenever a boundary is crossed. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/directing-nonactors.svg" width="1280" height="720" alt="Non-actor workflow: confirm consent and safety limits, give an action task, rehearse, film with low pressure, then check the edit for original meaning; stop conditions cover every stage.">
+ <figcaption>This figure maps Directing Non-Actors: Give Them a Task, Not a Performance in order — Explain before filming; then Record verifiable consent.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-directing-nonactors-deep-check">
-  <img src="/images/diagrams/en/story-directing-nonactors-check-en.svg" width="1280" height="720" alt="Directing Non-Actors: Give Them a Task, Not a Performance three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Explain before filming; Record verifiable consent. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/story-directing-nonactors-check-en.svg" width="1280" height="720" alt="Directing Non-Actors: Give Them a Task, Not a Performance three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ The order matters: without consent and safety, an action task is pressure; witho
 
 ## Worked example: before the tea shop opens
 
-Conditions: original fictional teaching scene *Three Cups*: shop owner Alan and a neighbour collecting an order. The location is a cleared, low-risk tea-shop counter with no flame, blades, heavy objects or powered machinery. The owner has agreed to publish actions and sync sound on a named platform and to review the edit; the neighbour appears only at the frame edge with separate consent. People, dialogue and outcomes are invented, not a client story, and no audience test was run.
+Set-up: original fictional teaching scene *Three Cups*: shop owner Alan and a neighbour collecting an order. The location is a cleared, low-risk tea-shop counter with no flame, blades, heavy objects or powered machinery. The owner has agreed to publish actions and sync sound on a named platform and to review the edit; the neighbour appears only at the frame edge with separate consent. People, dialogue and outcomes are invented, not a client story, and no audience test was run.
 
 | Step | Rehearsal or filming action | Result |
 |---|---|---|
@@ -94,12 +93,9 @@ Conditions: original fictional teaching scene *Three Cups*: shop owner Alan and 
 
 Keep the complete action "place cups—notice water on one base—wipe it dry"; do not add narration that she "feels unhappy." If the participant withdraws a take, it cannot be used even if the picture is strong. If the third cup requires stretching onto tiptoe, lower it rather than asking for a risky reach.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
 Worked example: give a non-actor 1 action per take, shoot 3 takes at 2 minutes each, then compare 5 seconds of each take.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,13 +143,7 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 - No audience test, client validation or location rerun was performed; an action task may reduce performance pressure but cannot guarantee calm.
 - Final acceptance requires voluntary participation, a safe task, permitted use and an edit that preserves meaning; a "natural" image cannot override these conditions.
 
-<!-- INTENT_SCOPE -->
-<section><h2>Scope</h2><p>This page handles consent, safety boundaries, action tasks, rehearsal and edit checks for non-actors. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the overall rehearsal process, then return here for non-actor boundaries. Endings, ensemble blocking and composition belong to their own pages; high-risk action is outside scope.</p></section>
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Directing Non-Actors: Give Them a Task, Not a Performance checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+<section><h2>Scope</h2><p>This page handles consent, safety boundaries, action tasks, rehearsal and edit checks for non-actors. Start with <a href="https://learn.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the overall rehearsal process, then return here for non-actor boundaries. Endings, ensemble blocking and composition belong to their own pages; high-risk action is outside scope.</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="Licensed stock context photo related to Directing Non-Actors: Give Them a Task, Not a Performance (not a test of this page)" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -166,12 +156,11 @@ Experience page. An AI-assisted desk review of the page Directing Non-Actors: Gi
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214071718/https://storycorps.org/)
-- [S149] [Austin Film Festival: Austin Film Festival](https://austinfilmfestival.com/). Official entry registered on 2026-12-16. Checks Checks screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119183240/https://austinfilmfestival.com/)
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S149] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

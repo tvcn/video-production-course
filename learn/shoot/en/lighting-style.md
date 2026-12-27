@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.lighting.lighting-style
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Lighting Style: Soft, Hard, Natural'
 summary: 'Pick one direction first: soft, hard, or natural. All three at once means
-  no attitude.'
+ no attitude.'
 slug: lighting-style
 aliases:
 - lighting-style
@@ -17,9 +17,7 @@ canonical_path: /en/article/lighting-style/
 status: published
 diagram: /images/diagrams/en/lighting-style.svg
 diagram_alt: 'Structure diagram for Lighting Style: Soft, Hard, Natural.'
-diagram_caption: 'Watch "Choose one reference: soft source, hard source, or" and "Shoot
-  three intensities from that direction and compare"; judge whether highlights, skin
-  and sound survive together.'
+diagram_caption: 'Read this Lighting Style: Soft, Hard, Natural diagram from start to finish: Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,9 +32,9 @@ sources:
 - S31
 - S23
 test_context: 'Review setup: Windows 11 workstation; Sony FX3 / Canon R5 public menus
-  and samples; lens claims follow page labels, not every lens tested.'
+ and samples; lens claims follow page labels, not every lens tested.'
 known_failures: 'Known failures: menus and firmware differ; uncalibrated color temperature/monitors
-  cause misreads.'
+ cause misreads.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -45,67 +43,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="lighting-style-core">
-  <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
-  <figcaption>Watch "Choose one reference: soft source, hard source, or" and "Shoot three intensities from that direction and compare"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
+ <figcaption>Read this Lighting Style: Soft, Hard, Natural diagram from start to finish: Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="nd-gel-core">
-  <img src="/images/diagrams/en/nd-gel.svg" width="1280" height="720" alt="Comparison diagram of Lighting Style: Soft, Hard, Natural and Lighting Gel: CTO, CTB, ND.">
-  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/nd-gel/">Lighting Gel: CTO, CTB, ND</a>: see how CTO, CTB and ND gels actively control colour temperature and exposure, then verify here that your style picks one direction among soft, hard and natural; wanting all three leaves no attitude.</figcaption>
+ <img src="/images/diagrams/en/nd-gel.svg" width="1280" height="720" alt="Comparison diagram of Lighting Style: Soft, Hard, Natural and Lighting Gel: CTO, CTB, ND.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/nd-gel/">Lighting Gel: CTO, CTB, ND</a>: see how CTO, CTB and ND gels actively control colour temperature and exposure, then verify here that your style picks one direction among soft, hard and natural; wanting all three leaves no attitude.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Read references for direction, shadow hardness and face brightness, not only tone
+<p><strong>Pick one direction first: soft, hard, or natural. All three at once means no attitude.</strong></p>
 
-Conclusion:Pick one direction first: soft, hard, or natural. All three at once means no attitude.
+## Style starts with ratio, then color
 
-<p><strong>Style starts with ratio, then color</strong></p>
 <p>Read references for direction, shadow hardness and face brightness, not only tone. Tone can be graded; position cannot.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Pick one reference: soft, hard, or window light | Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos |
-| Field conditions | Field practice: Choose one reference: soft source, hard source, or window light, and use one direction only | Do not open three lamps at once; without direction, three lamps only make it brighter |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos.</p>
+<ul><li>Do not open three lamps at once; without direction, three lamps only make it brighter</li></ul>
 
-## Do this
-
-<p>Pick one of three references by direction, shadow hardness and face-to-background level, not by colour. Shoot 3 intensities one stop apart from that single direction and keep the one that shows facial structure best.</p>
+## How to do it
 
 <ol><li>Choose 1 of 3 references and mark light direction, shadow hardness and face level</li><li>Place 1 key light in that direction and leave the second lamp off</li><li>Shoot 3 intensities from that direction, 1 stop apart</li><li>Review the 3 stills and name the clearest structure with 1 reason</li><li>Add 1 bounce board to the chosen intensity to keep shadow detail</li><li>Shoot 1 more frame from a second camera with the same ratio</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 3 references reduced to 1, 1 key direction, 3 intensities 1 stop apart, 1 bounce board and 1 re-shoot from a second camera, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Choose 1 of 3 references and mark light direction, shadow hardness and face level | 1 reference and 3 marks with 0 choices made by colour |
-| 2 | Place 1 key light in that direction and leave the second lamp off | 1 key direction with 0 two-sided flattening on the face |
-| 3 | Shoot 3 intensities from that direction, 1 stop apart | 3 stills differ by 1 stop each and sit side by side for comparison |
-| 4 | Review the 3 stills and name the clearest structure with 1 reason | 1 still chosen with 1 written reason and 0 gut-feeling picks |
-| 5 | Add 1 bounce board to the chosen intensity to keep shadow detail | 1 bounce board with 0 shadows flattened out |
-| 6 | Shoot 1 more frame from a second camera with the same ratio | 2 frames share 1 style with 0 ratio changes between scenes |
-
-Failure contrast: if step 3 turns on 3 lamps at once, the 3 stills lose a shared direction and no facial structure can be compared. Switch off 2 lamps and shoot 3 intensities from 1 key.
-Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 ratio changes from a second camera; colour can wait for post but light direction cannot.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 1, 1, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Style is not a new look every scene. | Choose one reference: soft source, hard source, or window light, and use one direction only | Shoot three intensities from that direction and compare facial structure. | All three stills share one key direction; three styles are not mixed on one face |
-| Do not open three lamps at once; without direction, three lamps only make it brighter | Pick the take with the clearest structure, then decide whether the shadow needs fill | Check 1 is only staged ("All three stills share one key direction | You can name the intensity with the clearest facial structure and say why |
-| Pick one direction first: soft | Read references for direction, shadow hardness and face brightness, not only tone | Do not open three lamps at once; without direction, three lamps only make it brighter | Shadows keep detail without being flattened by fill. |
+<p>Teaching run, not field evidence: take a small test job through "Lighting Style: Soft, Hard, Natural" in 3 moves — Choose 1 of 3 references and mark light direction, shadow hardness and face level; Place 1 key light in that direction and leave the second lamp off; Shoot 3 intensities from that direction, 1 stop apart. After export, confirm All three stills share one key direction; three styles are not mixed on one face. If this misses on "Lighting Style: Soft, Hard, Natural", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -117,15 +84,12 @@ Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 r
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three stills share one key direction; three styles are not mixed on one face.</li><li><strong>2.</strong> You can name the intensity with the clearest facial structure and say why.</li><li><strong>3.</strong> Shadows keep detail without being flattened by fill.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | All three stills share one key direction; three styles are not mixed on one face. | Pass / fail, with date |
+| Check 2 | You can name the intensity with the clearest facial structure and say why. | Pass / fail, with date |
+| Check 3 | Shadows keep detail without being flattened by fill. | Pass / fail, with date |
 
-<ul><li>All three stills share one key direction; three styles are not mixed on one face.</li><li>You can name the intensity with the clearest facial structure and say why.</li><li>Shadows keep detail without being flattened by fill.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Choose one reference: soft source, hard source, or". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Soft, hard, and natural are not three filters. They are three choices of source size, distance, and direction.</p>
 ### Softness is relative size
@@ -153,12 +117,9 @@ Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 r
 </figure>
 
 <!-- SOURCES_START -->
-Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Color: Match First, Style Second](https://post.tvcn.org/en/article/color/) downstream and [Interview Lighting: Window, Single Lamp, Mixed Light](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
-
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Style starts with ratio, then color" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terminology and method against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->
-

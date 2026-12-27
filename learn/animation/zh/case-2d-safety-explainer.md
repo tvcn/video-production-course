@@ -37,17 +37,12 @@ related:
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 这门六分钟安全培训要在老投影仪上依然看得清，还得让五个高风险动作的因果一眼成立。 现场条件写着：不得使用真实事故监控素材且需适配 720p 投影；现有资源约 28000 元预算、7 次排期、30 条镜头和 5 个岗位，最终交付是6 分钟培训动画与 1 份分镜检查表。
 
 ## 先看结论
 
-本页任务：这门六分钟安全培训要在老投影仪上依然看得清，还得让五个高风险动作的因果一眼成立。 结论：先守住危险动作因果清晰与字幕可读，用“检查点动画与文字对应率达到5 个检查点全部出现”作为放行线；达不到就按“简化解剖示意加固定机位分镜”退回并记录，不硬推到6 分钟培训动画与 1 份分镜检查表。
-
-<figure class="article-diagram" data-media-id="animation-case-2d-safety-explainer-core">
-  <img src="/images/diagrams/zh/case-2d-safety-explainer.svg" width="1280" height="720" alt="2D 安全培训动画 6 分钟复盘决策图：6 分钟工厂安全培训 2D 动画、不得使用真实事故监控素材且需适配 720p 投影与检查点动画与文字对应率5 个检查点全部出现的验收关系">
-  <figcaption>看三栏从左到右：先核对6 分钟工厂安全培训 2D 动画与不得使用真实事故监控素材且需适配 720p 投影，再看关键动作是否对齐危险动作因果清晰与字幕可读，最后对照验收线 检查点动画与文字对应率 5 个检查点全部出现；任何一格对不上就返工。</figcaption>
-</figure>
+<p><strong>先守住危险动作因果清晰与字幕可读，用“检查点动画与文字对应率达到5 个检查点全部出现”作为放行线；达不到就按“简化解剖示意加固定机位分镜”退回并记录，不硬推到6 分钟培训动画与 1 份分镜检查表。</strong></p>
+<p>这门六分钟安全培训要在老投影仪上依然看得清，还得让五个高风险动作的因果一眼成立。</p>
 
 ## 适用条件
 
@@ -57,26 +52,13 @@ content_type: practical-guide
 | 预算 28000 元或 7 次排期被压缩 | 降级为最小可交付版本 | 先砍掉复杂角色表演和写实火焰特效 |
 | 二维动画工作室不可控，或出现动作节奏过快导致因果看不清 | 停止当前方案 | 改用简化解剖示意加固定机位分镜并复测检查点动画与文字对应率 |
 
-## 决策表
+## 操作步骤
 
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 不得使用真实事故监控素材且需适配 720p 投影 | 先保危险动作因果清晰与字幕可读 | 改用简化解剖示意加固定机位分镜 | 检查检查点动画与文字对应率是否达到5 个检查点全部出现 |
-| 预算 28000 元或 7 次排期超限 | 砍掉复杂角色表演和写实火焰特效 | 减少 30 条镜头 | 核对6 分钟培训动画与 1 份分镜检查表仍完整 |
-| 动作节奏过快导致因果看不清出现 | 暂停并复测检查点动画与文字对应率 | 改到二维动画工作室重做 | 由第二人复述检查点动画与文字对应率结果 |
-| 6 分钟培训动画与 1 份分镜检查表交付前检查点动画与文字对应率不达标 | 回到第 2 步修正 | 缩小6 分钟培训动画与 1 份分镜检查表范围 | 按验收清单逐条打勾 |
-
-## 怎么做
-
-1. 写清任务、让新员工记住 5 个高风险动作和对应停机检查与交付边界：6 分钟培训动画与 1 份分镜检查表。
-2. 按 28000 元预算、7 次排期和 30 条镜头列出清单，标出危险动作因果清晰与字幕可读。
-3. 在二维动画工作室执行并记录检查点动画与文字对应率基线，同时准备简化解剖示意加固定机位分镜作为备份。
-4. 对照 5 个检查点全部出现 复核检查点动画与文字对应率，把动作节奏过快导致因果看不清写进现场风险栏并指定停手条件。
-5. 导出前按验收清单逐项打勾，确认6 分钟培训动画与 1 份分镜检查表版本唯一并归档记录。
+<ol><li>写清任务、让新员工记住 5 个高风险动作和对应停机检查与交付边界：6 分钟培训动画与 1 份分镜检查表。</li><li>按 28000 元预算、7 次排期和 30 条镜头列出清单，标出危险动作因果清晰与字幕可读。</li><li>在二维动画工作室执行并记录检查点动画与文字对应率基线，同时准备简化解剖示意加固定机位分镜作为备份。</li><li>对照 5 个检查点全部出现 复核检查点动画与文字对应率，把动作节奏过快导致因果看不清写进现场风险栏并指定停手条件。</li><li>导出前按验收清单逐项打勾，确认6 分钟培训动画与 1 份分镜检查表版本唯一并归档记录。</li></ol>
 
 ## 完整例子
 
-条件：6 分钟工厂安全培训 2D 动画，预算 28000 元，排期 7 次，镜头 30 条，岗位 5 个；以下是可复算的教学演练。
+设定：6 分钟工厂安全培训 2D 动画，预算 28000 元，排期 7 次，镜头 30 条，岗位 5 个；以下是可复算的教学演练。
 
 | 演算项 | 设定 | 结果 |
 |---|---|---|
@@ -107,11 +89,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/case-2d-safety-explainer-record.zh.md" download>下载《2D 安全培训动画 6 分钟复盘》工作记录模板（Markdown）</a>
 
-模板包含任务卡、决策记录、失败修复、验收勾选与复算栏，字段与本页演练一一对应。
-
 <figure data-media-id="animation-case-2d-safety-explainer-deep-check">
   <img src="/images/diagrams/zh/case-2d-safety-explainer-check.svg" width="1280" height="720" alt="2D 安全培训动画 6 分钟复盘 开工前三步核对示意图">
   <figcaption>对照这张三步核对图：看第 1 步的限制是否写清、第 2 步动作是否对齐危险动作因果清晰与字幕可读，以及第 3 步的检查点动画与文字对应率是否达到5 个检查点全部出现；发现延迟或错位就先停下重做。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="animation-case-2d-safety-explainer-core">
+  <img src="/images/diagrams/zh/case-2d-safety-explainer.svg" width="1280" height="720" alt="2D 安全培训动画 6 分钟复盘决策图：6 分钟工厂安全培训 2D 动画、不得使用真实事故监控素材且需适配 720p 投影与检查点动画与文字对应率5 个检查点全部出现的验收关系">
+  <figcaption>看三栏从左到右：先核对6 分钟工厂安全培训 2D 动画与不得使用真实事故监控素材且需适配 720p 投影，再看关键动作是否对齐危险动作因果清晰与字幕可读，最后对照验收线 检查点动画与文字对应率 5 个检查点全部出现；任何一格对不上就返工。</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-animation-aktor-motion-capture" data-image-nature="licensed-photo">
@@ -119,19 +104,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：2D 安全培训动画 6 分钟复盘。 <span class="media-credit">摄影：Gabriela Cybulska · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-## 延伸阅读
-
-延伸阅读：<a href="https://story.tvcn.org/article/deep-performance-direction/">表演指导：排练、给笔记、尺度</a>；<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>；<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。
-
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

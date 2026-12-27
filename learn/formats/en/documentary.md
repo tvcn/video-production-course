@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: formats.documentary.documentary
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Documentary Short: Capture a Change"
 summary: "Build an evidence chain from person, deadline, obstacle and visible change; obtain ongoing consent, observe before directing, then prove the change with coverage, interviews and location sound."
@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/documentary.svg
 diagram_alt: "Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location."
-diagram_caption: "Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change."
+diagram_caption: 'Read this Documentary Short: Capture a Change diagram from start to finish: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,29 +41,29 @@ content_type: practical-guide
 
 ## Production route
 
-Follow these six stages to take "Documentary Short: Capture a Change" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Documentary Short: Capture a Change" from idea to a deliverable file. At each stage for Documentary Short, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Documentary Short: Capture a Change](https://formats.tvcn.org/en/article/documentary/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Documentary Short: Capture a Change](https://learn.tvcn.org/en/article/documentary/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Documentary Template: One Person, One Thing, One Change](https://learn.tvcn.org/en/article/documentary-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can be generated and label generated shots.
 
 ## Diagram
 
 <figure class="article-diagram" data-media-id="documentary-core">
-  <img src="/images/diagrams/en/documentary.svg" width="1280" height="720" alt="Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location.">
-  <figcaption>Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change. Original TVCN process diagram, not location footage.</figcaption>
+ <img src="/images/diagrams/en/documentary.svg" width="1280" height="720" alt="Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location.">
+ <figcaption>Read this Documentary Short: Capture a Change diagram from start to finish: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="documentary-ethics-core">
-  <img src="/images/diagrams/en/documentary-ethics.svg" width="1280" height="720" alt="Comparison diagram of a documentary short and documentary-ethics consent gates.">
-  <figcaption>Compare the consent and privacy gates in <a href="https://context.tvcn.org/en/article/documentary-ethics/">Documentary Ethics</a>: check whether every selected clip can be traced back to the question chain and consent record, then verify here that the change is assembled from evidence rather than announced by narration; real people are not permission.</figcaption>
+ <img src="/images/diagrams/en/documentary-ethics.svg" width="1280" height="720" alt="Comparison diagram of a documentary short and documentary-ethics consent gates.">
+ <figcaption>Compare the consent and privacy gates in <a href="https://his.tvcn.org/en/article/documentary-ethics/">Documentary Ethics</a>: check whether every selected clip can be traced back to the question chain and consent record, then verify here that the change is assembled from evidence rather than announced by narration; real people are not permission.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -156,7 +156,6 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can 
 <p><a href="../../../assets/templates/documentary-record.en.md" download>Download the documentary evidence record (Markdown)</a></p>
 
 <h2>Limits</h2>
-<ul>
 <li>The eight-minute runtime, three nights and all timecodes are fictional calculations. They do not establish an optimal duration and no audience test is claimed.</li>
 <li>Consent does not settle every privacy, likeness, music, location or minor-release issue. Check the law of the release territory, platform policy and individual circumstances separately.</li>
 <li>This page does not replace safety, journalism, legal or psychological support. When a person is in crisis, safety and professional help take priority over filming.</li>
@@ -181,13 +180,9 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Interview Structure](https://formats.tvcn.org/en/article/interview-structure/) sideways.
+## References and further reading
 
-<h2>References and further reading</h2>
-<ul>
-<li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI: National Archive</a> — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.</li>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, impartiality, harm and consent principles; not a filming release or a substitute for local law and platform rules.</li>
-</ul>
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, impartiality, harm and consent principles; not a filming release or a substitute for local law and platform rules. References and further reading
 
 <!-- SOURCES_END -->
-

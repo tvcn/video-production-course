@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-edit-rhythm/
 status: published
 diagram: /images/diagrams/en/deep-edit-rhythm.svg
 diagram_alt: 'Decision map for Edit rhythm: fine cut, parallel, music: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Fine Cut: Remove the Rough Edges on the left: set the input with Each scene loses at least three specific burrs and cuts no longer bite, act with Breaths and pauses connect without a line being cut in half, and accept with The stranger checks the phone less, or you can name why the drag remains. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'Read this Edit rhythm: fine cut, parallel, music diagram from start to finish: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -35,49 +35,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Rhythm is not fast cutting; fine cut, parallel scenes and music advance on the same beat. This page joins Fine Cut: Remove the Rough Edges, Parallel Editing: When Do Two Lines Meet? and Music Editing: Let the Music Follow the Action into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-edit-rhythm-core">
-  <img src="/images/diagrams/en/deep-edit-rhythm.svg" width="1280" height="720" alt="Decision map for Edit rhythm: fine cut, parallel, music: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Fine Cut: Remove the Rough Edges on the left: set the input with Each scene loses at least three specific burrs and cuts no longer bite, act with Breaths and pauses connect without a line being cut in half, and accept with The stranger checks the phone less, or you can name why the drag remains. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-edit-rhythm.svg" width="1280" height="720" alt="Decision map for Edit rhythm: fine cut, parallel, music: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="edit-pacing-core">
-  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Edit rhythm: fine cut, parallel, music and Pacing Is Not Speed; It Is When They Want the Next Line.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Rhythm is not fast cutting here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Edit rhythm: fine cut, parallel, music and Pacing Is Not Speed; It Is When They Want the Next Line.">
+ <figcaption>Read this Edit rhythm: fine cut, parallel, music diagram from start to finish: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: connect fine cut, parallel editing and music editing in one session, and deliver a sheet with 3 named rough edits per scene, a shared countdown and phone-check positions.
+<p><strong>remove at least 3 named rough cuts per scene so the joins stop biting; give 2 lines 1 shared countdown so a cross-cut carries pressure; leave 1 quiet beat before music enters and fewer viewers reach for their phones.</strong></p>
+<p>connect fine cut, parallel editing and music editing in one session, and deliver a sheet with 3 named rough edits per scene, a shared countdown and phone-check positions.</p>
 
-Conclusion: remove at least 3 named rough cuts per scene so the joins stop biting; give 2 lines 1 shared countdown so a cross-cut carries pressure; leave 1 quiet beat before music enters and fewer viewers reach for their phones.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Fine Cut: Remove the Rough Edges | Single page, material list and on-site record | Do not hide structure problems with fancy transitions; a wipe cannot fix a drag. |
-| Intermediate result of Parallel Editing: When Do Two Lines Meet? | Single page, sample or project file | Do not cut back and forth for technique; without a countdown, the cross has no pressure. |
-| Hand-off gate of Music Editing: Let the Music Follow the Action | Single page and a third review | Do not fill every gap with music; without an exit, the entrance has no force. |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not hide structure problems with fancy transitions; a wipe cannot fix a drag.</li><li>Do not cut back and forth for technique; without a countdown, the cross has no pressure.</li><li>Do not fill every gap with music; without an exit, the entrance has no force.</li></ul>
 
 ## How to do it
 
-1. List and fix 3 rough cuts per scene, then try 1 hard-cut version.
-2. Give 2 lines 1 shared countdown and cross once only.
-3. Cut action at a half-extended hand and a look at the look-back, 1 each.
-4. Leave 1 quiet beat before the music enters, then let it enter once.
-5. Cover 1 picture change with the tail of a line and keep 2 breaths or pauses.
-6. Log phone-check positions from 2 viewers, remove 1 drag point and watch once more.
+<ol><li>List and fix 3 rough cuts per scene, then try 1 hard-cut version.</li><li>Give 2 lines 1 shared countdown and cross once only.</li><li>Cut action at a half-extended hand and a look at the look-back, 1 each.</li><li>Leave 1 quiet beat before the music enters, then let it enter once.</li><li>Cover 1 picture change with the tail of a line and keep 2 breaths or pauses.</li><li>Log phone-check positions from 2 viewers, remove 1 drag point and watch once more.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. Each scene lists 3 rough cuts, 2 lines share 1 countdown, music waits through 1 quiet beat, and 2 strangers log phone-check positions.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -88,19 +73,7 @@ Conditions: TVCN-written drill, not a client case or a field test. Each scene li
 | 5 | Cover 1 picture change with a line tail; keep 2 breaths | No line is cut in half; breaths connect |
 | 6 | Log phone positions from 2 viewers; remove 1 drag point; rewatch | Same position no longer draws a phone, or the drag is named |
 
-Failure contrast: if music fills every gap in step 4, its entry carries no force; leave 1 quiet beat and screen again. Do not hide rough cuts with transitions; name and fix 3 joins per scene first.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 2, 1, 1, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Cuts still bite and a wipe cannot hide the drag | Name three rough edges per scene and remove them | Try a hard-cut version instead of a transition | Each scene loses three cuts that can be named |
-| Two lines cut back and forth without pressure | Give both lines a shared countdown | Cut once and see whether tension remains | Viewers can say the two lines are racing the same clock |
-| Music fills every gap and its entrance has no force | Leave one quiet beat before the music enters | Keep a single silent passage for one test | Viewers can point to the action when music comes in |
-| A stranger keeps checking the phone at the same place | Mark phone-check points and locate the drag | Remove one drag point and watch again | The same spot no longer triggers a phone check, or the drag can be named |
+What goes wrong: if music fills every gap in step 4, its entry carries no force; leave 1 quiet beat and screen again. Do not hide rough cuts with transitions; name and fix 3 joins per scene first.
 
 ## Failure and fix
 
@@ -124,8 +97,6 @@ Failure contrast: if music fills every gap in step 4, its entry carries no force
 
 <a href="../../assets/templates/deep-edit-rhythm-record.en.md" download>Download the edit-rhythm record template (Markdown)</a> Page-specific fields: 3 named rough cuts per scene, 1 shared countdown for 2 lines, 1 action and 1 look-back cut, 1 quiet beat before music, 2 breaths or pauses, and phone-check positions from 2 viewers. Record only observable facts, not "it feels slow".
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-post-35mm-film-on-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-35mm-film-on-edit-400.webp 640w, /assets/media/derived/photo-post-35mm-film-on-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-35mm-film-on-edit-800.webp" alt="Licensed stock context photo related to Edit rhythm: fine cut, parallel, music (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Edit rhythm: fine cut, parallel, music. <span class="media-credit">Photo: DurbeK82 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -137,13 +108,10 @@ Failure contrast: if music fills every gap in step 4, its entry carries no force
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Pacing Is Flat](https://tvcn.org/en/article/method-pacing-flat/) upstream, [Motion Rhythm: Music Beats and Frames](https://animation.tvcn.org/en/article/mg-rhythm/) downstream and [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) sideways.
-
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check terminology and method against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check terminology and method against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check terminology and method against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

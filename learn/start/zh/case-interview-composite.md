@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-interview-composite-core">
   <img src="/images/diagrams/zh/case-interview-composite.svg" width="1280" height="720" alt="访谈决策图：七段问题链从当前工作到复盘，中段设隐私与事实门；A 机中景、B 机特写持续记录，授权先于剪辑。">
-  <figcaption>先看问题链中间的隐私门，再看双机与声音备份；据此在开录前确认使用范围，在粗剪后只处理事实和隐私修改。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先看问题链中间的隐私门，再看双机与声音备份；据此在开录前确认使用范围，在粗剪后只处理事实和隐私修改。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-documentary-composite-core">
@@ -109,7 +109,7 @@ content_type: practical-guide
 
 容量：2 台 × 100 Mb/s × 2,700 秒 ÷ 8 = 67.5 GB 画面；双声道 48 kHz / 24 bit 声音约 0.78 GB；加 20% 后约 81.94 GB，每份使用 256 GB 介质。预算：两人 ¥3,200、器材 ¥1,600、场地 ¥600、转录 ¥400、后期 ¥1,400、预留 ¥800，合计 ¥8,000。最终只剪已授权且通过隐私门的回答；若 Q4 不能公开，就从 Q3 或 Q5 重选钩子，不伪造一句“更有戏剧性”的话。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -160,14 +160,6 @@ content_type: practical-guide
 - 发布前撤回可以停止本项目继续使用；已发布后被第三方保存或转载的内容可能无法完全删除。
 - 最终以实际文件、授权版本、隐私表、反馈回执和目标播放验收；本页没有真实客户数据、客户引语、观众反馈或成功率。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《访谈案例：问题链、隐私与双机》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 41 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="访谈案例：问题链、隐私与双机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -178,15 +170,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

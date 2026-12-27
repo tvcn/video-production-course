@@ -47,7 +47,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
   <img src="/images/diagrams/zh/deep-animation-qc.svg" width="1280" height="720" alt="3D 动画管线与动画 QC 四道关口的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-qc/">动画 QC</a>的四道关口：看“每道门失败后是否只改一个变量”，再核本页 blockout、layout、资产、动画、渲染五道门的交接物；跳过交接物会让返工扩大。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-animation-qc/">动画 QC</a>的四道关口：看“每道门失败后是否只改一个变量”，再核本页 blockout、layout、资产、动画、渲染五道门的交接物；跳过交接物会让返工扩大。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -147,7 +147,7 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 
 演练说明：以下镜头、版本、帧号和设置用于演示方法，不是客户案例，也不是渲染速度或软件性能实测。
 
-条件：镜头 SH014，角色把桌上卡片推到右侧并停住；4 秒，24 fps，总帧数 96，1920 × 1080；侧视固定机位；演练环境写为 Blender 4.2 LTS、Cycles CPU，输出给 After Effects 的 EXR 序列。卡片接触桌沿安排在 f48，结束停在 f96。
+设定：镜头 SH014，角色把桌上卡片推到右侧并停住；4 秒，24 fps，总帧数 96，1920 × 1080；侧视固定机位；演练环境写为 Blender 4.2 LTS、Cycles CPU，输出给 After Effects 的 EXR 序列。卡片接触桌沿安排在 f48，结束停在 f96。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -161,10 +161,7 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 
 最终决定：只有绑定、动作、灯光测试帧和短片段全部通过，才把 SH014 的 v004 标记为可交付。若 f48 接触提前或桌沿位置改变，先回 layout 和 animation；若只是最终采样提高导致噪点变化，回渲染设置，不改动画。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 14、4、24、96、1920、1080 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -217,11 +214,9 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 
 ## 继续往下：给已经在拍的人
 
-进入制作后，把镜头记录与 animatic 和复盘一起交接。需要先解决配音、定时和改镜头时读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)；需要从分镜追到成片时读 [短片复盘：从分镜到成片](https://animation.tvcn.org/article/animation-case/)；需要约束人物、事件和变化时读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
+进入制作后，把镜头记录与 animatic 和复盘一起交接。需要先解决配音、定时和改镜头时读 [Animatic：配音、定时、改镜头](https://learn.tvcn.org/article/animatic-pipeline/)；需要从分镜追到成片时读 [短片复盘：从分镜到成片](https://learn.tvcn.org/article/animation-case/)；需要约束人物、事件和变化时读 [纪录模板：一个人、一件事、一个变化](https://learn.tvcn.org/article/documentary-template/)。
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-animation-filming-machine-desk-top-2023-09-14" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-400.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp" alt="3D 动画管线：从 blockout 到渲染 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -233,16 +228,10 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 <figcaption>图库/纪实示意，不是本页实测：3D 动画管线：从 blockout 到渲染。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-要知道管线为什么按这几道门拆，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
-
 ## 参考与延伸阅读
 
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-方法说明：五道门、交接物和记录字段是 TVCN 的可复用构造演练，未统计客户项目或渲染次数。帧数由算术得出，设置与文件名仅作示例；实际项目必须重新记录版本、依赖、问题和复测结果。
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

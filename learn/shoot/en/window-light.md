@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.lighting.window-light
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "How to Use One Window as Your Key Light"
 summary: "Treat one window as a controllable source: set subject direction, measure lighting ratio, manage mixed colour and separate the background. Includes a 4:1 calculation, decision table, fixes and bilingual field record."
@@ -24,7 +24,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/window-light.svg
 diagram_alt: "Window-light top view: a person receives side-front light, the camera is right and a low reflector fills the shadow side; four decisions cover direction, ratio, colour and background"
-diagram_caption: "Follow the arrows on the left: window light establishes the lit side and the reflector fills only the shadow side. Then read the four checks on the right: nose-shadow direction, same-point ratio, one key source and background separation. Repeat all four after a camera move."
+diagram_caption: 'Follow the arrows for How to Use One Window as Your Key Light: begin with Keep the camera on the background required by the story, then mark window, subject and camera; move on to Turn the subject slowly away from facing the window until the nose shadow falls to one cheek and both eyes retain detail.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,13 +41,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="window-light-core">
-  <img src="/images/diagrams/en/window-light.svg" width="1280" height="720" alt="Window-light top view: a person receives side-front light, the camera is right and a low reflector fills the shadow side; four decisions cover direction, ratio, colour and background">
-  <figcaption>Follow the arrows on the left: window light establishes the lit side and the reflector fills only the shadow side. Then read the four checks on the right: nose-shadow direction, same-point ratio, one key source and background separation. Repeat all four after a camera move. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/window-light.svg" width="1280" height="720" alt="Window-light top view: a person receives side-front light, the camera is right and a low reflector fills the shadow side; four decisions cover direction, ratio, colour and background">
+ <figcaption>Follow the arrows for How to Use One Window as Your Key Light: begin with Keep the camera on the background required by the story, then mark window, subject and camera; move on to Turn the subject slowly away from facing the window until the nose shadow falls to one cheek and both eyes retain detail.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-interview-light-core">
-  <img src="/images/diagrams/en/deep-interview-light.svg" width="1280" height="720" alt="Comparison diagram of window-light checks and four interview-lighting steps.">
-  <figcaption>Compare the four steps in <a href="https://shoot.tvcn.org/en/article/deep-interview-light/">Interview Lighting</a>: check whether the face and background differ by 2 stops and fill only lifts shadows, then test whether the 4:1 lighting ratio can be reproduced here; treating a window as a lamp without direction control only flattens the face.</figcaption>
+ <img src="/images/diagrams/en/deep-interview-light.svg" width="1280" height="720" alt="Comparison diagram of window-light checks and four interview-lighting steps.">
+ <figcaption>Compare the four steps in <a href="https://learn.tvcn.org/en/article/deep-interview-light/">Interview Lighting</a>: check whether the face and background differ by 2 stops and fill only lifts shadows, then test whether the 4:1 lighting ratio can be reproduced here; treating a window as a lamp without direction control only flattens the face.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -110,7 +110,7 @@ If the camera faces the window and the person sits with their back to it, the ex
 
 ## Worked example
 
-Conditions: this is a lighting calculation example, not a field test. Assume a one-window interview with the window at the subject's front-left, about 45° to the person and 1.8m away. Add a sheer curtain and switch off the room light. Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face. The goal is a normal-skin close coverage with the background slightly darker than the face while a door sign remains readable.
+Set-up: this is a lighting calculation example, not a field test. Assume a one-window interview with the window at the subject's front-left, about 45° to the person and 1.8m away. Add a sheer curtain and switch off the room light. Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face. The goal is a normal-skin close coverage with the background slightly darker than the face while a door sign remains readable.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -127,10 +127,7 @@ Final decision: if f/2 fill creates a second catchlight or flattens the shadow, 
 
 Direction, ratio, colour, background. Establish the lit side, compare brightness at the same point, remove mixed colour and assign the background level. Restart the model after every camera move.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 45, 1, 8, 2, 60, 9 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -178,8 +175,6 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 - Colour temperature and skin are accepted under target exposure, white balance and a delivery-compliant monitor; an uncalibrated screen supports only rough inspection.
 - BT.709 documentation provides HD SDR colour and viewing-condition background. It does not prove 4:1 or a particular skin result and does not replace HDR or display-specific validation.
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-shooting-autumn" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-400.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-800.webp" alt="Licensed stock context photo related to How to Use One Window as Your Key Light (not a test of this page)" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: George Morland · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -190,17 +185,11 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 <figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
-
-## Sources / Experience note
-
-No project count, window count or number of test sessions is claimed. Every numerical example is labelled as a calculation. Sources support equipment, standards and viewing context rather than replacing on-set metering.
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and equipment terminology; it is not a one-window lighting tutorial and does not verify the field results here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used to locate standards and production-process context; the portal itself does not provide the camera-exposure or reflector-distance settings in this article. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Used to check HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section; it does not prove 4:1 or a skin result and does not replace HDR testing. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 
 <!-- SOURCES_END -->
-

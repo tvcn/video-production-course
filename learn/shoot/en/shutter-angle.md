@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.shutter-angle
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Shutter Angle: The Amount of Blur'
 summary: Shutter angle controls motion blur. 180 degrees is a default, not a rule.
 slug: shutter-angle
@@ -16,8 +16,7 @@ canonical_path: /en/article/shutter-angle/
 status: published
 diagram: /images/diagrams/en/shutter-angle.svg
 diagram_alt: 'Structure diagram for Shutter Angle: The Amount of Blur.'
-diagram_caption: Watch "At 25p, use 180 degrees, which is 1/50." and "Use 90 degrees
-  for crisper action or 360"; judge whether highlights, skin and sound survive together.
+diagram_caption: 'The diagram lays out Shutter Angle: The Amount of Blur as a working sequence: first, Compute 1/50 from 25p times 180 degrees and slate it; next, Shoot 1 baseline take at 180 degrees / 1/50.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,64 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="shutter-angle-core">
-  <img src="/images/diagrams/en/shutter-angle.svg" alt="Structure diagram for Shutter Angle: The Amount of Blur.">
-  <figcaption>Watch "At 25p, use 180 degrees, which is 1/50." and "Use 90 degrees for crisper action or 360"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/shutter-angle.svg" alt="Structure diagram for Shutter Angle: The Amount of Blur.">
+ <figcaption>The diagram lays out Shutter Angle: The Amount of Blur as a working sequence: first, Compute 1/50 from 25p times 180 degrees and slate it; next, Shoot 1 baseline take at 180 degrees / 1/50.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="exposure-core">
-  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Shutter Angle: The Amount of Blur and The Exposure Triangle: Protect the Highlights First.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Shutter angle controls motion blur here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Shutter Angle: The Amount of Blur and The Exposure Triangle: Protect the Highlights First.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Shutter angle controls motion blur here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands
+<p><strong>Shutter angle controls motion blur. 180 degrees is a default, not a rule.</strong></p>
 
-Conclusion:Shutter angle controls motion blur. 180 degrees is a default, not a rule.
+## 180 degrees is a start, not a law
 
-<p><strong>180 degrees is a start, not a law</strong></p>
 <p>Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: At 25p use a 180-degree shutter, which is 1/50 | Shutter is not an exposure tool. If light is low, add light or open the iris; slow shutter turns action to mud |
-| Field conditions | Field practice: At 25p, use 180 degrees, which is 1/50 | Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Shutter is not an exposure tool. If light is low, add light or open the iris; slow shutter turns action to mud.</p>
+<ul><li>Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting</li></ul>
 
-## Do this
-
-<p>At 25p, 180 degrees is 1/50, 90 degrees is 1/100 and 360 degrees is 1/25. Shoot one take at each angle, review 3 times under 50Hz lights and go back to 1/50 if rolling bars appear.</p>
+## How to do it
 
 <ol><li>Compute 1/50 from 25p times 180 degrees and slate it</li><li>Shoot 1 baseline take at 180 degrees / 1/50</li><li>Shoot 1 take at 90 degrees / 1/100 for crisper action</li><li>Shoot 1 take at 360 degrees / 1/25 for heavier smear</li><li>Review all 3 takes under 50Hz lights for flicker and rolling bars</li><li>Fix underexposure with light or aperture, never by slowing the shutter</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 25p project with 3 angles (180 degrees at 1/50, 90 degrees at 1/100, 360 degrees at 1/25) and 3 test takes reviewed under 50Hz lights, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Compute 1/50 from 25p times 180 degrees and slate it | 1 calculation holds with 0 shutter values guessed |
-| 2 | Shoot 1 baseline take at 180 degrees / 1/50 | 1 baseline take has natural motion blur |
-| 3 | Shoot 1 take at 90 degrees / 1/100 for crisper action | 2 takes compare with 1 crisper take and 0 flicker |
-| 4 | Shoot 1 take at 360 degrees / 1/25 for heavier smear | 3 takes show 3 blur levels with 0 unreadable action |
-| 5 | Review all 3 takes under 50Hz lights for flicker and rolling bars | 3 reviews show 0 banding with 1/60 replaced by 1/50 |
-| 6 | Fix underexposure with light or aperture, never by slowing the shutter | 0 shutter changes for exposure with 0 smeared frames |
-
-Failure contrast: if step 5 shoots at 1/60 under 50Hz lights, rolling bars appear on playback. Change to 1/50, shoot 1 more take and review twice for 0 banding.
-Final decision: 1 traceable shutter value, 3 takes at 3 angles, 0 rolling bars in 3 reviews and 0 shutter changes to rescue exposure.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Shutter is not an exposure tool. | At 25p, use 180 degrees, which is 1/50. | Use 90 degrees for crisper action or 360 degrees for more smear | Shutter is calculated from frame rate and angle, not guessed. |
-| Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting | Test under 50Hz lights and confirm there is no flicker or banding | Check 1 is only staged ("Shutter is calculated from frame rate and angle, not guessed | Motion blur matches the choice: crisp action or softer smear. |
-| Shutter angle controls motion blur. | Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands | Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting | Playback under location lights shows no flicker, banding, or rolling bars |
+<p>Dry-run example for "Shutter Angle: The Amount of Blur" (not a measurement): begin with Compute 1/50 from 25p times 180 degrees and slate it; then Shoot 1 baseline take at 180 degrees / 1/50; then Shoot 1 take at 90 degrees / 1/100 for crisper action. Verify one pass signal: Shutter is calculated from frame rate and angle, not guessed. For "Shutter Angle: The Amount of Blur", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -109,15 +80,12 @@ Final decision: 1 traceable shutter value, 3 takes at 3 angles, 0 rolling bars i
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shutter is calculated from frame rate and angle, not guessed.</li><li><strong>2.</strong> Motion blur matches the choice: crisp action or softer smear.</li><li><strong>3.</strong> Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Shutter is calculated from frame rate and angle, not guessed. | Pass / fail, with date |
+| Check 2 | Motion blur matches the choice: crisp action or softer smear. | Pass / fail, with date |
+| Check 3 | Playback under location lights shows no flicker, banding, or rolling bars. | Pass / fail, with date |
 
-<ul><li>Shutter is calculated from frame rate and angle, not guessed.</li><li>Motion blur matches the choice: crisp action or softer smear.</li><li>Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "At 25p, use 180 degrees, which is 1/50.". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Shutter angle decides motion blur. Make movement look natural before you make it look like a style.</p>
 ### Start at 180 degrees
@@ -143,13 +111,10 @@ Final decision: 1 traceable shutter value, 3 takes at 3 angles, 0 rolling bars i
 </figure>
 
 <!-- SOURCES_START -->
-Read [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) upstream, [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/en/article/stop-motion-motion-blur/) downstream and [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) sideways.
-
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "180 degrees is a start, not a law" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check terminology and method against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check terminology and method against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.guide.export-fail-fix
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Export Failure Fix: Codec, Disk, Permission'
 summary: Check codec, disk space, and permissions; only then rebuild the project.
 slug: export-fail-fix
@@ -16,9 +16,7 @@ canonical_path: /en/article/export-fail-fix/
 status: published
 diagram: /images/diagrams/en/export-fail-fix.svg
 diagram_alt: 'Structure diagram for Export Failure Fix: Codec, Disk, Permission.'
-diagram_caption: Watch "Read the exact error and note the time" and "Failure at the
-  start points to codec, path,"; judge whether the spec maps to one concrete shooting
-  problem.
+diagram_caption: 'Read this Export Failure Fix: Codec, Disk, Permission diagram from start to finish: Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,39 +38,31 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="export-fail-fix-core">
-  <img src="/images/diagrams/en/export-fail-fix.svg" alt="Structure diagram for Export Failure Fix: Codec, Disk, Permission.">
-  <figcaption>Watch "Read the exact error and note the time" and "Failure at the start points to codec, path,"; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/export-fail-fix.svg" alt="Structure diagram for Export Failure Fix: Codec, Disk, Permission.">
+ <figcaption>Read this Export Failure Fix: Codec, Disk, Permission diagram from start to finish: Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Copy the project, export to a local disk with a short filename
+<p><strong>Check codec, disk space, and permissions; only then rebuild the project.</strong></p>
 
-Conclusion:Check codec, disk space, and permissions; only then rebuild the project.
+## Find the failing step before reinstalling
 
-<p><strong>Find the failing step before reinstalling</strong></p>
 <p>Copy the project, export to a local disk with a short filename. If it passes, the issue is path or permission, not the project.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Check the codec, disk space, permissions, and fonts | A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough |
-| Field conditions | Field practice: Read the exact error and note the time and percentage where it fails | Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough.</p>
+<ul><li>Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries</li></ul>
 
-## Do this
+## How to do it
 
-<p>Check the codec, disk space, permissions, and fonts. Change the output path, rebuild the project, and eliminate one item at a time.</p>
-
-<p>Export failure: classify it as codec, disk, permission, media, or resources. Change one variable at a time.</p><ol><li>Read the exact error and note the time and percentage where it fails.</li><li>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</li><li>Use a short English path, keep twice the space, and export in sections.</li></ol>
+<ol><li>Read the exact error and note the time and percentage where it fails.</li><li>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</li><li>Use a short English path, keep twice the space, and export in sections.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. Take 1 project whose export fails, check 5 categories, codec, disk, permission, media and font, changing 1 item at a time; log the failure time and percentage.
+Set-up: Take 1 project whose export fails, check 5 categories, codec, disk, permission, media and font, changing 1 item at a time; log the failure time and percentage.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -82,26 +72,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. Take
 | 4 | Change 1 item at a time and export 1 version each | Each item has 1 pass or 1 fail record across 2 checks |
 | 5 | Rebuild the project once only after all 5 checks are excluded | Export succeeds in 2 passes, or 1 cause is found in 2 tests |
 
-Failure contrast: if changing path and codec together in step 2 fixes it, you cannot tell which 1 worked; revert to the original, change 1 item at a time and export 1 version again until 1 cause is isolated across 2 checks, not "we tried everything".
+What goes wrong: if changing path and codec together in step 2 fixes it, you cannot tell which 1 worked; revert to the original, change 1 item at a time and export 1 version again until 1 cause is isolated across 2 checks, not "we tried everything".
 
 Final decision: a successful export is not a correct file; exclude the 5 types one at a time in 5 checks and isolate a single cause, then rebuild the project only after all 5 are ruled out.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 5, 1, 1, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A successful export is not a correct file. | Read the exact error and note the time and percentage where it fails | Failure at the start points to codec, path, or permissions: do not write to the system root or a company share without write access | The exact error and failure point are recorded. |
-| Do not reinstall the software on the first failure; locate the variable first | Use a short English path, keep twice the space, and export in sections | Check 1 is only staged ("The exact error and failure point are recorded") | Codec, path, permissions, media, and fonts were checked as categories. |
-| Check codec | Copy the project, export to a local disk with a short filename | Do not reinstall the software on the first failure; locate the variable first | A short English path, twice the space, and sectioned export were tested |
-
-## Failure and fix
-
-<p>Do not reinstall the software on the first failure; locate the variable first.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The exact error and failure point are recorded"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Codec, path, permissions, media, and fonts were checked as categories"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
 
 ## Reusable output
 
@@ -109,15 +82,8 @@ Final decision: a successful export is not a correct file; exclude the 5 types o
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The exact error and failure point are recorded.</li><li><strong>2.</strong> Codec, path, permissions, media, and fonts were checked as categories.</li><li><strong>3.</strong> A short English path, twice the space, and sectioned export were tested.</li></ul>
-
 <ul><li>The exact error and failure point are recorded.</li><li>Codec, path, permissions, media, and fonts were checked as categories.</li><li>A short English path, twice the space, and sectioned export were tested.</li></ul>
 
-## Extend
-
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Read the exact error and note the time". Record two numbers: what you need and what the gear actually gives.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> A failed export is not broken software. One variable does not match. Classify first, eliminate one by one; reinstalling is always the last step.</p>
 ### Classify: codec, disk, permission, media, resources
@@ -135,8 +101,8 @@ Final decision: a successful export is not a correct file; exclude the 5 types o
 ### Ten export-failure checks
 <ul><li>Read the full error text</li><li>Record the failure time</li><li>Start failure: check codec and path</li><li>Fixed-time failure: check media and fonts</li><li>99% failure: check disk and file limit</li><li>Transcode variable frame rate to constant</li><li>Leave twice the estimated space</li><li>Short English path, pause cloud sync</li><li>Change one setting at a time</li><li>Split export to locate the bad section</li></ul><p>Export troubleshooting does not end at "it passed this time." It ends at "I know why it will pass next time."</p>
 <figure data-media-id="export-fail-fix-checks">
-  <img src="/images/diagrams/en/export-fail-fix-checks.svg" width="1280" height="720" alt="Export failure triage diagram: read log, check environment, retry simpler settings.">
-  <figcaption>Three export-failure checks: read the error log, inspect disk, permissions and cache, then retry with simpler settings.</figcaption>
+ <img src="/images/diagrams/en/export-fail-fix-checks.svg" width="1280" height="720" alt="Export failure triage diagram: read log, check environment, retry simpler settings.">
+ <figcaption>Three export-failure checks: read the error log, inspect disk, permissions and cache, then retry with simpler settings.</figcaption>
 </figure>
 
 <!-- DEEP_DIVE_END -->
@@ -152,12 +118,9 @@ Final decision: a successful export is not a correct file; exclude the 5 types o
 </figure>
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) sideways.
-
 ## References and further reading
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the failing step before reinstalling" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.tutorial.night-practical
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Night Practical: Balance the Lamp'
 summary: Make the lamp in frame believable, then add a small face light; a big ratio
-  looks fake.
+ looks fake.
 slug: night-practical
 aliases:
 - night-practical
@@ -17,8 +17,7 @@ canonical_path: /en/article/night-practical/
 status: published
 diagram: /images/diagrams/en/night-practical.svg
 diagram_alt: 'Structure diagram for Night Practical: Balance the Lamp.'
-diagram_caption: Watch "Keep the practical in frame at 30 percent" and "Fill the face
-  from the side with a"; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: 'Follow the arrows for Night Practical: Balance the Lamp: begin with Keep the practical in frame at 30 percent brightness; move on to Fill the face from the side with a small light.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,44 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="night-practical-core">
-  <img src="/images/diagrams/en/night-practical.svg" alt="Structure diagram for Night Practical: Balance the Lamp.">
-  <figcaption>Watch "Keep the practical in frame at 30 percent" and "Fill the face from the side with a"; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/night-practical.svg" alt="Structure diagram for Night Practical: Balance the Lamp.">
+ <figcaption>Follow the arrows for Night Practical: Balance the Lamp: begin with Keep the practical in frame at 30 percent brightness; move on to Fill the face from the side with a small light.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-low-light-core">
-  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Night Practical: Balance the Lamp and Low-Light Shooting: Noise, Shutter, Practicals.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Make the lamp in frame believable, then add a small face light here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Night Practical: Balance the Lamp and Low-Light Shooting: Noise, Shutter, Practicals.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Make the lamp in frame believable, then add a small face light here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Play back a take and check shadows for blocks and flicker
+<p><strong>Make the lamp in frame believable, then add a small face light; a big ratio looks fake.</strong></p>
 
-Conclusion:Make the lamp in frame believable, then add a small face light; a big ratio looks fake.
+## Protect highlights, then lift the shadows
 
-<p><strong>Protect highlights, then lift the shadows</strong></p>
 <p>Play back a take and check shadows for blocks and flicker. If present, add ambient light or a higher-latitude mode; do not rely on lifting in post.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Keep the practical in frame at 30 percent brightness | Night is not a brighter image. Blacks must stay black and lamps must read; a uniformly gray frame stops being night |
-| Field conditions | Field practice: Keep the practical in frame at 30 percent brightness | Do not lift the whole street; a flat night kills the practical motivation |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Night is not a brighter image. Blacks must stay black and lamps must read; a uniformly gray frame stops being night.</p>
+<ul><li>Do not lift the whole street; a flat night kills the practical motivation</li></ul>
 
-## Do this
+## How to do it
 
-<p>Keep the practical in frame at 30 percent brightness. Add a small side light for the face and leave the background dark.</p>
-
-<p>Night practicals first make the lamp in frame believable, then a small light fills the face; too much difference looks fake.</p><ol><li>Keep the practical in frame at 30 percent brightness.</li><li>Fill the face from the side with a small light.</li><li>Keep the background dark instead of lifting everything.</li></ol>
+<ol><li>Keep the practical in frame at 30 percent brightness.</li><li>Fill the face from the side with a small light.</li><li>Keep the background dark instead of lifting everything.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor night take with 1 practical in frame at 30 percent brightness, 1 small side light for the face, a dark background, and 10 seconds of playback to inspect shadows.
+Set-up: a TVCN composite drill, not a client case or lab test. 1 indoor night take with 1 practical in frame at 30 percent brightness, 1 small side light for the face, a dark background, and 10 seconds of playback to inspect shadows.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -87,25 +78,8 @@ Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor nigh
 | 4 | If shadows break, add 1 stop of ambient or a wider latitude mode and replay 10 seconds | The blocks are gone in 1 replay and blacks still fall to black |
 | 5 | Compare 2 frames before and after the fix, changing 1 on-set condition | The frame is not lifted into daytime and 1 practical remains the only bright source |
 
-Failure contrast: if step 3 shows blocks or flicker in the shadows, latitude is too low. Add 1 stop of ambient or switch modes and replay 10 seconds; do not lift shadows in post, which amplifies noise with the blocks.
+What goes wrong: if step 3 shows blocks or flicker in the shadows, latitude is too low. Add 1 stop of ambient or switch modes and replay 10 seconds; do not lift shadows in post, which amplifies noise with the blocks.
 Final decision: the practical holds 30 percent without clipping, 10 seconds of playback show 0 blocks and 0 flicker, and the background stays dark; all 3 checks must pass.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 30, 1, 10, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Night is not a brighter image. | Keep the practical in frame at 30 percent brightness. | Fill the face from the side with a small light. | The practical in frame sits near 30 percent without blowing out |
-| Do not lift the whole street; a flat night kills the practical motivation | Keep the background dark instead of lifting everything. | Check 1 is only staged ("The practical in frame sits near 30 percent without blowing out | The face is filled from the side, not flat frontal light |
-| Make the lamp in frame believable | Play back a take and check shadows for blocks and flicker | Do not lift the whole street; a flat night kills the practical motivation | The background stays dark and does not become daytime. |
-
-## Failure and fix
-
-<p>Do not lift the whole street; a flat night kills the practical motivation.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The practical in frame sits near 30 percent without blowing out"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The face is filled from the side, not flat frontal light"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lift the whole street; a flat night kills the practical motivation.</li></ul>
 
 ## Reusable output
 
@@ -113,15 +87,8 @@ Final decision: the practical holds 30 percent without clipping, 10 seconds of p
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The practical in frame sits near 30 percent without blowing out.</li><li><strong>2.</strong> The face is filled from the side, not flat frontal light.</li><li><strong>3.</strong> The background stays dark and does not become daytime.</li></ul>
-
 <ul><li>The practical in frame sits near 30 percent without blowing out.</li><li>The face is filled from the side, not flat frontal light.</li><li>The background stays dark and does not become daytime.</li></ul>
 
-## Extend
-
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Keep the practical in frame at 30 percent". Record two numbers: what you need and what the gear actually gives.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: street or exterior
@@ -145,12 +112,9 @@ Final decision: the practical holds 30 percent without clipping, 10 seconds of p
 </figure>
 
 <!-- SOURCES_START -->
-Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Night Interior: One Practical Can Carry a Room](https://shoot.tvcn.org/en/article/night-interior/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.
-
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect highlights, then lift the shadows" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

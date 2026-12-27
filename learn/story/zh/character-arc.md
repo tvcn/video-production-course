@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-character-arc-deep-check">
   <img src="/images/diagrams/zh/story-character-arc-check-zh.svg" width="1280" height="720" alt="人物弧光：不是变好，是选择变了 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：找默认反应；写旧收益。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：开店前的齿轮
 
-条件：原创虚构短片《零点一刻》，人物为修表师傅周澄和学徒小满。场景只有修表台，三次压力都发生在开店前：重要机芯必须按时修好。人物、对白和结果均为教学虚构，不来自真实客户，也未做观众测试。
+设定：原创虚构短片《零点一刻》，人物为修表师傅周澄和学徒小满。场景只有修表台，三次压力都发生在开店前：重要机芯必须按时修好。人物、对白和结果均为教学虚构，不来自真实客户，也未做观众测试。
 
 | 步骤 | 可观察选择 | 代价与状态变化 |
 |---|---|---|
@@ -93,12 +92,9 @@ content_type: practical-guide
 
 前后状态不是“自信变成勇敢”，而是：手从遮住零件变成展示裂纹，台面从一人独占变成两人共用，记录从空白变成公开说明。若第三次只是周澄说“我相信你”，动作和代价都未变化；若第二次失败完全来自停电，旧习惯就没有参与成长。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
 算例：90 分钟电影按三幕分为 30 分钟、45 分钟、15 分钟，并在 25%、50%、75% 处各放 1 个转折。
 
-## 决策表
+## 怎么选
 
 | 场面情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -146,10 +142,7 @@ content_type: practical-guide
 - 本文未做观众测试、真实客户验证或实拍复跑；文化、类型、片长和人物功能会改变需要的细节。
 - 最终以首尾可观察选择、代价和状态变化验收，不以人物小传中的形容词或他人评价替代。
 
-<!-- INTENT_SCOPE -->
-<section><h2>意图边界</h2><p>本页负责同一压力下的选择变化、代价和首尾状态；同集群先读 <a href="https://story.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立人物欲望与全片赌注，再回到本页设计三次选择。对白潜台词、儿童表演与构图分别到对应页面。</p></section>
-
-
+<section><h2>意图边界</h2><p>本页负责同一压力下的选择变化、代价和首尾状态；同集群先读 <a href="https://learn.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立人物欲望与全片赌注，再回到本页设计三次选择。对白潜台词、儿童表演与构图分别到对应页面。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-400.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,14 +154,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：sandro bisotti · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [剪辑操控：删掉哪一句改变了意思](https://context.tvcn.org/article/edit-manipulation/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [三幕片的骨架：把人物往墙上逼](https://story.tvcn.org/article/three-act/)。
+## 参考与延伸阅读
 
-## 参考与经验说明
-
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
-方法说明：本页的“默认反应—旧收益—失败回退—最终付账”是原创教学检查顺序，不是外部研究结论；未声称项目数量或观众数据，示例只展示可观察因果。
+- [S-EXT1] [BBC Writersroom：剧本与角色写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《人物弧光：不是变好，是选择变了》中角色目标、变化与剧本写作实践相关表述；具体条款与参数以官方现行页面为准。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->
-

@@ -45,29 +45,19 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：这套检查适合小型室内外拍摄
+<p><strong>灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。</strong></p>
 
-结论：灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。
-
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：一个小房间，三盏 300W LED，一个插排串在一起，灯架靠门，地上铺着地毯 | 这套检查适合小型室内外拍摄，不替代持证电工、棚内安全员和大型吊装方案。超过 5kW、需要天幕/高空作业、使用发电机或潮湿环境，必须找专业人员。灯架倒地、线缆破损、插头烧黑，直接停用，不要修一修继续 |
-| 现场条件 | 现场做法：先算总功率：每盏灯的额定功率相加，留 20% 余量；超过一路，分到不同回路，不串插排 | 现场条件变化时结论可能失效 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>这套检查适合小型室内外拍摄，不替代持证电工、棚内安全员和大型吊装方案。超过 5kW、需要天幕/高空作业、使用发电机或潮湿环境，必须找专业人员。灯架倒地、线缆破损、插头烧黑，直接停用，不要修一修继续。</p>
 
-## 怎么做
-
-<p>一个小房间，三盏 300W LED，一个插排串在一起，灯架靠门，地上铺着地毯。灯架没有沙袋，横臂伸到 1.2 米，线缆从门口横到窗边。拍摄中途有人绊到线，灯架晃了一下，没有倒；团队笑了一下，继续拍。</p>
+## 操作步骤
 
 <ol><li>先算总功率：每盏灯的额定功率相加，留 20% 余量；超过一路，分到不同回路，不串插排。</li><li>摸温度：开机 10 分钟摸灯罩、柔光箱、线缆接头；烫手就降功率、加距离或换位置。</li><li>配重：每个灯架至少两个沙袋，横臂越长配重越重；沙袋挂在脚架中心，不挂在横臂末端。</li><li>理线：线缆贴墙或压线槽，过道不留线；所有接头朝下，不朝上接水。</li><li>收工断电：先关灯，再拔插排，最后收线；灯还热的时候不要装包。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测。1 个小房间、3 盏 300W LED 串在 1 个插排上，灯架靠门、横臂伸出 1.2 米、线缆从门口横到窗边；先算电、算热、算坠、算承重，4 件事任何 1 件超限就不开灯。
+设定：TVCN 编写的复合演练，不是客户案例或实测。1 个小房间、3 盏 300W LED 串在 1 个插排上，灯架靠门、横臂伸出 1.2 米、线缆从门口横到窗边；先算电、算热、算坠、算承重，4 件事任何 1 件超限就不开灯。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -81,14 +71,6 @@ content_type: practical-guide
 
 最终决定：电、热、坠、承重 4 项都留有余量才开灯；任 1 项超限先停机整改，不要用"拍的时候小心点"带过。
 
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 这套检查适合小型室内外拍摄 | 先算总功率：每盏灯的额定功率相加，留 20% 余量 | 摸温度：开机 10 分钟摸灯罩、柔光箱、线缆接头 | 总功率与分路： 三三盏 300W 加其他设备超过一路 10A/220V 的安全余量 |
-| 这套检查适合小型室内外拍摄 | 配重：每个灯架至少两个沙袋，横臂越长配重越重 | 一个插排串全部： 插排过载发热，接头熔化 | 热度： 灯罩、柔光箱、线缆接头摸上去烫手 |
-| 灯光安全不是一句小心 | 这套检查适合小型室内外拍摄 | 线缆绊人： 过道横线，端着机器的人看不见 | 坠： 灯架横臂越长，配重越要够 |
-
 ## 失败与修复
 
 <ul><li><strong>一个插排串全部：</strong>插排过载发热，接头熔化；看起来只是“有点烫”。</li><li><strong>灯架不配重：</strong>横臂伸出去，脚架很轻；有人经过碰一下，灯就倒。</li><li><strong>线缆绊人：</strong>过道横线，端着机器的人看不见；人摔，设备也摔。</li></ul>
@@ -97,17 +79,12 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-lighting-safety-record.zh.md" download>下载灯光安全：电、热、坠与承重工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<ul><li><strong>总功率与分路：</strong>三盏 300W 加其他设备超过一路 10A/220V 的安全余量；插排发烫就是信号。</li><li><strong>热度：</strong>灯罩、柔光箱、线缆接头摸上去烫手；LED 也会热，不要以为不烫。</li><li><strong>坠：</strong>灯架横臂越长，配重越要够；没有沙袋、地面不平、有人经过，都是坠落条件。</li><li><strong>承重：</strong>横臂标称承重、挂点、灯架脚架是否锁紧；人不要站在横臂下。</li></ul>
+<ul><li>总功率与分路：三盏 300W 加其他设备超过一路 10A/220V 的安全余量；插排发烫就是信号。</li><li>热度：灯罩、柔光箱、线缆接头摸上去烫手；LED 也会热，不要以为不烫。</li><li>坠：灯架横臂越长，配重越要够；没有沙袋、地面不平、有人经过，都是坠落条件。</li><li>承重：横臂标称承重、挂点、灯架脚架是否锁紧；人不要站在横臂下。</li><li>总功率算过，且分路，不串插排。</li><li>每个灯架至少两个沙袋，横臂下没有人站。</li><li>线缆不横过道，接头朝下。</li><li>收工断电顺序执行，灯冷却后才装包。</li></ul>
 
-<ul><li>总功率算过，且分路，不串插排。</li><li>每个灯架至少两个沙袋，横臂下没有人站。</li><li>线缆不横过道，接头朝下。</li><li>收工断电顺序执行，灯冷却后才装包。</li></ul>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
-<p><strong>约 8 分钟。</strong> 下面把同一套判断放进两个不同条件，再看一个反例和一个可复用模型；不是重复前文，而是决定什么时候该换做法。</p>
+<p><strong>约 8 分钟。</strong> 下面把「灯光安全」放进两个不同条件，再看一个反例和一个可复用模型；不是重复前文，而是决定什么时候该换做法。</p>
 ### 条件 A：室内小功率
 <p>室内小功率最常见的危险不是电击，是过热和绊倒。LED 功率低，但电源适配器和线缆接头会热；把适配器放在通风处，不要压在地毯下。灯架靠墙放，脚架完全打开，沙袋挂在中心；不要为了省空间把脚架收窄。</p><p>小房间拍访谈，灯多、线多、人少。把所有线收在一侧，给演员留一条干净的走动路线；地上用胶带标出灯架位置，换机位时不会踢到。收工时先关灯再收线，不要带电拔插。</p>
 ### 条件 B：户外/大功率
@@ -123,8 +100,6 @@ content_type: practical-guide
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-2025-tour-of-japan-p5250119" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-400.webp 640w, /assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-2025-tour-of-japan-p5250119-800.webp" alt="灯光安全：电、热、坠与承重 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：灯光安全：电、热、坠与承重。 <span class="media-credit">摄影：Fukumoto · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -135,14 +110,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：灯光安全：电、热、坠与承重。 <span class="media-credit">摄影：MMuzammils · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
-
 ## 参考与延伸阅读
 
+- [S-EXT1] [美国 OSHA：电气安全](https://www.osha.gov/electrical) — 2026-12-27 核对。用于支撑《灯光安全：电、热、坠与承重》中用电负荷、接地与电气安全底线相关表述；具体条款与参数以官方现行页面为准。
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 
 <!-- SOURCES_END -->
-

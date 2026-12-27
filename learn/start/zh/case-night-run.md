@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-night-run
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：城市夜跑活动（5 公里单机位）"
 summary: "教学演练，非真实赛事记录：1 台机位、5 公里路线、4 个安全检查点，练习夜间低照度、安全拍摄与 90 秒活动回顾片。"
@@ -76,6 +76,8 @@ source_kind: sourced
 
 ## 常见失败与改法
 
+下面逐条列出「教学演练」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
+
 - 为了追拍跑者横穿马路：绝对禁止，改为在固定点位等跑者经过。
 - 夜间快门太慢导致跑者拖影：保持 1/125 秒以上，宁可提高 ISO 再后期降噪。
 - 补光灯直射跑者造成短暂眩光：灯口朝侧上方打反射，或只给近景静态物体补光。
@@ -87,9 +89,8 @@ source_kind: sourced
 - [ ] 4 个安全检查点均已覆盖且不挡赛道路线。
 - [ ] 拍摄人员穿反光背心，收工前清点器材。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -97,4 +98,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

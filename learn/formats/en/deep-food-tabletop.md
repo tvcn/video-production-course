@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-food-tabletop/
 status: published
 diagram: /images/diagrams/en/deep-food-tabletop.svg
 diagram_alt: 'Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page, act with Only one variable changes and the other page''s result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'The diagram lays out Food tabletop: template, structure, breakdown as a working sequence: first, Write the one-table conditions in 1 line and ask for 1 retelling; next, Shoot 3 parts, prep, pan and finish, for 30 seconds with 1 result each.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -35,49 +35,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. This page joins Food & Table Template: One Sheet to Shoot, Food & Table Structure: Six Beats and Food & Table Breakdown: Six Beats in Practice into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-food-tabletop-core">
-  <img src="/images/diagrams/en/deep-food-tabletop.svg" width="1280" height="720" alt="Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page, act with Only one variable changes and the other page's result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-food-tabletop.svg" width="1280" height="720" alt="Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-real-estate-video-core">
-  <img src="/images/diagrams/en/deep-real-estate-video.svg" width="1280" height="720" alt="Comparison diagram of Food tabletop: template, structure, breakdown and Real Estate Video: Turn a Floor Plan into a Route.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/deep-real-estate-video/">Real Estate Video: Turn a Floor Plan into a Route</a>: check whether Four segments of a property route Structure diagram: follow the , then verify Food film is not a reel of close-ups here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-real-estate-video.svg" width="1280" height="720" alt="Comparison diagram of Food tabletop: template, structure, breakdown and Real Estate Video: Turn a Floor Plan into a Route.">
+ <figcaption>The diagram lays out Food tabletop: template, structure, breakdown as a working sequence: first, Write the one-table conditions in 1 line and ask for 1 retelling; next, Shoot 3 parts, prep, pan and finish, for 30 seconds with 1 result each.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: connect the tabletop template, its shot points and a breakdown in one session, and deliver a sheet with a 30-second action order, a sound list and failure timecodes.
+<p><strong>write the one-table conditions in 1 line someone else can retell; keep ingredient states continuous with no stand-in cuts; write failures in 3 lines of condition, action and result with 1 timecode. Changing 1 variable must leave the other page reproducible.</strong></p>
+<p>connect the tabletop template, its shot points and a breakdown in one session, and deliver a sheet with a 30-second action order, a sound list and failure timecodes.</p>
 
-Conclusion: write the one-table conditions in 1 line someone else can retell; keep ingredient states continuous with no stand-in cuts; write failures in 3 lines of condition, action and result with 1 timecode. Changing 1 variable must leave the other page reproducible.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Food & Table Template: One Sheet to Shoot | Single page, material list and on-site record | Only the result is kept, not the condition |
-| Intermediate result of Food & Table Structure: Six Beats | Single page, sample or project file | Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. |
-| Hand-off gate of Food & Table Breakdown: Six Beats in Practice | Single page and a third review | Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Only the result is kept, not the condition</li><li>Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite.</li></ul>
 
 ## How to do it
 
-1. Write the one-table conditions in 1 line and ask for 1 retelling.
-2. Shoot 3 parts, prep, pan and finish, for 30 seconds with 1 result each.
-3. Record 3 sound types separately: chop, pan and bite; watch 1 muted pass.
-4. Make a 2nd version changing only 1 variable and compare the other page.
-5. Re-shoot 1 continuous action with real ingredients and keep the original file.
-6. Write failures in 3 lines of condition, action and result with 1 timecode.
+<ol><li>Write the one-table conditions in 1 line and ask for 1 retelling.</li><li>Shoot 3 parts, prep, pan and finish, for 30 seconds with 1 result each.</li><li>Record 3 sound types separately: chop, pan and bite; watch 1 muted pass.</li><li>Make a 2nd version changing only 1 variable and compare the other page.</li><li>Re-shoot 1 continuous action with real ingredients and keep the original file.</li><li>Write failures in 3 lines of condition, action and result with 1 timecode.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. 3 action parts run 30 seconds, 3 sound types are recorded separately, version 2 changes 1 variable, and failures take 3 lines with 1 timecode.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -88,19 +73,7 @@ Conditions: TVCN-written drill, not a client case or a field test. 3 action part
 | 5 | Re-shoot 1 continuous action with real ingredients; keep original | Ingredient states are continuous with 0 stand-in cuts |
 | 6 | Failure in 3 lines, condition, action, result, plus 1 timecode | All 3 lines exist and the source frame is findable |
 
-Failure contrast: if a failure in step 6 is only "it did not look tasty", return to 3 lines and add 1 timecode. Do not put stand-in shots into the acceptance sequence: once the ingredient state jumps, the 30-second steps no longer match.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 30, 3, 2, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The cut is a reel of close-ups and nobody knows what dish is being made | Shoot a thirty-second action order: prep, heat, finish, each with a visible result | Start from one finished plate and work backwards to the actions | Without captions, a viewer can say what happens first and next |
-| The only sound is narration and the food sounds are missing | Record chopping, searing and biting separately and check them against the picture | Watch once muted, then record the missing sounds on set | With eyes closed, a listener can tell which step is underway |
-| The footage looks right but the evidence is fake | Shoot one continuous action with real ingredients and keep the original file and time | Label stand-in shots as illustration and keep them out of the acceptance sequence | Ingredient states stay continuous with no jump cuts faking a result |
-| A failure is written as a feeling | Record it in three lines: condition, action, result, and tag the section it came from | Keep only the failure that can be located in the original footage | All three lines have text and the timecode finds the shot |
+What goes wrong: if a failure in step 6 is only "it did not look tasty", return to 3 lines and add 1 timecode. Do not put stand-in shots into the acceptance sequence: once the ingredient state jumps, the 30-second steps no longer match.
 
 ## Failure and fix
 
@@ -124,8 +97,6 @@ Failure contrast: if a failure in step 6 is only "it did not look tasty", return
 
 <a href="../../assets/templates/deep-food-tabletop-record.en.md" download>Download the tabletop record template (Markdown)</a> Page-specific fields: 1 line of one-table conditions, 3 parts in 30 seconds, 3 separately recorded sound types, 2 versions differing in 1 variable, ingredient continuity check, and 3 failure lines with 1 timecode. Record only observable facts, not "tasty".
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-formats-view-of-a-performance-on-stage-from-the-wings" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-400.webp 640w, /assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-800.webp" alt="Licensed stock context photo related to Food tabletop: template, structure, breakdown (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Food tabletop: template, structure, breakdown. <span class="media-credit">Photo: Paul Goyette from Chicago, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -137,13 +108,10 @@ Failure contrast: if a failure in step 6 is only "it did not look tasty", return
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Music video: template, structure, breakdown](https://formats.tvcn.org/en/article/deep-music-video/) sideways.
-
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check terminology and method against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

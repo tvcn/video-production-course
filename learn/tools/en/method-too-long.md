@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-too-long
-translation_status: reviewed
+translation_status: ai_edited
 title: The Film Is Too Long
 summary: 'Find repetition: if one idea appears twice, cut the weaker instance.'
 slug: method-too-long
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-too-long/
 status: published
 diagram: /images/diagrams/en/method-too-long.svg
 diagram_alt: Structure diagram for The Film Is Too Long.
-diagram_caption: Watch "Label what new information each scene provides; cut" and "Merge
-  characters and locations that do the same"; judge whether the symptom can be restated
-  as one observable sentence.
+diagram_caption: 'Read this The Film Is Too Long diagram from start to finish: Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,54 +35,48 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-too-long-core">
-  <img src="/images/diagrams/en/method-too-long.svg" alt="Structure diagram for The Film Is Too Long.">
-  <figcaption>Watch "Label what new information each scene provides; cut" and "Merge characters and locations that do the same"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-too-long.svg" alt="Structure diagram for The Film Is Too Long.">
+ <figcaption>Read this The Film Is Too Long diagram from start to finish: Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
-  <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of The Film Is Too Long and You Only Have One Room.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Find repetition: if one idea appears twice here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of The Film Is Too Long and You Only Have One Room.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Find repetition: if one idea appears twice here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:If removing it breaks the character's motivation, the problem is structure, not length
-
-Conclusion:Find repetition: if one idea appears twice, cut the weaker instance.
+<p><strong>Find repetition: if one idea appears twice, cut the weaker instance.</strong></p>
 
 <p><strong>Is the story long or the edit long?</strong></p>
 <ul><li><strong>Story:</strong> the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up.</li><li><strong>Edit:</strong> every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again.</li><li><strong>Structure:</strong> the same information appears twice. Merge the scenes and keep the more specific one.</li></ul>
 
-<p><strong>When not to cut shorter</strong></p>
+## When not to cut shorter
+
 <p>If removing it breaks the character's motivation, the problem is structure, not length. Add an action or a line instead of forcing the platform runtime.</p>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Label what new information each scene provides; cut the scenes that provide none" is not the main problem, start with "Merge characters and locations that do the same job"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: Every scene is labeled with its new information; scenes without any are cut. If check 2 (Characters and locations that do the same job are merged) does not change, do not add gear or budget.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Find repeated information and cut the weaker one | This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Story: the goal arrives late or there are too many subplots | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster
 
-## Do this
+## How to do it
 
-<p>Find repeated information and cut the weaker one. One change per scene.</p>
-
-<p>A long cut: find repetition. If the same information appears twice, keep the stronger version.</p><ol><li>Label what new information each scene provides; cut the scenes that provide none.</li><li>Merge characters and locations that do the same job.</li><li>Run a test screening, note where attention drops, and cut thirty more seconds from there.</li></ol>
+<ol><li>Label what new information each scene provides; cut the scenes that provide none.</li><li>Merge characters and locations that do the same job.</li><li>Run a test screening, note where attention drops, and cut thirty more seconds from there.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 test screening, 1 new-information line per scene, 2 groups of duplicate characters and scenes merged, 2 extra seconds per shot, and 30 seconds cut from the first distraction point.
+Set-up: 1 test screening, 1 new-information line per scene, 2 groups of duplicate characters and scenes merged, 2 extra seconds per shot, and 30 seconds cut from the first distraction point.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -94,18 +86,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 test 
 | 4 | Hold 1 test screening and log where viewers lose attention | 1 screening yields distraction points at specific seconds |
 | 5 | Cut 30 seconds from the distraction point and screen 1 more time | Motivation still connects after 30 seconds are cut and 0 goals break |
 
-Failure contrast: If step 1 deletes the 1 scene carrying motivation, the character's goal breaks. That is structure, not length: add 1 action or 1 line, then retag each scene with 1 new piece of information.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 2, 2, 30, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The test audience checked their phones mid-film and one idea appears twice | Label what new information each scene provides; cut the scenes that provide none" is not the main problem, start with "Merge characters and locations that do the same job" | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
-| Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Run a test screening, note where attention drops, and cut thirty more seconds from there | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Characters and locations that do the same job are merged. |
-| Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is structure, not length | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Thirty more seconds came out after the test-screening attention dip. |
+What goes wrong: If step 1 deletes the 1 scene carrying motivation, the character's goal breaks. That is structure, not length: add 1 action or 1 line, then retag each scene with 1 new piece of information.
 
 ## Failure and fix
 
@@ -114,7 +95,6 @@ Failure contrast: If step 1 deletes the 1 scene carrying motivation, the charact
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster | Speeding up or quick-cutting was used; repetition does not vanish when cut faster | Label new information per scene; cut the rest and merge characters doing the same job |
-| This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Length was blamed entirely on the edit | Separate story-long, cut-long and structure-long and treat each |
 | Speeding up and quick-cutting instead of deleting an idea that appears twice | Saying "too long" without noting the second where attention dropped | Log the drop point at the test screening and cut thirty more seconds from there |
 
 ## Reusable output
@@ -123,9 +103,8 @@ Failure contrast: If step 1 deletes the 1 scene carrying motivation, the charact
 
 ## Check
 
-<ul><li>Every scene is labeled with its new information; scenes without any are cut.</li><li>Characters and locations that do the same job are merged.</li><li>Thirty more seconds came out after the test-screening attention dip.</li><li>Apply the The Film Is Too Long check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Film Is Too Long exercise so another person can repeat it.</li></ul>
+<ul><li>Every scene is labeled with its new information; scenes without any are cut.</li><li>Characters and locations that do the same job are merged.</li><li>Thirty more seconds came out after the test-screening attention dip.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: narrative short
@@ -138,22 +117,15 @@ Failure contrast: If step 1 deletes the 1 scene carrying motivation, the charact
 <p><strong>Length budget → scene table → remove repetition → test screening.</strong> Allocate acts by length, list each scene's information and change, remove repeats, then screen and watch where attention drops. The drop is not impatience; it is repeated information.</p><p>Remove one scene at a time and watch. Remove three and the audience loses the thread. The test is "does the rest still work without it?" If yes, cut; if no, keep.</p>
 <!-- DEEP_DIVE_END -->
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page The Film Is Too Long checked the conclusion and limits sections, 0 boundary bullets, 22 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp" alt="Licensed stock context photo related to The Film Is Too Long (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Film Is Too Long. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S100] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

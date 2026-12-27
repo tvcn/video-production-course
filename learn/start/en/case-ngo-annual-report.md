@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-ngo-annual-report
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: NGO annual-report film (consent and ethics)"
 summary: "A teaching exercise, not a real beneficiary case: four interviews, two shoot days and six consent forms — practising ethical NGO storytelling without poverty spectacle."
@@ -34,7 +34,7 @@ sources:
 - S-W3C
 source_kind: sourced
 ---
-<p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs.</p>
+<p><strong>Worked example (simulated case):</strong> Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs.</p>
 
 <figure class="article-diagram" data-media-id="case-ngo-annual-report-flow">
   <img src="/images/diagrams/en/case-ngo-annual-report.svg" width="1280" height="720" alt="Teaching exercise: NGO annual-report film (consent and ethics) teaching flow diagram">
@@ -88,9 +88,8 @@ Simulated scenario: a rural children’s reading charity needs a three-minute an
 - [ ] Every project figure carries a period and source.
 - [ ] Music and archive footage have usable licences.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -98,4 +97,3 @@ Simulated scenario: a rural children’s reading charity needs a three-minute an
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

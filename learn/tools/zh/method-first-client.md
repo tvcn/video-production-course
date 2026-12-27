@@ -80,7 +80,7 @@ content_type: practical-guide
 
 ## 完整算例
 
-条件：均为教学设定，不是客户案例或实测。1 家咖啡店要 45 秒新品短片、1 个场景、1 名出镜者、1 个拍摄日、7 个历日交付、报价 ¥6,000 含 2 轮修改，不含演员、场地、差旅与额外拍摄。
+设定：均为教学设定，不是客户案例或实测。1 家咖啡店要 45 秒新品短片、1 个场景、1 名出镜者、1 个拍摄日、7 个历日交付、报价 ¥6,000 含 2 轮修改，不含演员、场地、差旅与额外拍摄。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -93,10 +93,7 @@ content_type: practical-guide
 
 失败对照：第 4 步若把 3 条超范围意见塞进第二轮默认免费做，第二轮会从 9 条涨到 12 条且工时无边界；退回第 4 步把 3 条转 1 份变更报价，第二轮只核对 9 条范围内修改。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、45、1、1、1、7 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -147,28 +144,16 @@ content_type: practical-guide
 - 模板不能保证回款、满意度或转介绍；延期、付款与授权风险必须按真实合同处理。
 - 所有项目、金额、时长和结果均为教学设定；最终以双方签署的文件、实际付款和可播放交付物验收。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《第一个客户怎么接》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 39 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-madion-video-production-company-sun-prairie-wisconsi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-madion-video-production-company-sun-prairie-wisconsi-400.webp 640w, /assets/media/derived/photo-main-madion-video-production-company-sun-prairie-wisconsi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-madion-video-production-company-sun-prairie-wisconsi-800.webp" alt="第一个客户怎么接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：第一个客户怎么接。 <span class="media-credit">摄影：Yappmaul · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

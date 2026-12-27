@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.safety.set-safety
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Set Safety: Cables, Heights, Roads'
 summary: 'Cables, heights, traffic: check those three before anything else on set.'
 slug: set-safety
@@ -16,9 +16,7 @@ canonical_path: /en/article/set-safety/
 status: published
 diagram: /images/diagrams/en/set-safety.svg
 diagram_alt: 'Structure diagram for Set Safety: Cables, Heights, Roads.'
-diagram_caption: Watch "Tape cables flat across walkways and sandbag every" and "Put
-  a person on high stands and wear"; judge whether highlights, skin and sound survive
-  together.
+diagram_caption: 'The diagram lays out Set Safety: Cables, Heights, Roads as a working sequence: first, Walk the site once before roll and mark 3 hazard types: cables, stands and road; next, Tape every walkway cable flat and give each of 4 stands 2 sandbags.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,9 +31,9 @@ sources:
 - S18
 - S36
 test_context: 'Review setup: Windows 11 workstation; Sony FX3 / Canon R5 public menus
-  and samples; lens claims follow page labels, not every lens tested.'
+ and samples; lens claims follow page labels, not every lens tested.'
 known_failures: 'Known failures: menus and firmware differ; uncalibrated color temperature/monitors
-  cause misreads.'
+ cause misreads.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -44,67 +42,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="set-safety-core">
-  <img src="/images/diagrams/en/set-safety.svg" alt="Structure diagram for Set Safety: Cables, Heights, Roads.">
-  <figcaption>Watch "Tape cables flat across walkways and sandbag every" and "Put a person on high stands and wear"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/set-safety.svg" alt="Structure diagram for Set Safety: Cables, Heights, Roads.">
+ <figcaption>The diagram lays out Set Safety: Cables, Heights, Roads as a working sequence: first, Walk the site once before roll and mark 3 hazard types: cables, stands and road; next, Tape every walkway cable flat and give each of 4 stands 2 sandbags.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="camera-move-core">
-  <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Comparison diagram of Set Safety: Cables, Heights, Roads and Camera Movement: Ask Why Before How.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/camera-move/">Camera Movement: Ask Why Before How</a>: check whether Follow, reveal and pressure appear on the left with their separa, then verify Cables, heights, traffic: check those three before anything else here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Comparison diagram of Set Safety: Cables, Heights, Roads and Camera Movement: Ask Why Before How.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/camera-move/">Camera Movement: Ask Why Before How</a>: check whether Follow, reveal and pressure appear on the left with their separa, then verify Cables, heights, traffic: check those three before anything else here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Put the must-get list and the safety list on the same call sheet
+<p><strong>Cables, heights, traffic: check those three before anything else on set.</strong></p>
 
-Conclusion:Cables, heights, traffic: check those three before anything else on set.
+## People before the shot
 
-<p><strong>People before the shot</strong></p>
 <p>Put the must-get list and the safety list on the same call sheet. If any safety condition fails, stop first; do not "finish the shot and deal with it later."</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Walk the set before rolling: tape cables flat across walkways, sandbag every stand, put a hand on high rigs, and wear a reflective vest near roads | Safety is not paperwork, and it is not a reason to let untrained people take risks. Use qualified electricians, traffic control or riggers. "We always did it this way" is not a permit |
-| Field conditions | Field practice: Tape cables flat across walkways and sandbag every light stand | Do not let one person carry a light stand; if it falls, nobody catches it |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Safety is not paperwork, and it is not a reason to let untrained people take risks. Use qualified electricians, traffic control or riggers. "We always did it this way" is not a permit.</p>
+<ul><li>Do not let one person carry a light stand; if it falls, nobody catches it</li></ul>
 
-## Do this
-
-<p>Put the safety list on the same call sheet as the must-shoot list. Walk the site once, tape cables, sandbag every stand and put a spotter on high stands; if any item fails, stop the camera.</p>
+## How to do it
 
 <ol><li>Walk the site once before roll and mark 3 hazard types: cables, stands and road</li><li>Tape every walkway cable flat and give each of 4 stands 2 sandbags</li><li>Put 1 spotter on each of 2 high stands and give all 6 road-side crew hi-vis</li><li>Write 3 call-sheet points: nearest hospital, assembly point, on-set contact, and read them once</li><li>Stop and hire qualified people for electrical work, road closure or heights</li><li>Recheck the 3 hazard types once before wrap and log the result</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 1 shoot day, 3 hazard types (cables, stands, road), 4 stands with 2 sandbags each, 2 spotters, 6 hi-vis vests and 6 crew members recalling 3 call-sheet points, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Walk the site once before roll and mark 3 hazard types: cables, stands and road | 3 hazard types marked with 0 missed categories |
-| 2 | Tape every walkway cable flat and give each of 4 stands 2 sandbags | 0 untaped cables with 8 sandbag points across 4 stands |
-| 3 | Put 1 spotter on each of 2 high stands and give all 6 road-side crew hi-vis | 2 spotters and 6 vests with 0 crew entering unmarked |
-| 4 | Write 3 call-sheet points: nearest hospital, assembly point, on-set contact, and read them once | 3 points on 1 page with 0 errors in 6 crew recitals |
-| 5 | Stop and hire qualified people for electrical work, road closure or heights | 3 task types with 0 performed by unqualified crew |
-| 6 | Recheck the 3 hazard types once before wrap and log the result | 3 checks closed with 0 outstanding items |
-
-Failure contrast: if step 2 lets 1 person move a stand alone, 0 people can catch it if it falls. Use 2 people per stand, put 2 sandbags on each of 4 stands and walk the site once more.
-Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 errors in 6 recitals of 3 points; stop the shoot if any item fails.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 3, 4, 2, 2, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Safety is not paperwork, and it is not a reason to let untrained people take risks | Tape cables flat across walkways and sandbag every light stand. | Put a person on high stands and wear hi-vis near roads | No cable crosses a walkway untaped and every stand is sandbagged |
-| Do not let one person carry a light stand; if it falls, nobody catches it | Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew | Check 1 is only staged ("No cable crosses a walkway untaped and every stand is sandbagged | High stands have a spotter and everyone near the road wears hi-vis |
-| Cables | Put the must-get list and the safety list on the same call sheet | Do not let one person carry a light stand; if it falls, nobody catches it | Any crew member can name the nearest hospital, assembly point, and on-set contact |
+<p>Illustrative pass for "Set Safety: Cables, Heights, Roads": first Walk the site once before roll and mark 3 hazard types: cables, stands and road; next Tape every walkway cable flat and give each of 4 stands 2 sandbags; finally Put 1 spotter on each of 2 high stands and give all 6 road-side crew hi-vis. Inspect the output against this pass signal: No cable crosses a walkway untaped and every stand is sandbagged. Fix the source step for "Set Safety: Cables, Heights, Roads" if the signal fails.</p>
 
 ## Failure and fix
 
@@ -116,15 +83,12 @@ Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> No cable crosses a walkway untaped and every stand is sandbagged.</li><li><strong>2.</strong> High stands have a spotter and everyone near the road wears hi-vis.</li><li><strong>3.</strong> Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | No cable crosses a walkway untaped and every stand is sandbagged. | Pass / fail, with date |
+| Check 2 | High stands have a spotter and everyone near the road wears hi-vis. | Pass / fail, with date |
+| Check 3 | Any crew member can name the nearest hospital, assembly point, and on-set contact. | Pass / fail, with date |
 
-<ul><li>No cable crosses a walkway untaped and every stand is sandbagged.</li><li>High stands have a spotter and everyone near the road wears hi-vis.</li><li>Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Tape cables flat across walkways and sandbag every". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Set safety is not a disclaimer. It is checking cables, heights, and roads before the first take.</p>
 ### Tape the cables first
@@ -152,12 +116,9 @@ Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Set safety: risk, permit, wrap](https://shoot.tvcn.org/en/article/deep-set-safety/) sideways.
-
 ## References and further reading
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "People before the shot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S36] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check terminology and method against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

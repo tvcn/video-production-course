@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.deep-lighting-safety
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Lighting Safety: Power, Heat, Falls, Load'
 summary: 'Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.'
 slug: deep-lighting-safety
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-lighting-safety/
 status: published
 diagram: /images/diagrams/en/deep-lighting-safety.svg
 diagram_alt: 'Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.'
-diagram_caption: 'Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.'
+diagram_caption: 'The diagram lays out Lighting Safety: Power, Heat, Falls, Load as a working sequence: first, Calculate total power: add every lamp''s rating, keep 20% headroom; if it exceeds one circuit, split across circuits, do not chain strips; next, Check heat: after ten minutes touch the lamp head, softbox and cable connectors; if hot, lower power, increase distance or move.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,43 +38,34 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-lighting-safety-core">
-  <img src="/images/diagrams/en/deep-lighting-safety.svg" alt="Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.">
-  <figcaption>Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.</figcaption>
+ <img src="/images/diagrams/en/deep-lighting-safety.svg" alt="Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.">
+ <figcaption>The diagram lays out Lighting Safety: Power, Heat, Falls, Load as a working sequence: first, Calculate total power: add every lamp's rating, keep 20% headroom; if it exceeds one circuit, split across circuits, do not chain strips; next, Check heat: after ten minutes touch the lamp head, softbox and cable connectors; if hot, lower power, increase distance or move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor
+<p><strong>Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.</strong></p>
 
-Conclusion:Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Power and circuits:</strong> three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal.</li><li><strong>Heat:</strong> the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise.</li><li><strong>Fall:</strong> the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions.</li><li><strong>Load:</strong> arm rating, rigging point and stand legs locked; nobody stands under the arm.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Calculate total power: add every lamp's rating, keep 20% headroom; if it exceeds one circuit, split across circuits, do not chain strips.</li><li>Check heat: after ten minutes touch the lamp head, softbox and cable connectors; if hot, lower power, increase distance or move.</li><li>Counterweight: at least two sandbags per stand, more for a longer arm; hang them at the centre of the legs, not the end of the arm.</li><li>Cable management: run cables along walls or in cable ramps; no cable across a walkway; connectors face down, not up.</li><li>Power down at wrap: lamps off, then strip, then cables; do not pack a hot lamp.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This checklist is for small interior and exterior shoots. It does not replace a licensed electrician, a studio safety officer or a large rigging plan. Above 5kW, overhead work, generators or wet conditions require a professional. A fallen stand, damaged cable or burnt plug is retired, not repaired and reused |
-| Field conditions | Field practice: Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This checklist is for small interior and exterior shoots. It does not replace a licensed electrician, a studio safety officer or a large rigging plan. Above 5kW, overhead work, generators or wet conditions require a professional. A fallen stand, damaged cable or burnt plug is retired, not repaired and reused.</p>
 
-## Do this
-
-Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit
-
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. One small room, 3 LED lamps of 300W daisy-chained on 1 power strip, a stand by the door with a 1.2-metre boom and a cable crossing from door to window; check power, heat, fall and load, and do not switch on if any 1 exceeds limits.
+Set-up: One small room, 3 LED lamps of 300W daisy-chained on 1 power strip, a stand by the door with a 1.2-metre boom and a cable crossing from door to window; check power, heat, fall and load, and do not switch on if any 1 exceeds limits.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -84,17 +75,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. One 
 | 4 | Tape cables to the wall or floor channel, 0 cables across the walkway, joints down | No trip point in the walkway and all joints face down |
 | 5 | Switch off lamps, then unplug the strip, then coil cables; pack only when cool | 1 power-down record exists and lamps are cool before packing |
 
-Failure contrast: if 3 lamps of 300W plus other gear exceed 1 line of 10A/220V in step 1, do not switch on; split into 2 circuits and recalculate instead of daisy-chaining 1 strip. A stand that wobbles when someone trips over a cable is a fail, not a laugh.
+What goes wrong: if 3 lamps of 300W plus other gear exceed 1 line of 10A/220V in step 1, do not switch on; split into 2 circuits and recalculate instead of daisy-chaining 1 strip. A stand that wobbles when someone trips over a cable is a fail, not a laugh.
 
 Final decision: switch on only when power, heat, fall and load each keep a margin; if 1 exceeds limits, stop and fix it rather than saying "we will be careful".
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This checklist is for small interior and exterior shoots. | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise. | Total power is calculated and split across circuits, not chained on one strip |
-| This checklist is for small interior and exterior shoots. | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | Everything on one strip: the strip overheats and connectors melt; split the load across circuits. | Each stand has at least two sandbags and nobody stands under the arm |
-| Lighting safety is not "be careful". | A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor | Cables trip people: a line across a walkway is invisible to someone carrying a camera | No cable crosses a walkway and connectors face down. |
 
 ## Failure and fix
 
@@ -102,15 +85,14 @@ Final decision: switch on only when power, heat, fall and load each keep a margi
 
 ## Check
 
-<ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li><li>Apply the Lighting Safety: Power, Heat, Falls, Load check to one new case and write down the evidence.</li></ul>
+<ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li></ul>
 
 ## Reusable output
 
 <a href="../../assets/templates/deep-lighting-safety-record.en.md" download>Download the deep lighting safety work record (Markdown)</a>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Lighting Safety in two different conditions, then gives a counterexample and a reusable model. For Lighting Safety, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: small indoor power
 <p>The main danger in small indoor power is not shock but heat and tripping. LEDs draw little, but power adapters and cable connectors get hot; keep adapters ventilated, not under a carpet. Put stands against walls, open the legs fully and hang sandbags at the centre; do not narrow the legs to save space.</p><p>In a small interview room there are many lamps, many cables and few people. Keep all cables on one side and leave the actor a clean walking path; tape stand positions on the floor so a camera move does not kick them. At wrap, lamps off before cables, never unplug live.</p>
 ### Condition B: outdoor or high power
@@ -120,8 +102,8 @@ Final decision: switch on only when power, heat, fall and load each keep a margi
 ### Reusable model
 <p><strong>Power → heat → fall → load.</strong> Power decides whether it can go on; heat decides how long; fall decides who it hits; load decides whether it holds. Do them in order: power first, then hang. Do not hang first and look for power after.</p><p>Walk the set for sixty seconds before call: strips, cables, stands, sandbags, people under arms. If any item is uncertain, stop; do not "finish the shot first". Safety is not the opposite of efficiency; it is the precondition.</p>
 <figure data-media-id="deep-lighting-safety-checks">
-  <img src="/images/diagrams/en/deep-lighting-safety-checks.svg" width="1280" height="720" alt="Lighting power safety diagram: load margin, grounding protection, and heat and cable checks.">
-  <figcaption>Three lighting power safety checks: load margin, grounding and RCD protection, and heat clearance with cable condition.</figcaption>
+ <img src="/images/diagrams/en/deep-lighting-safety-checks.svg" width="1280" height="720" alt="Lighting power safety diagram: load margin, grounding protection, and heat and cable checks.">
+ <figcaption>Three lighting power safety checks: load margin, grounding and RCD protection, and heat clearance with cable condition.</figcaption>
 </figure>
 
 <!-- DEEP_DIVE_END -->
@@ -137,12 +119,10 @@ Final decision: switch on only when power, heat, fall and load each keep a margi
 </figure>
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
+## References and further reading
 
-## Further reading
-
+- [S-EXT1] [US OSHA: Electrical safety](https://www.osha.gov/electrical) — checked 2026-12-27. Supports the electrical load, earthing and safety basics statements in "Lighting Safety: Power, Heat, Falls, Load"; follow the current official page for exact terms and values.
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 
 <!-- SOURCES_END -->
-

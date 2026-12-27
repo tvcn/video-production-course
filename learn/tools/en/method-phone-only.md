@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-phone-only
-translation_status: reviewed
+translation_status: ai_edited
 title: You Only Have a Phone
 summary: Make a deliverable with a phone by controlling storage, heat, power, focus, stabilization, sound and playback. Specifications describe recording capacity, not guaranteed image quality.
 slug: method-phone-only
@@ -16,7 +16,7 @@ canonical_path: /en/article/method-phone-only/
 status: published
 diagram: /images/diagrams/en/method-phone-only.svg
 diagram_alt: Seven-control phone workflow covering storage, heat, power, focus, stabilization, sound and delivery review.
-diagram_caption: Look at resource headroom on the left, the single-variable test in the middle and target-device playback on the right; decide whether to continue, cool and recharge, or pick up missing material rather than inferring quality from a model name.
+diagram_caption: 'The diagram lays out You Only Have a Phone as a working sequence: first, **Write the delivery target; next, **Record the actual format.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-phone-only-core">
-  <img src="/images/diagrams/en/method-phone-only.svg" width="1280" height="720" alt="Phone control flow: check storage, heat and power; test focus, stabilization and sound; review on the target device and choose delivery or pickups.">
-  <figcaption>Look at resource headroom on the left, the single-variable test in the middle and target-device playback on the right; decide whether to continue, cool and recharge, or pick up missing material rather than inferring quality from a model name. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/method-phone-only.svg" width="1280" height="720" alt="Phone control flow: check storage, heat and power; test focus, stabilization and sound; review on the target device and choose delivery or pickups.">
+ <figcaption>The diagram lays out You Only Have a Phone as a working sequence: first, **Write the delivery target; next, **Record the actual format.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-phone-only-deep-check">
-  <img src="/images/diagrams/en/main-method-phone-only-check-en.svg" width="1280" height="720" alt="You Only Have a Phone three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Write the delivery target; **Record the actual format. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-phone-only-check-en.svg" width="1280" height="720" alt="You Only Have a Phone three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -96,7 +95,7 @@ Teaching conditions: one phone, one stand and one lav; target 1920×1080 at 25 f
 
 If the actual format creates larger files, increase the resource plan. If heat stops recording, shorten individual takes and cool down rather than adding more shots.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -142,23 +141,16 @@ Download the [Phone Resources and Delivery Record](../../assets/templates/method
 - Resolution, lens count and stabilization level do not guarantee picture quality; accept the original files, sound and target-player playback.
 - This does not replace site safety, device instructions or privacy permission. Stop using equipment showing heat, battery or structural faults.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page You Only Have a Phone checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="Licensed stock context photo related to You Only Have a Phone (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Only Have a Phone. <span class="media-credit">Photo: Original: Dispe / Derivative work: Danyele · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

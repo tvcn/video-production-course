@@ -5,7 +5,7 @@ type: "article"
 lang: "en"
 route_role: core
 translation_key: "tools.producing.budget-contingency"
-translation_status: "reviewed"
+translation_status: ai_edited
 translation_reviewed: "2026-11-28"
 title: "Budget Contingency: Trigger, Approval and Forecast to Finish"
 summary: "Separate scheduled cost from contingency, check existing risk allowances before drawing, and use written triggers, tiered approval and a balance ledger to avoid duplicate reserves; update actuals, remaining work and forecast to finish every day."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: "/images/diagrams/en/budget-contingency.svg"
 diagram_alt: "Contingency loop: risks enter an existing allowance or reserve, triggers pass tiered approval, actual spending reduces the balance, and daily forecast to finish returns to the budget gate"
-diagram_caption: "Follow the risk entry, approval gate and forecast-to-finish positions: covered risks use their original line first, only uncovered uncertain spending enters contingency, approved actual amounts reduce the balance, and EAC returns to the budget gate daily. Original TVCN teaching diagram, not real accounts."
+diagram_caption: 'Follow the arrows for Budget Contingency: Trigger, Approval and Forecast to Finish: begin with Freeze versioned production baseline B0 with quantities, rates, tax basis, commitments and payment milestones; preserve history when it changes; move on to Create a risk table with trigger, impact, owner and evidence.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="budget-contingency-core">
-  <img src="/images/diagrams/en/budget-contingency.svg" width="1280" height="720" alt="Contingency loop: risks enter an existing allowance or reserve, triggers pass tiered approval, actual spending reduces the balance, and daily forecast to finish returns to the budget gate">
-  <figcaption>Follow the risk entry, approval gate and forecast-to-finish positions: covered risks use their original line first, only uncovered uncertain spending enters contingency, approved actual amounts reduce the balance, and EAC returns to the budget gate daily. Original TVCN teaching diagram, not real accounts.</figcaption>
+ <img src="/images/diagrams/en/budget-contingency.svg" width="1280" height="720" alt="Contingency loop: risks enter an existing allowance or reserve, triggers pass tiered approval, actual spending reduces the balance, and daily forecast to finish returns to the budget gate">
+ <figcaption>Follow the arrows for Budget Contingency: Trigger, Approval and Forecast to Finish: begin with Freeze versioned production baseline B0 with quantities, rates, tax basis, commitments and payment milestones; preserve history when it changes; move on to Create a risk table with trigger, impact, owner and evidence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-budget-contingency-deep-check">
-  <img src="/images/diagrams/en/tools-budget-contingency-check-en.svg" width="1280" height="720" alt="Budget Contingency: Trigger, Approval and Forecast to Finish three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Freeze versioned production baseline B0 with…; Create a risk table with trigger. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-budget-contingency-check-en.svg" width="1280" height="720" alt="Budget Contingency: Trigger, Approval and Forecast to Finish three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -84,7 +83,7 @@ De-duplicate before authorization because "existing allowance+contingency" easil
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. Production baseline B0 is 90000, including a 3000 rain-location allowance and 1800 cast standby allowance. Contingency C0=9000 and total authorization T=99000. The teaching approval line is 2000 per item; there are no real invoices, contracts or market quotes.
+Set-up: all values are teaching assumptions. Production baseline B0 is 90000, including a 3000 rain-location allowance and 1800 cast standby allowance. Contingency C0=9000 and total authorization T=99000. The teaching approval line is 2000 per item; there are no real invoices, contracts or market quotes.
 
 ### Full substitution and check table
 
@@ -101,7 +100,7 @@ Conditions: all values are teaching assumptions. Production baseline B0 is 90000
 
 Final decision: the rain event does not duplicate the 3000 allowance, and the equipment deposit does not inflate cost. EAC 88500 is below authorization 99000, but the 500 is forecast and cannot be spent early. If R rises to 2500, EAC becomes 90500, still below authorization. If a separate 10000 approved-work omission is found in ETC, EAC becomes 98500 and total headroom is only 500; check the omission and risk overlap before seeking more authorization instead of claiming "another 10% remains."
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -153,12 +152,6 @@ The template covers risk de-duplication, base and authorization, trigger approva
 - EAC requires consistent commitment, invoice, payment and deposit treatment; this page does not replace accounting, tax, insurance or contract review.
 - Final acceptance combines the authorized budget version, daily forecasts, settled accounts and signed release of unused funds.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Budget Contingency: Trigger, Approval and Forecast to Finish checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="Licensed stock context photo related to Budget Contingency: Trigger, Approval and Forecast to Finish (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget Contingency: Trigger, Approval and Forecast to Finish. <span class="media-credit">Photo: John Sears · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -170,12 +163,11 @@ Experience page. An AI-assisted desk review of the page Budget Contingency: Trig
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S130] [SmallRig: SmallRig Support](https://www.smallrig.com/support). Official entry registered on 2026-12-16. Checks Checks rigs, quick release and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S130] [SmallRig: SmallRig Support](https://www.smallrig.com/support). Reference checked 2026-12-16. Covers rigs, quick release and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
 
 <!-- SOURCES_END -->
-

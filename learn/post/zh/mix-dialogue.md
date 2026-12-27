@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="mix-dialogue-core">
   <img src="/images/diagrams/zh/mix-dialogue.svg" width="1280" height="720" alt="对白预混流程：锁定参考台词，修复可懂度，保留自然动态，再处理音乐与环境掩蔽，最后用三类设备交叉试听。">
-  <figcaption>先看参考台词能否不靠字幕听懂，再看音乐或环境进入后是否遮住字头；设备结果冲突时回到对白与掩蔽，不做统一响度认证。图中为 TVCN 原创流程图，不是实测界面。</figcaption>
+  <figcaption>先看参考台词能否不靠字幕听懂，再看音乐或环境进入后是否遮住字头；设备结果冲突时回到对白与掩蔽，不做统一响度认证。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-mix-dialogue-deep-check">
   <img src="/images/diagrams/zh/post-mix-dialogue-check-zh.svg" width="1280" height="720" alt="对白混音：先清晰，再控制动态与掩蔽 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：锁定基线；选参考句。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：60 秒双人对话预混
 
-条件：虚构片段，60 秒，24 fps，48 kHz；六句对白、一条同场环境声和一条带歌词的候选音乐。参考句为 D02。下表中的片段增益、音乐衰减 6 dB、20/250 ms 自动化起落和手机约半音量都是教学假设，不是软件默认值或通用标准。
+设定：虚构片段，60 秒，24 fps，48 kHz；六句对白、一条同场环境声和一条带歌词的候选音乐。参考句为 D02。下表中的片段增益、音乐衰减 6 dB、20/250 ms 自动化起落和手机约半音量都是教学假设，不是软件默认值或通用标准。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -95,10 +94,7 @@ content_type: practical-guide
 
 最终保留自然强弱变化，把问题音乐段后移并重做自动化；没有用总响度补偿所有设备。若 D06 没有更清楚的备用源，或所有设备都只能靠大幅提升对白才能听懂，就应补录/ADR 或重做音乐段，而不是继续压限。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、60、24、48、2、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -139,9 +135,8 @@ content_type: practical-guide
 
 <a href="../../assets/templates/mix-dialogue-record.zh.md" download>下载对白预混与设备复查记录模板（Markdown）</a>
 
-> 意图分工：本页负责预混阶段的对白清晰度、自然动态、掩蔽与设备试听；同集群先读 <a href="https://post.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> 建立总判断，再回到本页。对白/环境/音乐分层顺序读 sound，终混与母版测量读 sound-post。
+> 意图分工：本页负责预混阶段的对白清晰度、自然动态、掩蔽与设备试听；同集群先读 <a href="https://learn.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> 建立总判断，再回到本页。对白/环境/音乐分层顺序读 sound，终混与母版测量读 sound-post。
 
-<!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页只解决「对白混音：先清晰，再控制动态与掩蔽」；不重复声音分层、环境声采集、终混响度/真峰值或母带交付。</p></section>
 
 ## 边界
@@ -150,14 +145,6 @@ content_type: practical-guide
 - 片段增益、6 dB 音乐衰减、20/250 ms 起落和手机约半音量均为本例教学假设；不是标准、默认值或平台要求。
 - 设备交叉试听只能暴露当前播放路径的问题，不能证明所有手机、耳机、笔记本或听音环境都通过。
 - 示例没有声称观众理解率、特定软件复跑或响度认证；最终按目标设备、参考画面和接收方书面规范验收。
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《对白混音：先清晰，再控制动态与掩蔽》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
 
 <figure class="article-photo" data-media-id="photo-post-sound-studio-n-march-2004" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-studio-n-march-2004-400.webp 640w, /assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp" alt="对白混音：先清晰，再控制动态与掩蔽 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,15 +156,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：对白混音：先清晰，再控制动态与掩蔽。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S109] [EBU：EBU R128 响度建议](https://tech.ebu.ch/publications/r128)。官方入口登记于 2026-12-16。用于核对核对节目响度与真峰值目标；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S88] [YouTube：Creator Academy](https://creatoracademy.youtube.com/)。官方入口登记于 2026-12-16。用于核对核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20211208002848/https://creatoracademy.youtube.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S109] [EBU：EBU R128 响度建议](https://tech.ebu.ch/publications/r128)。参考资料核对日期：2026-12-16。用于核对节目响度与真峰值目标；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S88] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.three-act
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Three Acts: Put the Character Against a Wall"
 summary: "Check three acts by function, not minutes: act one establishes a goal and unavoidable trigger, act two raises one obstacle and forces a new method, act three makes accumulated causality demand a costly choice."
@@ -22,7 +22,7 @@ authors: ["TVCN Editorial"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/three-act.svg
 diagram_alt: "Three-act functional causality diagram: act one establishes goal and trigger, act two applies pressure, attempts, failure and a method change, act three pays off existing choices; a because-therefore chain checks the whole."
-diagram_caption: "Look at why the act-one trigger forces departure, why the method must change in act two, and why the act-three choice follows from earlier scenes. Use that chain to remove scenes placed only to hit minutes and repair missing causality at each turn. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'This figure maps Three Acts: Put the Character Against a Wall in order — Write the core causal sentence; then Establish the act-one starting state. Show the existing condition and default choice through action, not a page of biography or world exposition.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="three-act-core">
-  <img src="/images/diagrams/en/three-act.svg" width="1280" height="720" alt="Three-act functional causality diagram: act one establishes goal and trigger, act two applies pressure, attempts, failure and a method change, act three pays off existing choices; a because-therefore chain checks the whole.">
-  <figcaption>Look at why the act-one trigger forces departure, why the method must change in act two, and why the act-three choice follows from earlier scenes. Use that chain to remove scenes placed only to hit minutes and repair missing causality at each turn. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/three-act.svg" width="1280" height="720" alt="Three-act functional causality diagram: act one establishes goal and trigger, act two applies pressure, attempts, failure and a method change, act three pays off existing choices; a because-therefore chain checks the whole.">
+ <figcaption>This figure maps Three Acts: Put the Character Against a Wall in order — Write the core causal sentence; then Establish the act-one starting state. Show the existing condition and default choice through action, not a page of biography or world exposition.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-three-act-deep-check">
-  <img src="/images/diagrams/en/story-three-act-check-en.svg" width="1280" height="720" alt="Three Acts: Put the Character Against a Wall three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the core causal sentence; Establish the act-one starting state. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/story-three-act-check-en.svg" width="1280" height="720" alt="Three Acts: Put the Character Against a Wall three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Decide function and turns before scene length. Three acts matter because departu
 
 ## Worked example: twenty chairs
 
-Conditions: original fictional short *Four in the Afternoon*: repair-shop owner Shen Qing, a school buyer and a retired repair teacher. The shop may close because orders have fallen; a school asks whether twenty chairs can be repaired by the next day. The budget covers quick patching, but the old method is fast rather than durable. People, dialogue and outcomes are invented for teaching, not a client story, and no audience test was run.
+Set-up: original fictional short *Four in the Afternoon*: repair-shop owner Shen Qing, a school buyer and a retired repair teacher. The shop may close because orders have fallen; a school asks whether twenty chairs can be repaired by the next day. The budget covers quick patching, but the old method is fast rather than durable. People, dialogue and outcomes are invented for teaching, not a client story, and no audience test was run.
 
 | Step | Act function and writing action | Causal result |
 |---|---|---|
@@ -94,12 +93,9 @@ Conditions: original fictional short *Four in the Afternoon*: repair-shop owner 
 
 Act one completes departure, act two completes pressure and method change, and act three completes a costly choice. If durability appears only at the end, the act-one trigger is missing. If the retired teacher arrives with free materials, act three relies on a rescue; establish his resources and terms earlier.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
 Worked example: a 120 pages screenplay at 1 page per minute is 120 minutes; Act 1 takes 30 pages, Act 2 60 pages and Act 3 30 pages.
 
-## Decision table
+## When to choose which
 
 | Structural situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,21 +143,16 @@ Download the three-act function and causality record. Fill "start—trigger—pr
 - No audience test, client validation or frame-by-frame film analysis was performed; nonlinear forms, genres and production scales need different functional arrangements.
 - Final acceptance uses each act's function, turn trigger and because-therefore chain; runtime and resources are confirmed separately by project and platform.
 
-<!-- INTENT_SCOPE -->
-<section><h2>Scope</h2><p>This page handles three-act functions, turns and whole-story causality. Its cluster owner is <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a>; first decide there whether the midpoint truly changes method, then return here to build the three-act frame. Character choices, voice-over and composition belong to their own pages; minute ratios do not replace function.</p></section>
+<section><h2>Scope</h2><p>This page handles three-act functions, turns and whole-story causality. Its cluster owner is <a href="https://learn.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a>; first decide there whether the midpoint truly changes method, then return here to build the three-act frame. Character choices, voice-over and composition belong to their own pages; minute ratios do not replace function.</p></section>
 <figure class="article-photo" data-media-id="photo-story-office-typewriter-desk-employee-plug-fortepan-22" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-400.webp 640w, /assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp" alt="Licensed stock context photo related to Three Acts: Put the Character Against a Wall (not a test of this page)" width="1280" height="922" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Three Acts: Put the Character Against a Wall. <span class="media-credit">Photo: FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) sideways.
+## References and further reading
 
-## Sources and method note
-
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
-Method note: the three-act function cards and because-therefore chain are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates structural causality only.
+- [S-EXT1] [BBC Writersroom: script structure resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the three-act structure and script development practice statements in "Three Acts: Put the Character Against a Wall"; follow the current official page for exact terms and values.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26.
 
 <!-- SOURCES_END -->
-

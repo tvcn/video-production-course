@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.color.color
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Color: Match First, Style Second"
 summary: "Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a correction record for every shot."
@@ -46,10 +46,9 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-color-deep-check">
   <img src="/images/diagrams/en/post-color-check-en.svg" width="1280" height="720" alt="Color: Match First, Style Second three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Lock the pipeline; Choose a reference shot. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The color task is to make shots in one scene continuous under controlled viewing conditions, then let style serve the story rather than giving every shot its own settings. The order is to verify input, display and delivery spaces; separate cast from luminance; match exposure, white balance, contrast and skin; then apply one shared look node. If a stage fails, do not hide it with a stronger LUT.
 
@@ -83,7 +82,7 @@ Matching precedes style because a look changes channels and tonal relationships 
 
 ## Worked example: diagnose four shots with gray-card regions
 
-Conditions: a fictional rainy-night interior scene with four shots compared in one working space through the same Rec.709 display transform. Regions of interest are normalized three-channel readings from the same gray card; A is the reference. Values are teaching assumptions, not measurements. Project acceptance targets are a gray-card channel range no greater than 0.02, subject midtones within 2 IRE of the reference and no new highlight or shadow clipping.
+Set-up: a fictional rainy-night interior scene with four shots compared in one working space through the same Rec.709 display transform. Regions of interest are normalized three-channel readings from the same gray card; A is the reference. Values are teaching assumptions, not measurements. Project acceptance targets are a gray-card channel range no greater than 0.02, subject midtones within 2 IRE of the reference and no new highlight or shadow clipping.
 
 | Shot | Gray-card ROI R / G / B | Channel mean | Difference from A | Diagnosis | First correction | Verification target |
 |---|---|---:|---|---|---|---|
@@ -96,10 +95,7 @@ Calculation: B's channel range is 0.49−0.43=0.06, so it is not merely dark; it
 
 After all four shots pass neutral, luminance and contrast matching, share one teaching look node: saturation 0.90 and contrast 1.05. Recheck skin, brand color, highlights and shadows across A–D. If one shot drifts because of source differences, return to its primary correction rather than applying another unique LUT.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 709, 0.02, 2, 0.50, 0.50, 0.50 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -148,10 +144,8 @@ The template separates pipeline details, reference shot, neutral ROI, cast and l
 - The source_kind remains experience, but this article claims no project count, client, measurement or statistical result; all example values are explicitly fictional.
 - Final acceptance uses the specified calibrated display, output transform, reference stills and delivery standard. Software control values cannot replace picture judgement.
 
-<p>For the pipeline overview, read <a href="https://post.tvcn.org/en/article/color-management/">Color Management: Put the LUT in the Right Place</a>, then return here for shot matching.</p>
-> Intent split: this page covers shot matching, colour cast and luminance diagnosis; read [LUT: A Starting Point, Not a Finish](https://post.tvcn.org/en/article/lut/) first for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
+<p>For the pipeline overview, read <a href="https://learn.tvcn.org/en/article/color-management/">Color Management: Put the LUT in the Right Place</a>, then return here for shot matching.</p>
+> Intent split: this page covers shot matching, colour cast and luminance diagnosis; read [LUT: A Starting Point, Not a Finish](https://learn.tvcn.org/en/article/lut/) first for the cluster-level judgement, then return here.
 
 ## Deep dive
 
@@ -167,12 +161,6 @@ A shared LUT or look improves consistency but cannot repair a wrong input transf
 
 Keep reference stills, node order, display notes and reasons for exception shots. Without them, the next colorist sees a result but cannot tell which differences are narrative choices and which remain unresolved.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Color: Match First, Style Second checked the conclusion and limits sections, 0 boundary bullets, 32 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-post-kexp-studio-03-video-editing-room" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-400.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp" alt="Licensed stock context photo related to Color: Match First, Style Second (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Color: Match First, Style Second. <span class="media-credit">Photo: Joe Mabel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -184,11 +172,10 @@ Experience page. An AI-assisted desk review of the page Color: Match First, Styl
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S110] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S106] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Covers editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->
-

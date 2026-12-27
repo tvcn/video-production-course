@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.story.want-stakes
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Want and Stakes: What Does Losing Cost?'
 summary: What a character wants matters less than what losing it costs.
 slug: want-stakes
@@ -16,9 +16,7 @@ canonical_path: /en/article/want-stakes/
 status: published
 diagram: /images/diagrams/en/want-stakes.svg
 diagram_alt: 'Structure diagram for Want and Stakes: What Does Losing Cost?.'
-diagram_caption: 'Watch "Write the specific thing they want in this" and "Write the
-  specific cost of losing it: no"; judge whether the want can be said with one visible
-  action.'
+diagram_caption: 'Follow the arrows for Want and Stakes: What Does Losing Cost?: begin with Write 3 columns: want, cost of failure, price willing to pay; move on to Fill each cell with noun plus action: a key, no way in tonight.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,67 +38,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="want-stakes-core">
-  <img src="/images/diagrams/en/want-stakes.svg" alt="Structure diagram for Want and Stakes: What Does Losing Cost?.">
-  <figcaption>Watch "Write the specific thing they want in this" and "Write the specific cost of losing it: no"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/want-stakes.svg" alt="Structure diagram for Want and Stakes: What Does Losing Cost?.">
+ <figcaption>Follow the arrows for Want and Stakes: What Does Losing Cost?: begin with Write 3 columns: want, cost of failure, price willing to pay; move on to Fill each cell with noun plus action: a key, no way in tonight.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="dialogue-core">
-  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Want and Stakes: What Does Losing Cost? and Dialogue: Let Them Fight with Words, Not Explain.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify What a character wants matters less than what losing it costs here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Want and Stakes: What Does Losing Cost? and Dialogue: Let Them Fight with Words, Not Explain.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify What a character wants matters less than what losing it costs here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:"Wants recognition" is abstract; "needs that signature by Friday" is playable
+<p><strong>What a character wants matters less than what losing it costs.</strong></p>
 
-Conclusion:What a character wants matters less than what losing it costs.
+## Make the want concrete and the loss visible
 
-<p><strong>Make the want concrete and the loss visible</strong></p>
 <p>"Wants recognition" is abstract; "needs that signature by Friday" is playable. Loss must also be concrete: the job, the apartment, someone's trust. Abstract desire cannot drive action; specific loss can.</p><p>Write three columns: what they want, what they lose if they fail, what they will pay. All three must be playable in the same scene.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Before writing a scene, fill two boxes: the concrete thing they want, a key or a signature, and the concrete cost of losing it, no bed tonight or a lost job | Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character |
-| Field conditions | Field practice: Write the specific thing they want in this scene: a key, a signature, one sentence | Do not replace the scene with a character biography; the audience sees only now |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character.</p>
+<ul><li>Do not replace the scene with a character biography; the audience sees only now</li></ul>
 
-## Do this
-
-<p>What a character wants matters less than what losing it costs. Write 3 columns: the object wanted, the visible cost of failure and the price they will pay. Keep every cell a noun plus an action, never dignity or security.</p>
+## How to do it
 
 <ol><li>Write 3 columns: want, cost of failure, price willing to pay</li><li>Fill each cell with noun plus action: a key, no way in tonight</li><li>Replace dignity and security with concrete actions</li><li>Let the want and the cost happen in the same scene</li><li>Ask 1 fresh reader to name exactly what the character fears losing</li><li>Match the stake to the character: a job lost, not a planet saved</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 3 columns, 1 noun plus 1 action per cell, both want and cost visible in 1 scene, 2 abstract words replaced and 1 fresh reader, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Write 3 columns: want, cost of failure, price willing to pay | 3 columns with 1 item each and 0 empty |
-| 2 | Fill each cell with noun plus action: a key, no way in tonight | 3 filmable cells with 0 abstract words |
-| 3 | Replace dignity and security with concrete actions | 2 abstract words replaced with 0 remaining |
-| 4 | Let the want and the cost happen in the same scene | 2 things visible in 1 scene with 0 voice-over explanation |
-| 5 | Ask 1 fresh reader to name exactly what the character fears losing | 1 reader names it with 0 prompting |
-| 6 | Match the stake to the character: a job lost, not a planet saved | 1 matched scale with 0 exaggeration |
-
-Failure contrast: if step 2 says he wants his dignity back, the actor has 0 actions to play. Replace it with a key and no way in tonight, then ask 1 reader to repeat it.
-Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1 scene and 1 reader naming the fear; scale must match the character.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 1, 1, 1, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Bigger stakes are not better. | Write the specific thing they want in this scene: a key, a signature, one sentence | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | Both boxes hold filmable nouns and actions, not abstractions like dignity or security |
-| Do not replace the scene with a character biography; the audience sees only now | Keep both boxes to nouns and actions, not dignity or security | Check 1 is only staged ("Both boxes hold filmable nouns and actions, not abstractions like dignity or security | The want and the cost happen in the same scene without voice-over |
-| What a character wants matters less than what losing it costs | "Wants recognition" is abstract; "needs that signature by Friday" is playable | Do not replace the scene with a character biography; the audience sees only now | Another reader can name exactly what the character fears losing. |
+<p>A hypothetical run for "Want and Stakes: What Does Losing Cost?" (teaching sample, not a client case): Step 1, Write 3 columns: want, cost of failure, price willing to pay. Step 2, Fill each cell with noun plus action: a key, no way in tonight. Step 3, Replace dignity and security with concrete actions. Then check the result: Both boxes hold filmable nouns and actions, not abstractions like dignity or security. If "Want and Stakes: What Does Losing Cost?" fails, rework the matching step before delivery.</p>
 
 ## Failure and fix
 
@@ -112,15 +79,12 @@ Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li><strong>2.</strong> The want and the cost happen in the same scene without voice-over.</li><li><strong>3.</strong> Another reader can name exactly what the character fears losing.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Both boxes hold filmable nouns and actions, not abstractions like dignity or security. | Pass / fail, with date |
+| Check 2 | The want and the cost happen in the same scene without voice-over. | Pass / fail, with date |
+| Check 3 | Another reader can name exactly what the character fears losing. | Pass / fail, with date |
 
-<ul><li>Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li>The want and the cost happen in the same scene without voice-over.</li><li>Another reader can name exactly what the character fears losing.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Write the specific thing they want in this" and "Write the specific cost of losing it: no". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Want and stakes are not a character bio. The audience needs to know what it costs to fail.</p>
 ### Make the want concrete
@@ -143,12 +107,9 @@ Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1
 </figure>
 
 <!-- SOURCES_START -->
-Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
-
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the want concrete and the loss visible" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the want concrete and the loss visible" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

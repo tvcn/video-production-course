@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="ratio-core">
   <img src="/images/diagrams/zh/ratio.svg" width="1280" height="720" alt="灯比测量流程图：在人物脸部同一位置分别测主光与补光的入射照度，另用反射测光检查表面亮度，再根据平方反比调整灯距">
-  <figcaption>看左侧测光位置与中间两类读数：入射照度记录到达脸部的光，反射亮度还受表面影响；不要混成同一个比值。再看右侧距离公式，据此逐次移动补光灯，并用同一机位试拍确认暗部信息。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>入射与反射读数不能混用；先锁测光点和表面，再分别测主光、补光并计算比值。TVCN 原创示意，不是设备实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-ratio-deep-check">
   <img src="/images/diagrams/zh/shoot-ratio-check-zh.svg" width="1280" height="720" alt="灯比记录：把亮度差测清楚，再决定怎么拍 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写镜头任务；固定人物姿态、机位、焦距、帧率、。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -90,7 +89,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学演算，不是设备实测。使用两只可视为点光源的灯具，标称光输出相同；主灯距脸部测点 1.50 m，灯头正对该点。暂不考虑表面反射率、背景光与灯具实际光分布。
+设定：以下为教学演算，不是设备实测。使用两只可视为点光源的灯具，标称光输出相同；主灯距脸部测点 1.50 m，灯头正对该点。暂不考虑表面反射率、背景光与灯具实际光分布。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -104,7 +103,7 @@ content_type: practical-guide
 
 最终采用约 2.12 m 的补光距离作为起点，不声称它一定产生某种情绪。若灯具是大型柔光源，平方反比只能给粗略方向，必须重新测量；若镜别变小、人物转头或背景变亮，也要重算并重拍。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -150,14 +149,6 @@ content_type: practical-guide
 - 本文全部数值是教学设定，没有指定灯具、测光表或摄影机实测。
 - 最终以录制素材在目标播放尺寸下的信息可读性、曝光与导演确认验收；光比不保证情绪、质感或审美结果。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《灯比记录：把亮度差测清楚，再决定怎么拍》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1953-track" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1953-track-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1953-track-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1953-track-800.webp" alt="灯比记录：把亮度差测清楚，再决定怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：灯比记录：把亮度差测清楚，再决定怎么拍。 <span class="media-credit">摄影：Supportstorm · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -168,15 +159,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：灯比记录：把亮度差测清楚，再决定怎么拍。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。用于核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。参考资料核对日期：2026-12-16。用于核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.movement.stabilizer
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Stabilizer: Walk Like You Mean It'
 summary: Gimbals hate tiny steps. Soft knees, heel-first, even speed.
 slug: stabilizer
@@ -16,9 +16,7 @@ canonical_path: /en/article/stabilizer/
 status: published
 diagram: /images/diagrams/en/stabilizer.svg
 diagram_alt: 'Structure diagram for Stabilizer: Walk Like You Mean It.'
-diagram_caption: Watch "Bend the knees, land heel first, and walk" and "Walk twenty
-  meters without the rig to find"; judge whether highlights, skin and sound survive
-  together.
+diagram_caption: 'This figure maps Stabilizer: Walk Like You Mean It in order — Calibrate the camera, stabilise, then trim the frame last; then Walk 20 metres empty with bent knees and heel-first steps.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,64 +38,33 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="stabilizer-core">
-  <img src="/images/diagrams/en/stabilizer.svg" alt="Structure diagram for Stabilizer: Walk Like You Mean It.">
-  <figcaption>Watch "Bend the knees, land heel first, and walk" and "Walk twenty meters without the rig to find"; judge whether highlights, skin and sound survive together.</figcaption>
+ <img src="/images/diagrams/en/stabilizer.svg" alt="Structure diagram for Stabilizer: Walk Like You Mean It.">
+ <figcaption>This figure maps Stabilizer: Walk Like You Mean It in order — Calibrate the camera, stabilise, then trim the frame last; then Walk 20 metres empty with bent knees and heel-first steps.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-camera-move-core">
-  <img src="/images/diagrams/en/deep-camera-move.svg" width="1280" height="720" alt="Comparison diagram of Stabilizer: Walk Like You Mean It and Camera move: handheld, stabiliser, coverage.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage</a>: see how a covering shot joins a stabilized segment, then verify here that your steps land heel-first at even speed; choppy steps are not steady.</figcaption>
+ <img src="/images/diagrams/en/deep-camera-move.svg" width="1280" height="720" alt="Comparison diagram of Stabilizer: Walk Like You Mean It and Camera move: handheld, stabiliser, coverage.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage</a>: see how a covering shot joins a stabilized segment, then verify here that your steps land heel-first at even speed; choppy steps are not steady.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Stabilization cannot fix motion blur or rolling shutter.
+<p><strong>Gimbals hate tiny steps. Soft knees, heel-first, even speed.</strong></p>
+<p>Stabilization cannot fix motion blur or rolling shutter.</p>
 
-Conclusion:Gimbals hate tiny steps. Soft knees, heel-first, even speed.
-
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Bend the knees slightly, land on the heels, and walk a straight line | Stabilization cannot fix motion blur or rolling shutter. Slow shutter and heavy skew become more visible; fix them on set |
-| Field conditions | Field practice: Bend the knees, land heel first, and walk a straight line | Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Stabilization cannot fix motion blur or rolling shutter. Slow shutter and heavy skew become more visible; fix them on set.</p>
+<ul><li>Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce</li></ul>
 
-## Do this
-
-<p>Stabilise in order: calibrate, stabilise, then trim the frame. Walk 20 metres empty to find an even pace, then walk the same 20 metres with the rig and turn with the feet rather than the waist.</p>
+## How to do it
 
 <ol><li>Calibrate the camera, stabilise, then trim the frame last</li><li>Walk 20 metres empty with bent knees and heel-first steps</li><li>Walk the same 20 metres with the rig and review for bounce</li><li>Turn once at the end of 20 metres using the feet, not the waist</li><li>Review 3 segments: straight, turn and finish</li><li>Check shutter and rolling shutter; fix blur at capture</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 20-metre empty walk plus a 20-metre rig walk, 2 pace comparisons, 1 foot-driven turn and 3 review segments (straight, turn, finish), not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Calibrate the camera, stabilise, then trim the frame last | 3 steps logged in order with 0 cropping before stabilisation |
-| 2 | Walk 20 metres empty with bent knees and heel-first steps | 1 twenty-metre empty walk with 0 changes in stride |
-| 3 | Walk the same 20 metres with the rig and review for bounce | 2 walks share 1 rhythm with 0 vertical bounce |
-| 4 | Turn once at the end of 20 metres using the feet, not the waist | 1 turn with 0 head whip or lateral snap |
-| 5 | Review 3 segments: straight, turn and finish | 3 segments hold steady with 1 shake re-shot |
-| 6 | Check shutter and rolling shutter; fix blur at capture | 0 post-stabilisation fixes for motion blur or jelly |
-
-Failure contrast: if step 3 uses tiny steps across 20 metres, the frame bounces with every footfall. Return to heel-first even steps, walk 20 metres again and review twice.
-Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven turn and 0 bounce in 3 segments; motion blur and jelly are never left to post.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 20, 2, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Stabilization cannot fix motion blur or rolling shutter. | Bend the knees, land heel first, and walk a straight line | Walk twenty meters without the rig to find an even pace | The frame does not bounce with each footstep on a straight walk |
-| Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce | Turn slowly with the feet, not by twisting the waist. | Check 1 is only staged ("The frame does not bounce with each footstep on a straight walk | Turns stay even with no sudden whip or lateral snap. |
-| Gimbals hate tiny steps. | Stabilization cannot fix motion blur or rolling shutter. | Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce | The twenty-meter empty walk and the rig walk share the same rhythm |
+<p>Dry-run example for "Stabilizer: Walk Like You Mean It" (not a measurement): begin with Calibrate the camera, stabilise, then trim the frame last; then Walk 20 metres empty with bent knees and heel-first steps; then Walk the same 20 metres with the rig and review for bounce. Verify one pass signal: The frame does not bounce with each footstep on a straight walk. For "Stabilizer: Walk Like You Mean It", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -109,17 +76,12 @@ Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven tu
 
 ## Check
 
-<p>Order: lens correction, stabilization, then reframe. Do not crop before stabilizing.</p>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The frame does not bounce with each footstep on a straight walk. | Pass / fail, with date |
+| Check 2 | Turns stay even with no sudden whip or lateral snap. | Pass / fail, with date |
+| Check 3 | The twenty-meter empty walk and the rig walk share the same rhythm. | Pass / fail, with date |
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The frame does not bounce with each footstep on a straight walk.</li><li><strong>2.</strong> Turns stay even with no sudden whip or lateral snap.</li><li><strong>3.</strong> The twenty-meter empty walk and the rig walk share the same rhythm.</li></ul>
-
-<ul><li>The frame does not bounce with each footstep on a straight walk.</li><li>Turns stay even with no sudden whip or lateral snap.</li><li>The twenty-meter empty walk and the rig walk share the same rhythm.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Bend the knees, land heel first, and walk". Compare highlights, skin and background; keep the one that is editable.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> A gimbal is not stable because it is on. Walking, grip, and center of gravity decide the shot.</p>
 ### Three points for walking
@@ -147,12 +109,9 @@ Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven tu
 </figure>
 
 <!-- SOURCES_START -->
-Read [1839: Photography Becomes a Reproducible Image](https://context.tvcn.org/en/article/1839/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
-
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check room to crop before stabilizing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check terminology and method against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terminology and method against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->
-

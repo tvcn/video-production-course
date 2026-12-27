@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.field-recorder
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Field Recorder: 32-Bit Is Not Magic'
 summary: 32-bit float can rescue clipping, not dialogue eaten by wind; mic and placement
-  still come first.
+ still come first.
 slug: field-recorder
 aliases:
 - field-recorder
@@ -17,7 +17,7 @@ canonical_path: /en/article/field-recorder/
 status: published
 diagram: /images/diagrams/en/field-recorder.svg
 diagram_alt: 'Structure diagram for Field Recorder: 32-Bit Is Not Magic.'
-diagram_caption: 'Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording.'
+diagram_caption: 'Follow the arrows for Field Recorder: 32-Bit Is Not Magic: begin with Record a quiet line with peaks around −12 dB; play back and check whether the noise floor is audible; move on to Deliberately push the peaks past 0 dBFS to clip; pull the gain down in playback and see whether float restores intelligibility.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,43 +36,32 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="field-recorder-core">
-  <img src="/images/diagrams/en/field-recorder.svg" alt="Structure diagram for Field Recorder: 32-Bit Is Not Magic.">
-  <figcaption>Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording.</figcaption>
+ <img src="/images/diagrams/en/field-recorder.svg" alt="Structure diagram for Field Recorder: 32-Bit Is Not Magic.">
+ <figcaption>Follow the arrows for Field Recorder: 32-Bit Is Not Magic: begin with Record a quiet line with peaks around −12 dB; play back and check whether the noise floor is audible; move on to Deliberately push the peaks past 0 dBFS to clip; pull the gain down in playback and see whether float restores intelligibility.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="audio-position-core">
-  <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Comparison diagram of Field Recorder: 32-Bit Is Not Magic and Audio Basics: Mic Position Beats Price.">
-  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/audio-position/">Audio Basics: Mic Position Beats Price</a>: check whether The left side compares lavalier, then verify 32-bit float can rescue clipping, not dialogue eaten by wind here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Comparison diagram of Field Recorder: 32-Bit Is Not Magic and Audio Basics: Mic Position Beats Price.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/audio-position/">Audio Basics: Mic Position Beats Price</a>: check whether The left side compares lavalier, then verify 32-bit float can rescue clipping, not dialogue eaten by wind here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: record a quiet line, clip it on purpose, then record a wind test — use the three to find what 32-bit float can and cannot rescue.
+<p><strong>32-bit float rescues clipping, not dialogue eaten by wind — mic and placement still come first. Float gives headroom, not a quality insurance: it saves an over-hot signal peak, not a missing lav, a stopped record or wind in the capsule. Levels and monitoring stay non-negotiable.</strong></p>
+<p>record a quiet line, clip it on purpose, then record a wind test — use the three to find what 32-bit float can and cannot rescue.</p>
 
-Conclusion: 32-bit float rescues clipping, not dialogue eaten by wind — mic and placement still come first. Float gives headroom, not a quality insurance: it saves an over-hot signal peak, not a missing lav, a stopped record or wind in the capsule. Levels and monitoring stay non-negotiable.
+## Scope and limits
 
-## Conditions
+<ul><li>Float cannot fix a distant mic or clothing rustle</li><li>Treating float as universal insurance while ignoring preamp noise and wind</li><li>A card change that stops recording, a dead battery or a loose plug is worse than average sound</li><li>No pricing, firmware compatibility or unit-level QC here</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Mic-to-mouth distance | Lav at the collar, about a hand's span from the mouth; record a line and check placement | Float cannot fix a distant mic or clothing rustle |
-| Clipping recoverable, noise floor not | Push peaks past 0 dBFS on purpose, pull gain back in playback and check intelligibility | Treating float as universal insurance while ignoring preamp noise and wind |
-| Channels, preamps and power | Inputs needed, phantom power, gain range; card type, dual-card backup, battery runtime | A card change that stops recording, a dead battery or a loose plug is worse than average sound |
-| Source boundary | Experience note at the end | No pricing, firmware compatibility or unit-level QC here |
+## How to do it
 
-## Do this
-
-Three independent tests in order:
-
-1. Record a quiet line with peaks around −12 dB; play back and check whether the noise floor is audible.
-2. Deliberately push the peaks past 0 dBFS to clip; pull the gain down in playback and see whether float restores intelligibility.
-3. Blow across the mic, or record without wind protection; confirm float cannot rescue dialogue swallowed by wind.
+<ol><li>Record a quiet line with peaks around −12 dB; play back and check whether the noise floor is audible.</li><li>Deliberately push the peaks past 0 dBFS to clip; pull the gain down in playback and see whether float restores intelligibility.</li><li>Blow across the mic, or record without wind protection; confirm float cannot rescue dialogue swallowed by wind.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. Indoors and outdoors once each, 1 lavalier and 1 recorder; use 3 tests to see what 32-bit float saves and what it cannot.
+Set-up: Indoors and outdoors once each, 1 lavalier and 1 recorder; use 3 tests to see what 32-bit float saves and what it cannot.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -82,21 +71,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. Indo
 | 4 | Record to 2 cards and swap 1 mid-take | The other card keeps recording while 1 stops, with 0 lost clips |
 | 5 | Play back once and check 3 items, peaks, intelligibility and monitoring | All 3 are logged, not left to float as a safety net |
 
-Failure contrast: if you expect 32-bit float to rescue a line swallowed by wind in step 3, playback shows 0 recovery; add a windscreen or move the mic closer and record once more, not treat float as audio insurance that replaces mic distance.
+What goes wrong: if you expect 32-bit float to rescue a line swallowed by wind in step 3, playback shows 0 recovery; add a windscreen or move the mic closer and record once more, not treat float as audio insurance that replaces mic distance.
 
 Final decision: use float as level headroom and keep 3 things, mic distance, wind protection and monitoring; missing 1 means no reliable recording.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 3, 32, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Dialogue peaks above 0 dBFS | Record in 32-bit and pull gain back into an intelligible range in post | Lower preamp gain and re-record on the spot | After pulling gain down, the clipped passage remains intelligible |
-| Dialogue is buried in wind | Add a wind muff or re-aim the mic toward the source | Re-record from a sheltered position | The same line is clear with wind protection, without relying on float |
-| A quiet line has an audible noise floor | Move the mic closer and raise preamp gain, do not expect float to cut noise | Switch to a lower-noise preamp | Peaks stay near −12 dB while the noise floor drops noticeably |
-| One camera input is enough and sound is controlled | Record straight into camera and skip the sync step | Add a separate recorder only for key dialogue | In-camera audio lines up with the picture and adds no sync error |
 
 ## Failure and fix
 
@@ -117,11 +94,7 @@ With a single camera feed, controlled sound and no need for multiple tracks, a s
 
 ## Check
 
-- [ ] A quiet line peaks near −12 dB with an audible noise floor that does not cover the dialogue
-- [ ] Deliberate clipping is recovered to intelligibility in 32-bit
-- [ ] A wind test proves float cannot rescue wind-eaten dialogue
-- [ ] Mic distance, wind protection and monitoring are all in place
-- [ ] A judgement is made on whether a separate recorder is needed here (sync cost)
+<ul><li>A quiet line peaks near −12 dB with an audible noise floor that does not cover the dialogue</li><li>Deliberate clipping is recovered to intelligibility in 32-bit</li><li>A wind test proves float cannot rescue wind-eaten dialogue</li><li>Mic distance, wind protection and monitoring are all in place</li><li>A judgement is made on whether a separate recorder is needed here (sync cost)</li></ul>
 
 ## Reusable output
 
@@ -131,20 +104,11 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 
 ## Limits
 
-- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.
 - No pricing, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Clipping, wind, noise floor and sync are four independent judgements; each has its own test here and the float conclusion is not transferred to acoustic problems.
 - Environment and preamps shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
-> Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Field Recorder: 32-Bit Is Not Magic checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://learn.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-400.webp 640w, /assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey-800.webp" alt="Licensed stock context photo related to Field Recorder: 32-Bit Is Not Magic (not a test of this page)" width="1280" height="873" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -152,11 +116,10 @@ Experience page. An AI-assisted desk review of the page Field Recorder: 32-Bit I
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Reference checked 2026-12-16. Covers recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->
-

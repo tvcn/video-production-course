@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.deep-real-estate-video
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Real Estate Video: Turn a Floor Plan into a Route'
 summary: 'A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.'
 slug: deep-real-estate-video
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-real-estate-video/
 status: published
 diagram: /images/diagrams/en/deep-real-estate-video.svg
 diagram_alt: 'Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.'
-diagram_caption: 'Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.'
+diagram_caption: 'Follow the arrows for Real Estate Video: Turn a Floor Plan into a Route: begin with Draw a route: start at the entry and walk in real living order; do not shoot by room number; move on to Set the entry first: the first shot is the first look through the door, at 24–28mm, not ultra-wide; the viewer must know where they are.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -39,48 +39,39 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-real-estate-video-core">
-  <img src="/images/diagrams/en/deep-real-estate-video.svg" alt="Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.">
-  <figcaption>Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.</figcaption>
+ <img src="/images/diagrams/en/deep-real-estate-video.svg" alt="Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.">
+ <figcaption>Follow the arrows for Real Estate Video: Turn a Floor Plan into a Route: begin with Draw a route: start at the entry and walk in real living order; do not shoot by room number; move on to Set the entry first: the first shot is the first look through the door, at 24–28mm, not ultra-wide; the viewer must know where they are.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="real-estate-video-structure-core">
-  <img src="/images/diagrams/en/real-estate-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Real Estate Video: Turn a Floor Plan into a Route and Real Estate & Space Structure: Six Beats.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/real-estate-video-structure/">Real Estate & Space Structure: Six Beats</a>: see how the walk from entry to sitting is split into six shots, then verify here that your own path can actually be walked through; pretty empty rooms do not count.</figcaption>
+ <img src="/images/diagrams/en/real-estate-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Real Estate Video: Turn a Floor Plan into a Route and Real Estate & Space Structure: Six Beats.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/real-estate-video-structure/">Real Estate & Space Structure: Six Beats</a>: see how the walk from entry to sitting is split into six shots, then verify here that your own path can actually be walked through; pretty empty rooms do not count.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end"
+<p><strong>A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.</strong></p>
 
-Conclusion:A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end"; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Clear route:</strong> the viewer can repeat entry, shoes, living room, kitchen, bedroom in order.</li><li><strong>Credible scale:</strong> a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large.</li><li><strong>Visible function:</strong> each space has at least one use action: sit, boil water, open a cabinet, look out.</li><li><strong>Directional light:</strong> the viewer knows where light comes from; not every room is equally bright.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Draw a route: start at the entry and walk in real living order; do not shoot by room number.</li><li>Set the entry first: the first shot is the first look through the door, at 24–28mm, not ultra-wide; the viewer must know where they are.</li><li>Move with a person: gimbal or slider at walking speed; each space is crossed once, not swept repeatedly.</li><li>Give function an action: sit, turn on a light, put down a bag, boil water; action turns space into life.</li><li>End on a decision: window, balcony or dining table; make the viewer ask whether they would sit here.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos |
-| Field conditions | Field practice: Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos.</p>
 
-## Do this
-
-Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order
-
 ## Worked example
 
-Conditions: a composite drill of a 90-square-metre three-bedroom home, not a client case. Draw 1 route: entry, shoes, living room, kitchen, bedroom. Shoot the first frame at 24-28mm, give each space 1 use action and end at the dining table; area, orientation, title and price come from text.
+Set-up: a composite drill of a 90-square-metre three-bedroom home, not a client case. Draw 1 route: entry, shoes, living room, kitchen, bedroom. Shoot the first frame at 24-28mm, give each space 1 use action and end at the dining table; area, orientation, title and price come from text.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -90,19 +81,8 @@ Conditions: a composite drill of a 90-square-metre three-bedroom home, not a cli
 | 4 | Mark where the light comes from; do not light every room equally | The viewer can name 1 main light direction instead of uniform brightness |
 | 5 | End on 1 decision scene at the dining table | The ending lands on 1 life scene, not a logo or an empty room |
 
-Failure contrast: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers "big." Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale; do not use ultra-wide to fake area.
+What goes wrong: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers "big." Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale; do not use ultra-wide to fake area.
 Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scene at the end; area, orientation, title and price come only from text and the agent.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 90, 1, 24, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | Credible scale: a person or a piece of furniture gives reference | After one viewing the viewer can sketch the route without rewinding |
-| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | Wide sweep: every room appears, the viewer remembers "big" and not the layout | Each space has one use action, not an empty shot. |
-| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end" | Empty rooms only: no person, no furniture in use; the space has no scale and no life | A person or furniture gives scale reference. |
 
 ## Failure and fix
 
@@ -114,11 +94,10 @@ Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scen
 
 ## Check
 
-<ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li><li>Apply the Real Estate Video: Turn a Floor Plan into a Route check to one new case and write down the evidence.</li></ul>
+<ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Real Estate Video in two different conditions, then gives a counterexample and a reusable model. For Real Estate Video, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: owner-occupier
 <p>Owner-occupiers care how they will live daily, not how big the property is. The route starts from repeated actions: bedroom to kitchen in the morning, living room to balcony at night, where a guest sits. Shoot each repeated action once; the viewer connects the day.</p><p>Leave room for imperfection: a long corridor, little storage, a small second bedroom can be shown, not hidden. Buyers trust the advantages when they see the limits. Hiding defects leads to disappointment at the viewing and a slower sale.</p>
 ### Condition B: investment or rental
@@ -140,12 +119,9 @@ Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scen
 </figure>
 
 <!-- SOURCES_START -->
-Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Real Estate & Space Structure: Six Beats](https://formats.tvcn.org/en/article/real-estate-video-structure/) sideways.
-
-## Further reading
+## References and further reading
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

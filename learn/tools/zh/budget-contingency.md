@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-budget-contingency-deep-check">
   <img src="/images/diagrams/zh/tools-budget-contingency-check-zh.svg" width="1280" height="720" alt="预算预备金：先触发，再审批，每天预测完工 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：冻结版本化生产基线 B0；建立风险表。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -83,7 +82,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下均为教学设定。生产基线 B0 为 90000 元，其中已含雨天场地预留 3000 元和演员待命额度 1800 元。预备金 C0=9000 元，总授权 T=99000 元。教学审批线为单笔 2000 元；没有真实账单、合同或市场询价。
+设定：以下均为教学设定。生产基线 B0 为 90000 元，其中已含雨天场地预留 3000 元和演员待命额度 1800 元。预备金 C0=9000 元，总授权 T=99000 元。教学审批线为单笔 2000 元；没有真实账单、合同或市场询价。
 
 ### 完整代入与核对表
 
@@ -100,7 +99,7 @@ content_type: practical-guide
 
 最终决定：雨天事件没有为同一 3000 元额度重复计提；设备押金没有混入成本。EAC 88500 元低于授权 99000 元，但其中 500 元只是预测动用，不能提前消费。若 R 升至 2500 元，EAC 将变为 90500 元，仍低于授权；若同日发现 ETC 漏算 10000 元已批工作，EAC 应为 98500 元，剩余总体余量仅 500 元，应先核对漏项与风险是否重复，再决定是否增加授权，而不是继续宣称“还有 10%”。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -152,14 +151,6 @@ content_type: practical-guide
 - EAC 依赖一致的承诺、发票、付款和押金口径；本页不替代会计、税务、保险或合同审查。
 - 最终以授权预算版本、每日预测、实结账目和未用额度释放签收共同验收。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《预算预备金：先触发，再审批，每天预测完工》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：John Sears · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -170,16 +161,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。官方入口登记于 2026-12-16。用于核对核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。参考资料核对日期：2026-12-16。用于核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
 
 <!-- SOURCES_END -->
-

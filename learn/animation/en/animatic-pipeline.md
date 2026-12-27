@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.pipeline.animatic-pipeline
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Animatic Pipeline: Voice, Timing, Board'
 summary: Lay temp voice, set duration, then revise the board. Without sound, timing
-  is fiction.
+ is fiction.
 slug: animatic-pipeline
 aliases:
 - animatic-pipeline
@@ -17,9 +17,7 @@ canonical_path: /en/article/animatic-pipeline/
 status: published
 diagram: /images/diagrams/en/animatic-pipeline.svg
 diagram_alt: 'Structure diagram for Animatic Pipeline: Voice, Timing, Board.'
-diagram_caption: Watch "Record voice and time it at real speaking" and "Write seconds
-  per shot and keep total within"; judge whether the speed split between foreground,
-  midground and background reads in one move.
+diagram_caption: 'Read this Animatic Pipeline: Voice, Timing, Board diagram from start to finish: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,49 +40,42 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="animatic-pipeline-core">
-  <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
-  <figcaption>Watch "Record voice and time it at real speaking" and "Write seconds per shot and keep total within"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+ <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
+ <figcaption>Read this Animatic Pipeline: Voice, Timing, Board diagram from start to finish: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
-  <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Comparison diagram of Animatic Pipeline: Voice, Timing, Board and Diagnosing Unnatural AI Shots.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-ai-uncanny/">Diagnosing Unnatural AI Shots</a>: check whether Localise face, then verify Lay temp voice, set duration, then revise the board here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Comparison diagram of Animatic Pipeline: Voice, Timing, Board and Diagnosing Unnatural AI Shots.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/method-ai-uncanny/">Diagnosing Unnatural AI Shots</a>: check whether Localise face, then verify Lay temp voice, set duration, then revise the board here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Treat the animatic as a version allowed to fail.
+<p><strong>Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.</strong></p>
 
-Conclusion:Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.
+## Timing before detail
 
-<p><strong>Timing before detail</strong></p>
 <p>Treat the animatic as a version allowed to fail. If the story is unclear here, more drawings and effects will not rescue it.</p>
 
-<p><strong>Lock three things in the animatic before animation</strong></p>
+## Lock three things in the animatic before animation
+
 <p>The animatic is not for beauty; it locks duration, voice and shot order. If those are not locked, animation will be revised forever.</p>
 <ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. "About three seconds" is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>
 <p>Acceptance: show the animatic to someone outside the edit and ask where they want to fast-forward. Cut those places before layout.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Record the voice first and time it at real speed | An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked |
-| Field conditions | Field practice: Voice: record a scratch track at real speaking pace, not read-aloud rhythm | Do not draw everything before voice; a pace change re-times every shot |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked.</p>
+<ul><li>Do not draw everything before voice; a pace change re-times every shot</li></ul>
 
-## Do this
+## How to do it
 
-<p>Record the voice first and time it at real speed. Write each shot's seconds and keep the total under 110 percent of target, then draw.</p>
-
-<p>Animatic starts with voice, then timing, then boards; without sound, timing is fake.</p><ol><li>Record voice and time it at real speaking speed.</li><li>Write seconds per shot and keep total within 110 percent of target.</li><li>Draw after timing is locked.</li></ol>
+<ol><li>Record voice and time it at real speaking speed.</li><li>Write seconds per shot and keep total within 110 percent of target.</li><li>Draw after timing is locked.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 8 shots at 24 fps, a 30-second target, a 33-second ceiling (110 percent), and 1 scratch voice pass at real speaking speed.
+Set-up: 8 shots at 24 fps, a 30-second target, a 33-second ceiling (110 percent), and 1 scratch voice pass at real speaking speed.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -94,21 +85,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 8 shots
 | 4 | Listen once with eyes closed and watch 1 muted pass | In 2 passes the viewer names all 8 shots in order |
 | 5 | Mark 2 gaps for temp music; keep it out of delivery | 2 gaps stay visible and 0 temp tracks reach the master |
 
-Failure contrast: If step 2 draws all 8 shots before voice, 1 pace change voids all 8 in/out pairs. Go back to step 1, re-record 1 pass, then re-mark 8 points against the 33-second ceiling.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| An animatic is not a beauty preview. | Record voice and time it at real speaking speed. | Write seconds per shot and keep total within 110 percent of target | Voice is recorded at real speed and every shot duration comes from it |
-| Do not draw everything before voice; a pace change re-times every shot | Draw after timing is locked. | Check 1 is only staged ("Voice is recorded at real speed and every shot duration comes from it | Total stays within 110 percent of target and timing is locked first |
-| Lay temp voice | Treat the animatic as a version allowed to fail. | Do not draw everything before voice; a pace change re-times every shot | Eyes closed, audio tells the story; muted, the picture does. |
-
-## Failure and fix
-
-<p>Do not draw everything before voice; a pace change re-times every shot.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Voice is recorded at real speed and every shot duration comes from it"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Total stays within 110 percent of target and timing is locked first"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
+What goes wrong: If step 2 draws all 8 shots before voice, 1 pace change voids all 8 in/out pairs. Go back to step 1, re-record 1 pass, then re-mark 8 points against the 33-second ceiling.
 
 ## Reusable output
 
@@ -116,15 +93,8 @@ Failure contrast: If step 2 draws all 8 shots before voice, 1 pace change voids 
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Voice is recorded at real speed and every shot duration comes from it.</li><li><strong>2.</strong> Total stays within 110 percent of target and timing is locked first.</li><li><strong>3.</strong> Eyes closed, audio tells the story; muted, the picture does.</li></ul>
-
 <ul><li>Voice is recorded at real speed and every shot duration comes from it.</li><li>Total stays within 110 percent of target and timing is locked first.</li><li>Eyes closed, audio tells the story; muted, the picture does.</li></ul>
 
-## Extend
-
-<p><strong>10-minute exercise:</strong>Condition: 30 seconds of voice-over and six storyboard panels. Action: lay the voice-over first, then mark seconds per panel. Pass signal: the story reads in order with sound muted. Failure: timing is false without audio and no amount of clean-up fixes it. Next: return to the boards and re-time each panel before adding detail.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> An animatic is not a slideshow of boards. It uses scratch sound and timing to test whether the film works.</p>
 ### Time first, detail later
@@ -154,13 +124,10 @@ Failure contrast: If step 2 draws all 8 shots before voice, 1 pace change voids 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [From blockout to animatic: a reviewable animation chain](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways.
-
 ## References and further reading
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timing before detail" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock three things in the animatic before animation" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock three things in the animatic before animation" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check terminology and method against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

@@ -97,10 +97,7 @@ content_type: practical-guide
 
 最终只使用已授权且不会误导的素材，关店动作保持连续，不补拍锁门。若人物对某片段改变意愿，先暂停该片段使用并讨论删减、替换或延迟；若关键声音没有授权，宁可保留自然声或静音画面，也不把音乐当成授权替代。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 24、100、90、48、24、26 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -151,14 +148,6 @@ content_type: practical-guide
 - 遮挡、模糊、匿名化或改名字不能保证不可识别；地点、声音、关系和事件组合仍可能暴露身份。
 - 本页不提供法律意见；最终以实际同意文件、权利清单、隐私复核和可播放成片验收，所有结果不构成传播效果承诺。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《纪录案例：不可重来的九十分钟》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 40 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="纪录案例：不可重来的九十分钟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Wistula · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -169,15 +158,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

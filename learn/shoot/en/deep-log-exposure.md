@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-log-exposure/
 status: published
 diagram: /images/diagrams/en/deep-log-exposure.svg
 diagram_alt: 'Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of "we''ll fix it later.". Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'This figure maps Log and exposure: waveform, false colour, ND in order — Set exposure with a grey card so the face sits about 1 stop above middle grey; on the waveform, highlights do not clip and shadows are not crushed; then Open false colour and treat red as a warning: pull back 1 stop at the brightest area and confirm no large red outside windows and bulbs.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -35,48 +35,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Log is not magic; exposure, ND and false colour must be decided together or post gets flat grey. This page joins Log Footage: Shoot for the Grade, False Color: Find the Clip at a Glance and ND Filter: Wide Open in Daylight into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-log-exposure-core">
-  <img src="/images/diagrams/en/deep-log-exposure.svg" width="1280" height="720" alt="Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of "we'll fix it later.". Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-log-exposure.svg" width="1280" height="720" alt="Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="exposure-core">
-  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Log and exposure: waveform, false colour, ND and The Exposure Triangle: Protect the Highlights First.">
-  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Log is not magic here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Log and exposure: waveform, false colour, ND and The Exposure Triangle: Protect the Highlights First.">
+ <figcaption>This figure maps Log and exposure: waveform, false colour, ND in order — Set exposure with a grey card so the face sits about 1 stop above middle grey; on the waveform, highlights do not clip and shadows are not crushed; then Open false colour and treat red as a warning: pull back 1 stop at the brightest area and confirm no large red outside windows and bulbs.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: set Log exposure with a grey card and waveform, and hand off a record that post can restore with one transform and a new editor can read as intent.
+<p><strong>set the input with "skin sits slightly above middle gray, shadows are not crushed, highlights are unclipped", check the action with "a color chart was shot for every setup and post can apply one transform", and judge hand-off with "you can state the exposure intent instead of fixing it later". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
+<p>set Log exposure with a grey card and waveform, and hand off a record that post can restore with one transform and a new editor can read as intent.</p>
 
-Conclusion: set the input with "skin sits slightly above middle gray, shadows are not crushed, highlights are unclipped", check the action with "a color chart was shot for every setup and post can apply one transform", and judge hand-off with "you can state the exposure intent instead of fixing it later". If any one fails, repair that point; do not hide it inside the longer chain.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Log Footage: Shoot for the Grade | Single page, material list and on-site record | Do not treat a flat image as a style; without correct exposure an… |
-| Intermediate result of False Color: Find the Clip at a Glance | Single page, sample or project file | Do not treat false color as a look; red is a warning, not a style… |
-| Hand-off gate of ND Filter: Wide Open in Daylight | Single page and a third review | Do not add ND and leave aperture or shutter uncorrected; do not c… |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not treat a flat image as a style; without correct exposure an</li><li>Do not treat false color as a look; red is a warning, not a style</li><li>Do not add ND and leave aperture or shutter uncorrected; do not c</li></ul>
 
 ## How to do it
 
-1. Set exposure with a grey card so the face sits about 1 stop above middle grey; on the waveform, highlights do not clip and shadows are not crushed.
-2. Open false colour and treat red as a warning: pull back 1 stop at the brightest area and confirm no large red outside windows and bulbs.
-3. Shoot 1 frame of the colour chart before each setup, then the subject, so post can apply one transform across all setups.
-4. When adding ND in daylight, log the stop and correct aperture or shutter by 1 stop so the image does not go dark.
-5. Write the exposure intent in one sentence, attach the grey-card frame and waveform still, and ask the next editor to restore it once.
+<ol><li>Set exposure with a grey card so the face sits about 1 stop above middle grey; on the waveform, highlights do not clip and shadows are not crushed.</li><li>Open false colour and treat red as a warning: pull back 1 stop at the brightest area and confirm no large red outside windows and bulbs.</li><li>Shoot 1 frame of the colour chart before each setup, then the subject, so post can apply one transform across all setups.</li><li>When adding ND in daylight, log the stop and correct aperture or shutter by 1 stop so the image does not go dark.</li><li>Write the exposure intent in one sentence, attach the grey-card frame and waveform still, and ask the next editor to restore it once.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. The face sits about 1 stop above middle grey; pull back 1 stop at the brightest area to test clipping; shoot 1 chart frame per setup and log ND stop with the exposure triangle.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -86,19 +72,7 @@ Conditions: TVCN-written drill, not a client case or a field test. The face sits
 | 4 | Log 1 ND stop, correct aperture or shutter by 1 stop | Playback is not dark and the exposure intent still reads |
 | 5 | Attach chart frame, waveform still and 1-sentence intent; ask for 1 restore | Two editors land within 1 stop of each other |
 
-Failure contrast: if the shadows turn noisy when lifted in step 1, return to "do not underexpose at capture, leave shadow information" and use the grey card to bring the face back to 1 stop above middle grey. Do not treat the false-colour map as a look to rescue noise; that loses the highlight headroom as well.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Flat Log footage is treated as a style and cannot be rescued | Set exposure with a grey card so the face sits just above middle grey | Pull back one stop at the brightest area and check for clipping | On the waveform the face sits just above middle grey; highlights do not clip and shadows are not crushed |
-| False colour is used as a look and red covers the frame | Treat red as a warning that finds the first clipping area | Drop exposure one stop, then read the false-colour map again | No large red areas remain outside windows and bulbs |
-| ND was added without correcting exposure and the image is dark | Log aperture and shutter at the moment ND goes on | Use only variable ND, one stop at a time | Playback lets you state the exposure intent instead of "we'll fix it later" |
-| Two people expose the same clip differently | Attach the grey-card frame, a waveform grab, and the exposure intent | Have them reset once using only "face just above middle grey" | The two exposures differ by no more than one stop |
+What goes wrong: if the shadows turn noisy when lifted in step 1, return to "do not underexpose at capture, leave shadow information" and use the grey card to bring the face back to 1 stop above middle grey. Do not treat the false-colour map as a look to rescue noise; that loses the highlight headroom as well.
 
 ## Failure and fix
 
@@ -122,8 +96,6 @@ Failure contrast: if the shadows turn noisy when lifted in step 1, return to "do
 
 <a href="../../assets/templates/deep-log-exposure-record.en.md" download>Download the Log and exposure record template (Markdown)</a> Page-specific fields: waveform reading for the face 1 stop above middle grey, false-colour change after pulling back 1 stop, 1 chart frame per setup, ND stop and exposure-triangle correction, 1-sentence exposure intent. Copy one per setup and record only observable facts.
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-shoot-clapper-bridge-110" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-clapper-bridge-110-400.webp 640w, /assets/media/derived/photo-shoot-clapper-bridge-110-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-clapper-bridge-110-800.webp" alt="Licensed stock context photo related to Log and exposure: waveform, false colour, ND (not a test of this page)" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Log and exposure: waveform, false colour, ND. <span class="media-credit">Photo: Chris Light · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -135,13 +107,10 @@ Failure contrast: if the shadows turn noisy when lifted in step 1, return to "do
 </figure>
 
 <!-- SOURCES_START -->
-Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) downstream and [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) sideways.
-
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check terminology and method against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check terminology and method against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check terminology and method against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

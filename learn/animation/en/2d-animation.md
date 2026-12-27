@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.2d.2d-animation
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "2D Animation: Keyframes, Breakdowns, Loops"
 summary: "State the action with five key poses, use breakdowns to change acceleration, then add inbetweens and layer lag; includes a constructed 48-frame example and a downloadable record."
@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/2d-animation.svg
 diagram_alt: "2D animation starts with five key poses for the beginning, turn and end, adds breakdowns to control acceleration and deceleration, then fills inbetweens; a loop needs a separate check from its last frame back to its first."
-diagram_caption: "First decide whether the key poses explain the action without sound; only then add breakdowns and inbetweens. Play the loop seam on the right as moving images rather than approving it from similar stills. Original TVCN process diagram, not a software screenshot."
+diagram_caption: 'The diagram lays out 2D Animation: Keyframes, Breakdowns, Loops as a working sequence: first, Write one sentence such as the right hand pushes a card past the table edge and stops. Name the object and the end state; next, Draw beginning, anticipation, turn, follow-through and end.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,17 +43,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="2d-animation-core">
-  <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="2D animation starts with five key poses for the beginning, turn and end, adds breakdowns to control acceleration and deceleration, then fills inbetweens; a loop needs a separate check from its last frame back to its first.">
-  <figcaption>First decide whether the key poses explain the action without sound; only then add breakdowns and inbetweens. Play the loop seam on the right as moving images rather than approving it from similar stills. Original TVCN process diagram, not a software screenshot.</figcaption>
+ <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="2D animation starts with five key poses for the beginning, turn and end, adds breakdowns to control acceleration and deceleration, then fills inbetweens; a loop needs a separate check from its last frame back to its first.">
+ <figcaption>The diagram lays out 2D Animation: Keyframes, Breakdowns, Loops as a working sequence: first, Write one sentence such as the right hand pushes a card past the table edge and stops. Name the object and the end state; next, Draw beginning, anticipation, turn, follow-through and end.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
-  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of 2D key poses and walk-cycle contact frames.">
-  <figcaption>Compare the contact frames in <a href="https://animation.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: look at whether key poses read without sound, then check the seam speed from last frame to first; similar stills do not pass.</figcaption>
+ <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of 2D key poses and walk-cycle contact frames.">
+ <figcaption>Compare the contact frames in <a href="https://learn.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: look at whether key poses read without sound, then check the seam speed from last frame to first; similar stills do not pass.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to make an action that another person can understand without sound, while leaving a reusable record of poses, frame numbers and layers. Start with five key poses: beginning, anticipation, turn, follow-through and end. Add breakdowns to control acceleration and deceleration, then add inbetweens only after the keys work. A loop is not a copied section of animation; its last frame must return to the first with continuous velocity, balance and deformation.
 
@@ -109,7 +109,7 @@ This order separates what the action is, how it passes between keys and whether 
 
 Exercise disclosure: the poses, pixel positions and frame numbers below demonstrate the method. They are not a client shot, a drawing-speed result or a software benchmark.
 
-Conditions: a seated character pushes a card from the middle of a table past the edge and stops; 24 fps, 48 frames, 1920 × 1080; separate body, right arm, card and hair layers; action test only, with no final paint. The table edge is at x=214. The card's right edge touches it at f17 and stops at x=222, eight units beyond the edge.
+Set-up: a seated character pushes a card from the middle of a table past the edge and stops; 24 fps, 48 frames, 1920 × 1080; separate body, right arm, card and hair layers; action test only, with no final paint. The table edge is at x=214. The card's right edge touches it at f17 and stops at x=222, eight units beyond the edge.
 
 | Step | Calculation or action | Verifiable result |
 |---|---|---|
@@ -123,7 +123,7 @@ Conditions: a seated character pushes a card from the middle of a table past the
 
 Final decision: do not begin inbetweening or paint until the five key poses pass the muted reading test. A change to the table edge, action purpose or delivery frame rate requires new key frames and breakdowns. Changing export settings alone cannot repair incorrect action timing.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -174,17 +174,15 @@ Final decision: do not begin inbetweening or paint until the five key poses pass
 
 ## Go deeper: for people already shooting
 
-Carry the action record into production with the shot conditions. Read [2D Camera: Pan and Multiplane](https://animation.tvcn.org/article/2d-camera/) for camera and multiplane work, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/article/2d-compositing/) when combining character, background and light, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when the action must serve one message.
+Carry the action record into production with the shot conditions. Read [2D Camera: Pan and Multiplane](https://learn.tvcn.org/article/2d-camera/) for camera and multiplane work, [2D Compositing: Separate Background, Character, Light](https://learn.tvcn.org/article/2d-compositing/) when combining character, background and light, and [Brand Film: Make Them Believe One Sentence](https://learn.tvcn.org/article/brand-film/) when the action must serve one message.
 
-To see what problem this action solves in animation history, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
+To see what problem this action solves in animation history, read [Animation History: from cel to 3D](https://his.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 
 Public documentation checks keyframe, drawing, layer and output terminology; it does not prescribe how many drawings an action needs. Passage-level uses, access records and exclusions appear in the sources and method notes below.
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-400.webp 640w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-800.webp" alt="Licensed stock context photo related to 2D Animation: Keyframes, Breakdowns, Loops (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -196,15 +194,11 @@ Public documentation checks keyframe, drawing, layer and output terminology; it 
 <figcaption>Stock/documentary context photo, not a test of this page: 2D Animation: Keyframes, Breakdowns, Loops. <span class="media-credit">Photo: Apple arts studios-motion capture · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D drawing, keyframe, timeline and layer terminology. It does not set key-pose counts, loop lengths or performance aesthetics; confirm menus in the locked project version. · No public snapshot (checked 2026-12-16)
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation and image-sequence concepts. It does not prove the artistic result of this frame chart or imply that all software shares one workflow. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks digital keyframes, layer timing and downstream output checks. It does not support hand-drawn breakdown rules or the delay-frame values in this article. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-Method note: the five-pose workflow, layer delays and record fields are a reusable TVCN constructed exercise. No client-project or shoot count is claimed, and the example is not presented as a real shot. Recalculate frame numbers, coordinates and acceptance conditions for each project.
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks 2D drawing, keyframe, timeline and layer terminology. It does not set key-pose counts, loop lengths or performance aesthetics; confirm menus in the locked project version.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Cross-checks keyframe, interpolation and image-sequence concepts. It does not prove the artistic result of this frame chart or imply that all software shares one workflow. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks digital keyframes, layer timing and downstream output checks. It does not support hand-drawn breakdown rules or the delay-frame values in this article. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

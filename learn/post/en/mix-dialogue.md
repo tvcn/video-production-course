@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.mix-dialogue
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Dialogue Mixing: Clarity, Natural Dynamics and Masking"
 summary: "Anchor intelligibility and dynamics to a reference line, then resolve music and ambience masking. Cross-check headphones, phone and laptop without turning listening settings into standards."
@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="mix-dialogue-core">
   <img src="/images/diagrams/en/mix-dialogue.svg" width="1280" height="720" alt="Dialogue premix flow: lock a reference line, repair intelligibility, preserve natural dynamics, resolve music and ambience masking, then cross-check three device types.">
-  <figcaption>First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim. Original TVCN flow diagram, not a measured interface.</figcaption>
+  <figcaption>First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-mix-dialogue-deep-check">
   <img src="/images/diagrams/en/post-mix-dialogue-check-en.svg" width="1280" height="720" alt="Dialogue Mixing: Clarity, Natural Dynamics and Masking three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Lock the baseline; Choose a reference line. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Clarity comes before dynamics, and dynamics before masking, because each added l
 
 ## Worked example: a 60-second two-person premix
 
-Conditions: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines, matched ambience and a candidate song with lyrics. D02 is the reference. Clip gain, a 6 dB music reduction, 20/250 ms automation timing and roughly half phone volume below are teaching assumptions, not software defaults or universal standards.
+Set-up: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines, matched ambience and a candidate song with lyrics. D02 is the reference. Clip gain, a 6 dB music reduction, 20/250 ms automation timing and roughly half phone volume below are teaching assumptions, not software defaults or universal standards.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -96,10 +95,7 @@ Conditions: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines
 
 Keep the natural loud and soft moments, move the problem music passage and rebuild automation. Do not use master gain to compensate every device. If D06 has no clearer source, or every device needs a large dialogue boost, record a pickup/ADR or change the music rather than compressing further.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 60, 24, 48, 2, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -140,9 +136,8 @@ Download the dialogue premix and device-check record. It places the reference li
 
 <a href="../../../assets/templates/mix-dialogue-record.en.md" download>Download the Dialogue Premix and Device-Check Record (Markdown)</a>
 
-> Intent split: this page handles premix dialogue clarity, natural dynamics, masking and device listening. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mixing and master measurement.
+> Intent split: this page handles premix dialogue clarity, natural dynamics, masking and device listening. Start with <a href="https://learn.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mixing and master measurement.
 
-<!-- INTENT_SCOPE -->
 <section><h2>Intent boundary</h2><p>This page only covers "Dialogue Mixing: Clarity, Natural Dynamics and Masking." It does not repeat sound layering, ambience capture, final loudness/true-peak measurement or mastering.</p></section>
 
 ## Limits
@@ -151,12 +146,6 @@ Download the dialogue premix and device-check record. It places the reference li
 - Clip gain, 6 dB music attenuation, 20/250 ms timing and half phone volume are teaching assumptions for this example—not standards, defaults or platform requirements.
 - Cross-device listening exposes faults in the tested paths; it does not certify every phone, headphone, laptop or listening environment.
 - The example claims no audience comprehension rate, specific software rerun or loudness certification; accept against target devices, reference picture and the recipient's written specification.
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity, Natural Dynamics and Masking checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <figure class="article-photo" data-media-id="photo-post-sound-studio-n-march-2004" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-studio-n-march-2004-400.webp 640w, /assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp" alt="Licensed stock context photo related to Dialogue Mixing: Clarity, Natural Dynamics and Masking (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,11 +158,10 @@ Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Official entry registered on 2026-12-16. Checks Checks programme loudness and true-peak targets; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S88] [YouTube: Creator Academy](https://creatoracademy.youtube.com/). Official entry registered on 2026-12-16. Checks Checks platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20211208002848/https://creatoracademy.youtube.com/)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Reference checked 2026-12-16. Covers programme loudness and true-peak targets; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S88] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

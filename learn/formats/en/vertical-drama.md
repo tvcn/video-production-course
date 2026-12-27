@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.drama.vertical-drama
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn"
 summary: "Write the want, blocker and information gap before dialogue, then allocate false answer, clue, escalation and turn across 30 seconds; shoot native vertical and verify who gains control."
@@ -99,7 +99,7 @@ Use one information gap and one turn per scene. The clue may inform the audience
 
 The compatibility heading is retained, but the example below is rewritten as a hypothetical 30-second scene, not a client review. It contains no client, budget, performer-test or audience data. The heading suppresses the old composite injection; its 60-second structure is not this page's acceptance standard.
 
-Conditions: two performers, one permitted room, one native-vertical device, a table and a key. A wants the key back; B withholds it because the balance is unpaid. A holds a payment receipt that B has not seen. Every shot serves this single information gap.
+Set-up: two performers, one permitted room, one native-vertical device, a table and a key. A wants the key back; B withholds it because the balance is unpaid. A holds a payment receipt that B has not seen. Every shot serves this single information gap.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -112,10 +112,7 @@ Conditions: two performers, one permitted room, one native-vertical device, a ta
 
 The six blocks total 30 seconds. Final decision: keep one information gap and use B releasing the key as the turn. If a viewer can only say there was a twist but cannot explain the handover, rebuild seconds 14–27. If platform controls cover the receipt, move the prop and camera rather than cropping B's reaction.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 30, 60, 1, 0, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -174,29 +171,10 @@ Download the [30-second vertical-drama design and acceptance record](../../../as
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Short Drama](https://formats.tvcn.org/en/article/deep-short-drama/) sideways.
-
-## Production route
-
-Follow these six stages to take "Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
-
-| Stage | Required reading | Artifact |
-|---|---|---|
-| Set the brief | [Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn](https://formats.tvcn.org/en/article/vertical-drama/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
-
-## Sources / Experience note
+## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method.
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace target-platform safe-area previews. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- The scene, timing and review questions are teaching examples, not a TVCN project retrospective; there are no client, budget, sample-size or performance data.
 
 <!-- SOURCES_END -->
-

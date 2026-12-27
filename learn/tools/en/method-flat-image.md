@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-flat-image"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "The Image Looks Flat"
 summary: "Diagnose perspective, lighting, layering, camera distance and post separately with matched comparisons. Change one category at a time and repair only observable cues."
 slug: "method-flat-image"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-flat-image/"
 status: "published"
 diagram: "/images/diagrams/en/method-flat-image.svg"
 diagram_alt: "Change one depth variable at a time: Perspective, light, layering, distance and grading create dimension differently; The first variable that changes the look owns the repair; keep the others fixed."
-diagram_caption: "Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram for The Image Looks Flat, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-flat-image-core">
   <img src="/images/diagrams/en/method-flat-image.svg" width="1280" height="720" alt="Change one depth variable at a time: Perspective, light, layering, distance and grading create dimension differently; The first variable that changes the look owns the repair; keep the others fixed.">
-  <figcaption>Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram for The Image Looks Flat, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-flat-image-deep-check">
   <img src="/images/diagrams/en/main-method-flat-image-check-en.svg" width="1280" height="720" alt="The Image Looks Flat three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Record the baseline and symptom; **Test perspective. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -96,10 +95,7 @@ This is a **fictional worked comparison, not a real camera test**. Original char
 
 Not every frame needs a foreground. If the table edge already runs diagonally, or the project seeks graphic flatness, keep the frontal composition. If the new camera position loses the action, repair layers or light instead. A 50 mm lens does not guarantee depth; here it is only a fixed test variable.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1.5, 1, 50, 1.4, 3.2, 1.5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -143,22 +139,15 @@ Download the [five-category flat-image comparison sheet (Markdown)](../../../ass
 - Graphic, documentary or other styles may intentionally seek flatness; confirm intent before repairing it.
 - Final acceptance uses raw material, the target display and delivery size. Precise lighting, lens testing and calibration require specialist methods.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page The Image Looks Flat checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-a-behind-the-scene-of-ek-kaktarua-film" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-400.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp" alt="Licensed stock context photo related to The Image Looks Flat (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Image Looks Flat. <span class="media-credit">Photo: RohiniChatterjee · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S97] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

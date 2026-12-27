@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.story.scene-sequence
-translation_status: reviewed
+translation_status: ai_edited
 title: 'A Sequence: Three Scenes, One Change'
 summary: One scene delivers one change; three scenes together move a sequence.
 slug: scene-sequence
@@ -16,7 +16,7 @@ canonical_path: /en/article/scene-sequence/
 status: published
 diagram: /images/diagrams/en/scene-sequence.svg
 diagram_alt: 'Structure diagram for A Sequence: Three Scenes, One Change.'
-diagram_caption: Watch "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse."; judge whether the want can be said with one visible action.
+diagram_caption: 'Read this A Sequence: Three Scenes, One Change diagram from start to finish: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,67 +38,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="scene-sequence-core">
-  <img src="/images/diagrams/en/scene-sequence.svg" alt="Structure diagram for A Sequence: Three Scenes, One Change.">
-  <figcaption>Watch "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse."; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/scene-sequence.svg" alt="Structure diagram for A Sequence: Three Scenes, One Change.">
+ <figcaption>Read this A Sequence: Three Scenes, One Change diagram from start to finish: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-silent-scene-core">
-  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of A Sequence: Three Scenes, One Change and The Silent Scene: Tell It Without Dialogue.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify One scene delivers one change here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of A Sequence: Three Scenes, One Change and The Silent Scene: Tell It Without Dialogue.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify One scene delivers one change here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Connect scenes with action, not captions: he closes a door and the next scene starts outside it
+<p><strong>One scene delivers one change; three scenes together move a sequence.</strong></p>
 
-Conclusion:One scene delivers one change; three scenes together move a sequence.
+## One change per scene
 
-<p><strong>One change per scene</strong></p>
 <p>Connect scenes with action, not captions: he closes a door and the next scene starts outside it; she sets down a cup and the next scene has someone else holding it.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Split the sequence into three scenes: the first names the goal, the second blocks it, the third forces a choice | If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing |
-| Field conditions | Field practice: Scene one states the goal so the audience knows what is wanted | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing.</p>
+<ul><li>Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls</li></ul>
 
-## Do this
-
-<p>One scene delivers one change. Three scenes in a row: state the goal, block it, force a choice. Join them with actions, not captions; remove any scene and the sequence should break.</p>
+## How to do it
 
 <ol><li>Split the sequence into 3 scenes and write 1 from-to sentence each</li><li>Scene 1 states the goal: she wants the key back</li><li>Scene 2 blocks it: the key is locked in a drawer</li><li>Scene 3 forces a choice: stay or leave</li><li>Join scenes by action: door closes then starts outside, cup set down then in another hand</li><li>Test 3 deletions by removing each scene in turn</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 1 sequence split into 3 scenes, 1 from-to sentence per scene, 2 action joins and 3 deletion tests, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Split the sequence into 3 scenes and write 1 from-to sentence each | 3 changes stated with 0 atmosphere-only scenes |
-| 2 | Scene 1 states the goal: she wants the key back | 1 goal that 1 viewer names after one pass |
-| 3 | Scene 2 blocks it: the key is locked in a drawer | 1 worsening condition with actions joining scenes 1 and 2 |
-| 4 | Scene 3 forces a choice: stay or leave | 1 choice that genuinely changes the next scene |
-| 5 | Join scenes by action: door closes then starts outside, cup set down then in another hand | 2 action joins with 0 caption joins |
-| 6 | Test 3 deletions by removing each scene in turn | 3 deletions break the sequence with 0 atmosphere-only scenes |
-
-Failure contrast: if scene 3 only repeats scene 1, removing it leaves the story intact. Add 1 choice that truly changes the next scene and repeat the deletion test.
-Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 deletion tests and 0 caption joins; delete atmosphere-only scenes first.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 3, 1, 2, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| If the story still works with a scene removed, that scene is atmosphere, not sequence | Scene one states the goal so the audience knows what is wanted | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as "from what to what |
-| Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged ("Each of the three scenes has one change stated as "from what to what | Every scene ending changes the conditions of the next. |
-| One scene delivers one change; | Connect scenes with action, not captions: he closes a door and the next scene starts outside it | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Remove any scene and the sequence breaks, not just loses color |
+<p>Illustrative pass for "A Sequence: Three Scenes, One Change": first Split the sequence into 3 scenes and write 1 from-to sentence each; next Scene 1 states the goal: she wants the key back; finally Scene 2 blocks it: the key is locked in a drawer. Inspect the output against this pass signal: Each of the three scenes has one change stated as "from what to what.". Fix the source step for "A Sequence: Three Scenes, One Change" if the signal fails.</p>
 
 ## Failure and fix
 
@@ -110,15 +79,12 @@ Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 delet
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of the three scenes has one change stated as "from what to what."</li><li><strong>2.</strong> Every scene ending changes the conditions of the next.</li><li><strong>3.</strong> Remove any scene and the sequence breaks, not just loses color.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Each of the three scenes has one change stated as "from what to what." | Pass / fail, with date |
+| Check 2 | Every scene ending changes the conditions of the next. | Pass / fail, with date |
+| Check 3 | Remove any scene and the sequence breaks, not just loses color. | Pass / fail, with date |
 
-<ul><li>Each of the three scenes has one change stated as "from what to what."</li><li>Every scene ending changes the conditions of the next.</li><li>Remove any scene and the sequence breaks, not just loses color.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse.". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> One scene pushes one change. Three scenes together make a sequence.</p>
 ### One scene answers one question
@@ -144,12 +110,9 @@ Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 delet
 </figure>
 
 <!-- SOURCES_START -->
-Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
-
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

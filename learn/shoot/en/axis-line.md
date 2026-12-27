@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.axis-line
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Axis Record: Lock Left and Right Before Crossing"
 summary: "Manage dialogue direction with a wide reference, a top-view axis record and bridging shots. Redraw the axis after blocking changes and check screen direction and eyelines before the edit."
@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/axis-line.svg
 diagram_alt: "Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot"
-diagram_caption: "Check whether master and reverse share a side of the subject line. If the camera has crossed, find a visible move or a truly neutral shot; otherwise return to the same side and pick up coverage. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Read this The Axis Record: Lock Left and Right Before Crossing diagram from start to finish: Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,13 +40,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="axis-line-core">
-  <img src="/images/diagrams/en/axis-line.svg" width="1280" height="720" alt="Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot">
-  <figcaption>The solid line represents established screen direction; the dashed line represents an unbridged crossing. The decision is not whether the opposite side is allowed, but whether the audience sees the relationship change. Without that process, stay on the same side or add a bridge. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/axis-line.svg" width="1280" height="720" alt="Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot">
+ <figcaption>Read this The Axis Record: Lock Left and Right Before Crossing diagram from start to finish: Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-axis-line-deep-check">
-  <img src="/images/diagrams/en/shoot-axis-line-check-en.svg" width="1280" height="720" alt="The Axis Record: Lock Left and Right Before Crossing three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Set the positions of A and B with removable…; Shoot a master wide and write down A on frame…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/shoot-axis-line-check-en.svg" width="1280" height="720" alt="The Axis Record: Lock Left and Right Before Crossing three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -93,7 +92,7 @@ With one camera, preserve a complete master before same-side reverses and neutra
 
 ## Worked example
 
-Conditions: this is a calculation scenario, not a client project or a measurement. A and B face each other across a table about 2 metres apart. A 50 mm master sits south of their connecting line, with A on frame left and B on frame right. The plan is one two-shot, two reverses, one tabletop hand insert and one shot of B standing. All setups remain south of the line; only the camera following B standing needs the north side.
+Set-up: this is a calculation scenario, not a client project or a measurement. A and B face each other across a table about 2 metres apart. A 50 mm master sits south of their connecting line, with A on frame left and B on frame right. The plan is one two-shot, two reverses, one tabletop hand insert and one shot of B standing. All setups remain south of the line; only the camera following B standing needs the north side.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -106,10 +105,7 @@ Conditions: this is a calculation scenario, not a client project or a measuremen
 
 The decision is to shoot the main coverage from the south and make one crossing through B's continuous standing move. If the set has no room to follow, remove the north-side version and finish the dialogue with south-side reverses and neutral close-ups.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 50, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -157,10 +153,6 @@ It includes a blank top-view area, screen direction, camera side, bridge method,
 - The 50 mm lens, 2 metre distance and camera directions are calculation conditions, not set measurements or unique answers.
 - Continuous playback is the final test. A top view prevents mistakes on set but does not replace acceptance of the edited scene.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-jan-parti" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-400.webp 640w, /assets/media/derived/photo-shoot-jan-parti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-800.webp" alt="Licensed stock context photo related to The Axis Record: Lock Left and Right Before Crossing (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Axis Record: Lock Left and Right Before Crossing. <span class="media-credit">Photo: Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -171,17 +163,11 @@ It includes a blank top-view area, screen direction, camera side, bridge method,
 <figcaption>Stock/documentary context photo, not a test of this page: The Axis Record: Lock Left and Right Before Crossing. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) downstream and [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) sideways.
-
-## Sources / Further reading
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera and lens-system terminology background only. The axis, bridge and editing guidance here is organised from general production methods; the ARRI page does not directly prove those rules. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only; official specifications are not measurements of axis rules or on-set effects in this article. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the performance of the example setups. · No public snapshot (checked 2026-12-16)
-
-This page claims no client project, audience test or measured crossing effect. Examples are calculation conditions that require review with the actual footage and edit.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the performance of the example setups. This page claims no client project, audience test or measured crossing effect. Examples are calculation conditions that require review with the actual footage and edit.
 
 <!-- SOURCES_END -->
-

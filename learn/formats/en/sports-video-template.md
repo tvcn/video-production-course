@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.sports.sports-video-template
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Sports Film Template: One Sheet to Shoot'
 summary: 'A one-sheet sports film plan: six beats, picture, sound, duration, and pass line; fill it before rolling and run the set from it.'
 slug: sports-video-template
@@ -59,16 +59,8 @@ content_type: practical-guide
 
 <h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm which training day holds the first failure and the tipping point and who follows the runner; put those two rows first. After each row, note the actual node and physical state. Archive the sheet with breathing and footfall audio at wrap.</p><figure data-media-id="formats-sports-video-template-deep-check">
   <img src="/images/diagrams/en/formats-sports-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The typical failure on this page is "The film opens with a motivational caption instead of the athlete The Before beat was filled with text overlays instead of hands, shoes and breath Open on the body preparing with ambience; pass only if "No motivational t". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Sports Film Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Sports Film Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
-
-<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the first failure has at least two takes, and breathing and footfall have separate backups. Anything missing waits for the next training day; music cannot replace it.</p></p><h2>Check</h2><ul><li>One row per beat; failure and result stay separate.</li><li>Picture names the start, the bonk and the breathing, not "epic."</li><li>Sound names breathing and footfall with a separate backup.</li><li>Pass line is judgeable, e.g. "breathing visible in one shot."</li><li>Schedule rows that need a follow-camera training day first.</li><li>Archive the sheet, training footage and audio backups at wrap.</li></ul>
-
-<section><h2>Boundary</h2><p>This page only covers "Sports Film Template: One Sheet to Shoot"; it does not replace Talking Head: Write for the Ear, Talking Head Breakdown: Hold Attention for Sixty Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
 
 <a href="../../assets/templates/sports-video-template-record.en.md" download>Download the sports video template work record (Markdown)</a>
@@ -89,13 +81,21 @@ The typical failure on this page is "The film opens with a motivational caption 
 2. Mark 3 must-have shots (whistle, peak action, team huddle) and assign a camera position to each.
 3. Run a 30-second read and cut any beat that cannot be shot with your longest lens.
 
-<!-- SOURCES_START -->
-Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
+## Checks before rolling
 
+- [ ] Pass line met: No motivational text
+- [ ] Pass line met: Failure can be retold
+- [ ] Pass line met: Repetition not chopped
+- [ ] Pass line met: No slow-mo crutch
+- [ ] Pass line met: One number
+- [ ] Pass line met: No slogan
+- [ ] The six-beat sheet was sent to every crew member 24 hours before the shoot.
+- [ ] All six rows can be cut together; if one row is only a style label, rewrite its pass line.
+
+<!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terms, method and boundaries against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check terms, method and boundaries against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.wireless-video
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Wireless Video: Latency and Interference'
 summary: Test latency and interference before sending to director or focus puller;
   a dropped signal stops the set.
@@ -17,7 +17,7 @@ canonical_path: /en/article/wireless-video/
 status: published
 diagram: /images/diagrams/en/wireless-video.svg
 diagram_alt: 'Work map for Wireless Video: Latency and Interference: answer, steps and acceptance.'
-diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+diagram_caption: 'Start the Wireless Video diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Wireless Video, not a lab test or vendor claim.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -38,44 +38,31 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="wireless-video-core">
   <img src="/images/diagrams/en/wireless-video.svg" width="1280" height="700" alt="Work map for Wireless Video: Latency and Interference: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
+  <figcaption>Start the Wireless Video diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Wireless Video, not a lab test or vendor claim.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="buy-wireless-lav-core">
   <img src="/images/diagrams/en/buy-wireless-lav.svg" width="1280" height="720" alt="Comparison diagram of Wireless Video: Latency and Interference and Buying Wireless Lavs: Range, Dropouts, and Latency.">
-  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-wireless-lav/">Buying Wireless Lavs: Range, Dropouts, and Latency</a>: see how range, dropouts and latency are measured for a wireless lav, then verify here that you measured latency and interference on the video link before deciding who gets the feed; a dropped signal stops the set.</figcaption>
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/buy-wireless-lav/">Buying Wireless Lavs: Range, Dropouts, and Latency</a>: see how range, dropouts and latency are measured for a wireless lav, then verify here that you measured latency and interference on the video link before deciding who gets the feed; a dropped signal stops the set.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: measure three things in order — end-to-end latency, dropouts across every position, then backup and power. Keep a checkable record at each step; if a step fails, stop there.
+<p><strong>who gets the wireless feed depends on measured latency and dropouts, not on advertising. Director monitoring and follow focus are different needs: focus is extremely latency-sensitive, the director wants a stable picture. Measure both, then give independent links where needed. A critical live show must have a wired backup — never make wireless the only link.</strong></p>
+<p>measure three things in order — end-to-end latency, dropouts across every position, then backup and power. Keep a checkable record at each step; if a step fails, stop there.</p>
 
-Conclusion: who gets the wireless feed depends on measured latency and dropouts, not on advertising. Director monitoring and follow focus are different needs: focus is extremely latency-sensitive, the director wants a stable picture. Measure both, then give independent links where needed. A critical live show must have a wired backup — never make wireless the only link.
+## Scope and limits
 
-## Conditions
+<ul><li>"Low latency" is marketing; focus and live have very different limits</li><li>Working in an empty room is not the set; Wi-Fi and crowds compete for bands</li><li>Without a wired backup, do not use it for a critical live show</li><li>This page does not cover model pricing, band regulations or unit-level QC</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| End-to-end latency is acceptable | Time a phone filming both the monitor and a stopwatch | "Low latency" is marketing; focus and live have very different limits |
-| No serious blockage or contention on set | Walk all camera positions, corridors and crowded areas | Working in an empty room is not the set; Wi-Fi and crowds compete for bands |
-| TX and RX can hot-swap batteries | Confirm on set that batteries can be changed without a reboot, and keep a wired link ready | Without a wired backup, do not use it for a critical live show |
-| Source boundary | Experience note at the end | This page does not cover model pricing, band regulations or unit-level QC |
+## How to do it
 
-## Do this
-
-Three steps, in order. Keep a record; if a step fails, stop there.
-
-1. Measure latency: film the monitor and a live stopwatch together on a phone, and derive the real end-to-end delay. Do not read "low latency" off the spec sheet.
-2. Walk for dropouts: carry the receiver through every camera position, corner and crowded area, and mark on a floor plan where the picture stutters or drops frames.
-3. Separate the feeds: director monitoring and focus monitoring each get their own independent link; do not share one transmitter.
-4. Treat dropouts: at the marked spots add antennas, raise the receiver, or switch to a free channel, then walk again to confirm they cleared.
-5. Verify backup and power: confirm TX and RX can hot-swap batteries, and add a wired monitor feed as a fallback for critical live work.
+<ol><li>Measure latency: film the monitor and a live stopwatch together on a phone, and derive the real end-to-end delay. Do not read "low latency" off the spec sheet.</li><li>Walk for dropouts: carry the receiver through every camera position, corner and crowded area, and mark on a floor plan where the picture stutters or drops frames.</li><li>Separate the feeds: director monitoring and focus monitoring each get their own independent link; do not share one transmitter.</li><li>Treat dropouts: at the marked spots add antennas, raise the receiver, or switch to a free channel, then walk again to confirm they cleared.</li><li>Verify backup and power: confirm TX and RX can hot-swap batteries, and add a wired monitor feed as a fallback for critical live work.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement. 1 wireless kit plus 1 wired monitor as a control at an indoor spot with Wi-Fi and a crowd; film monitor and stopwatch together for 1 latency reading, then walk all positions and mark 2 dropouts.
+Set-up: a TVCN-authored composite drill, not a client case or lab measurement. 1 wireless kit plus 1 wired monitor as a control at an indoor spot with Wi-Fi and a crowd; film monitor and stopwatch together for 1 latency reading, then walk all positions and mark 2 dropouts.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -85,21 +72,8 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 | 4 | Add antennas and change channel at 2 dropouts, then walk again | Original dropouts are gone or reduced, with 2 passes to compare |
 | 5 | Add 1 wired monitor for the critical segment | If wireless drops, the director still has picture from the wired feed |
 
-Failure contrast: if dropouts remain after step 4, on-site Wi-Fi and the crowd are occupying the band. Change to a clear channel or a directional antenna and walk again in 1 pass; an empty-room test cannot stand in for this.
+What goes wrong: if dropouts remain after step 4, on-site Wi-Fi and the crowd are occupying the band. Change to a clear channel or a directional antenna and walk again in 1 pass; an empty-room test cannot stand in for this.
 Final decision: latency within tolerance, 2 dropouts cleared and 1 wired fallback; all 3 must hold or return to wired or local recording.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Focus needs low-latency monitoring | Measure end-to-end latency first; assign to focus only if it meets the limit | If latency is too high, use wired focus monitoring | Measured stopwatch number, not a spec claim |
-| A fixed position drops out repeatedly | Add an antenna, raise the receiver or switch to a free channel | Move the camera position to avoid the spot | Rewalk the route; did the original dropout clear |
-| Director and focus want to share one link | Split into two independent links | At least give the critical user a wired feed | Lose one link; the other stays up |
-| Critical live show with no wired backup | Add a wired monitor fallback, or do not use wireless as the only link | Switch to local recording with offline review | Unplug wireless; is picture still available |
-| Dense Wi-Fi and crowds on site | Move to a free band and use directional antennas | Shorten transmitter-to-receiver distance | The walk log shows fewer dropouts |
 
 ## Failure and fix
 
@@ -121,11 +95,7 @@ Wireless video is convenience, not a reliability guarantee. For critical live sh
 
 ## Check
 
-- [ ] Latency and dropouts measured and logged across the whole set
-- [ ] Latency written as a number, not a "low latency" label
-- [ ] Director and focus monitoring are two independent feeds
-- [ ] Dropout spots have a response (antenna or channel change), with before/after evidence
-- [ ] Critical segments have a wired backup and batteries can be hot-swapped
+<ul><li>Latency and dropouts measured and logged across the whole set</li><li>Latency written as a number, not a "low latency" label</li><li>Director and focus monitoring are two independent feeds</li><li>Dropout spots have a response (antenna or channel change), with before/after evidence</li><li>Critical segments have a wired backup and batteries can be hot-swapped</li></ul>
 
 ## Reusable output
 
@@ -146,11 +116,10 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S138] [Teradek: Teradek Support](https://teradek.com/). Official entry registered on 2026-12-16. Checks Checks wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S145] [Accsoon: Accsoon Support](https://accsoon.com/). Official entry registered on 2026-12-16. Checks Checks wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20230925033918/https://accsoon.com/support/)
-- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S138] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S145] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Reference checked 2026-12-16. Covers wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

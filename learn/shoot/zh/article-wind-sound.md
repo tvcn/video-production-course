@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/article-wind-sound-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：3 级风、领夹麦、测试 30 秒 3 句、麦克风距嘴 20 厘米。复算：3 句 × 每句 10 秒 = 30 秒测试；领夹麦从 40 厘米移到 20 厘米，距离减半，直达声约增加 6 dB；3 招全部执行共 3 项检查。复测：回放 3 句均无呼呼声。
+设定：3 级风、领夹麦、测试 30 秒 3 句、麦克风距嘴 20 厘米。复算：3 句 × 每句 10 秒 = 30 秒测试；领夹麦从 40 厘米移到 20 厘米，距离减半，直达声约增加 6 dB；3 招全部执行共 3 项检查。复测：回放 3 句均无呼呼声。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 外景抗风录声回放仍有呼呼声 | 防风毛衣没套紧 | 把毛衣压紧并换到背风侧再测 30 秒 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 测试只录了 1 句 | 赶时间跳过测试 | 补足 3 句 30 秒再回放 |
 
 ## 失败与修复
+
+下面逐条列出「外景抗风录声」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：风噪里夹着衣服摩擦声；原因：麦克风蹭到衣领；修复：用胶带做减震环并把线绕到背后。
 - 症状：齿音太重；原因：麦克风正对嘴部；修复：把领夹麦偏到嘴角下侧 2 厘米。
 - 症状：左右声道只有 1 边有声音；原因：无线接收线松了；修复：重插接收端并回放确认双声道。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“外景抗风录声回放仍有呼呼声”，优先动作是“防风毛衣没套紧”，验证时看“把毛衣压紧并换到背风侧再测 30 秒”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：风噪里夹着衣服摩擦声；原因：麦克风蹭到衣领；修复：用胶带做减震环并把线绕到背后。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“领夹麦或枪麦已加防风毛衣或防风笼”作为第一项，配合“第 1 招套防风罩：领夹麦加防风毛衣，枪麦加防风笼和毛衣，检查海绵没有松动。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 领夹麦或枪麦已加防风毛衣或防风笼
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a> · <a href="../literacy-lens-focal/">焦段语言：广角、标准、长焦各给观众的 3 种信息</a>
-<p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 外景对白、3 级风以内、领夹或枪麦（确认方式：3 招处理与 30 秒测试） |
-| 设备与环境 | 第 1 招套防风罩：领夹麦加防风毛衣 |
-| 观测结果 | 领夹麦或枪麦已加防风毛衣或防风笼 |
-| 失效条件 | 症状：风噪里夹着衣服摩擦声；原因：麦克风蹭到衣领；修复：用胶带做减震环并把线绕到背后。 |
-
-<figure class="article-photo" data-media-id="photo-shoot-ariyippu-film-crew-at-iffk" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-400.webp 640w, /assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-800.webp" alt="外景抗风录声：3 招与 1 次 30 秒测试 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外景抗风录声：3 招与 1 次 30 秒测试。 <span class="media-credit">摄影：Sai K shanmugam · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-shoot-nrk-camera-rig-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nrk-camera-rig-2-400.webp 640w, /assets/media/derived/photo-shoot-nrk-camera-rig-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nrk-camera-rig-2-800.webp" alt="外景抗风录声：3 招与 1 次 30 秒测试 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外景抗风录声：3 招与 1 次 30 秒测试。 <span class="media-credit">摄影：Birgit Fostervold · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《外景抗风录声：3 招与 1 次 30 秒测试》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

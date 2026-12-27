@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-stop-motion-ad-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：15 秒成片、5 个镜头、12fps 实拍。复算：每镜 3 秒 × 12fps = 36 帧，5 镜合计 180 帧；按 2 倍重采样到 24fps 后时长仍为 15 秒；每镜拍 2 条共 10 条，保留 1 条主素材和 1 条备份。复测：导出后逐镜对比第 1 帧与末帧，5 镜全部落在 180 帧内。
+设定：15 秒成片、5 个镜头、12fps 实拍。复算：每镜 3 秒 × 12fps = 36 帧，5 镜合计 180 帧；按 2 倍重采样到 24fps 后时长仍为 15 秒；每镜拍 2 条共 10 条，保留 1 条主素材和 1 条备份。复测：导出后逐镜对比第 1 帧与末帧，5 镜全部落在 180 帧内。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 15 秒黏土定格广告第 3 镜发现角色手臂开裂 | 停拍换备用手臂，不补胶后继续 | 回放 3 秒，裂缝在画面中不可见 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 音效轨超过 3 轨 | 删掉环境叠层，只留动作、人声、音乐 | 响度表读数在 -14 LUFS 附近 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：动作边缘有指纹；原因：手指碰角色表面；修复：用硅胶头工具复位并重拍该帧。
 - 症状：相邻镜头色温偏黄；原因：顶灯与补光色温混用；修复：关顶灯并重拍色卡锁定白平衡。
 - 症状：音画差 2 帧；原因：先剪音效后改帧序；修复：锁定画面后再对动作音，误差压到 1 帧内。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“15 秒黏土定格广告第 3 镜发现角色手臂开裂”，优先动作是“停拍换备用手臂，不补胶后继续”，验证时看“回放 3 秒，裂缝在画面中不可见”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：动作边缘有指纹；原因：手指碰角色表面；修复：用硅胶头工具复位并重拍该帧。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“全片 15 秒，5 镜各 36 帧，合计 180 帧”作为第一项，配合“把 15 秒拆成 5 个 3 秒镜头，每镜按 12fps 记 36 帧，分镜表写清起止帧和角色动作。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 全片 15 秒，5 镜各 36 帧，合计 180 帧
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-mg-product-launch/">案例拆解：30 秒 MG 产品发布短片的 4 图层节奏</a> · <a href="../case-3d-arch-walkthrough/">案例拆解：45 秒 3D 建筑漫游的单镜头路径</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 全片 15 秒、12fps 实拍（确认方式：时间线核对 180 帧） |
-| 设备与环境 | 把 15 秒拆成 5 个 3 秒镜头 |
-| 观测结果 | 全片 15 秒，5 镜各 36 帧，合计 180 帧 |
-| 失效条件 | 症状：动作边缘有指纹；原因：手指碰角色表面；修复：用硅胶头工具复位并重拍该帧。 |
-
-<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-33" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-33-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-33-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-33-800.webp" alt="案例拆解：15 秒黏土定格广告的 24fps 交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：15 秒黏土定格广告的 24fps 交接。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-animation-capture-the-motion-222192257" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-capture-the-motion-222192257-400.webp 640w, /assets/media/derived/photo-animation-capture-the-motion-222192257-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-capture-the-motion-222192257-800.webp" alt="案例拆解：15 秒黏土定格广告的 24fps 交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：15 秒黏土定格广告的 24fps 交接。 <span class="media-credit">摄影：Arshak Mehrabyan · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《案例拆解：15 秒黏土定格广告的 24fps 交接》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

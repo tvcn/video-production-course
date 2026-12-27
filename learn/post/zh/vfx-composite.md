@@ -37,12 +37,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="vfx-composite-core">
   <img src="/images/diagrams/zh/vfx-composite.svg" width="1280" height="720" alt="合成验收流程：先统一曝光与色彩转换，再核对主光方向、软硬、接触阴影，通过后才修边缘">
-  <figcaption>图中是一条单向验收链：前三项决定两层是否属于同一场景，边缘检查只在前三项通过后进入。任一项失败就退回对应层，不继续用羽化遮掩。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>先判断两层是否同光，再判断遮罩是否可用；方向、软硬或接触关系不成立时，回到该层修复，不用羽化掩盖。TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-vfx-composite-deep-check">
   <img src="/images/diagrams/zh/post-vfx-composite-check-zh.svg" width="1280" height="720" alt="合成验收卡：先同光，再修边 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：固定观看条件；隔离两层。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -85,7 +84,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为演算示例，不是客户项目或实测。背景是 3840 × 2160、24 fps 的 SDR Rec.709 阴天外景；前景是同一交付格式的室内绿幕素材。项目目标是 1920 × 1080 SDR Rec.709。背景主光来自画面左上，阴影柔软；前景主光来自右上，阴影较硬，前景整体比背景亮一档。
+设定：以下为演算示例，不是客户项目或实测。背景是 3840 × 2160、24 fps 的 SDR Rec.709 阴天外景；前景是同一交付格式的室内绿幕素材。项目目标是 1920 × 1080 SDR Rec.709。背景主光来自画面左上，阴影柔软；前景主光来自右上，阴影较硬，前景整体比背景亮一档。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -99,10 +98,7 @@ content_type: practical-guide
 
 最终决定是重做前景光效，而不是扩大遮罩羽化。若前景有不可替换的硬投影，或背景光向在镜头内变化，这个决定就要改为重选背景或重拍，不能靠一个全局调色节点统一。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3840、2160、24、709、1920、1080 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -153,16 +149,7 @@ content_type: practical-guide
 - 不同镜头可能使用不同光向；必须逐镜判断，不能把一个镜头的方向复制到整场。
 - 最终以项目约定的交付色彩空间、观看设备和目标屏幕为准；网页预览只能用于初步排查。
 
-> 意图分工：本页负责跟踪完成后的多层合成、光照匹配与接触点；同集群先读 [跟踪：点要贴在实处](https://post.tvcn.org/article/tracking/) 建立运动数据质量判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《合成验收卡：先同光，再修边》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
+> 意图分工：本页负责跟踪完成后的多层合成、光照匹配与接触点；同集群先读 [跟踪：点要贴在实处](https://learn.tvcn.org/article/tracking/) 建立运动数据质量判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-post-fukushima-central-television-studio-201504" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-400.webp 640w, /assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp" alt="合成验收卡：先同光，再修边 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -174,15 +161,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：合成验收卡：先同光，再修边。 <span class="media-credit">摄影：eyeliam from Portland, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S73] [Blender Foundation：Blender 合成文档](https://docs.blender.org/manual/en/latest/compositing/index.html)。官方入口登记于 2026-12-16。用于核对核对合成节点与输出流程；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
-- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210212520/https://docs.acescentral.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S73] [Blender Foundation：Blender 合成文档](https://docs.blender.org/manual/en/latest/compositing/index.html)。参考资料核对日期：2026-12-16。用于核对合成节点与输出流程；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S110] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

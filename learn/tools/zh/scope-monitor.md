@@ -42,7 +42,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-scope-monitor-deep-check">
   <img src="/images/diagrams/zh/tools-scope-monitor-check-zh.svg" width="1280" height="720" alt="示波器监视：曝光与色彩 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写下任务与链路；接入已知参考。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -105,7 +104,7 @@ content_type: practical-guide
 
 ## 完整例子：先排链路，再决定是否降曝光
 
-条件：教学设定为 1080p25、Rec.709 SDR、video range、摄像机不加 Log、监视器不加调色 LUT；信号经 3G-SDI 进入一台 SmartScope Duo 4K。人物面部有高光，白衬衫靠近过曝。以下是假定的判读过程，不是该型号实测。
+设定：教学设定为 1080p25、Rec.709 SDR、video range、摄像机不加 Log、监视器不加调色 LUT；信号经 3G-SDI 进入一台 SmartScope Duo 4K。人物面部有高光，白衬衫靠近过曝。以下是假定的判读过程，不是该型号实测。
 
 | 步骤 | 操作 | 判读与结果 |
 |---|---|---|
@@ -117,9 +116,6 @@ content_type: practical-guide
 | 6 | 录制并回放同一段 | 录制文件高光细节保留，监看与录制一致，决定采用新曝光 |
 
 最终决定是降低曝光，而不是加饱和度或移动肤色线。若灰阶参考本身整体偏高，应先修 range；若人物肤色偏绿而波形正常，应转向白平衡和 tint；若只有录制文件不对，应查录制路径。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 108、5、709、1、0、100 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 波形与矢量判断表
 
@@ -133,7 +129,7 @@ content_type: practical-guide
 | 矢量迹线过圆或过散 | 饱和度过高或噪声、压缩影响 | 看画面与色域显示，决定是否降饱和或加光 | 用饱和度替代照明 |
 | 两块屏幕波形不同 | 输入源、范围或 LUT 分配不同 | 让两块屏选同一源并旁路 LUT | 同时改两台设备 |
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -179,29 +175,17 @@ content_type: practical-guide
 - 瞬时过冲是否可接受取决于交付规范、编码和后续调色；不能用一个固定百分比否定所有创作选择。
 - 示波器读数是当前链路的信号结果，不是艺术质量评分，也不替代录制文件、目标显示器和最终交付检查。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《示波器监视：曝光与色彩》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 59 行、勾选检查项 6 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-studio-tv-interni" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-studio-tv-interni-400.webp 640w, /assets/media/derived/photo-tools-studio-tv-interni-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-studio-tv-interni-800.webp" alt="示波器监视：曝光与色彩 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：示波器监视：曝光与色彩。 <span class="media-credit">摄影：Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
-- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/support)。官方入口登记于 2026-12-16。用于核对核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20231207131548/https://www.sennheiser.com/en-us/service-support)
-- [S119] [Shure：Shure 用户指南](https://pubs.shure.com/guide/)。官方入口登记于 2026-12-16。用于核对核对动圈、电容与无线话筒使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。参考资料核对日期：2026-12-16。用于核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/support)。参考资料核对日期：2026-12-16。用于核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S119] [Shure：Shure 用户指南](https://pubs.shure.com/guide/)。参考资料核对日期：2026-12-16。用于核对动圈、电容与无线话筒使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
 
 <!-- SOURCES_END -->
-

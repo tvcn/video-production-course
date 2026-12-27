@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: post.editing.rough-cut
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "The Rough Cut: Make the Film Work First"
 summary: Use a one-sentence story, before-and-after comparison and a shot-by-shot change record to test causality and new information; lock structure before pacing and polish.
@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="rough-cut-core">
   <img src="/images/diagrams/en/rough-cut.svg" width="1280" height="720" alt="Rough-cut decision diagram testing each shot against the story, routing repeated shots through a keep-or-cut decision, and logging source and new timeline timecodes.">
-  <figcaption>Ask whether a shot adds causality or new information before keeping, trimming, moving or deleting it; record source timecodes for every change instead of hiding a structural gap with transitions. Original TVCN decision diagram, not an actual editing interface.</figcaption>
+  <figcaption>Ask whether a shot adds causality or new information before keeping, trimming, moving or deleting it; record source timecodes for every change instead of hiding a structural gap with transitions.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -121,54 +121,9 @@ content_type: practical-guide
 
 <figure data-media-id="post-rough-cut-deep-check">
   <img src="/images/diagrams/en/post-rough-cut-check-en.svg" width="1280" height="720" alt="The Rough Cut: Make the Film Work First — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Situation", with "First action" as the first action and "How to verify" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "[ ]The one-sentence story has one protagonist, one main goal and one core obstacle." and note the date, conditions and observed result while running "Write the one-sentence story. State who wants what, what obstacle stands in the way and what they must do. Merge or remove competing goals b". If any of the three items does not match, return to step one and write down why.
-
-<h2>Acceptance checklist</h2>
-<ul>
-<li>[ ]The one-sentence story has one protagonist, one main goal and one core obstacle.</li>
-<li>[ ]Every retained shot has a stated information or causal function.</li>
-<li>[ ]A viewer can retell what the protagonist wants, what blocks them and what happens.</li>
-<li>[ ]Deletions and trims introduce no jump cuts, reversed geography or missing action.</li>
-<li>[ ]Outcome and aftermath remain; the ending is not just a handsome empty shot.</li>
-<li>[ ]A/B comparisons change one structural variable while sound and picture versions stay constant.</li>
-<li>[ ]Every change records version, shot, source timecodes, new timecodes and reason.</li>
-<li>[ ]Temporary music does not conceal structural problems, and proxies and originals play correctly.</li>
-<li>[ ]Open issues are listed and the structural cut is not presented as a finished fine cut.</li>
-</ul>
-
-<h2>Reusable output</h2>
-<p>Use the record template for each rough-cut round: write the one-sentence story and version conditions, then fill the before-and-after comparison, shot decisions and timecode log. Its checklist can be copied directly into a review meeting.</p>
-<p><a href="../../../assets/templates/rough-cut-record.en.md" download>Download the rough-cut version and shot-removal record template (Markdown)</a></p>
-
-<h2>Limits</h2>
-<ul>
-<li>"No meaningless shot longer than three seconds" is not a universal standard. The real test is whether information changes and viewers understand; action, observation and comic pauses need different treatment.</li>
-<li>This page covers structural assembly and shot removal, not fine cutting, grading, mixing, subtitles or sound design. Return to the relevant page when space, eyeline or accessibility exceeds this scope.</li>
-<li>The timecode example uses 25 fps non-drop-frame. At 23.976, 29.97 or another drop-frame setting, record the actual project standard rather than copying these seconds.</li>
-<li>The article claims no client screening or on-machine editing rerun. The 57-second result comes from subtraction in the example, not proof that every film should reach that duration.</li>
-<li>Official software documentation supports operational terminology and feature locations, not the superiority of an editing method. Community guidelines are not a creative-method source.</li>
-</ul>
-<p>For the cluster-level fine-cut judgement, read <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a>, then return here for structure.</p>
-<!-- INTENT_SCOPE -->
-
-<figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-post-splice-vision-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
-## Decision table
+## When to choose which
 
 | Rough-cut check | Keep when | Action |
 | --- | --- | --- |
@@ -176,15 +131,19 @@ The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as 
 | Repeated info | Same point appears twice | Keep the more specific take |
 | Slow pacing | Two beats add no new info | Merge or cut one |
 
-<!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) sideways.
+## Checks before locking the rough cut
 
-<h2>Sources and further reading</h2>
-<ul>
-<li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html">Adobe: Premiere Pro user guide</a> — Accessed 2026-11-28. Used to check timeline, sequence, trimming and ripple-editing terminology; not used to prove the shot-removal rules or example runtime.</li>
-<li>[S60] <a href="https://support.apple.com/guide/final-cut-pro/welcome/mac">Apple: Final Cut Pro user guide</a> — Accessed 2026-11-28. Used to check project timeline and editing entry points; menus and linked-clip behavior still require version-specific review.</li>
-<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: official documentation</a> — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response.</li>
-</ul>
+- [ ] Every remaining shot adds new information; repeated information and explanation are cut first.
+- [ ] No jump cut after a deletion: screen direction or action continuity is restored with an establishing shot or bridge.
+- [ ] Ripple deletion was done on a duplicated version with linked clips checked; music points, subtitles and dialogue still line up.
+- [ ] The ending keeps the visible consequence of the choice, not just a shorter runtime.
+- [ ] Every note is rewritten as a timecode, what viewers do not understand, and what to add or remove.
+
+<!-- SOURCES_START -->
+## References and further reading
+
+- [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and ripple-editing terminology; not used to prove the shot-removal rules or example runtime.
+- [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Used to check project timeline and editing entry points; menus and linked-clip behavior still require version-specific review.
+- [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. Sources and further reading
 
 <!-- SOURCES_END -->
-

@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/literacy-lens-focal-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：同一机位、24mm 与 85mm 各 1 条、主体距离 3 米。复算：85 ÷ 24 ≈ 3.5 倍焦距差；85mm 视角约为 24mm 的 1 ÷ 3.5 ≈ 28.6%；若 24mm 画面中主体占 20%，85mm 近似占 20% × 3.5 ≈ 70%。复测：对照 2 条画面核对主体占比与背景大小变化。
+设定：同一机位、24mm 与 85mm 各 1 条、主体距离 3 米。复算：85 ÷ 24 ≈ 3.5 倍焦距差；85mm 视角约为 24mm 的 1 ÷ 3.5 ≈ 28.6%；若 24mm 画面中主体占 20%，85mm 近似占 20% × 3.5 ≈ 70%。复测：对照 2 条画面核对主体占比与背景大小变化。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 焦段语言对照中 24mm 拍人物对话脸部变形 | 机位离脸只有 30 厘米 | 换 50mm 并把机位退到约 1 米 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 对照拍摄两条主体占比一样 | 拍 85mm 时也走到了 1 米内 | 固定机位、退到 3 米再拍 85mm |
 
 ## 失败与修复
+
+下面逐条列出「焦段语言」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：手机变焦画面糊；原因：用了数码变焦；修复：改用光学焦段或走近拍摄。
 - 症状：长焦手持抖；原因：焦距长放大抖动；修复：提高 1 档快门或使用支撑。
 - 症状：背景太杂；原因：广角收了太多东西；修复：换长焦或调整机位减少入画元素。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“焦段语言对照中 24mm 拍人物对话脸部变形”，优先动作是“机位离脸只有 30 厘米”，验证时看“换 50mm 并把机位退到约 1 米”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：手机变焦画面糊；原因：用了数码变焦；修复：改用光学焦段或走近拍摄。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“说明 24mm、50mm、85mm 3 档焦段各传递什么信息”作为第一项，配合“先认焦段：全画幅等效 24mm 属广角、50mm 属标准、85mm 属长焦，手机可看主摄与长焦倍数。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 说明 24mm、50mm、85mm 3 档焦段各传递什么信息
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../article-exposure-swap/">曝光换算：ISO 翻倍等于 1 档快门怎么换</a> · <a href="../article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a>
-<p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 看片和基础拍摄的入门者（确认方式：3 种焦段对比与 1 次对照拍摄） |
-| 设备与环境 | 先认焦段：全画幅等效 24mm 属广角、50mm 属标准、85mm 属长焦 |
-| 观测结果 | 说明 24mm、50mm、85mm 3 档焦段各传递什么信息 |
-| 失效条件 | 症状：手机变焦画面糊；原因：用了数码变焦；修复：改用光学焦段或走近拍摄。 |
-
-<figure class="article-photo" data-media-id="photo-shoot-clapper-bridge-graiguenamanagh-january-2024" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-400.webp 640w, /assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-clapper-bridge-graiguenamanagh-january-2024-800.webp" alt="焦段语言：广角、标准、长焦各给观众的 3 种信息 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：焦段语言：广角、标准、长焦各给观众的 3 种信息。 <span class="media-credit">摄影：A.-K. D. · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-shoot-photographer-and-assistant-with-a-camera-between-190" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photographer-and-assistant-with-a-camera-between-190-400.webp 640w, /assets/media/derived/photo-shoot-photographer-and-assistant-with-a-camera-between-190-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photographer-and-assistant-with-a-camera-between-190-800.webp" alt="焦段语言：广角、标准、长焦各给观众的 3 种信息 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="562" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：焦段语言：广角、标准、长焦各给观众的 3 种信息。 <span class="media-credit">摄影：National Library NZ on The Commons · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《焦段语言：广角、标准、长焦各给观众的 3 种信息》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.ad.product-ad
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Product Ad: Build 15 Seconds from Problem, Proof and One Action"
 summary: "Approve one benefit the picture can prove, then shoot 3 seconds of problem, 7 of demonstration, 3 of result and 2 of action; when proof is missing, rewrite the claim instead of adding adjectives."
@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/product-ad.svg
 diagram_alt: "A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof."
-diagram_caption: "Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage."
+diagram_caption: 'Read this Product Ad: Build 15 Seconds from Problem, Proof and One Action diagram from start to finish: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,28 +43,28 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="product-ad-core">
-  <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof.">
-  <figcaption>Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage.</figcaption>
+ <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof.">
+ <figcaption>Read this Product Ad: Build 15 Seconds from Problem, Proof and One Action diagram from start to finish: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-brand-product-composite-core">
-  <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="Comparison diagram of a product ad and a one-claim, six-shot product case.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/case-brand-product-composite/">the one-claim, six-shot product case</a>: check whether the problem, evidence and action each have a visible proof in 15 seconds, then return here and test whether an adjective can be replaced by one action; rewrite an unsupported claim instead of covering it with music or captions.</figcaption>
+ <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="Comparison diagram of a product ad and a one-claim, six-shot product case.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/case-brand-product-composite/">the one-claim, six-shot product case</a>: check whether the problem, evidence and action each have a visible proof in 15 seconds, then return here and test whether an adjective can be replaced by one action; rewrite an unsupported claim instead of covering it with music or captions.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Production route
 
-Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proof and One Action" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proof and One Action" from idea to a deliverable file. At each stage for Product Ad, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Product Ad: Build 15 Seconds from Problem, Proof and One Action](https://formats.tvcn.org/en/article/product-ad/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Product Ad Template: Three Seconds of Problem, Ten of Proof](https://formats.tvcn.org/en/article/product-ad-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Product Ad: Build 15 Seconds from Problem, Proof and One Action](https://learn.tvcn.org/en/article/product-ad/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Product Ad Template: Three Seconds of Problem, Ten of Proof](https://learn.tvcn.org/en/article/product-ad-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
@@ -113,7 +113,7 @@ A 15-second film does not need all four evidence types, but each claim needs at 
 
 The following recasts the same task shape as a hypothetical calculation, not a client review. It has no budget, conversion or test-audience data. The compatibility heading suppresses the old composite injection; failure means the use setting is not ready, not an invented product defect.
 
-Conditions: one unbranded portable folding side table, a tabletop, a pair of hands and a native-vertical device. The claim is limited to unfolds without tools. There are no load, durability, speed or price promises and no testimonial.
+Set-up: one unbranded portable folding side table, a tabletop, a pair of hands and a native-vertical device. The claim is limited to unfolds without tools. There are no load, durability, speed or price promises and no testimonial.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -125,10 +125,7 @@ Conditions: one unbranded portable folding side table, a tabletop, a pair of han
 
 Final decision: keep the single-benefit structure. If the unfolding action cannot be read in seven seconds, remove the result shot or use two clear positions. If the key support step must be hidden to fit, extend the version or rewrite the claim; do not replace evidence with unfolds in one second.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 15, 1, 0, 3, 3, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -187,14 +184,10 @@ Download the [15-second product-ad evidence and acceptance record](../../../asse
 </figure>
 
 <!-- SOURCES_START -->
-Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Brand Film](https://formats.tvcn.org/en/article/brand-film/) sideways.
-
-## Sources / Experience note
+## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not an ad-effectiveness or product-evidence standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method.
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace claim substantiation, evidence or regional compliance review. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- The evidence chain, boards and folding-table example are teaching illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size, conversion or performance data.
 
 <!-- SOURCES_END -->
-

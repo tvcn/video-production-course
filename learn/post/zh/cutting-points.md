@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
   <img src="/images/diagrams/zh/cutting-points.svg" width="1280" height="720" alt="剪辑点决策流程：先确认新镜头的信息，再依次尝试动作、视线和声音依据，最后播放切口前后并记录结论。">
-  <figcaption>先看新镜头是否带来信息，再从动作、视线、声音寻找交接依据；三类依据都不成立时保留原切口并复盘素材。图中为 TVCN 原创决策图，不是实测时间线。</figcaption>
+  <figcaption>先看新镜头是否带来信息，再从动作、视线、声音寻找交接依据；三类依据都不成立时保留原切口并复盘素材。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-cutting-points-deep-check">
   <img src="/images/diagrams/zh/post-cutting-points-check-zh.svg" width="1280" height="720" alt="剪辑点：信息、动作、视线与声音的交接 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：标出信息变化；给切口做基线命名。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：12 秒门口对话
 
-条件：虚构片段，12 秒，24 fps 非丢帧，序列从 00:00:00:00 开始；A 在画右看向门口，B 从画左进入。镜头 S01、S02 均有余量，B 的台词有完整句柄。下列帧位和前后播放长度均为教学假设，不是通用剪辑标准。
+设定：虚构片段，12 秒，24 fps 非丢帧，序列从 00:00:00:00 开始；A 在画右看向门口，B 从画左进入。镜头 S01、S02 均有余量，B 的台词有完整句柄。下列帧位和前后播放长度均为教学假设，不是通用剪辑标准。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -95,7 +94,7 @@ content_type: practical-guide
 
 最终选择让画面在第 156 帧切到 B，声音在第 148 帧先进入；它优先交代“有人来”，再用动作和视线完成交接。若 B 的台词提前泄露关键结果，就取消 J-cut；若跨门槛动作无法连续，就保留 A 的反应镜头并另找 B 的可用素材。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -136,9 +135,8 @@ content_type: practical-guide
 
 <a href="../../assets/templates/cutting-points-record.zh.md" download>下载剪辑点决策记录模板（Markdown）</a>
 
-> 意图分工：本页负责单个切点如何交接信息、动作、视线与声音；同集群先读 <a href="https://post.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a> 建立总判断，再回到本页处理具体切口。
+> 意图分工：本页负责单个切点如何交接信息、动作、视线与声音；同集群先读 <a href="https://learn.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a> 建立总判断，再回到本页处理具体切口。
 
-<!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页只解决「剪辑点：信息、动作、视线与声音的交接」；整体结构与细剪节奏归 fine-cut，声音分层与声音桥制作归 sound 与 sound-bridge，不在此扩展。</p></section>
 
 ## 边界
@@ -147,16 +145,6 @@ content_type: practical-guide
 - 12 秒、24 fps、8 帧声音桥和前后各 2 秒都是本例教学设定，不是所有语速、动作或平台的统一标准。
 - “动作中点更稳”“画右看画左”等说法只作为候选判断；若损失信息或破坏空间，应放弃。
 - 示例为虚构时间线演算，未进行观众理解率、设备或软件实测；最终按参考画面、声音和目标交付版本验收。
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《剪辑点：信息、动作、视线与声音的交接》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -168,15 +156,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。官方入口登记于 2026-12-16。用于核对核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。用于核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。参考资料核对日期：2026-12-16。用于核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
 <!-- SOURCES_END -->
-

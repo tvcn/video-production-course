@@ -40,16 +40,16 @@ content_type: practical-guide
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「纪录短片：拍到一个变化」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「纪录短片：拍到一个变化」从想法做成可交付文件。按六个阶段推进「纪录短片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [纪录短片：拍到一个变化](https://learn.tvcn.org/article/documentary/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [纪录模板：一个人、一件事、一个变化](https://learn.tvcn.org/article/documentary-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -57,12 +57,12 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 
 <figure class="article-diagram" data-media-id="documentary-core">
   <img src="/images/diagrams/zh/documentary.svg" width="1280" height="720" alt="纪录片变化证据链：从人物与时限出发，经过同意、观察、覆盖、采访、剪辑和回看；无法证明变化时回到现场补拍。">
-  <figcaption>沿箭头核对人物、时限、阻碍和前后动作是否构成证据链；右下角决定补拍、换人物或停止，不用旁白制造变化。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
+  <figcaption>沿箭头核对人物、时限、阻碍和前后动作是否构成证据链；右下角决定补拍、换人物或停止，不用旁白制造变化。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="documentary-ethics-core">
   <img src="/images/diagrams/zh/documentary-ethics.svg" width="1280" height="720" alt="纪录短片与纪录片伦理同意、隐私门的对照示意图。">
-  <figcaption>对照<a href="https://context.tvcn.org/article/documentary-ethics/">纪录片伦理</a>的同意与隐私门：看每个入选片段能否回到问题链和同意记录，再回本页核“看到变化”是否由证据组装而不是旁白宣称；“真实人物”不能代替授权。</figcaption>
+  <figcaption>对照<a href="https://his.tvcn.org/article/documentary-ethics/">纪录片伦理</a>的同意与隐私门：看每个入选片段能否回到问题链和同意记录，再回本页核“看到变化”是否由证据组装而不是旁白宣称；“真实人物”不能代替授权。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -157,7 +157,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 <p><a href="../../assets/templates/documentary-record.zh.md" download>下载纪录短片证据记录表（Markdown）</a></p>
 
 <h2>边界</h2>
-<ul>
 <li>本文的 8 分钟、三个夜晚和全部时间码均为虚构演算，不证明某类项目的最优时长，也不声称完成观众测试。</li>
 <li>同意并不自动解决隐私、肖像、音乐、场地和未成年人等全部权利问题；发布地法律、平台政策和当事人情况必须另行确认。</li>
 <li>不替代现场安全、新闻报道、法律或心理支持。人物处于危机时，拍摄任务应让位于安全与专业帮助。</li>
@@ -182,13 +181,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [采访结构：问题比机器重要](https://formats.tvcn.org/article/interview-structure/)。
+## 参考与延伸阅读
 
-<h2>参考与延伸阅读</h2>
-<ul>
-<li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI：国家档案馆</a> — 2026-11-28 访问。用于理解档案、来源和作品语境的术语；不用于证明本文的变化结构、时间码或观众反应。</li>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、公正性、伤害与同意等编辑原则；不是拍摄授权文件，也不替代发布地法律与平台规则。</li>
-</ul>
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-28 访问。用于理解档案、来源和作品语境的术语；不用于证明本文的变化结构、时间码或观众反应。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、公正性、伤害与同意等编辑原则；不是拍摄授权文件，也不替代发布地法律与平台规则。 参考与延伸阅读
 
 <!-- SOURCES_END -->
-

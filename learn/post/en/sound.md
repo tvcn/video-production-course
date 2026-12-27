@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.sound
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Sound: Dialogue First, Music Later"
 summary: "Make every line intelligible without subtitles, then build continuous ambience, and only then introduce music. If one layer masks another, return to the masked layer."
@@ -22,7 +22,7 @@ authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/sound.svg
 diagram_alt: "Sound workflow: repair dialogue intelligibility, sustain ambience, approve the no-music version, then add music and run three playback checks."
-diagram_caption: "Check whether dialogue works without subtitles before adding space and music; if music masks consonants or ambience drops out, return to that layer. Original TVCN process diagram, not a measured interface."
+diagram_caption: 'Follow the arrows for Sound: Dialogue First, Music Later: begin with Lock the reference. Record sequence frame rate, start timecode, duration, audio sample rate, picture version and monitoring device; move on to Listen to dialogue alone. Mark unclear words, clipped endings, plosives, sibilance, cloth noise and sudden level changes by line.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,13 +42,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="sound-core">
-  <img src="/images/diagrams/en/sound.svg" width="1280" height="720" alt="Sound workflow: repair dialogue intelligibility, sustain ambience, approve the no-music version, then add music and run three playback checks.">
-  <figcaption>Check whether dialogue works without subtitles before adding space and music; if music masks consonants or ambience drops out, return to that layer. Original TVCN process diagram, not a measured interface.</figcaption>
+ <img src="/images/diagrams/en/sound.svg" width="1280" height="720" alt="Sound workflow: repair dialogue intelligibility, sustain ambience, approve the no-music version, then add music and run three playback checks.">
+ <figcaption>Follow the arrows for Sound: Dialogue First, Music Later: begin with Lock the reference. Record sequence frame rate, start timecode, duration, audio sample rate, picture version and monitoring device; move on to Listen to dialogue alone. Mark unclear words, clipped endings, plosives, sibilance, cloth noise and sudden level changes by line.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-sound-deep-check">
-  <img src="/images/diagrams/en/post-sound-check-en.svg" width="1280" height="720" alt="Sound: Dialogue First, Music Later three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Lock the reference; Listen to dialogue alone. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/post-sound-check-en.svg" width="1280" height="720" alt="Sound: Dialogue First, Music Later three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -83,7 +82,7 @@ Dialogue first, space second and music last keeps later layers from disguising e
 
 ## Worked example: layering a 45-second kitchen dialogue
 
-Conditions: fictional kitchen dialogue, 45 seconds, 24 fps non-drop-frame, 48 kHz audio, sequence start 00:00:00:00. It contains six lines, one 30-second room-tone recording and one 45-second music candidate. People, lines, software and project are teaching constructs, not client media or test records.
+Set-up: fictional kitchen dialogue, 45 seconds, 24 fps non-drop-frame, 48 kHz audio, sequence start 00:00:00:00. It contains six lines, one 30-second room-tone recording and one 45-second music candidate. People, lines, software and project are teaching constructs, not client media or test records.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -96,10 +95,7 @@ Conditions: fictional kitchen dialogue, 45 seconds, 24 fps non-drop-frame, 48 kH
 
 Calculation: 6 frames ÷ 24 fps = 0.25 seconds. This verifies timeline length and placement, not a universal denoise setting or music level. The decision is to restrict music to the areas around 18 and 41 seconds and keep two voice-free spaces. If D04 has no complete alternate, or the delivery specification rejects the current loudness, return to dialogue repair and final mixing as separate jobs.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 45, 45, 24, 48, 00, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table: judge which layer to revisit
+## When to choose which: judge which layer to revisit
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -148,8 +144,6 @@ Download the sound-layering record. It keeps dialogue faults, ambience sources, 
 - The example claims no client screening, comprehension gain, equipment comparison or software rerun. It demonstrates how to record decisions.
 - Avid material confirms common timeline audio entry points; it is not an independent evaluation of a denoise algorithm or music balance.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-800.webp" alt="Licensed stock context photo related to Sound: Dialogue First, Music Later (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sound: Dialogue First, Music Later. <span class="media-credit">Photo: Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -160,14 +154,10 @@ Download the sound-layering record. It keeps dialogue faults, ambience sources, 
 <figcaption>Stock/documentary context photo, not a test of this page: Sound: Dialogue First, Music Later. <span class="media-credit">Photo: bekassine... · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Copyright chain: copyright, contract, music](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Motion Rhythm: Music Beats and Frames](https://animation.tvcn.org/en/article/mg-rhythm/) downstream and [Dialogue Mixing: Clarity, Natural Dynamics and Masking](https://post.tvcn.org/en/article/mix-dialogue/) sideways.
-
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness and true peak from dialogue intelligibility; it does not validate music balance, denoise strength or the example's creative decisions. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio clip, automation and mixing entry points; feature names and linking behaviour require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

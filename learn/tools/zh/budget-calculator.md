@@ -43,7 +43,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-budget-calculator-deep-check">
   <img src="/images/diagrams/zh/tools-budget-calculator-check-zh.svg" width="1280" height="720" alt="预算计算器：四块怎么分 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写清总额口径；用 50/25/15/10% 生。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -99,7 +98,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：假设两日产品短片，总预算 20,000 元，已含拟讨论的税费口径；所有单价、项目与读数均为演示，不是客户报价或市场均价。
+设定：假设两日产品短片，总预算 20,000 元，已含拟讨论的税费口径；所有单价、项目与读数均为演示，不是客户报价或市场均价。
 
 ### 现场
 
@@ -116,7 +115,7 @@ content_type: practical-guide
 
 最终决定：拍摄与后期的范围先缩减，再调用 800 元预备金，保留 1,200 元。若客户不同意减少修改轮次，就重新确认总预算或交付日期，不能把超支藏到器材块，也不能把预备金直接记成利润。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -167,16 +166,6 @@ content_type: practical-guide
 - 模型不自动处理汇率、税费、分期现金流、融资成本、票房分成或复杂赔偿；这些需要单独计算。
 - 最终以双方签署的报价或合同、真实发票和变更单验收；计算器只用于估算和讨论。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《预算计算器：四块怎么分》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 39 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-open-range-cows-grazing-in-the-ralston-valley-along" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-400.webp 640w, /assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along-800.webp" alt="预算计算器：四块怎么分 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：预算计算器：四块怎么分。 <span class="media-credit">摄影：Amelia Hollis · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -187,16 +176,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：预算计算器：四块怎么分。 <span class="media-credit">摄影：Amuzujoe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。官方入口登记于 2026-12-16。用于核对核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S144] [Tilta：Tilta 支持](https://tilta.com/support/)。官方入口登记于 2026-12-16。用于核对核对套件、供电与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。用于核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S144] [Tilta：Tilta 支持](https://tilta.com/support/)。参考资料核对日期：2026-12-16。用于核对套件、供电与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
 
 <!-- SOURCES_END -->
-

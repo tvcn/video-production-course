@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.fashion.fashion-beauty-video-breakdown
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Fashion & Beauty Breakdown: Six Beats in Practice'
 summary: 'Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.'
 slug: fashion-beauty-video-breakdown
@@ -45,53 +45,44 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="fashion-beauty-video-structure-core">
   <img src="/images/diagrams/en/fashion-beauty-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Fashion & Beauty Breakdown: Six Beats in Practice and Fashion & Beauty Structure: Six Beats.">
-  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/fashion-beauty-video-structure/">Fashion & Beauty Structure: Six Beats</a>: see how each of the six segments assigns picture and sound, then verify here that your own breakdown has a pass line for every segment; naming a style is not enough.</figcaption>
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/fashion-beauty-video-structure/">Fashion & Beauty Structure: Six Beats</a>: see how each of the six segments assigns picture and sound, then verify here that your own breakdown has a pass line for every segment; naming a style is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Production route
 
-Follow these six stages to take "Fashion & Beauty Breakdown: Six Beats in Practice" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+Follow these six stages to take "Fashion & Beauty Breakdown: Six Beats in Practice" from idea to a deliverable file. At each stage for Fashion & Beauty Breakdown, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
 
 | Stage | Required reading | Artifact |
 |---|---|---|
-| Set the brief | [Fashion & Beauty Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/fashion-beauty-video-breakdown/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Fashion & Beauty Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/fashion-beauty-video-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+| Set the brief | [Fashion & Beauty Breakdown: Six Beats in Practice](https://learn.tvcn.org/en/article/fashion-beauty-video-breakdown/), [Source Check: Who Posted It First?](https://his.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://learn.tvcn.org/en/article/storyboard/), [Fashion & Beauty Template: One Sheet to Shoot](https://learn.tvcn.org/en/article/fashion-beauty-video-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://his.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://his.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://learn.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.</strong></p>
 
-Conclusion:Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+## Sample note: not a real client
 
-<p><strong>Sample note: not a real client</strong></p>
 <p>Composite sample: a 30-second matte lipstick film. Not one real project; product, talent, and shade are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
-<p><strong>Beat by beat: five columns</strong></p>
+## Beat by beat: five columns
+
 <p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:06</td><td>Material</td><td>Lip/fabric macro</td><td>Fabric rub</td><td>Texture first</td></tr><tr><td>00:06–00:14</td><td>Movement</td><td>Turn/raise hand</td><td>Ambience</td><td>Body before product</td></tr><tr><td>00:14–00:22</td><td>Product</td><td>Hand opens/applies</td><td>Click/apply</td><td>No pack rotation</td></tr><tr><td>00:22–00:28</td><td>Light</td><td>Same shot soft→hard</td><td>Music shifts</td><td>Texture visible</td></tr><tr><td>00:28–00:34</td><td>Proof</td><td>Lip edge/blend</td><td>Quiet</td><td>No skin smoothing</td></tr><tr><td>00:34–00:40</td><td>End</td><td>Look/leave</td><td>Ambience</td><td>No slogan</td></tr></tbody></table></div>
 
-<p><strong>Boundary</strong></p>
-<p>This page only covers "Fashion & Beauty Breakdown: Six Beats in Practice"; it does not replace Fashion & Beauty Structure: Six Beats, Fashion & Beauty Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## Boundary
 
-## Conditions
+## How to do it
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page only covers "Fashion & Beauty Breakdown: Six Beats in Practice"; it does not replace Fashion & Beauty Structure: Six Beats, Fashion & Beauty Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
-| Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Do this
-
-Labeled composite, not a real client
+<ol><li>Mark the sample as a composite, not a real client project, and note the preview devices in the record.</li><li>Fill the beat sheet for "Fashion & Beauty Breakdown" beat by beat: time, picture, sound, duration and the pass line must agree in every row.</li><li>Check each worked-example number against the five-column sheet; replace any illustrative number or shot with your own footage before delivery.</li></ol>
 
 ## Worked example
 
-Conditions: a composite sample, not one real client project. A 40-second matte lipstick film in six beats: 00:00-00:06 material, 00:06-00:14 action, 00:14-00:22 product, 00:22-00:28 light, 00:28-00:34 evidence, 00:34-00:40 close; previewed on MacBook Pro M1 / iPhone 13.
+Set-up: a composite sample, not one real client project. A 40-second matte lipstick film in six beats: 00:00-00:06 material, 00:06-00:14 action, 00:14-00:22 product, 00:22-00:28 light, 00:28-00:34 evidence, 00:34-00:40 close; previewed on MacBook Pro M1 / iPhone 13.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -102,19 +93,8 @@ Conditions: a composite sample, not one real client project. A 40-second matte l
 | 5 | 00:28-00:34 evidence: lip edge and adherence, no skin smoothing | 1 checkable edge in 6 seconds with 0 skin smoothing |
 | 6 | 00:34-00:40 close: the gaze leaves, an action instead of a slogan | 6-second close with 0 summary subtitles; beats sum to 40 seconds |
 
-Failure contrast: if step 5 smooths away lip texture, both the detail evidence and the light change fail. Go back to the original material, grade once at the end and add 1 close-up under the same light; do not add a "matte" subtitle.
+What goes wrong: if step 5 smooths away lip texture, both the detail evidence and the light change fail. Go back to the original material, grade once at the end and add 1 close-up under the same light; do not add a "matte" subtitle.
 Final decision: 6 beats summing to 40 seconds, 1 checkable piece of evidence per beat and 0 key sounds buried by music; reshoot any beat that only carries a subtitle claim.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 40, 00, 00, 00, 06, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The piece opens on a model walking and a logo instead of material | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| Each beat only holds a look with no change in texture or action | At least one before/after is checkable | Each beat only holds a look with no change in texture or action | Picture and sound serve the same job per beat. |
-| Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat | Check picture, sound, duration and pass line beat by beat; keep a rollback version | Marked as a labeled composite of six beats, not a real client lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 
@@ -128,7 +108,6 @@ This page only covers "Fashion & Beauty Breakdown: Six Beats in Practice"
 
 <a href="../../assets/templates/fashion-beauty-video-breakdown-record.en.md" download>Download the fashion beauty video breakdown work record (Markdown)</a>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: product evidence
@@ -152,12 +131,9 @@ This page only covers "Fashion & Beauty Breakdown: Six Beats in Practice"
 </figure>
 
 <!-- SOURCES_START -->
-Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

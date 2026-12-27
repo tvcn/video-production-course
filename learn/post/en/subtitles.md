@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.subtitles
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Subtitles: Help Them Read, Not Just Transcribe"
 summary: "Lock the master and counting rules before compressing, breaking and timing text. Keep names, numbers and negations; rewrite or retime overloaded cues instead of shrinking type."
@@ -46,7 +46,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-subtitles-deep-check">
   <img src="/images/diagrams/en/post-subtitles-check-en.svg" width="1280" height="720" alt="Subtitles: Help Them Read, Not Just Transcribe three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Create a master card; Write the counting rules. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Rules before rewriting prevent repeated disputes over counting. Meaning before l
 
 ## Worked example: turning one fast line into two cues
 
-Conditions: fictional 24 fps non-drop-frame master, 16:9 picture and a phone preview. The English project temporarily uses no more than 42 visible letters and digits per line, two lines per cue and a 17-character-per-second ceiling. These are project working lines, not platform standards. The draft is "The delivery date is not confirmed; we need to confirm responsibility before signing." It contains 71 letters and digits when spaces and punctuation are excluded.
+Set-up: fictional 24 fps non-drop-frame master, 16:9 picture and a phone preview. The English project temporarily uses no more than 42 visible letters and digits per line, two lines per cue and a 17-character-per-second ceiling. These are project working lines, not platform standards. The draft is "The delivery date is not confirmed; we need to confirm responsibility before signing." It contains 71 letters and digits when spaces and punctuation are excluded.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -93,7 +92,7 @@ Conditions: fictional 24 fps non-drop-frame master, 16:9 picture and a phone pre
 
 The decision is to keep the two compressed cues without shrinking type or deleting the condition. If the source has no 0.8-second pause, the second cue cannot run into the next line; resegment, remove more filler or create picture space. If the destination publishes different counting or speed rules, replace the project working lines with that region's current official specification.
 
-## Decision table: judge whether text, timing or placement changes first
+## When to choose which: judge whether text, timing or placement changes first
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -142,8 +141,6 @@ Download the subtitle production and delivery record. It includes a master card,
 - SDH, translation subtitles, open captions and audio description are different delivery tasks; none is a universal substitute for another.
 - The example claims no audience test, reading-success rate, client approval or platform acceptance. Its results come only from the stated text, duration and rules.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-wwoz-broadcast-board-21-oct-2019" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-400.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp" alt="Licensed stock context photo related to Subtitles: Help Them Read, Not Just Transcribe (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -154,10 +151,7 @@ Download the subtitle production and delivery record. It includes a master card,
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Rob Olivera · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Pacing Is Not Speed; It Is When They Want the Next Line](https://post.tvcn.org/en/article/edit-pacing/) sideways.
-
 ## References and further reading
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
@@ -165,4 +159,3 @@ Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitl
 - [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-28. Used to check upload-file and encoding delivery boundaries; it does not define universal subtitle line, timing or regional acceptance rules. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

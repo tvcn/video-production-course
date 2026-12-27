@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculators.fov
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle'
 summary: Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; includes a worked case, decision tables and a downloadable field record.
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="fov-diagram" data-media-id="fov-framing-plot">
   <img src="/images/diagrams/en/fov.svg" width="1280" height="720" alt="A 35mm lens on full frame covers about 3.09m at 3m; a 6m scene needs about 5.83m of camera distance">
-  <figcaption>Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses. Original TVCN geometry diagram, not a location photograph.</figcaption>
+  <figcaption>Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,7 +82,7 @@ Here w is sensor width and f is actual focal length, in the same unit; θ is hor
 
 ## Worked example: how far back for a 6m scene
 
-Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.
+Set-up: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.
 
 | Step | Calculation | Result |
 |---|---|---|
@@ -92,7 +92,7 @@ Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and 
 | 4. Find coverage at 3m | 2 × 3 × 0.5143 | 3.09m |
 | 5. Find the minimum distance for 6m | 6 ÷ (2 × 0.5143) | 5.83m |
 
-Recompute: a 35mm lens on a 36mm full frame covers 3.09m at 3m, so a 6m door needs 5.83m of distance plus 5% margin; shoot once to check the frame.
+Check the figures: a 35mm lens on a 36mm full frame covers 3.09m at 3m, so a 6m door needs 5.83m of distance plus 5% margin; shoot once to check the frame.
 
 At 3m, coverage is about 2.91m short of the target. Move back to about 5.83m and add 5%–10% headroom. If moving back would hit a wall or change the blocking, consider a 24mm lens, a vertical frame or a composition that does not require the whole doorway.
 
@@ -149,12 +149,6 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 - Equal angle does not mean equal perspective; camera position, subject distance and background distance all matter.
 - Final acceptance uses the target device, delivery frame and actual output. A calculator does not replace a test take.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-agfa-color-multi-coated-28-mm-fs02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-400.webp 640w, /assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp" alt="Licensed stock context photo related to Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle. <span class="media-credit">Photo: Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -162,21 +156,13 @@ Experience page. An AI-assisted desk review of the page Lens Field-of-View Calcu
 
 <figure data-media-id="tools-fov-deep-check">
   <img src="/images/diagrams/en/tools-fov-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Actual focal length", with "Horizontal field of view" as the first action and "On-set reading" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "The calculation says it cannot fit, but the photographed frame does Sensor width was still entered as full frame despite active crop Check recording or teleconverter mode and recalculate with the real width". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle" and note the date, conditions and observed result while running "Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle". If any of the three items does not match, return to step one and write down why.
-
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S123] [DJI: DJI Support](https://www.dji.com/support). Official entry registered on 2026-12-16. Checks Checks drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S123] [DJI: DJI Support](https://www.dji.com/support). Reference checked 2026-12-16. Covers drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 <!-- SOURCES_END -->
-

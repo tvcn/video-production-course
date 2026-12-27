@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-wedding-one-camera
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：社区婚礼短纪录片（单机位）"
 summary: "教学演练，非真实客户复盘：用 1 台机位、3 小时、12 个镜头完成 4 分钟社区婚礼短片。重点练习机位取舍、誓词备份收音与逆光对焦。"
@@ -85,9 +85,8 @@ source_kind: sourced
 - [ ] 每个必保段落开拍前确认对焦锁定与剩余电量。
 - [ ] 导出前在手机和电脑各看一遍，确认誓词声音不断。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -95,4 +94,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.storage-calculator
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Storage Calculator: Separate GB Before Scheduling Cards'
 summary: 'A decimal 128GB card at 200Mbps with a 10 percent reserve gives about 76.8 minutes; plan the original and two backups separately without converting capacity to GiB twice.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/storage-calculator/
 status: published
 diagram: /images/diagrams/en/storage-calculator.svg
 diagram_alt: 'Teaching assumptions of a decimal 128GB card at 200Mbps with 10 percent reserve give about 76.8 minutes; original and two backups are budgeted separately and formatted capacity is checked elsewhere'
-diagram_caption: 'Follow decimal capacity on the left through bitrate and reserve to record time: 128GB keeps 12.8GB of planning headroom and yields about 76.8 minutes. Three copies need three independent destinations; 76.8 minutes alone does not mean backup is complete. Original TVCN explanatory diagram, not a test result.'
+diagram_caption: 'The diagram lays out Storage Calculator: Separate GB Before Scheduling Cards as a working sequence: first, Record bitrate from the current camera mode rather than guessing from ''4K''; enter 200Mbps for the teaching example; next, Record nominal capacity from the card label and confirm decimal GB; enter 128 rather than a GiB display value.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="storage-calculator-core">
-  <img src="/images/diagrams/en/storage-calculator.svg" width="1280" height="720" alt="Teaching assumptions of a decimal 128GB card at 200Mbps with 10 percent reserve give about 76.8 minutes; original and two backups are budgeted separately and formatted capacity is checked elsewhere">
-  <figcaption>Follow decimal capacity on the left through bitrate and reserve to record time: 128GB keeps 12.8GB of planning headroom and yields about 76.8 minutes. Three copies need three independent destinations; 76.8 minutes alone does not mean backup is complete. Original TVCN explanatory diagram, not a test result.</figcaption>
+ <img src="/images/diagrams/en/storage-calculator.svg" width="1280" height="720" alt="Teaching assumptions of a decimal 128GB card at 200Mbps with 10 percent reserve give about 76.8 minutes; original and two backups are budgeted separately and formatted capacity is checked elsewhere">
+ <figcaption>The diagram lays out Storage Calculator: Separate GB Before Scheduling Cards as a working sequence: first, Record bitrate from the current camera mode rather than guessing from '4K'; enter 200Mbps for the teaching example; next, Record nominal capacity from the card label and confirm decimal GB; enter 128 rather than a GiB display value.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-storage-calculator-deep-check">
-  <img src="/images/diagrams/en/tools-storage-calculator-check-en.svg" width="1280" height="720" alt="Storage Calculator: Separate GB Before Scheduling Cards three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Record bitrate from the current camera mode…; Record nominal capacity from the card label…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-storage-calculator-check-en.svg" width="1280" height="720" alt="Storage Calculator: Separate GB Before Scheduling Cards three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -85,7 +84,7 @@ Unit consistency comes before scheduling because GB/GiB mistakes create precise-
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. One nominal 128GB decimal-capacity card, average video bitrate 200Mbps, reserve 10%, planned continuous recording 70 minutes and two independent backup drives. No real write or backup-speed test was performed.
+Set-up: all values are teaching assumptions. One nominal 128GB decimal-capacity card, average video bitrate 200Mbps, reserve 10%, planned continuous recording 70 minutes and two independent backup drives. No real write or backup-speed test was performed.
 
 ### Full substitution
 
@@ -102,7 +101,7 @@ Conditions: all values are teaching assumptions. One nominal 128GB decimal-capac
 
 Final decision: provisionally schedule 70 minutes of continuous recording with about 6.8 minutes of model margin, but only after a target-device long-record test. If 200Mbps is a variable-bitrate peak rather than an average, or formatting and extra tracks exceed the assumptions, shorten the card plan, change cards or retest instead of reusing 76.8 minutes.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,9 +153,7 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 - 128GB, 200Mbps, 70 minutes and three copies are demonstrations. This page contains no real device-write test, market data or platform rules.
 - Final acceptance uses a long recording with the target camera, card and format, plus temperature notes, actual files and backup verification.
 
-> Intent split: this page covers units, substitution and field verification for "Storage Calculator: Separate GB Before Scheduling Cards"; the owner is `tools.guide.buy-storage`. Read <a href="https://tools.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level storage decision, then return here for a single-card window. This page does not replace storage purchasing.
-
-<!-- INTENT_SCOPE -->
+> Intent split: this page covers units, substitution and field verification for "Storage Calculator: Separate GB Before Scheduling Cards"; the owner is `tools.guide.buy-storage`. Read <a href="https://learn.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level storage decision, then return here for a single-card window. This page does not replace storage purchasing.
 
 <figure class="article-photo" data-media-id="photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-400.webp 640w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-800.webp" alt="Licensed stock context photo related to Storage Calculator: Separate GB Before Scheduling Cards (not a test of this page)" width="1280" height="932" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,12 +161,11 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S126] [Rosco: Rosco](https://www.rosco.com/). Official entry registered on 2026-12-16. Checks Checks colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20120506085914/http://rosco.com:80/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S126] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

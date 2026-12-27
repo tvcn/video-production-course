@@ -38,12 +38,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="voice-over-core">
   <img src="/images/diagrams/zh/voice-over.svg" width="1280" height="720" alt="旁白决策图：先静音看画面，区分可见信息、不可见事实和人物判断，再决定删除、改写或保留，并核对说话者与录音版本。">
-  <figcaption>从左侧静音画面进入三项判断：画面已经说清的删除，画面缺少事实的补事实，人物有立场的保留判断；最后核对谁在说、何时说、用哪一版录音。能拍出来的内容不要用旁白复述。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>从左侧静音画面进入三项判断：画面已经说清的删除，画面缺少事实的补事实，人物有立场的保留判断；最后核对谁在说、何时说、用哪一版录音。能拍出来的内容不要用旁白复述。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-voice-over-deep-check">
   <img src="/images/diagrams/zh/story-voice-over-check-zh.svg" width="1280" height="720" alt="旁白：别替观众总结 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：把旁白逐句编号；将每句标为可见复述、必要事实、人。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -88,7 +87,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的 45 秒流程演算示例，不是客户项目、录音实测或观众测试。画面是一名人物在雨夜收到钥匙，停在门口，最终没有进门。目标旁白只交代“钥匙是失踪哥哥留下的”和人物对此的不信任。
+设定：TVCN 编写的 45 秒流程演算示例，不是客户项目、录音实测或观众测试。画面是一名人物在雨夜收到钥匙，停在门口，最终没有进门。目标旁白只交代“钥匙是失踪哥哥留下的”和人物对此的不信任。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -108,7 +107,7 @@ content_type: practical-guide
 
 最终决定：采用两句，不用“他后悔地站在门口”之类的情绪总结。若静音画面已能看懂“没有进门”，第二句可再缩短；若钥匙来源无法由画面或道具可靠建立，则必须保留第一句。13 秒是演示预算，应以演员实际读速、镜头长度和字幕版本重算。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -156,11 +155,7 @@ content_type: practical-guide
 - 全知、第一人称和内心声音的规则会随类型、时代、地区与叙事惯例变化；本文给的是一套可检查的工作边界，不是唯一文体。
 - 最终以完整画面、目标设备、实际演员和交付字幕验收；法律授权、配音安全、录音规格与混音标准须另行确认。
 
-> 意图分工：本页负责旁白的信息差、视角和录音版本；同集群先读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/) 建立人物目标，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责旁白的信息差、视角和录音版本；同集群先读 [欲望与赌注：输了会失去什么](https://learn.tvcn.org/article/want-stakes/) 建立人物目标，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-students-from-christ-university-acting-for-a-short-t" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-400.webp 640w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-800.webp" alt="旁白：别替观众总结 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -172,14 +167,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：旁白：别替观众总结。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [卢米埃尔：火车进站吓到观众](https://context.tvcn.org/article/lumiere/)，下游读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)，横向读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)。
+## 参考与延伸阅读
 
-## 参考与延伸阅读 / 经验说明
-
-- [S42] [Khan Academy / Pixar：Pixar in a Box 叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于核对视觉叙事、角色和故事语境，作为判断画面能否承担信息的背景；它不是旁白写作规范，不验证本文例句、时长或录音效果。 · 无公开快照（2026-12-16 查询）
+- [S-EXT1] [BBC Writersroom：旁白与剧本写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《旁白：别替观众总结》中旁白信息取舍与脚本写作相关表述；具体条款与参数以官方现行页面为准。
+- [S42] [Khan Academy / Pixar：Pixar in a Box 叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于核对视觉叙事、角色和故事语境，作为判断画面能否承担信息的背景；它不是旁白写作规范，不验证本文例句、时长或录音效果。
 - 经验边界：本文给出可复用的删改与录音流程，没有声称客户案例、演员试音、观众研究或实验室测试。示例结果均为预期验收信号，须用实际剧本、画面、演员和目标设备重测。
 
 <!-- SOURCES_END -->
-

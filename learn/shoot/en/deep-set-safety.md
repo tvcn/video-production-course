@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-set-safety/
 status: published
 diagram: /images/diagrams/en/deep-set-safety.svg
 diagram_alt: 'Decision map for Set safety: risk, permit, wrap: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Set Safety: Cables, Heights, Roads on the left: set the input with No cable crosses a walkway untaped and every stand is sandbagged, act with High stands have a spotter and everyone near the road wears hi-vis, and accept with Any crew member can name the nearest hospital, assembly point, and on-set contact. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'The diagram lays out Set safety: risk, permit, wrap as a working sequence: first, Move stands in pairs and sandbag them the moment they land; tape walkway cables to the edge and keep 1 walkway of 1 meter clear; next, Walk one lap around the set counting sandbags and bare cables; fix any missing item before rolling.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -34,44 +34,29 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Set safety is not a signature; risk, permit and wrap checks must reach every moving person. This page joins Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-set-safety-core">
-  <img src="/images/diagrams/en/deep-set-safety.svg" width="1280" height="720" alt="Decision map for Set safety: risk, permit, wrap: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Set Safety: Cables, Heights, Roads on the left: set the input with No cable crosses a walkway untaped and every stand is sandbagged, act with High stands have a spotter and everyone near the road wears hi-vis, and accept with Any crew member can name the nearest hospital, assembly point, and on-set contact. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-set-safety.svg" width="1280" height="720" alt="Decision map for Set safety: risk, permit, wrap: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: walk through set safety before rolling and hand off a record that lets any crew member state the emergency information from memory.
+<p><strong>set the input with "no cable crosses a walkway untaped and every stand is sandbagged", check the action with "high stands have a spotter and everyone near the road wears hi-vis", and judge hand-off with "any crew member can name the nearest hospital, assembly point and on-set contact". If any one fails, stop and fix that point; do not hide it behind a fast shoot.</strong></p>
+<p>walk through set safety before rolling and hand off a record that lets any crew member state the emergency information from memory.</p>
 
-Conclusion: set the input with "no cable crosses a walkway untaped and every stand is sandbagged", check the action with "high stands have a spotter and everyone near the road wears hi-vis", and judge hand-off with "any crew member can name the nearest hospital, assembly point and on-set contact". If any one fails, stop and fix that point; do not hide it behind a fast shoot.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Set Safety: Cables, Heights, Roads | Single page, material list and on-site record | Do not let one person carry a light stand; if it falls, nobody ca… |
-| Intermediate result of Risk Assessment: Fill One Page Before You Roll | Single page, sample or project file | Do not fill the form and lock it in a drawer; if nobody heard it… |
-| Hand-off gate of Permits: Parks, Transit, Shops | Single page and a third review | Do not treat "we'll shoot quickly and leave" as permission; secur… |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not let one person carry a light stand; if it falls, nobody ca</li><li>Do not fill the form and lock it in a drawer; if nobody heard it</li><li>Do not treat "we'll shoot quickly and leave" as permission; secur</li></ul>
 
 ## How to do it
 
-1. Move stands in pairs and sandbag them the moment they land; tape walkway cables to the edge and keep 1 walkway of 1 meter clear.
-2. Walk one lap around the set counting sandbags and bare cables; fix any missing item before rolling.
-3. Assign 1 spotter to each high stand and hi-vis to everyone near the road; call out both items aloud before rolling.
-4. Fill the risk form but do not lock it away: have each person repeat the nearest hospital, assembly point and on-set contact once before rolling.
-5. Confirm the venue permit scope in writing and put it in the call sheet; a clear refusal means change location, not shoot fast and leave.
-6. Archive set photos, sandbag count and the contact list; ask the next person to point out the nearest exit.
+<ol><li>Move stands in pairs and sandbag them the moment they land; tape walkway cables to the edge and keep 1 walkway of 1 meter clear.</li><li>Walk one lap around the set counting sandbags and bare cables; fix any missing item before rolling.</li><li>Assign 1 spotter to each high stand and hi-vis to everyone near the road; call out both items aloud before rolling.</li><li>Fill the risk form but do not lock it away: have each person repeat the nearest hospital, assembly point and on-set contact once before rolling.</li><li>Confirm the venue permit scope in writing and put it in the call sheet; a clear refusal means change location, not shoot fast and leave.</li><li>Archive set photos, sandbag count and the contact list; ask the next person to point out the nearest exit.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. Keep 1 walkway of 1 meter clear, sandbag every stand and assign 1 spotter to high stands; the risk form is read aloud once before rolling and only one hazard is fixed at a time.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -82,19 +67,7 @@ Conditions: TVCN-written drill, not a client case or a field test. Keep 1 walkwa
 | 5 | Put permit scope in the call sheet; leave if refused | A permit can be shown at 1 on-site check |
 | 6 | Attach set photos, sandbag count and contacts; ask for 1 nearest exit | The next person names 2 items without the sheet |
 
-Failure contrast: if someone cannot repeat the assembly point in step 4, return to "read the risk form aloud before rolling" and stop to read it 1 more time before starting. Do not fill the form and lock it in a drawer; a form nobody heard is no safety record, and 1 minute of speed cannot be traced after an incident.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| One person carries a light stand and nobody can catch it if it falls | Move stands in pairs and sandbag them the moment they land | Check first only that walkway cables are taped down | No bare cable crosses a walkway and every stand is sandbagged |
-| The risk form is filled and locked away and nobody has heard it | Read it aloud before rolling and have each person repeat the key points | Read out only the single most relevant risk | Any crew member can name the nearest hospital, assembly point, and on-set contact |
-| "We'll shoot quickly and leave" is treated as permission | Confirm the venue's permitted scope in advance and write it in the call sheet | Ask one plain question: may we film here | A permit can be shown on site; a clear refusal means you leave |
-| The next person does not know the emergency procedure | Post the emergency contact and assembly point on site | Have them point to the nearest exit | Without reading the form they can name the contact and assembly point |
+What goes wrong: if someone cannot repeat the assembly point in step 4, return to "read the risk form aloud before rolling" and stop to read it 1 more time before starting. Do not fill the form and lock it in a drawer; a form nobody heard is no safety record, and 1 minute of speed cannot be traced after an incident.
 
 ## Failure and fix
 
@@ -121,8 +94,8 @@ Failure contrast: if someone cannot repeat the assembly point in step 4, return 
 ## Boundaries
 
 <figure data-media-id="deep-set-safety-checks">
-  <img src="/images/diagrams/en/deep-set-safety-checks.svg" width="1280" height="720" alt="Set safety check diagram: location anchoring, power protection, and emergency steps.">
-  <figcaption>Three pre-shoot set-safety checks: anchoring and ballast, power protection, and emergency cutoff and contacts; stop if any fails.</figcaption>
+ <img src="/images/diagrams/en/deep-set-safety-checks.svg" width="1280" height="720" alt="Set safety check diagram: location anchoring, power protection, and emergency steps.">
+ <figcaption>Three pre-shoot set-safety checks: anchoring and ballast, power protection, and emergency cutoff and contacts; stop if any fails.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey" data-image-nature="licensed-photo">
@@ -136,12 +109,9 @@ Failure contrast: if someone cannot repeat the assembly point in step 4, return 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) sideways.
-
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check terminology and method against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check terminology and method against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

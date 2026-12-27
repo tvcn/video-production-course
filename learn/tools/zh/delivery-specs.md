@@ -40,12 +40,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="delivery-specs-core">
   <img src="/images/diagrams/zh/delivery-specs.svg" width="1280" height="720" alt="去处要求进入规格表，规格表控制母版和派生版本，实际文件经过播放与回执验收；必要字段缺失时停止导出。">
-  <figcaption>先看每个去处是否有确认来源，再看母版与派生版本是否共用同一规格表，最后看实际文件和接收回执；任一必要字段缺失就回到规格确认，不用记忆补空。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>先看每个去处是否有确认来源，再看母版与派生版本是否共用同一规格表，最后看实际文件和接收回执；任一必要字段缺失就回到规格确认，不用记忆补空。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-master-delivery-core">
   <img src="/images/diagrams/zh/deep-master-delivery.svg" width="1280" height="720" alt="交付规格与母版、QC、平台链条的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/deep-master-delivery/">母版交付</a>的母版—QC—平台链：看去处、规格、派生文件与回执是否逐项对应，再回本页核规格表缺项时是否停止发送；文件能传不代表规格已验收。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-master-delivery/">母版交付</a>的母版—QC—平台链：看去处、规格、派生文件与回执是否逐项对应，再回本页核规格表缺项时是否停止发送；文件能传不代表规格已验收。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -84,7 +84,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为教学设定。一条 90 秒产品短片已完成 Rec.709 SDR 调色和立体声混音，需交客户审片版与网站版；两者均为 1920×1080、25 fps，客户审片版另附一份外挂中文字幕。示例 H.264 平均视频码率假设为 20 Mbps，不代表任何平台的推荐值，也没有进行真实上传。
+设定：以下为教学设定。一条 90 秒产品短片已完成 Rec.709 SDR 调色和立体声混音，需交客户审片版与网站版；两者均为 1920×1080、25 fps，客户审片版另附一份外挂中文字幕。示例 H.264 平均视频码率假设为 20 Mbps，不代表任何平台的推荐值，也没有进行真实上传。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -98,10 +98,7 @@ content_type: practical-guide
 
 最终决定是保留一条母版，并按两个去处分别交付。若网站把帧率改为 29.97，应重新确认转换方式并检查运动与口型，不能只改文件名；若客户要求硬字幕，则另出烧录版本并重新检查安全区；若需要 HDR，必须重开调色、监看和接收链路，而不是修改色彩标签。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 90、709、1920、1080、25、264 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -161,10 +158,6 @@ content_type: practical-guide
 
 > 意图分工：本页负责“多去处交付规格、实际文件验收和回执”；需要排查具体压缩问题时，再进入相应的编码与故障修复文章。
 
-<!-- INTENT_SCOPE -->
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -175,16 +168,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [发布前 12 项检查：别在最后一小时翻车](https://tools.tvcn.org/article/publish-checklist/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对上传编码、容器和音视频字段；不是所有平台的统一标准，具体限制以当前页面和项目规范为准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。 · 无公开快照（2026-12-16 查询）
-
-经验说明：本页把规格确认、母版、派生、实际文件检查和回执写成可复用流程。没有声称完成真实平台上传、设备测试或客户验收；示例字段必须由使用者按当前项目替换。
+- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。
 
 <!-- SOURCES_END -->
-

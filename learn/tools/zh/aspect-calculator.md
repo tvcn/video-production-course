@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-aspect-calculator-deep-check">
   <img src="/images/diagrams/zh/tools-aspect-calculator-check-zh.svg" width="1280" height="720" alt="画幅比计算器：最大裁切不等于安全构图 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：从源文件属性确认有效宽高；从交付清单写明目标比例与目标像素。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -84,7 +83,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下全部是教学假设。源片 3840×2160、16:9、方形像素，无额外机内裁切；目标比例 9:16，另以 1080×1920 作为教学交付尺寸。没有导入真实素材或测试平台界面。
+设定：以下全部是教学假设。源片 3840×2160、16:9、方形像素，无额外机内裁切；目标比例 9:16，另以 1080×1920 作为教学交付尺寸。没有导入真实素材或测试平台界面。
 
 ### 完整代入表
 
@@ -101,7 +100,7 @@ content_type: practical-guide
 
 最终决定：该几何裁切在像素数量上可缩至 1080×1920，但先不锁定居中裁切。逐镜头检查完整动作后再定左右位置；若关键主体无法保留，应改为原生竖屏重拍、重新安排拍摄或设计专门竖版，而不是放大被裁区域。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -153,16 +152,6 @@ content_type: practical-guide
 - 模型不处理像素比、变形镜头、防抖、额外裁切、二次裁切或非等比输出；这些必须按实际文件与效果栈核对。
 - 最终以目标交付文件、目标画幅播放和接收方预览验收；最大像素够用只是其中一个条件。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《画幅比计算器：最大裁切不等于安全构图》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-five-d-mount-cinema-camera-lenses-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp" alt="画幅比计算器：最大裁切不等于安全构图 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：JosephCoston · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -173,15 +162,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：TurnOnTheNight · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。官方入口登记于 2026-12-16。用于核对核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。用于核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

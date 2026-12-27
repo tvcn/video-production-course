@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-ai-rights
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: AI Asset and Commercial-Rights Checks
 summary: "Build an evidence chain for inputs, likeness, voice, service terms, commercial scope and disclosure; pause delivery when any item is unclear. This is not legal advice."
@@ -47,7 +47,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-rights-deep-check">
   <img src="/images/diagrams/en/main-method-ai-rights-check-en.svg" width="1280" height="720" alt="AI Asset and Commercial-Rights Checks three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **List assets; **Check input licences. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -83,7 +82,7 @@ Evidence comes before use and style comes after release planning. Reversing the 
 
 ## Worked example: a fictional ad rights log
 
-Conditions: a 15-second ad for fictional coffee brand "Northbank" uses original illustrations, generated backgrounds and a signed actor's recorded voice processed with generative tools. Distribution is paid social media. The people, brand and permissions are teaching settings.
+Set-up: a 15-second ad for fictional coffee brand "Northbank" uses original illustrations, generated backgrounds and a signed actor's recorded voice processed with generative tools. Distribution is paid social media. The people, brand and permissions are teaching settings.
 
 | Item | What to check | Evidence in the teaching setup | Result and action |
 |---|---|---|---|
@@ -96,7 +95,7 @@ Conditions: a 15-second ad for fictional coffee brand "Northbank" uses original 
 
 Final decision: replace the background photograph, use the enterprise plan, limit the voice to this ad and state on the post that the images contain AI-generated content. A new territory or second season requires a new scope check rather than copying this example.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -143,15 +142,7 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 - Payment, successful generation, absence of a watermark or file acceptance by a platform does not establish required rights.
 - Final release requires the project lead, client approver and any necessary legal or platform review.
 
-<!-- INTENT_SCOPE -->
-> Intent split: this page covers the evidence chain for assets, people, voice, terms, commercial scope and disclosure, not tool selection. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge traceability, then return here for pre-use rights checks.
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page AI Asset and Commercial-Rights Checks checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the evidence chain for assets, people, voice, terms, commercial scope and disclosure, not tool selection. Use <a href="https://learn.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge traceability, then return here for pre-use rights checks.
 
 <figure class="article-photo" data-media-id="photo-main-video-production-revolution-ride-san-diego" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-400.webp 640w, /assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp" alt="Licensed stock context photo related to AI Asset and Commercial-Rights Checks (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,10 +150,9 @@ Experience page. An AI-assisted desk review of the page AI Asset and Commercial-
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S97] [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

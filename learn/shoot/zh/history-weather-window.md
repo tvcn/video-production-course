@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/history-weather-window-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：日出 6:00、日落 18:00、窗口各 3 小时。复算：日出后窗口 6:00–9:00 共 3 小时，日落前窗口 15:00–18:00 共 3 小时，合计 6 小时；白天 12 小时中黄金段占 6 ÷ 12 = 50%。复测：窗口表中 2 段各配 2 套备选共 4 个备选。
+设定：日出 6:00、日落 18:00、窗口各 3 小时。复算：日出后窗口 6:00–9:00 共 3 小时，日落前窗口 15:00–18:00 共 3 小时，合计 6 小时；白天 12 小时中黄金段占 6 ÷ 12 = 50%。复测：窗口表中 2 段各配 2 套备选共 4 个备选。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 外景天气窗口表日出前到达却过了黄金段 | 迟到 1 小时 | 把出发时间提前 90 分钟并写进通告单 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 日落前窗口只剩 40 分钟 | 午间转场花了 2 小时 | 把转场压到 1 小时内或改拍次日 |
 
 ## 失败与修复
+
+下面逐条列出「外景拍摄与天气窗口」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。
 - 症状：窗口表没写天气阈值；原因：小雨也照拍；修复：补 1 条风雨阈值如 4 级风停拍。
 - 症状：备选场地没提前联系；原因：只写名字；修复：提前 1 天确认可用并记联系人电话。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“外景天气窗口表日出前到达却过了黄金段”，优先动作是“迟到 1 小时”，验证时看“把出发时间提前 90 分钟并写进通告单”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“页面并排比较 3 个阶段的准备时间与决策方式”作为第一项，配合“看天阶段：只有 1 个判断人，出工前看云和风，准备时间约 30 分钟，废片率靠经验控制。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 页面并排比较 3 个阶段的准备时间与决策方式
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../literacy-lens-focal/">焦段语言：广角、标准、长焦各给观众的 3 种信息</a> · <a href="../article-exposure-swap/">曝光换算：ISO 翻倍等于 1 档快门怎么换</a>
-<p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 安排外景拍摄的创作者和制片（确认方式：3 阶段对比表与 1 个时间算例） |
-| 设备与环境 | 看天阶段：只有 1 个判断人 |
-| 观测结果 | 页面并排比较 3 个阶段的准备时间与决策方式 |
-| 失效条件 | 症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。 |
-
-<figure class="article-photo" data-media-id="photo-shoot-cinematography-quarter-2023-07-1689970685" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-400.webp 640w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-800.webp" alt="外景拍摄与天气窗口：从看天出工到 3 小时窗口表 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外景拍摄与天气窗口：从看天出工到 3 小时窗口表。 <span class="media-credit">摄影：Artyom Svetlov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-shoot-cinematography-quarter-2023-07-1689970222" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-400.webp 640w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-800.webp" alt="外景拍摄与天气窗口：从看天出工到 3 小时窗口表 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外景拍摄与天气窗口：从看天出工到 3 小时窗口表。 <span class="media-credit">摄影：Artyom Svetlov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《外景拍摄与天气窗口：从看天出工到 3 小时窗口表》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

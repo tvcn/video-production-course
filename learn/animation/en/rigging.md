@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.3d.rigging
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Rigging: Make the Joints Turn'
 summary: Rigging makes joints turn correctly before skin looks good; if the joint
-  fails, weights cannot save it.
+ fails, weights cannot save it.
 slug: rigging
 aliases:
 - rigging
@@ -17,9 +17,7 @@ canonical_path: /en/article/rigging/
 status: published
 diagram: /images/diagrams/en/rigging.svg
 diagram_alt: 'Structure diagram for Rigging: Make the Joints Turn.'
-diagram_caption: Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If
-  the mesh collapses, fix weights before adding"; judge whether the speed split between
-  foreground, midground and background reads in one move.
+diagram_caption: 'The diagram lays out Rigging: Make the Joints Turn as a working sequence: first, Rotate shoulder, elbow, and knee, ten frames each; next, If the mesh collapses, fix weights before adding bones.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,9 +32,9 @@ sources:
 - S62
 - S59
 test_context: 'Review setup: Windows 11; public Blender 4.x / After Effects 2025 workflows;
-  not every version behaves the same.'
+ not every version behaves the same.'
 known_failures: 'Known failures: plugin/version gaps break rigs or renders; font and
-  asset licenses need separate checks.'
+ asset licenses need separate checks.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -45,44 +43,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="rigging-core">
-  <img src="/images/diagrams/en/rigging.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
-  <figcaption>Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If the mesh collapses, fix weights before adding"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+ <img src="/images/diagrams/en/rigging.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
+ <figcaption>The diagram lays out Rigging: Make the Joints Turn as a working sequence: first, Rotate shoulder, elbow, and knee, ten frames each; next, If the mesh collapses, fix weights before adding bones.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-rig-handoff-core">
-  <img src="/images/diagrams/en/deep-rig-handoff.svg" width="1280" height="720" alt="Comparison diagram of Rigging: Make the Joints Turn and Rig handoff: from movable to deliverable.">
-  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-rig-handoff/">Rig handoff: from movable to deliverable</a>: see how a rig handoff turns "pullable" into "handover-ready", then verify here that your joints turn correctly first; fine weights are useless if the joint will not turn.</figcaption>
+ <img src="/images/diagrams/en/deep-rig-handoff.svg" width="1280" height="720" alt="Comparison diagram of Rigging: Make the Joints Turn and Rig handoff: from movable to deliverable.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-rig-handoff/">Rig handoff: from movable to deliverable</a>: see how a rig handoff turns "pullable" into "handover-ready", then verify here that your joints turn correctly first; fine weights are useless if the joint will not turn.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Test extreme poses: arms overhead, deep squat, turn.
+<p><strong>Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</strong></p>
 
-Conclusion:Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.
+## The joint turns, the weights do not tear
 
-<p><strong>The joint turns, the weights do not tear</strong></p>
 <p>Test extreme poses: arms overhead, deep squat, turn. Check armpits, knees and hips for tearing. Fix weights first, not with corrective shapes.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Rotate shoulder, elbow, and knee for ten frames each | Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time |
-| Field conditions | Field practice: Rotate shoulder, elbow, and knee for ten frames each | Do not add bones to fix collapse; wrong weights get messier with more bones |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time.</p>
+<ul><li>Do not add bones to fix collapse; wrong weights get messier with more bones</li></ul>
 
-## Do this
+## How to do it
 
-<p>Rotate shoulder, elbow, and knee for ten frames each. If the mesh collapses, fix weights before adding bones.</p>
-
-<p>Rigging makes joints rotate correctly before skin deforms nicely; if it cannot turn, weights do not matter.</p><ol><li>Rotate shoulder, elbow, and knee, ten frames each.</li><li>If the mesh collapses, fix weights before adding bones.</li><li>Only animate after all three joints reach their limits.</li></ol>
+<ol><li>Rotate shoulder, elbow, and knee, ten frames each.</li><li>If the mesh collapses, fix weights before adding bones.</li><li>Only animate after all three joints reach their limits.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.
+Set-up: Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -91,24 +81,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Rotate 
 | 3 | Replay 30 frames and find 1 first pinching frame | 30 frames show 0 tears and the pinch is locatable to 1 frame |
 | 4 | Keep 1 rig version and hand it to 1 animator to open | They retrieve the same 3 joints from 1 version number |
 
-Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal a new pinch. Remove the 2 bones, change 1 weight set and replay 30 frames.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 10, 30, 1, 1, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Complexity is not professionalism. | Rotate shoulder, elbow, and knee, ten frames each. | If the mesh collapses, fix weights before adding bones. | Shoulder, elbow, and knee reach their limits without mesh collapse. |
-| Do not add bones to fix collapse; wrong weights get messier with more bones | Only animate after all three joints reach their limits. | Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse | Collapse was fixed with weights, not covered by extra bones. |
-| Rigging makes joints turn correctly before skin looks good; | Test extreme poses: arms overhead, deep squat, turn. | Do not add bones to fix collapse; wrong weights get messier with more bones | Ten-frame rotation playback shows no tearing or pinching. |
-
-## Failure and fix
-
-<p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Collapse was fixed with weights, not covered by extra bones"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
+What goes wrong: If step 2 adds 2 bones to cover the collapse, 30 frames reveal a new pinch. Remove the 2 bones, change 1 weight set and replay 30 frames.
 
 ## Reusable output
 
@@ -116,15 +89,8 @@ Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li><strong>2.</strong> Collapse was fixed with weights, not covered by extra bones.</li><li><strong>3.</strong> Ten-frame rotation playback shows no tearing or pinching.</li></ul>
-
 <ul><li>Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li>Collapse was fixed with weights, not covered by extra bones.</li><li>Ten-frame rotation playback shows no tearing or pinching.</li></ul>
 
-## Extend
-
-<p><strong>10-minute exercise:</strong>Condition: a rigged character. Action: test three extreme poses: arms overhead, deep squat and torso twist. Pass signal: armpits, knees and hips show no tearing. Failure: a joint that cannot rotate makes fine weights useless. Next: fix the joint rotation axis first, then revisit torn weights.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: simple character, few controls
@@ -143,12 +109,9 @@ Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal
 </figure>
 
 <!-- SOURCES_START -->
-Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [Animation Software: 2D, 3D, Stop Motion](https://tools.tvcn.org/en/article/animation-software/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.
-
 ## References and further reading
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The joint turns, the weights do not tear" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check terminology and method against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

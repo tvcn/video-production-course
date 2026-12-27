@@ -45,60 +45,48 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="fashion-beauty-video-structure-core">
   <img src="/images/diagrams/zh/fashion-beauty-video-structure.svg" width="1280" height="720" alt="时尚美妆拉片：六个段落怎么落地与时尚美妆结构：六个拍点的对照示意图。">
-  <figcaption>对照<a href="https://formats.tvcn.org/article/fashion-beauty-video-structure/">时尚美妆结构：六个拍点</a>：看六段各自的画面与声音怎么分工；再回本页核自己的拆解有没有逐段通过线，只说风格不算。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/fashion-beauty-video-structure/">时尚美妆结构：六个拍点</a>：看六段各自的画面与声音怎么分工；再回本页核自己的拆解有没有逐段通过线，只说风格不算。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「时尚美妆拉片：六个段落怎么落地」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「时尚美妆拉片：六个段落怎么落地」从想法做成可交付文件。按六个阶段推进「时尚美妆拉片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [时尚美妆拉片：六个段落怎么落地](https://formats.tvcn.org/article/fashion-beauty-video-breakdown/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [时尚美妆模板：一张表拍完](https://formats.tvcn.org/article/fashion-beauty-video-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [时尚美妆拉片：六个段落怎么落地](https://learn.tvcn.org/article/fashion-beauty-video-breakdown/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [时尚美妆模板：一张表拍完](https://learn.tvcn.org/article/fashion-beauty-video-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
 
-任务：按顺序做，每一步都留下可复核的记录
+<p><strong>综合样例：把时尚美妆拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。</strong></p>
 
-结论：综合样例：把时尚美妆拆成六拍，逐段看画面、声音和通过线；示例数字只作示范，不是客户数据。
+## 样本说明：先别把它当真实客户
 
-按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
-
-<p><strong>样本说明：先别把它当真实客户</strong></p>
 <p>综合样例：一支哑光唇膏的 30 秒短片。不是单一真实项目；产品、人物与色号为合成示意。</p><p>拉片的目的不是背镜头，是看“每一拍靠什么成立”。如果你要交客户片，把示例里的数字、品牌、人物全部替换成你自己的素材与证据。</p>
 
-<p><strong>逐段拆解：五列对齐</strong></p>
+## 逐段拆解：五列对齐
+
 <p>先看时间，再看段落，最后看画面和声音是否服务同一个作用。任何一列对不上，这一段就会变成“好看但没用”。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>时间</th><th>段落</th><th>画面</th><th>声音</th><th>作用</th></tr></thead><tbody><tr><td>00:00–00:06</td><td>材质</td><td>唇部/布料微距</td><td>布料摩擦</td><td>先给纹理</td></tr><tr><td>00:06–00:14</td><td>动作</td><td>转头/抬手</td><td>环境声</td><td>身体先于产品</td></tr><tr><td>00:14–00:22</td><td>产品</td><td>手部打开/涂抹</td><td>咔哒/涂抹</td><td>不转包装</td></tr><tr><td>00:22–00:28</td><td>光线</td><td>同镜头柔→硬</td><td>音乐变化</td><td>质感可见</td></tr><tr><td>00:28–00:34</td><td>证据</td><td>唇部边缘/贴合</td><td>安静</td><td>不磨皮</td></tr><tr><td>00:34–00:40</td><td>收尾</td><td>眼神/离开</td><td>环境声</td><td>不喊口号</td></tr></tbody></table></div>
 
-## 适用条件
+## 适用范围与边界
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：先确认设备、场景与验收条件 | 本页只解决「时尚美妆拉片：六个段落怎么落地」这一个问题；不替代 时尚美妆结构：六个拍点、时尚美妆模板：一张表拍完、给演员调整：只给动词，不给形容词。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 |
-| 现场条件 | 现场做法：已标注“综合样例”，不冒充真实客户 | 现场条件变化时结论可能失效 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+<p>本页的适用范围是「时尚美妆拉片：六个段落怎么落地」。像时尚美妆结构：六个拍点、时尚美妆模板：一张表拍完、给演员调整：只给动词，不给形容词这类问题各有专门页面，请先查那一页；本页不替它们下结论，也不在这里展开参数。</p>
 
-<p>本页只解决「时尚美妆拉片：六个段落怎么落地」这一个问题；不替代 时尚美妆结构：六个拍点、时尚美妆模板：一张表拍完、给演员调整：只给动词，不给形容词。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p>
+## 操作步骤
 
-## 怎么做
-
-1. 00:00–00:06 材质近景：唇纹与哑光表面同框——看到「6 秒里 1 处唇纹可见，不靠字幕写“哑光”」才算通过。
-2. 00:06–00:14 动作：转头抬手，身体先于产品——看到「8 秒里 1 次动作完成，产品尚未主导」才算通过。
-3. 00:14–00:22 产品：手部打开与涂抹，不转包装——看到「8 秒里 1 次涂抹动作自己说明用途」才算通过。
-4. 00:22–00:28 光线：同镜头柔光转硬光——看到「6 秒里光向改变 1 次，质感可见」才算通过。
-5. 00:28–00:34 证据：唇部边缘与贴合，不磨皮——看到「6 秒里 1 处边缘可核对，0 处磨皮」才算通过。
+<ol><li>00:00–00:06 材质近景：唇纹与哑光表面同框——看到「6 秒里 1 处唇纹可见，不靠字幕写“哑光”」才算通过。</li><li>00:06–00:14 动作：转头抬手，身体先于产品——看到「8 秒里 1 次动作完成，产品尚未主导」才算通过。</li><li>00:14–00:22 产品：手部打开与涂抹，不转包装——看到「8 秒里 1 次涂抹动作自己说明用途」才算通过。</li><li>00:22–00:28 光线：同镜头柔光转硬光——看到「6 秒里光向改变 1 次，质感可见」才算通过。</li><li>00:28–00:34 证据：唇部边缘与贴合，不磨皮——看到「6 秒里 1 处边缘可核对，0 处磨皮」才算通过。</li></ol>
 
 ## 完整例子
 
-条件：综合样例，不是单一客户项目。1 支哑光唇膏 40 秒短片，六拍时间码 00:00–00:06 材质、00:06–00:14 动作、00:14–00:22 产品、00:22–00:28 光线、00:28–00:34 证据、00:34–00:40 收尾；预览 MacBook Pro M1 / iPhone 13。
+设定：综合样例，不是单一客户项目。1 支哑光唇膏 40 秒短片，六拍时间码 00:00–00:06 材质、00:06–00:14 动作、00:14–00:22 产品、00:22–00:28 光线、00:28–00:34 证据、00:34–00:40 收尾；预览 MacBook Pro M1 / iPhone 13。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -112,17 +100,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 失败对照：第 5 步若用滤镜抹掉唇纹，细节证据和光线变化会同时失效；回到原始素材只做最后统一调色，并补 1 条同光线下的近景，不要靠字幕补“哑光”。
 
 最终决定：6 拍时长相加 40 秒、每拍 1 处可核对证据、关键现场声 0 处被音乐盖住，3 条都过才保留；任一段只剩字幕主张就补拍。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、40、00、00、00、06 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 把美妆片当模特走秀，先拍脸和 logo | 已标注“综合样例”，不冒充真实客户 | 每段画面与声音服务同一作用 | 已标注“综合样例”，不冒充真实客户。 |
-| 每一拍只有造型，没有材质和动作的变化 | 至少一个前后对比可核对 | 把画面当静帧，声音没有服务同一拍 | 每段画面与声音服务同一作用。 |
-| 综合样例：把时尚美妆拆成六拍 | 按“画面—声音—时长—通过线”逐拍核对，每拍留可回退版本 | 按六拍综合样例标注，不冒充真实客户实测 | 至少一个前后对比可核对。 |
 
 ## 失败与修复
 
@@ -140,9 +117,6 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 <a href="../../assets/templates/fashion-beauty-video-breakdown-record.zh.md" download>下载fashion beauty video breakdown工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> 这一节不重复前面的做法，只补三个东西：两种条件、一个反例、一个可复用模型；读完能判断什么时候换做法。</p>
 ### 条件 A：产品证据型
@@ -166,12 +140,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [重量：落地的加速度](https://animation.tvcn.org/article/weight/)，横向读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)。
-
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

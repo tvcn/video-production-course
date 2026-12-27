@@ -45,29 +45,20 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：导出成功不等于文件正确
+<p><strong>导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。</strong></p>
 
-结论：导出失败先查编码、磁盘空间、权限；三样都排除，再重建项目。
-
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：查编码器、磁盘空间、权限、字体；换输出路径，重建项目，逐项排除 | 导出成功不等于文件正确。打开成片抽三个点回放，检查黑帧、静帧、断音和字幕；只看“进度条走完”不够 |
-| 现场条件 | 现场做法：读报错原文，记录失败的时间点和百分比 | 别一失败就重装软件；先定位变量 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>导出成功不等于文件正确。打开成片抽三个点回放，检查黑帧、静帧、断音和字幕；只看“进度条走完”不够。</p>
+<ul><li>别一失败就重装软件；先定位变量</li></ul>
 
-## 怎么做
+## 操作步骤
 
-<p>查编码器、磁盘空间、权限、字体；换输出路径，重建项目，逐项排除。</p>
-
-<p>导出失败先分类：编码、磁盘、权限、素材、资源；一次只改一项。</p><ol><li>读报错原文，记录失败的时间点和百分比。</li><li>开始时失败查编码、路径和权限；固定点失败查素材和字体。</li><li>换短英文路径、留两倍空间，再分段导出。</li></ol>
+<ol><li>读报错原文，记录失败的时间点和百分比。</li><li>开始时失败查编码、路径和权限；固定点失败查素材和字体。</li><li>换短英文路径、留两倍空间，再分段导出。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测。1 个导出失败的项目，按编码、磁盘、权限、素材、字体 5 类排查，一次只改 1 项；记录失败时间点与百分比。
+设定：TVCN 编写的复合演练，不是客户案例或实测。1 个导出失败的项目，按编码、磁盘、权限、素材、字体 5 类排查，一次只改 1 项；记录失败时间点与百分比。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -81,42 +72,14 @@ content_type: practical-guide
 
 最终决定：导出成功不等于文件正确——按 5 类逐项排除、一次改 1 项，定位到单一原因才算修复；5 类都排除才重建项目。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、5、1、1、2、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 导出成功不等于文件正确 | 读报错原文，记录失败的时间点和百分比。 | 开始时失败查编码、路径和权限；固定点失败查素材和字体。 | 报错原文和失败时间点记录下来了。 |
-| 别一失败就重装软件；先定位变量。 | 换短英文路径、留两倍空间，再分段导出。 | 只做到“报错原文和失败时间点记录下来了”的形式 | 按编码、路径、权限、素材和字体分类排查过。 |
-| 导出失败先查编码、磁盘空间、权限； | 导出成功不等于文件正确 | 把工程复制一份，换一个短文件名和本地磁盘导出 | 短英文路径、两倍空间和分段导出都试过。 |
-
-## 失败与修复
-
-<p>别一失败就重装软件；先定位变量。</p>
-
-<p>把工程复制一份，换一个短文件名和本地磁盘导出；能过，说明是路径或权限问题，不是工程坏了。</p>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“报错原文和失败时间点记录下来了”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“按编码、路径、权限、素材和字体分类排查过”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别一失败就重装软件；先定位变量。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/export-fail-fix-record.zh.md" download>下载导出失败排查：编码、磁盘、权限工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 报错原文和失败时间点记录下来了。</li><li><strong>2.</strong> 按编码、路径、权限、素材和字体分类排查过。</li><li><strong>3.</strong> 短英文路径、两倍空间和分段导出都试过。</li></ul>
 
 <ul><li>报错原文和失败时间点记录下来了。</li><li>按编码、路径、权限、素材和字体分类排查过。</li><li>短英文路径、两倍空间和分段导出都试过。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“读报错原文，记录失败的时间点和百分比”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> 导出失败不是软件坏了，是某一个变量对不上。先分类，再逐项排除；重装软件永远是最后一步。</p>
 ### 先分类：编码、磁盘、权限、素材、资源
@@ -140,8 +103,6 @@ content_type: practical-guide
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-susana-crew-at-the-2025-sundance-film-festival" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-800.webp" alt="导出失败排查：编码、磁盘、权限 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Everwest · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -152,15 +113,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Oleg Yunakov · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)。
-
 ## 参考与延伸阅读
 
-- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「导出失败先看“哪一步”，不要重装软件」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-
-

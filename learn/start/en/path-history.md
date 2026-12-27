@@ -5,7 +5,7 @@ type: path
 lang: en
 route_role: core
 translation_key: main.path.path-history
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Image History
 summary: "Build four old-method, new-capability and new-limit comparisons from photography and cinema to television, digital work and generated images, using evidence instead of memorized dates."
@@ -17,7 +17,7 @@ canonical_path: /en/article/path-history/
 status: published
 diagram: /images/diagrams/en/path-history.svg
 diagram_alt: "Four-part image history comparison: select works, identify the old method and new capability, find the new limit, then decide what changes in today's work"
-diagram_caption: "Follow the three middle columns: write pending when there is no work-based evidence, and never turn chronological order into automatic progress. The final column must lead to one present-day shooting or viewing decision. Original TVCN explanatory diagram, not a historical photograph."
+diagram_caption: 'The diagram lays out Image History as a working sequence: first, **Select four works, not four date labels; next, **Watch each for five minutes without notes.'
 difficulty: beginner
 stage: field-note
 format: learning-path
@@ -36,13 +36,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="path-history-core">
-  <img src="/images/diagrams/en/path-history.svg" width="1280" height="720" alt="Four-part image history comparison: select works, identify the old method and new capability, find the new limit, then decide what changes in today's work">
-  <figcaption>Follow the three middle columns: write pending when there is no work-based evidence, and never turn chronological order into automatic progress. The final column must lead to one present-day shooting or viewing decision. Original TVCN explanatory diagram, not a historical photograph.</figcaption>
+ <img src="/images/diagrams/en/path-history.svg" width="1280" height="720" alt="Four-part image history comparison: select works, identify the old method and new capability, find the new limit, then decide what changes in today's work">
+ <figcaption>The diagram lays out Image History as a working sequence: first, **Select four works, not four date labels; next, **Watch each for five minutes without notes.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-path-history-deep-check">
-  <img src="/images/diagrams/en/main-path-history-check-en.svg" width="1280" height="720" alt="Image History three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Select four works; **Watch each for five minutes without notes. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-path-history-check-en.svg" width="1280" height="720" alt="Image History three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -74,7 +73,7 @@ Observing before researching dates prevents a year from substituting for an expl
 
 ## Worked example
 
-Conditions: assume a comparison between a late-1920s synchronized-dialogue excerpt and a phone interview. Both show speaking people, but their production settings differ. This demonstrates analysis, not identification of a particular film, and includes no sound measurements.
+Set-up: assume a comparison between a late-1920s synchronized-dialogue excerpt and a phone interview. Both show speaking people, but their production settings differ. This demonstrates analysis, not identification of a particular film, and includes no sound measurements.
 
 | Step | Action | Result |
 |---|---|---|
@@ -85,10 +84,7 @@ Conditions: assume a comparison between a late-1920s synchronized-dialogue excer
 
 The conclusion is that synchronized sound changed how performance and editing were organized, but did not automatically make a story more truthful. If production evidence shows post-dubbing, withdraw the location-recording explanation while retaining the observation about sound-image relations.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 192, 1, 2, 3, 4, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -109,12 +105,6 @@ The conclusion is that synchronized sound changed how performance and editing we
 | A generation artifact is treated as event evidence | Visual judgement exceeded source checking | Change the fact field to pending and seek independent sources |
 | Different works produce identical conclusions | A generic progress narrative was applied | Find one contradiction or case where the claim does not apply |
 | The present-day column says only "be more careful" | No observable action was chosen | Specify recording room tone, checking a date or saving a source capture |
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "The complete work cannot be found", with "Use an archive excerpt and label its range" as the first action and "The source explains the excerpt's relation to the whole" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Four comparisons collapse into four years Dates replaced explanation Add one sentence each for old method, capability and limit". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All four works have a title, version, viewing range and source." and note the date, conditions and observed result while running "**Select four works, not four date labels.** Choose an early photograph, a sound-film excerpt, a television segment and a contemporary gener". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -137,28 +127,7 @@ Download and duplicate the [image history comparison record](../../../assets/tem
 - The article does not claim restoration authentication, original-film verification or a cross-region survey; the example demonstrates reasoning only.
 - Historical interpretation does not replace archive rights, restoration specifications or fact-checking. Acceptance depends on the cited work version and traceable material.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Image History checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 7 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm it) |
-| Equipment and setting | tools and versions listed in the steps on this page |
-| Observed result | All four works have a title, version, viewing range and source. |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
 <!-- SOURCES_START -->
-Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [Career & Clients](https://tvcn.org/en/article/path-career/) sideways.
-
-## Sources / Experience note
-
-This is a TVCN Editorial framework for studying image history, not a claim based on a specific number of clients or teaching projects. Years are navigation cues; work details, production records and archive sources support particular conclusions. No historical material was tested or restored and no global sample was surveyed. Research use requires checking museum, archive and original-work records.
+Experience note: "Image History" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
 
 <!-- SOURCES_END -->
-

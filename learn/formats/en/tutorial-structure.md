@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: formats.tutorial.tutorial-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Tutorial Structure: One Problem, One Skill'
 summary: One problem, one skill. Three tricks in one tutorial means none is learned.
 slug: tutorial-structure
@@ -16,9 +16,7 @@ canonical_path: /en/article/tutorial-structure/
 status: published
 diagram: /images/diagrams/en/tutorial-structure.svg
 diagram_alt: 'Structure diagram for Tutorial Structure: One Problem, One Skill.'
-diagram_caption: 'Watch "Teach one action: import footage and set proxies." and "Show
-  the finished result before breaking down steps."; judge whether the reason given
-  in the first three seconds still holds at the end.'
+diagram_caption: 'The diagram lays out Tutorial Structure: One Problem, One Skill as a working sequence: first, Teach one action: import footage and set proxies; next, Show the finished result before breaking down steps.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,9 +31,9 @@ sources:
 - S42
 - S29
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook
-  Pro M1 / iPhone 13; not one real client project.'
+ Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform
-  length/spec changes expire templates.'
+ length/spec changes expire templates.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -44,23 +42,22 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="tutorial-structure-core">
-  <img src="/images/diagrams/en/tutorial-structure.svg" alt="Structure diagram for Tutorial Structure: One Problem, One Skill.">
-  <figcaption>Watch "Teach one action: import footage and set proxies." and "Show the finished result before breaking down steps."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+ <img src="/images/diagrams/en/tutorial-structure.svg" alt="Structure diagram for Tutorial Structure: One Problem, One Skill.">
+ <figcaption>The diagram lays out Tutorial Structure: One Problem, One Skill as a working sequence: first, Teach one action: import footage and set proxies; next, Show the finished result before breaking down steps.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-course-video-core">
-  <img src="/images/diagrams/en/deep-course-video.svg" width="1280" height="720" alt="Comparison diagram of tutorial structure and the course-video four steps.">
-  <figcaption>Compare the goal-demo-practice-check sequence in <a href="https://formats.tvcn.org/en/article/deep-course-video/">Course Video</a>: check whether the viewer performs one action immediately after the demonstration, then match the first ten seconds of result with the three-item end checklist here; explaining is not learning.</figcaption>
+ <img src="/images/diagrams/en/deep-course-video.svg" width="1280" height="720" alt="Comparison diagram of tutorial structure and the course-video four steps.">
+ <figcaption>Compare the goal-demo-practice-check sequence in <a href="https://learn.tvcn.org/en/article/deep-course-video/">Course Video</a>: check whether the viewer performs one action immediately after the demonstration, then match the first ten seconds of result with the three-item end checklist here; explaining is not learning.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Enlarge the step that most often fails and show the wrong result
+<p><strong>One problem, one skill. Three tricks in one tutorial means none is learned.</strong></p>
 
-Conclusion:One problem, one skill. Three tricks in one tutorial means none is learned.
+## Show the result before the steps
 
-<p><strong>Show the result before the steps</strong></p>
 <p>Enlarge the step that most often fails and show the wrong result. Viewers do not forget the correct step; they do not know what wrong looks like.</p>
 
 <p><strong>Case: a five-minute tutorial cut down to three steps</strong></p>
@@ -77,39 +74,18 @@ Conclusion:One problem, one skill. Three tricks in one tutorial means none is le
 <h3>Reusable / not transferable</h3>
 <ul><li>Reusable: show the result first, then the shortest path; one tutorial teaches one testable action.</li><li>Not transferable: software changes. Record the current menu names and mark the version; old tutorials need a version warning.</li></ul>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Teach one action: import media and set proxies | A tutorial is not a feature list. Every step needs "what proves it worked"; without a check, the viewer is guessing |
-| Field conditions | Field practice: The first version walked through every menu item for eight minutes | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>A tutorial is not a feature list. Every step needs "what proves it worked"; without a check, the viewer is guessing.</p>
+<ul><li>Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform</li></ul>
 
-## Do this
+## How to do it
 
-<p>Teach one action: import media and set proxies. Do not also teach grading and subtitles.</p>
-
-<p>A tutorial teaches one thing; three tips at once means the viewer learns none.</p><ol><li>Teach one action: import footage and set proxies.</li><li>Show the finished result before breaking down steps.</li><li>Do not also cover grading and subtitles.</li></ol>
+<ol><li>Teach one action: import footage and set proxies.</li><li>Show the finished result before breaking down steps.</li><li>Do not also cover grading and subtitles.</li></ol>
 
 ## Worked example
 
 Reproduce the recorded case: a tutorial of 5 minutes with 1 clip, cut from 8 minutes of menu walkthrough to 3 steps, with the final file shown in the first 10 seconds and 30 seconds of common failures at the end; the viewer must export 1 file alone and pass 3 checks.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A tutorial is not a feature list. | Teach one action: import footage and set proxies. | Show the finished result before breaking down steps. | The whole piece teaches one action named in the title. |
-| Do not ramble while operating; viewers are following along. | Do not also cover grading and subtitles. | Check 1 is only staged ("The whole piece teaches one action named in the title | The finished result appears before steps. |
-| One problem | Enlarge the step that most often fails and show the wrong result | Do not ramble while operating; viewers are following along. | No second topic such as grading or subtitles interrupts. |
-
-## Failure and fix
-
-<p>Do not ramble while operating; viewers are following along.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-tutorial.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The whole piece teaches one action named in the title"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The finished result appears before steps"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul>
 
 ## Field note
 
@@ -149,15 +125,12 @@ Say the one action out loud, show the final file in ten seconds, then name the p
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The whole piece teaches one action named in the title.</li><li><strong>2.</strong> The finished result appears before steps.</li><li><strong>3.</strong> No second topic such as grading or subtitles interrupts.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The whole piece teaches one action named in the title. | Pass / fail, with date |
+| Check 2 | The finished result appears before steps. | Pass / fail, with date |
+| Check 3 | No second topic such as grading or subtitles interrupts. | Pass / fail, with date |
 
-<ul><li>The whole piece teaches one action named in the title.</li><li>The finished result appears before steps.</li><li>No second topic such as grading or subtitles interrupts.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Teach one action: import footage and set proxies." and "Show the finished result before breaking down steps.", then answer: if one disappeared, would the film still hold?</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> A tutorial is not a display of skill. It is proof that the viewer can do it too.</p>
 ### Show the result first
@@ -185,25 +158,9 @@ Say the one action out loud, show the final file in ten seconds, then name the p
 </figure>
 
 <!-- SOURCES_START -->
-Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Talking Head](https://formats.tvcn.org/en/article/talking-head/) sideways.
-
-## Production route
-
-Follow these six stages to take "Tutorial Structure: One Problem, One Skill" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
-
-| Stage | Required reading | Artifact |
-|---|---|---|
-| Set the brief | [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Tutorial Template: Goal, Steps, Check](https://formats.tvcn.org/en/article/tutorial-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Show the result before the steps" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Show the result before the steps" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

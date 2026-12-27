@@ -45,7 +45,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-subtitles-deep-check">
   <img src="/images/diagrams/zh/post-subtitles-check-zh.svg" width="1280" height="720" alt="字幕：让观众读完，不是逐字抄 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：建立母版卡；写计数规则。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：一句快对白改成两条字幕
 
-条件：虚构 24 fps 非丢帧母版，画面比例 16:9，同时交付手机预览。中文项目暂定每行不超过 16 个汉字、每条不超过两行、阅读速度上限 9 汉字每秒；这些是本例自定工作线，不是平台标准。原句为“我们不是拒绝这次合作，只是需要先确认双方责任和最终交付日期”，共 28 个汉字。
+设定：虚构 24 fps 非丢帧母版，画面比例 16:9，同时交付手机预览。中文项目暂定每行不超过 16 个汉字、每条不超过两行、阅读速度上限 9 汉字每秒；这些是本例自定工作线，不是平台标准。原句为“我们不是拒绝这次合作，只是需要先确认双方责任和最终交付日期”，共 28 个汉字。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -92,7 +91,7 @@ content_type: practical-guide
 
 最终决定是保留两条压缩字幕，不缩短原句的语义，也不缩小字号。若原句实际没有 0.8 秒停顿，第二句不能随意压住下一句；应重新分段、减少填充词，或调整画面留白。若交付平台给出不同计数或速度规则，以该地区当前官方规格替换本例工作线。
 
-## 决策表：判断文本、时间还是位置先改
+## 怎么选：判断文本、时间还是位置先改
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -141,8 +140,6 @@ content_type: practical-guide
 - SDH、翻译字幕、开放字幕和音频描述是不同交付任务；本文不把其中一种当作另一种的替代品。
 - 示例没有声称真实观众测试、阅读成功率、客户审核或平台通过；结果仅由给定文本、时长与规则演算。
 
-
-
 <figure class="article-photo" data-media-id="photo-post-wwoz-broadcast-board-21-oct-2019" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-400.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp" alt="字幕：让观众读完，不是逐字抄 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：字幕：让观众读完，不是逐字抄。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -153,10 +150,7 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：字幕：让观众读完，不是逐字抄。 <span class="media-credit">摄影：Rob Olivera · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [字幕难读](https://tvcn.org/article/method-subtitle-bad/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [节奏不是快，是观众什么时候想听下一句](https://post.tvcn.org/article/edit-pacing/)。
-
 ## 参考与延伸阅读
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。用于核对 WebVTT 的 cue 时间、文件结构与格式边界；不用于证明本例的字数、速度或平台审核结果。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
@@ -164,4 +158,3 @@ content_type: practical-guide
 - [S29] [YouTube：上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 访问。用于核对上传文件与编码交付边界；不用于定义通用字幕行长、定时或地区审核规则。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

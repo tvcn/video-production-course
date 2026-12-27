@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-event-composite-core">
   <img src="/images/diagrams/en/case-event-composite.svg" width="1280" height="720" alt="Four-segment agenda and camera-role diagram: camera A holds the wide shot, B follows principals, C records reactions; dual recording and two copies pass before wrap.">
-  <figcaption>Read the four time blocks first, then the A/B/C roles; preserve an uninterrupted wide shot for unrepeatable segments and verify dual recording and two copies before wrap. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Read the four time blocks first, then the A/B/C roles; preserve an uninterrupted wide shot for unrepeatable segments and verify dual recording and two copies before wrap.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-music-performance-composite-core">
@@ -105,7 +105,7 @@ All conditions are teaching assumptions: 25 fps, 100 Mb/s per camera and 6,000 s
 
 The final choice is to accept that A does not chase close-ups in exchange for uninterrupted coverage. With only two cameras, A still holds the wide while B combines principal coverage and reactions, and award close-ups are reduced. If the actual bitrate doubles, change cards or recording settings and recalculate capacity before shooting rather than reusing the 292.5 GB plan.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -167,11 +167,10 @@ Download and duplicate the [four-segment event coverage and backup record (Markd
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

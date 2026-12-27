@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/article-hybrid-format-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：3 分钟 = 180 秒、4 段 30/120/20/10、2 次转场。复算：30 + 120 + 20 + 10 = 180 秒；口播共 30 + 20 = 50 秒占 27.8%，纪录 120 秒占 66.7%；2 次转场平均每 90 秒 1 次。复测：逐段核对 4 段时长误差不超过 2 秒、转场只有 2 处。
+设定：3 分钟 = 180 秒、4 段 30/120/20/10、2 次转场。复算：30 + 120 + 20 + 10 = 180 秒；口播共 30 + 20 = 50 秒占 27.8%，纪录 120 秒占 66.7%；2 次转场平均每 90 秒 1 次。复测：逐段核对 4 段时长误差不超过 2 秒、转场只有 2 处。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 混合片型前半口播后半纪录断开 | 两段回答了两个不同问题 | 用 1 句主线把观点和证据写成同一问题 |
@@ -70,12 +70,6 @@ content_type: practical-guide
 - 症状：纪录段声音忽大忽小；原因：现场声与采访声没统一；修复：把两段响度对齐到 -16 LUFS 附近。
 - 症状：结尾没有行动；原因：最后只重复观点；修复：补 10 秒 1 个可执行动作。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“混合片型前半口播后半纪录断开”，优先动作是“两段回答了两个不同问题”，验证时看“用 1 句主线把观点和证据写成同一问题”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：口播太像念稿；原因：一句话超过 40 字；修复：改写到 25 字以内并加 1 处停顿。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“4 段时长为 30/120/20/10 秒且总长 180 秒”作为第一项，配合“先写 1 句主线，把口播要证明的观点和纪录段落要展示的事实各写 1 条，确保二者回答同一问题。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 4 段时长为 30/120/20/10 秒且总长 180 秒
 - [ ] 4 段时长误差各不超过 2 秒
@@ -86,29 +80,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-live-podcast-video/">案例拆解：60 分钟直播播客视频化的 3 机位方案</a> · <a href="../case-tutorial-series/">案例拆解：5 集×3 分钟教程系列的结构与交付</a>
-<p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 3 分钟成片、口播加纪录素材（确认方式：1 条主线与 2 次转场） |
-| 设备与环境 | 先写 1 句主线 |
-| 观测结果 | 4 段时长为 30/120/20/10 秒且总长 180 秒 |
-| 失效条件 | 症状：口播太像念稿；原因：一句话超过 40 字；修复：改写到 25 字以内并加 1 处停顿。 |
-
-<figure class="article-photo" data-media-id="photo-formats-home-theater-projection-and-film-editing-room-los-an" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-400.webp 640w, /assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-800.webp" alt="混合片型边界：3 分钟口播加纪录段落怎么不散 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：混合片型边界：3 分钟口播加纪录段落怎么不散。 <span class="media-credit">摄影：Jengod · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-formats-dock10-studios-mediacityuk-television-facility" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-dock10-studios-mediacityuk-television-facility-400.webp 640w, /assets/media/derived/photo-formats-dock10-studios-mediacityuk-television-facility-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-dock10-studios-mediacityuk-television-facility-800.webp" alt="混合片型边界：3 分钟口播加纪录段落怎么不散 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：混合片型边界：3 分钟口播加纪录段落怎么不散。 <span class="media-credit">摄影：Valienne · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《混合片型边界：3 分钟口播加纪录段落怎么不散》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

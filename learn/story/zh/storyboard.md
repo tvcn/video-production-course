@@ -47,7 +47,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-storyboard-deep-check">
   <img src="/images/diagrams/zh/story-storyboard-check-zh.svg" width="1280" height="720" alt="分镜表：把一句话拆成 8 个能拍的镜头 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：把场景写成一句话；把一句话拆成信息顺序。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -97,7 +96,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的复合场景，不是客户案例或实测；一间旧修理铺、一张工作台、一盏停转的台灯、一个信封和一把钥匙；一名演员；目标成片 38 秒；主机加一支定焦镜头，不开 motion control，不依赖复杂特效。
+设定：TVCN 编写的复合场景，不是客户案例或实测；一间旧修理铺、一张工作台、一盏停转的台灯、一个信封和一把钥匙；一名演员；目标成片 38 秒；主机加一支定焦镜头，不开 motion control，不依赖复杂特效。
 
 一句话故事：雨夜，林岚找到母亲留下的钥匙，打开旧修理铺，第一次让台灯亮起来。
 
@@ -129,7 +128,7 @@ content_type: practical-guide
 
 最终决定：采用上表八镜，总时长按 38 秒设计。若门内空间无法后退，06 改为固定广角；若台灯实际亮度不足，先用动作和声音完成结果，不凭分镜假定灯具可达到某种亮度。开拍前仍需现场试拍确认。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -194,8 +193,6 @@ content_type: practical-guide
 
 “能画出来”不等于“能拍出来”。任何需要移动、等待、配合或改道具的镜头，都要在现场用实际人和设备走一遍。
 
-
-
 <figure class="article-photo" data-media-id="photo-story-yashica-j-film-camera-1961" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-400.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp" alt="分镜表：把一句话拆成 8 个能拍的镜头 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：分镜表：把一句话拆成 8 个能拍的镜头。 <span class="media-credit">摄影：Dillan Payne · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -206,15 +203,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：分镜表：把一句话拆成 8 个能拍的镜头。 <span class="media-credit">摄影：Runner1616 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
+## 参考与延伸阅读
 
-## 参考与延伸阅读 / 经验说明
-
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 原页记录访问日期 2026-11-26；本次未重新访问。用于理解影像资料与叙事语境，不用于核验本页的现场设备、动作结果或覆盖门槛。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - 示例边界：人物、地点、八镜、38 秒与覆盖决定均由 TVCN 编写，用于演示方法，不对应单一真实项目。
 
 <!-- SOURCES_END -->
-

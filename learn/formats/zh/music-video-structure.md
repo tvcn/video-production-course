@@ -47,32 +47,24 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：把音乐导进时间线，先标段落边界，再放镜头
+<p><strong>MV 结构跟歌走：主歌给空间，副歌给记忆点，桥段给转折。</strong></p>
 
-结论：MV 结构跟歌走：主歌给空间，副歌给记忆点，桥段给转折。
+## 用动作对节拍，不用剪辑对节拍
 
-<p><strong>用动作对节拍，不用剪辑对节拍</strong></p>
 <p>把音乐导进时间线，先标段落边界，再放镜头。镜头长度由动作决定，不由“每两秒切一刀”决定。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：先标歌的主歌、副歌、桥段时间；主歌用长镜头建立空间，副歌每 4 拍切一个记忆动作 | 画面不能解释歌词。歌词说“离开”，不代表必须拍一扇门；拍人物手里的车票，可能更具体 |
-| 现场条件 | 现场做法：先标歌的主歌、副歌、桥段时间 | 别把每句歌词都拍成插画；那是配图，不是 MV。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>画面不能解释歌词。歌词说“离开”，不代表必须拍一扇门；拍人物手里的车票，可能更具体。</p>
+<ul><li>别把每句歌词都拍成插画；那是配图，不是 MV。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>先标歌的主歌、副歌、桥段时间；主歌用长镜头建立空间，副歌每 4 拍切一个记忆动作。</p>
+## 操作步骤
 
 <ol><li>先标歌的主歌、副歌、桥段时间。</li><li>主歌用长镜头建立空间。</li><li>副歌每 4 拍切一个记忆动作。</li></ol>
 
 ## 完整例子
 
-条件：综合样片与公开案例，不是单一客户项目。1 首 3 分钟歌，标 3 段边界：主歌 0:30–1:00、副歌 1:00–1:30、桥段 2:00–2:15；主歌用长镜头，副歌每 4 拍切 1 个记忆动作，节拍按 120 BPM 算。
+设定：综合样片与公开案例，不是单一客户项目。1 首 3 分钟歌，标 3 段边界：主歌 0:30–1:00、副歌 1:00–1:30、桥段 2:00–2:15；主歌用长镜头，副歌每 4 拍切 1 个记忆动作，节拍按 120 BPM 算。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -86,40 +78,14 @@ content_type: practical-guide
 
 最终决定：3 段边界有标记、主歌有 1 个长镜头、副歌有 1 个可重复动作，3 条都过才算结构成立；任一段靠字幕解释就重剪。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、3、3、0、30、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 画面不能解释歌词。歌词说“离开”，不代表必须拍一扇门 | 先标歌的主歌、副歌、桥段时间。 | 主歌用长镜头建立空间。 | 主歌、副歌、桥段的时间点标在时间线上。 |
-| 别把每句歌词都拍成插画；那是配图，不是 MV。 | 副歌每 4 拍切一个记忆动作。 | 只做到“主歌、副歌、桥段的时间点标在时间线上”的形式 | 主歌镜头明显更长，副歌切点更密。 |
-| MV 结构跟歌走：主歌给空间 | 把音乐导进时间线，先标段落边界，再放镜头 | 别把每句歌词都拍成插画；那是配图，不是 MV。 | 副歌有一个能重复的记忆动作，不靠歌词字幕。 |
-
-## 失败与修复
-
-<p>别把每句歌词都拍成插画；那是配图，不是 MV。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-music-video.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“主歌、副歌、桥段的时间点标在时间线上”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“主歌镜头明显更长，副歌切点更密”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把每句歌词都拍成插画；那是配图，不是 MV。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/music-video-structure-record.zh.md" download>下载MV 结构：歌是时间轴工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 主歌、副歌、桥段的时间点标在时间线上。</li><li><strong>2.</strong> 主歌镜头明显更长，副歌切点更密。</li><li><strong>3.</strong> 副歌有一个能重复的记忆动作，不靠歌词字幕。</li></ul>
 
 <ul><li>主歌、副歌、桥段的时间点标在时间线上。</li><li>主歌镜头明显更长，副歌切点更密。</li><li>副歌有一个能重复的记忆动作，不靠歌词字幕。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“先标歌的主歌、副歌、桥段时间”和“主歌用长镜头建立空间”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 7 分钟。</strong> MV 不是给歌配画面，是让三个视觉母题跟着音乐变奏。</p>
 ### 先听结构
@@ -136,8 +102,6 @@ content_type: practical-guide
 <ul><li>歌被拆成明确段落</li><li>每段只有一个情绪任务</li><li>有一个记忆点</li><li>三个视觉母题</li><li>副歌抬升同一母题</li><li>主歌和副歌景别不同</li><li>桥段允许安静</li><li>表演逐句对口型</li><li>插入镜头能独立成立</li><li>不逐句图解歌词</li></ul><p>MV 的记忆点不是最贵的镜头，是副歌响起时观众会想起的那个动作。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-400.webp 640w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-800.webp" alt="MV 结构：歌是时间轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：MV 结构：歌是时间轴。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -148,15 +112,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：MV 结构：歌是时间轴。 <span class="media-credit">摄影：Colin Smith · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [MV 模板：主歌、副歌、记忆点](https://formats.tvcn.org/article/music-video-template/)。
-
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-
-

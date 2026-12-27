@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-band-livehouse
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: indie band livehouse multicam"
 summary: "A teaching exercise, not a real gig record: three cameras, a 45-minute set and two audio recorders — balancing loud sound, low light, stage wides and close-ups."
@@ -47,7 +47,7 @@ Multicam is not about owning more angles but assigning each a distinct job: a lo
 
 ## Exercise setup and limits
 
-Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -86,9 +86,8 @@ Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting
 - [ ] Each song gives at least one usable singer close-up and stage wide.
 - [ ] Back up audio before packing cameras after the set.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -96,4 +95,3 @@ Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

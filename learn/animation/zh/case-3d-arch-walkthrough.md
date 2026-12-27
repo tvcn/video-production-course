@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/case-3d-arch-walkthrough-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：45 秒、24fps、3 段路径、材质 3 种。复算：45 秒 × 24fps = 1080 帧；每秒 2 米走完全程 90 米，入口 20 米、中庭 40 米、屋顶 30 米；单帧 128 采样，抽检 3 帧共 384 采样检查。复测：第 540 帧中庭宽度与平面图比对误差不超过 0.2 米。
+设定：45 秒、24fps、3 段路径、材质 3 种。复算：45 秒 × 24fps = 1080 帧；每秒 2 米走完全程 90 米，入口 20 米、中庭 40 米、屋顶 30 米；单帧 128 采样，抽检 3 帧共 384 采样检查。复测：第 540 帧中庭宽度与平面图比对误差不超过 0.2 米。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 45 秒 3D 建筑漫游中相机穿墙 | 收窄路径拐点半径并降低该段速度 | 逐帧预览拐点前后 12 帧无穿模 |
@@ -66,15 +66,11 @@ content_type: practical-guide
 | 渲染超过 3 天预算 | 把全局光照反弹从 4 次降到 2 次 | 抽 3 帧渲染耗时总和低于 4 小时 |
 
 ## 失败与修复
+
+下面逐条列出「案例拆解」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：地板反射像镜子；原因：粗糙度误设为 0；修复：把粗糙度调到 0.25 并重渲该段。
 - 症状：画面在屋顶过曝；原因：太阳强度按室内值未改；修复：把太阳强度降 2 档并用直方图复核。
 - 症状：路径终点晃动；原因：曲线端点未加缓入；修复：给末尾 24 帧加缓出并重渲。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“45 秒 3D 建筑漫游中相机穿墙”，优先动作是“收窄路径拐点半径并降低该段速度”，验证时看“逐帧预览拐点前后 12 帧无穿模”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：地板反射像镜子；原因：粗糙度误设为 0；修复：把粗糙度调到 0.25 并重渲该段。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“成片 45 秒、24fps、共 1080 帧”作为第一项，配合“把 45 秒路径分成入口 10 秒、中庭 20 秒、屋顶 15 秒，并在地图上画出 3 个关键机位。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 成片 45 秒、24fps、共 1080 帧
@@ -86,29 +82,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../case-2d-explainer-60s/">案例拆解：60 秒 2D 科普动画的 8 图层拆解</a> · <a href="../case-loop-game-asset/">案例拆解：8 帧循环游戏道具的 24fps 交付</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 成片 45 秒、1 台虚拟相机（确认方式：时间线核对 3 段路径） |
-| 设备与环境 | 把 45 秒路径分成入口 10 秒、中庭 20 秒、屋顶 15 秒 |
-| 观测结果 | 成片 45 秒、24fps、共 1080 帧 |
-| 失效条件 | 症状：地板反射像镜子；原因：粗糙度误设为 0；修复：把粗糙度调到 0.25 并重渲该段。 |
-
-<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp" alt="案例拆解：45 秒 3D 建筑漫游的单镜头路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：45 秒 3D 建筑漫游的单镜头路径。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-animation-today-s-dailyshoot-assignment-was-to-capture-som" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-400.webp 640w, /assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-800.webp" alt="案例拆解：45 秒 3D 建筑漫游的单镜头路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：45 秒 3D 建筑漫游的单镜头路径。 <span class="media-credit">摄影：cogdogblog · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《案例拆解：45 秒 3D 建筑漫游的单镜头路径》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="thumbnail-core">
   <img src="/images/diagrams/zh/thumbnail.svg" width="1280" height="720" alt="封面决策图：先确认主体和正片承诺，再按 1280×720 母版计算小样，检查 16:9、1:1、9:16 裁切，最后记录两秒辨识测试与发布规格。">
-  <figcaption>看左侧母版到 200 像素小样的比例，再看中间三种裁切是否保留主体；右侧测试只记录实际看到的内容，不把审美票当点击数据。图中为 TVCN 原创尺寸与决策示意，不是平台界面或测试截图。</figcaption>
+  <figcaption>看左侧母版到 200 像素小样的比例，再看中间三种裁切是否保留主体；右侧测试只记录实际看到的内容，不把审美票当点击数据。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-thumbnail-weak-core">
@@ -88,7 +88,7 @@ content_type: practical-guide
 
 <h2>完整例子：从 1280×720 母版到 200 像素小样</h2>
 
-条件：虚构手工修复短片，人物手部正在修一把椅子。母版 1280×720，主体边界 x=470–810、y=140–580，即 340×440 像素；封面文字“旧椅新生”64 像素字号，放在主体下方不压手。所有坐标是教学设定。
+设定：虚构手工修复短片，人物手部正在修一把椅子。母版 1280×720，主体边界 x=470–810、y=140–580，即 340×440 像素；封面文字“旧椅新生”64 像素字号，放在主体下方不压手。所有坐标是教学设定。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -145,7 +145,6 @@ content_type: practical-guide
 <p><a href="../../assets/templates/thumbnail-record.zh.md" download>下载封面设计与小样测试记录表（Markdown）</a></p>
 
 <h2>边界</h2>
-<ul>
 <li>200 像素宽、8% 参考边距和 3–5 个字都是本文的工作检查或设计起点，不是平台强制规范。</li>
 <li>16:9、1:1、9:16 只覆盖常见比例风险；发布位置当前要求、界面遮挡、压缩和可访问性仍需单独验收。</li>
 <li>本文未声称真实点击率、停留时长或观众测试结果。喜好、辨识与流量是不同指标，不能互相替代。</li>
@@ -168,28 +167,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [平台多版本交付：一版母版，多版安全区](https://post.tvcn.org/article/platform-deliverables/)，横向读 [时尚美妆结构：六个拍点](https://formats.tvcn.org/article/fashion-beauty-video-structure/)。
+## 参考与延伸阅读
 
-## 制作路线
-
-按下面 6 个阶段走完，就能把「封面缩到 200 像素，还认得出吗」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
-
-| 阶段 | 必读页 | 本阶段交出 |
-|---|---|---|
-| 任务边界 | [封面缩到 200 像素，还认得出吗](https://formats.tvcn.org/article/thumbnail/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [时尚美妆结构：六个拍点](https://formats.tvcn.org/article/fashion-beauty-video-structure/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/)——判断是否可生成，生成镜头逐镜标注。
-
-<h2>参考与延伸阅读</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、伤害与内容判断原则；不用于规定封面尺寸，也不证明本文的构图规则或测试方法能提高点击。</li>
-<li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube：社区准则</a> — 2026-11-28 访问。用于提醒发布前核对当前内容规则；不是缩略图设计规范，不能作为尺寸、流量或创意效果的依据。</li>
-</ul>
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、伤害与内容判断原则；不用于规定封面尺寸，也不证明本文的构图规则或测试方法能提高点击。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 访问。用于提醒发布前核对当前内容规则；不是缩略图设计规范，不能作为尺寸、流量或创意效果的依据。 按下面 6 个阶段走完，就能把「封面缩到 200 像素，还认得出吗」从想法做成可交付文件。按六个阶段推进「封面缩到 200 像素，还认得出吗」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。 | 阶段 | 必读页 | 本阶段交出 | |---|---|---|
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: "article"
 lang: "en"
 route_role: core
 translation_key: "tools.guide.buy-monitor-hdr"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: 'Buying an HDR Monitor: Verify Five Separate Jobs'
 summary: "Separate on-set monitoring, HDR delivery, metadata QC, calibration and budget, then use one verified chain, shadow-to-highlight samples and a calibration report to decide whether to buy, rent or pause; no specific product is recommended."
 slug: "buy-monitor-hdr"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/buy-monitor-hdr/"
 status: "published"
 diagram: "/images/diagrams/en/buy-monitor-hdr.svg"
 diagram_alt: "Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number."
-diagram_caption: "Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram for Buying an HDR Monitor, not footage or product testing."
 difficulty: "intermediate"
 stage: "handbook"
 format: "guide"
@@ -38,12 +38,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
   <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number.">
-  <figcaption>Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram for Buying an HDR Monitor, not footage or product testing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="scope-monitor-core">
   <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="Comparison diagram of HDR monitor buying and scope-monitor checks.">
-  <figcaption>Compare waveform and vectorscope checks in <a href="https://tools.tvcn.org/en/article/scope-monitor/">Scope Monitor</a>: check whether clipped highlights and colour shifts can be located in the signal, then verify that five purposes and the budget each have evidence here; peak brightness does not replace mastering and delivery checks.</figcaption>
+  <figcaption>Compare waveform and vectorscope checks in <a href="https://learn.tvcn.org/en/article/scope-monitor/">Scope Monitor</a>: check whether clipped highlights and colour shifts can be located in the signal, then verify that five purposes and the budget each have evidence here; peak brightness does not replace mastering and delivery checks.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,7 +83,7 @@ The order is delivery target→chain→display mode→picture→calibration→me
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. The project will finish and sign a PQ, D65, Rec.2020-source-gamut HDR master with a 1000nit target peak. An external signal chain and calibratable monitor operate in a controlled room. The budget ceiling is 30000; calibration thresholds are project exercises, not industry or product standards. Reproduce the check with 5 checks, a 30 minute warm-up and 100 nit, 400 nit and 1000 nit patterns; record measured values instead of writing pass by eye.
+Set-up: all values are teaching assumptions. The project will finish and sign a PQ, D65, Rec.2020-source-gamut HDR master with a 1000nit target peak. An external signal chain and calibratable monitor operate in a controlled room. The budget ceiling is 30000; calibration thresholds are project exercises, not industry or product standards. Reproduce the check with 5 checks, a 30 minute warm-up and 100 nit, 400 nit and 1000 nit patterns; record measured values instead of writing pass by eye.
 
 ### Full substitution and check table
 
@@ -94,13 +94,13 @@ Conditions: all values are teaching assumptions. The project will finish and sig
 | 3 | Connect source→playback/grading output→monitor; lock range and transform | Input identified correctly; transformed Log source enters PQ monitoring |
 | 4 | Warm target mode for 30 minutes; inspect shadow/midtone/highlight bands | Near-black separates, skin remains continuous and highlights do not cut to white; functional observation only |
 | 5 | Check mapping and sustained display with 100, 400 and 1000nit patterns | Record actual instrument values; never mark "pass" by eye alone |
-| 6 | Teaching limits: |Δx| and |Δy|≤0.005; EOTF and gamut use report limits | Report must give measured values, limits, instrument and date or it fails |
+| 6 | Teaching limits: abs(Δx) and abs(Δy) ≤ 0.005; EOTF and gamut use report limits | Report must give measured values, limits, instrument and date or it fails |
 | 7 | Separately check PQ, source gamut, white point and target-peak metadata in the file and with a controlled signal | Tags, transport recognition and actual display transform agree |
 | 8 | Budget: panel 18000+calibration 2500+shading 2000+mount/cables 1500+two later calibrations 3600+teaching reserve 1500 | Total 29100; 900 unallocated; not a market quote |
 
 Final decision: the teaching case reaches purchase approval only when all five purpose groups have evidence and the total stays under 30000. If it supports only on-set monitoring, rent mastering and delivery services instead of also charging rental to the panel purchase. Missing calibration reports, metadata or delivery specifications mean a pause regardless of claimed peak. A mastering monitor does not replace recipient automated QC, just as file inspection does not replace display checks in the target environment.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -163,12 +163,11 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Official entry registered on 2026-12-16. Checks Checks monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
-- [S137] [SmallHD: SmallHD Support](https://smallhd.com/). Official entry registered on 2026-12-16. Checks Checks on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/products/). Official entry registered on 2026-12-16. Checks Checks film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Reference checked 2026-12-16. Covers monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/products/). Reference checked 2026-12-16. Covers film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

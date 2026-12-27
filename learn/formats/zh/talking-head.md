@@ -46,22 +46,22 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="dialogue-core">
   <img src="/images/diagrams/zh/dialogue.svg" width="1280" height="720" alt="口播与对白写作第三件事策略的对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/dialogue/">对白写作</a>的“第三件事”策略：看单观点能否由一个可见动作而不是形容词承担，再回本页核删掉这句后信息是否还在；删句即失义就补证据，不靠口播硬说。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/dialogue/">对白写作</a>的“第三件事”策略：看单观点能否由一个可见动作而不是形容词承担，再回本页核删掉这句后信息是否还在；删句即失义就补证据，不靠口播硬说。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「口播：把60秒做成可验收的单观点视频」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「口播：把60秒做成可验收的单观点视频」从想法做成可交付文件。按六个阶段推进「口播」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [口播：把60秒做成可验收的单观点视频](https://formats.tvcn.org/article/talking-head/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [口播：把60秒做成可验收的单观点视频](https://learn.tvcn.org/article/talking-head/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [口播模板：一句话、三个例子、一个动作](https://learn.tvcn.org/article/talking-head-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -110,7 +110,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 
 以下按同一任务形态重写为假设演算：没有客户、预算、试看人数或完播数据。标题用于抑制旧内容再次注入；所有秒数都是设计预算，最终仍须由真实试读确认。
 
-条件：一位主讲人、一条60秒横版口播、一个已获授权的录屏、三张关键词卡；核心观点是“先删停顿，不要每两秒跳切”。不增加设备、演员或外景。
+设定：一位主讲人、一条60秒横版口播、一个已获授权的录屏、三张关键词卡；核心观点是“先删停顿，不要每两秒跳切”。不增加设备、演员或外景。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -122,10 +122,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 
 最终决定：采用C的结构，并以真实试读重新分配各块时长。若第一例子仍无法证明观点，应替换证据；若主讲人连续两遍依赖屏幕，应先改卡片或改提词方式，而不是增加机位。这里的完成标准是结构、声音和证据可检查，不是某条视频达到某个完播率。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 60、1、45、75、30、20 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -184,14 +181,10 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于提醒发布前核对平台规则；不是口播创作、试读或完播标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不是收音、构图或观众测试规范。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- 本页流程与60秒例子是方法示例，不是TVCN客户复盘；没有实拍、预算、样本量或效果数据。
 
 <!-- SOURCES_END -->
-

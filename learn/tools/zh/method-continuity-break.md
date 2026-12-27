@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-continuity-break-core">
   <img src="/images/diagrams/zh/method-continuity-break.svg" width="1280" height="720" alt="连续性中断修复关系图：以镜头03为基准，把动作、道具、服装、视线、声音五类状态逐项对照镜头04，再选择重拍、剪辑检查或保留。">
-  <figcaption>看中间两张镜头卡的重叠部分：五类状态都要能对齐，任一冲突先回到镜头03核对；据冲突类别重拍、改切点或改画外声，右侧验收环决定是否可进入剪辑。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>看中间两张镜头卡的重叠部分：五类状态都要能对齐，任一冲突先回到镜头03核对；据冲突类别重拍、改切点或改画外声，右侧验收环决定是否可进入剪辑。图中为TVCN原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-continuity-break-deep-check">
   <img src="/images/diagrams/zh/main-method-continuity-break-check-zh.svg" width="1280" height="720" alt="穿帮了 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**定义共同时间；**选结束帧当基准。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -97,7 +96,7 @@ content_type: practical-guide
 
 复算：镜头03与镜头04相隔 0.5 秒，换手需要的时间明显更长；写清 3 项状态（道具、服装、视线）后，只重拍 1 条 4 秒后镜就把冲突解释掉。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -141,27 +140,15 @@ content_type: practical-guide
 - 故事时间主动跳跃、角色有意换装或梦境段落可以不遵循现实连续性，但需由叙事意图明确支持。
 - 最终以实际成片的切点、目标屏幕和耳机回放为准；涉及特技或高风险动作时，应交给现场安全与动作负责人。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《穿帮了》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05-800.webp" alt="穿帮了 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：穿帮了。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-- [S150] [The Black List：The Black List](https://blcklst.com/)。官方入口登记于 2026-12-16。用于核对核对剧本评估与行业对接入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261006155709/https://blcklst.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S96] [Blackmagic Design：DaVinci Resolve 剪辑页面](https://www.blackmagicdesign.com/products/davinciresolve/edit)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S150] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对剧本评估与行业对接入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

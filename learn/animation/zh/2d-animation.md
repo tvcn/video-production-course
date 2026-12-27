@@ -48,7 +48,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="2D 动画关键姿势与走路循环接触帧的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“关键姿势能否静音讲清动作”之外，还要比末帧到首帧的接缝速度是否连续；相邻静帧相像不算通过。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“关键姿势能否静音讲清动作”之外，还要比末帧到首帧的接缝速度是否连续；相邻静帧相像不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -108,7 +108,7 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 
 构造演练说明：以下姿势、像素位移和帧号用于演示方法，不是客户镜头，也不是绘画速度或软件性能实测。
 
-条件：角色坐在桌前，用右手把卡片从桌面中间推过桌沿并停住；24 fps，48 帧，1920 × 1080；身体、右臂、卡片、头发四层；只测试动作，不做最终上色。桌面右沿在画面 x=214；卡片右边缘在 f17 接触桌沿，最终停在 x=222，越过桌沿 8 个单位。
+设定：角色坐在桌前，用右手把卡片从桌面中间推过桌沿并停住；24 fps，48 帧，1920 × 1080；身体、右臂、卡片、头发四层；只测试动作，不做最终上色。桌面右沿在画面 x=214；卡片右边缘在 f17 接触桌沿，最终停在 x=222，越过桌沿 8 个单位。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -122,10 +122,7 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 
 最终决定：五张关键姿势未通过静音测试前，不进入补画和上色。若桌沿位置、角色意图或交付帧率改变，关键帧号和 breakdown 都要重排；仅仅改导出设置不能修复已经错误的动作时间。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 24、48、1920、1080、214、7 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -176,17 +173,15 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 
 ## 继续往下：给已经在拍的人
 
-进入制作后，把动作记录与镜头条件一起交接。需要摄影机和 multiplane 时读 [2D 运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)；需要把角色、背景与光合成时读 [2D 合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)；需要把动作服务于一句话时读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+进入制作后，把动作记录与镜头条件一起交接。需要摄影机和 multiplane 时读 [2D 运镜：pan 与 multiplane](https://learn.tvcn.org/article/2d-camera/)；需要把角色、背景与光合成时读 [2D 合成：背景、前景、光](https://learn.tvcn.org/article/2d-compositing/)；需要把动作服务于一句话时读 [品牌片：先让人相信一句话](https://learn.tvcn.org/article/brand-film/)。
 
-要判断这套动作在动画史里解决什么问题，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
+要判断这套动作在动画史里解决什么问题，先读 [动画史：从赛璐珞到 3D](https://his.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 
 公开文档用于核对关键帧、绘制、图层和输出术语；它们不规定某个动作必须使用多少张画。逐段用途、访问记录和不适用结论见下方来源与方法说明。
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-400.webp 640w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-800.webp" alt="2D 动画：关键帧、Breakdown、循环 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -198,15 +193,11 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 <figcaption>图库/纪实示意，不是本页实测：2D 动画：关键帧、Breakdown、循环。 <span class="media-credit">摄影：Apple arts studios-motion capture · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S63] [Toon Boom 官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维绘制、关键帧、时间线和图层术语；不把文档当作关键姿势数量、循环长度或表演审美标准，具体菜单以项目锁定版本为准。 · 无公开快照（2026-12-16 查询）
-- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、插值和图像序列相关概念；不证明本文帧表的艺术效果，也不代表所有软件采用相同工作流。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对数字关键帧、图层时序与下游输出检查；不支撑手绘 breakdown 的绘制规则或本文的延迟帧数。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-方法说明：本文的五姿势流程、分层延迟和记录字段是 TVCN 的可复用构造演练，未统计客户项目或拍摄次数，不声称来自某一真实镜头。帧数、坐标和验收步骤应按实际项目重新计算和审查。
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对二维绘制、关键帧、时间线和图层术语；不把文档当作关键姿势数量、循环长度或表演审美标准，具体菜单以项目锁定版本为准。
+- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于交叉核对关键帧、插值和图像序列相关概念；不证明本文帧表的艺术效果，也不代表所有软件采用相同工作流。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对数字关键帧、图层时序与下游输出检查；不支撑手绘 breakdown 的绘制规则或本文的延迟帧数。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

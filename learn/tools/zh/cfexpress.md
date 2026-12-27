@@ -41,49 +41,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="camera-choice-core">
   <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="CFexpress 卡：速度与发热与相机怎么选：先看约束，不看品牌的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“CFexpress 卡先看持续写入和发热，不看峰值”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“CFexpress 卡先看持续写入和发热，不看峰值”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## 先看结论
 
-任务：用一次最高码率连录、一次到 SSD 的持续写入测量，分别判断这张卡会不会中途掉速、机身能不能吃下它的速度，再决定要不要为更高规格付钱。
+<p><strong>先对齐机身写入上限，再测持续写入和发热，最后按双备份算容量。厂商标的峰值只在几秒内成立，长镜头靠的是持续写入；卡速超过机身写入上限时，多付的钱不会变成画质。三项里任何一项不达标，就换卡或降码率，不要用「广告写能录多久」覆盖它。</strong></p>
+<p>用一次最高码率连录、一次到 SSD 的持续写入测量，分别判断这张卡会不会中途掉速、机身能不能吃下它的速度，再决定要不要为更高规格付钱。</p>
 
-结论：先对齐机身写入上限，再测持续写入和发热，最后按双备份算容量。厂商标的峰值只在几秒内成立，长镜头靠的是持续写入；卡速超过机身写入上限时，多付的钱不会变成画质。三项里任何一项不达标，就换卡或降码率，不要用「广告写能录多久」覆盖它。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>卡再快也受限于机身写入上限；先查机身再选卡</li><li>短片、低码率照片看不出热降速，长条才会暴露</li><li>卡没掉速但读卡器掉盘，问题在读卡器不在卡</li><li>本页不覆盖具体型号的价格、固件兼容与个体品控</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 机身支持 CFexpress 且目标码率明确 | 机身官方规格与所选录制格式/码率 | 卡再快也受限于机身写入上限；先查机身再选卡 |
-| 最长单条时长与连续录制密度 | 这一场最长镜头多久、连录条数 | 短片、低码率照片看不出热降速，长条才会暴露 |
-| 读卡器与拷贝链路的散热 | 读卡器是否带散热、连续拷多张卡 | 卡没掉速但读卡器掉盘，问题在读卡器不在卡 |
-| 来源边界 | 文末经验说明 | 本页不覆盖具体型号的价格、固件兼容与个体品控 |
+## 操作步骤
 
-## 怎么做
-
-三步分开测，每步留下记录，不要同时改卡和码率。
-
-**第一步：对齐机身写入上限**
-
-1. 查机身官方规格，确认目标格式的实际码率，以及支持哪一代 CFexpress（A/B/C 型别混用）。
-2. 若卡的持续写入明显高于机身写入上限，多出的速度用不上——按上限选卡，不按峰值数字选。
-
-**第二步：测持续写入与发热**
-
-3. 用目标格式的最高码率连录 10 分钟，中途记录是否停录，并摸卡温。
-4. 拷贝到 SSD，看持续写入曲线有没有随卡温升高而明显掉速。
-5. 中途停录或掉速：先换一张卡复测，仍掉速再降码率——一次只改一个变量。
-
-**第三步：按双备份算容量**
-
-6. 按一天实际拍摄量和双卡备份算需要几张卡，不按广告的「可录时长」算。
-7. 记下这张卡在这一机身上的可用边界（最高码率 × 可连录时长），作为下一场的选型依据。
+<ol><li>查机身官方规格，确认目标格式的实际码率，以及支持哪一代 CFexpress（A/B/C 型别混用）。</li><li>若卡的持续写入明显高于机身写入上限，多出的速度用不上——按上限选卡，不按峰值数字选。</li><li>用目标格式的最高码率连录 10 分钟，中途记录是否停录，并摸卡温。</li><li>拷贝到 SSD，看持续写入曲线有没有随卡温升高而明显掉速。</li><li>中途停录或掉速：先换一张卡复测，仍掉速再降码率——一次只改一个变量。</li><li>按一天实际拍摄量和双卡备份算需要几张卡，不按广告的「可录时长」算。</li><li>记下这张卡在这一机身上的可用边界（最高码率 × 可连录时长），作为下一场的选型依据。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测。用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；按 2 份备份算卡数。
+设定：TVCN 编写的复合演练，不是客户案例或实测。用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；按 2 份备份算卡数。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -97,18 +74,6 @@ content_type: practical-guide
 失败对照：第 2 步若连录 10 分钟中途停录，换 1 张持续写入达标的卡，在同 1 码率下重录 10 分钟复验，不要按广告时长选卡。
 
 最终决定：保留连录 10 分钟不停、拷卡 0 处掉速、容量够 2 份备份的最低成本卡；更高规格只在确实能录更长时才买。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、10、1、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 高码率连录中途停，卡明显发烫 | 换持续写入达标、散热更好的卡 | 降低录制码率或帧率 | 同码率重录 10 分钟不中断 |
-| 卡没停录，但拷到 SSD 时掉速或掉盘 | 换带散热的读卡器，分张拷 | 让卡冷却后再拷 | 连续拷多张卡不再掉盘 |
-| 卡标称速度远高于机身写入上限 | 按机身上限选更便宜的卡 | 把预算放到容量或第二张卡 | 同码率下两卡录出的文件无差异 |
-| 只拍低码率照片或短视频 | 不买最高规格卡 | 优先容量与可靠性 | 一天素材量加双备份算出的卡数够用 |
 
 ## 失败与修复
 
@@ -129,11 +94,7 @@ content_type: practical-guide
 
 ## 验收
 
-- [ ] 目标格式最高码率连录 10 分钟不中断，卡温有记录
-- [ ] 拷入 SSD 的持续写入曲线没有明显掉速
-- [ ] 确认卡速与机身写入上限匹配，没有为用不上的速度付钱
-- [ ] 按一天素材量与双备份算出卡数，而非广告时长
-- [ ] 换卡/降码率等修复动作都有前后对比
+<ul><li>目标格式最高码率连录 10 分钟不中断，卡温有记录</li><li>拷入 SSD 的持续写入曲线没有明显掉速</li><li>确认卡速与机身写入上限匹配，没有为用不上的速度付钱</li><li>按一天素材量与双备份算出卡数，而非广告时长</li><li>换卡/降码率等修复动作都有前后对比</li></ul>
 
 ## 可复用产出
 
@@ -143,27 +104,20 @@ content_type: practical-guide
 
 ## 边界
 
-- 本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。
 - 不含具体型号的价格、保修、卡型/固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。
 - 峰值、持续写入、发热是三类独立问题，本页分别测试，不把其中一项的结论套用到另一项。
 - 机身、码率与团队习惯会改变临界值；最终以目标项目上的回放和交付标准验收。
-
-
 
 <figure class="article-photo" data-media-id="photo-tools-will-thomas-photographer-on-location-in-western-nort" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-400.webp 640w, /assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-800.webp" alt="CFexpress 卡：速度与发热 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：CFexpress 卡：速度与发热。 <span class="media-credit">摄影：WillThomas · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S131] [B&H：B&H Explora](https://www.bhphotovideo.com/explora)。官方入口登记于 2026-12-16。用于核对核对摄影器材选购与技术入门文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。参考资料核对日期：2026-12-16。用于核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S131] [B&H：B&H Explora](https://www.bhphotovideo.com/explora)。参考资料核对日期：2026-12-16。用于核对摄影器材选购与技术入门文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
 
 <!-- SOURCES_END -->
-

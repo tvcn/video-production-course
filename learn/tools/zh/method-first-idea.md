@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-first-idea-core">
   <img src="/images/diagrams/zh/method-first-idea.svg" width="1280" height="720" alt="首个想法收束图：模糊念头经过具体对象、可见障碍和状态改变动作三道筛选，形成一句目标，再进入交代、受阻、改变三镜测试。">
-  <figcaption>看上方从模糊念头到一句目标的箭头：每个筛选都要删掉抽象词，保留下能拍的对象、障碍和动作；下方三镜必须改变同一对象的状态。据此重写原句，不继续增加概念。图中为 TVCN 原创教学示意，不是观众测试。</figcaption>
+  <figcaption>看上方从模糊念头到一句目标的箭头：每个筛选都要删掉抽象词，保留下能拍的对象、障碍和动作；下方三镜必须改变同一对象的状态。据此重写原句，不继续增加概念。图中为TVCN原创教学示意，不是观众测试。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-first-idea-deep-check">
   <img src="/images/diagrams/zh/main-method-first-idea-check-zh.svg" width="1280" height="720" alt="只有一个模糊想法 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**原样写下念头；**指定主体与时刻。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -96,10 +95,7 @@ content_type: practical-guide
 
 本例的“不再滴水”只证明状态变化，不证明布已经干燥，也不证明观众会被感动。若窗不能安全打开，就把障碍改成“室内无风”，动作改成“用扇子让布离开椅背”；若三镜需要解释才懂，就继续删词，不加旁白。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -143,27 +139,15 @@ content_type: practical-guide
 - 人物、蓝布、雨云和“不再滴水”都是虚构教学设定，没有天气、干燥速度或观众效果实测。
 - 最终以目标设备回放和项目创作意图为准；需要专业表演、复杂特效或许可时，进入相应制作流程。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《只有一个模糊想法》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-wow-video-production-work-experience-student-london" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-400.webp 640w, /assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp" alt="只有一个模糊想法 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：只有一个模糊想法。 <span class="media-credit">摄影：WOW Video Production · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S97] [Sundance Institute：剧情片项目](https://www.sundance.org/programs/feature-film)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [No Film School：电影人如何自我推广](https://nofilmschool.com/how-to-market-yourself)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: main.tool.tool-card-accessibility
-translation_status: reviewed
+translation_status: ai_edited
 title: Accessibility Check Kit
 summary: 'Accessibility check: captions, contrast, audio description, loudness, flicker;
-  one by one before delivery.'
+ one by one before delivery.'
 slug: tool-card-accessibility
 aliases:
 - tool-card-accessibility
@@ -17,7 +17,7 @@ canonical_path: /en/article/tool-card-accessibility/
 status: published
 diagram: /images/diagrams/en/tool-card-accessibility.svg
 diagram_alt: 'Decision map for Accessibility Check Kit: minimum, working and insured tiers, then same-condition acceptance.'
-diagram_caption: 'Read from Minimum on the left: treat an accurate caption file, readable caption styling, text for essential information as the delivery floor, add SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages for working conditions, and use multilingual captions, described audio mix, flash testing, tests with real users for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'This figure maps Accessibility Check Kit in order — Write Minimum as three condition rows: material, environment and acceptance; then Run only the minimum tier for 20 minutes. Do not add Working yet.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,45 +31,32 @@ related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.his
 source_kind: experience
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>Accessibility check: captions, contrast, audio description, loudness, flicker; one by one before delivery. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="tool-card-accessibility-core">
-  <img src="/images/diagrams/en/tool-card-accessibility.svg" width="1280" height="720" alt="Decision map for Accessibility Check Kit: minimum, working and insured tiers, then same-condition acceptance.">
-  <figcaption>Read from Minimum on the left: treat an accurate caption file, readable caption styling, text for essential information as the delivery floor, add SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages for working conditions, and use multilingual captions, described audio mix, flash testing, tests with real users for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/tool-card-accessibility.svg" width="1280" height="720" alt="Decision map for Accessibility Check Kit: minimum, working and insured tiers, then same-condition acceptance.">
+ <figcaption>This figure maps Accessibility Check Kit in order — Write Minimum as three condition rows: material, environment and acceptance; then Run only the minimum tier for 20 minutes. Do not add Working yet.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-tool-card-accessibility-deep-check">
-  <img src="/images/diagrams/en/main-tool-card-accessibility-check-en.svg" width="1280" height="720" alt="Accessibility Check Kit three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write Minimum as three condition rows; Run only the minimum tier for 20 minutes. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-tool-card-accessibility-check-en.svg" width="1280" height="720" alt="Accessibility Check Kit three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task: in one 20-minute check, turn Accessibility Check Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
+<p><strong>pass captions, contrast and flashing checks first; add audio description and item-by-item ticks for the platform; bring in real-user testing only for high-risk or external delivery and record every failure.</strong></p>
+<p>in one 20-minute check, turn Accessibility Check Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
-Conclusion: pass captions, contrast and flashing checks first; add audio description and item-by-item ticks for the platform; bring in real-user testing only for high-risk or external delivery and record every failure.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Minimum | On-site sheet, material or equipment list | Do not check captions only; failed contrast and flashing make the picture unwatchable |
-| Working | Project spec, delivery platform requirement | Unedited auto-captions, description that only narrates the image, and contrast judged by eye do not count. Accessibility is a delivery spec, not a favor |
-| Insured | Risk level, client or platform terms | The delivery checklist was not ticked item by item |
-| Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
-| Time and equipment | Call sheet, equipment list or project version | Changing several things at once prevents attribution |
+<ul><li>Do not check captions only; failed contrast and flashing make the picture unwatchable</li><li>Unedited auto-captions, description that only narrates the image, and contrast judged by eye do not count. Accessibility is a delivery spec, not a favor</li><li>The delivery checklist was not ticked item by item</li></ul>
 
 ## How to do it
 
-1. Write Minimum as three condition rows: material, environment and acceptance.
-2. Run only the minimum tier for 20 minutes. Do not add Working yet.
-3. Add Working by ticking SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages item by item and logging every failure.
-4. Decide on Insured by risk: high-risk or external delivery must check multilingual captions, described audio mix, flash testing, tests with real users.
-5. Change one variable per round; archive failed and successful versions together.
-6. Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.
+<ol><li>Write Minimum as three condition rows: material, environment and acceptance.</li><li>Run only the minimum tier for 20 minutes. Do not add Working yet.</li><li>Add Working by ticking SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages item by item and logging every failure.</li><li>Decide on Insured by risk: high-risk or external delivery must check multilingual captions, described audio mix, flash testing, tests with real users.</li><li>Change one variable per round; archive failed and successful versions together.</li><li>Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.</li></ol>
 
 ## Worked example
 
@@ -79,18 +66,6 @@ Conclusion: pass captions, contrast and flashing checks first; add audio descrip
 | 2 | Make baseline A using only the minimum tier | Continue only when every minimum item passes |
 | 3 | Make candidate B by adding SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages | The two versions differ in one variable |
 | 4 | Check multilingual captions, described audio mix, flash testing, tests with real users when risk is high | Keep the change if every item can be ticked; otherwise revert |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Captions were delivered but contrast and flashing fail in the player | Tick all five Minimum items and measure text contrast with a tool | Return to the basic sheet and repair captions and contrast first | No blank boxes in the five-item sheet; flash check has a saved capture |
-| Auto-captions went out uncorrected and key sounds have no text | Use a corrected caption file that names speakers and key sounds | Compare a 30-second clip against a manual transcript | A sampled clip names the speaker and describes the sound |
-| The delivery record says "checked" with no failed item | Log failed items for captions, contrast, description and loudness in Working tier | Retest the failed item on a second device | Each failed item carries a time and a device name |
-| Two people tick the same sheet differently | Record the test file, device model and platform version with the sheet | Cross-check the same material once more | Both tick sheets agree item by item, with notes on differences |
 
 ## Failure and fix
 
@@ -115,33 +90,12 @@ Conclusion: pass captions, contrast and flashing checks first; add audio descrip
 
 ## Boundaries
 
-- This page only covers "Accessibility Check Kit"; it does not replace AI Workflow Kit, Audio Starter Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
-<aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Write Minimum as three condition rows: material |
-| Observed result | Captions name speakers and key sounds at a compliant rate |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-main-behind-the-scenes-of-the-invisible-class-documen" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-800.webp" alt="Licensed stock context photo related to Accessibility Check Kit (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Accessibility Check Kit. <span class="media-credit">Photo: Joshua Hayes · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
+<aside class="regional-note"><p><strong>For US, UK and EU readers</strong></p><p>Mainland-China examples remain on this page about Accessibility Check Kit because they are part of the method; adapt them to the market you work in. Read platform names as reference points, not the only options: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are given as-is without conversion. Before signing or invoicing anything connected with Accessibility Check Kit, check local contract, tax, insurance and consent rules with advisers in that jurisdiction.</p></aside>
 
 <!-- SOURCES_START -->
-Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [QC: Black Frames, Frozen Frames, Dead Audio](https://post.tvcn.org/en/article/qc/) downstream and [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) sideways.
-
-## Experience note
-
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Accessibility Check Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note: "Accessibility Check Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

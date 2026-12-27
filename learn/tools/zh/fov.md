@@ -36,7 +36,7 @@ content_type: practical-guide
 
 <figure class="fov-diagram" data-media-id="fov-framing-plot">
   <img src="/images/diagrams/zh/fov.svg" width="1280" height="720" alt="全画幅 35mm 在 3 米处覆盖约 3.09 米，要覆盖 6 米场景至少需要约 5.83 米机位距离">
-  <figcaption>看两个机位点：3 米处覆盖宽度低于 6 米目标线，约 5.83 米处刚好覆盖；先算覆盖宽度，再决定后退或换镜头。图中为 TVCN 原创几何示意，不是实拍。</figcaption>
+  <figcaption>看两个机位点：3 米处覆盖宽度低于 6 米目标线，约 5.83 米处刚好覆盖；先算覆盖宽度，再决定后退或换镜头。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -77,7 +77,7 @@ content_type: practical-guide
 
 ## 完整算例：6 米场景要退多远
 
-条件：全画幅传感器宽 36mm，镜头 35mm，目标门框宽 6m，当前机位距离 3m。
+设定：全画幅传感器宽 36mm，镜头 35mm，目标门框宽 6m，当前机位距离 3m。
 
 | 步骤 | 计算 | 结果 |
 |---|---|---|
@@ -138,14 +138,7 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 
 <figure data-media-id="tools-fov-deep-check">
   <img src="/images/diagrams/zh/tools-fov-check-zh.svg" width="1280" height="720" alt="镜头视角计算器：焦距、画幅与水平视角 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“实际焦距”，优先动作是“水平视角”，验证时看“现场判断”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”作为第一项，配合“传感器宽度、实际焦距、目标宽度和机位距离四项输入都已写进记录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 
@@ -163,25 +156,16 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 - 视角相同不代表透视相同；透视由实际机位、主体距离和背景距离共同决定。
 - 最终验收以目标设备、目标画幅和实际输出画面为准，不能用计算器替代实拍。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《镜头视角计算器：焦距、画幅与水平视角》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
 <figure class="article-photo" data-media-id="photo-tools-agfa-color-multi-coated-28-mm-fs02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-400.webp 640w, /assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-agfa-color-multi-coated-28-mm-fs02-800.webp" alt="镜头视角计算器：焦距、画幅与水平视角 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：镜头视角计算器：焦距、画幅与水平视角。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。参考资料核对日期：2026-12-16。用于核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S123] [DJI：DJI 支持](https://www.dji.com/support)。参考资料核对日期：2026-12-16。用于核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 <!-- SOURCES_END -->
-

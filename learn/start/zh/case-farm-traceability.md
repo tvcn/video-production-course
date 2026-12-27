@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-farm-traceability
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：农产品溯源片（3 个产地 1 天）"
 summary: "教学演练，非真实企业宣传：3 个产地、1 天拍摄、5 个采访问题，练习在转场和天气压力下把溯源讲成可核对的流程，而不是口号。"
@@ -87,9 +87,8 @@ source_kind: sourced
 - [ ] 认证与检测说法均有真实文件，演练虚构已标注。
 - [ ] 转场前完成素材备份，前后景别衔接可用。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -97,4 +96,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

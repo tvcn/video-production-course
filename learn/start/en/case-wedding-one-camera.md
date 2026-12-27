@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-wedding-one-camera
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Teaching exercise: community wedding short documentary (one camera)"
 summary: "A teaching exercise, not a real client case: plan a 4-minute community wedding film with one camera, three hours and twelve shots — practising shot priority, back-up audio and backlight focus."
@@ -47,7 +47,7 @@ One camera does not mean filming a little of everything. Compress twelve shots i
 
 ## Exercise setup and limits
 
-This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example: This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
 
 ## Steps
 
@@ -85,9 +85,8 @@ This is a clearly labelled teaching exercise: zero extra equipment budget, one o
 - [ ] Before each protected beat, confirm focus lock and remaining battery.
 - [ ] Watch the export on both phone and computer; check vow audio never drops.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
@@ -95,4 +94,3 @@ This is a clearly labelled teaching exercise: zero extra equipment budget, one o
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.
 
 <!-- SOURCES_END -->
-

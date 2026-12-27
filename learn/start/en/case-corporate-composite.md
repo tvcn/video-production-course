@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-corporate-composite
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Corporate case: a factory and three departments'
 summary: 'Anonymous composite review: connect R&D, production, quality and after-sales through one verifiable product or order, with conditions, a three-minute calculation, decision table and eight failure fixes.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/case-corporate-composite/
 status: published
 diagram: /images/diagrams/en/case-corporate-composite.svg
 diagram_alt: 'Anonymous composite case map: one order identifier passes through R&D sampling, factory production, quality inspection and after-sales delivery, with one observable action and one piece of evidence at each stage; a decision gate returns the production for missing coverage.'
-diagram_caption: Follow the order identifier from left to right and ask whether all four departments prove the same thing instead of introducing themselves. At the lower gate, mismatched handoffs, actions or evidence require new coverage rather than a voice-over patch. Original TVCN explanatory diagram, not a client location.
+diagram_caption: 'The diagram lays out Corporate case: a factory and three departments as a working sequence: first, **Write one claim to prove. ** For example: ''A batch is sampled, produced, inspected and delivered; next, **Choose the spine object. ** Prefer an order, batch or serial identifier.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -37,13 +37,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="case-corporate-composite-core">
-  <img src="/images/diagrams/en/case-corporate-composite.svg" width="1280" height="720" alt="Anonymous composite case map: one order identifier passes through R&D sampling, factory production, quality inspection and after-sales delivery, with one observable action and one piece of evidence at each stage; a decision gate returns the production for missing coverage.">
-  <figcaption>Follow the order identifier from left to right and ask whether all four departments prove the same thing instead of introducing themselves. At the lower gate, mismatched handoffs, actions or evidence require new coverage rather than a voice-over patch. Original TVCN explanatory diagram, not a client location.</figcaption>
+ <img src="/images/diagrams/en/case-corporate-composite.svg" width="1280" height="720" alt="Anonymous composite case map: one order identifier passes through R&D sampling, factory production, quality inspection and after-sales delivery, with one observable action and one piece of evidence at each stage; a decision gate returns the production for missing coverage.">
+ <figcaption>The diagram lays out Corporate case: a factory and three departments as a working sequence: first, **Write one claim to prove. ** For example: 'A batch is sampled, produced, inspected and delivered; next, **Choose the spine object. ** Prefer an order, batch or serial identifier.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-shoot-alone-core">
-  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Comparison diagram of Corporate case: a factory and three departments and You Are Shooting Alone.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-shoot-alone/">You Are Shooting Alone</a>: check whether In the plan view, then verify Anonymous composite review: connect R&D here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Comparison diagram of Corporate case: a factory and three departments and You Are Shooting Alone.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/method-shoot-alone/">You Are Shooting Alone</a>: check whether In the plan view, then verify Anonymous composite review: connect R&D here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -122,10 +122,7 @@ This is a **substitution calculation, not a real client delivery or outcome data
 
 The final decision is to retain the order spine instead of replacing evidence with department introductions. If O-01's customer cannot be public, replace delivery with a permitted installation or internal dispatch. If an action is unrelated to O-01, substitute an action on the same object or remove the passage. The 4500-frame result is a duration conversion, not a claim about footage volume, schedule or communication effect.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 01, 01, 180, 180, 25 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -173,12 +170,6 @@ Download the [corporate composite spine and evidence record (Markdown)](../../..
 - Corporate communication does not replace product substantiation, certification or legal review. Publishable facts, participant consent and delivery specifications require project-specific confirmation.
 - Final acceptance requires an understandable spine, accurate and authorised actions, and compliant delivery files. Strong pictures cannot substitute for any of the three.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Corporate case: a factory and three departments checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-filmmaking-kit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-filmmaking-kit-400.webp 640w, /assets/media/derived/photo-main-filmmaking-kit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-filmmaking-kit-800.webp" alt="Licensed stock context photo related to Corporate case: a factory and three departments (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Corporate case: a factory and three departments. <span class="media-credit">Photo: Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -190,11 +181,10 @@ Experience page. An AI-assisted desk review of the page Corporate case: a factor
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

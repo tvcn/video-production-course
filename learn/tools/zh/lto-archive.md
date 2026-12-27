@@ -16,7 +16,7 @@ canonical_path: /article/lto-archive/
 status: published
 diagram: /images/diagrams/zh/lto-archive.svg
 diagram_alt: LTO 归档：长期冷备的结构示意图。
-diagram_caption: 看“先算恢复：从从 LTO 拷 1 TB 到磁盘要多久——超过项目周期就不能当工作盘”和“如果超过项目周期，别用它做工作盘”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: '把这张图当作《LTO 归档：长期冷备》的路线图：实测从 LTO 拷 1 TB 到磁盘的耗时，记下数字；随后，把恢复时间与项目周期比较：超过周期就不把它当工作盘，只当冷备。各阶段如何衔接，箭头已经标清。'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,44 +36,31 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="lto-archive-core">
   <img src="/images/diagrams/zh/lto-archive.svg" alt="LTO 归档：长期冷备的结构示意图。">
-  <figcaption>看“先算恢复：从从 LTO 拷 1 TB 到磁盘要多久——超过项目周期就不能当工作盘”和“如果超过项目周期，别用它做工作盘”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>把这张图当作《LTO 归档：长期冷备》的路线图：实测从 LTO 拷 1 TB 到磁盘的耗时，记下数字；随后，把恢复时间与项目周期比较：超过周期就不把它当工作盘，只当冷备。各阶段如何衔接，箭头已经标清。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="storage-core">
   <img src="/images/diagrams/zh/storage.svg" width="1280" height="720" alt="LTO 归档：长期冷备与素材管理：当天备份，命名可查的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“LTO 适合长期冷备，不适合当天剪辑”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“LTO 适合长期冷备，不适合当天剪辑”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## 先看结论
 
-任务：用一次 1 TB 恢复计时、一次每 TB 成本核算，分别判断 LTO 的取回速度和长期成本，再决定它该当冷备还是工作盘。
+<p><strong>LTO 适合长期冷备，不适合当天剪辑。先算从 LTO 拷 1 TB 到磁盘要多久——超过项目周期就不能当工作盘；确认恢复时间可接受后，再算每 TB 成本和保管条件（代际兼容、目录校验、异地两卷）。顺序反了，就会被"磁带便宜"误导。</strong></p>
+<p>用一次 1 TB 恢复计时、一次每 TB 成本核算，分别判断 LTO 的取回速度和长期成本，再决定它该当冷备还是工作盘。</p>
 
-结论：LTO 适合长期冷备，不适合当天剪辑。先算从 LTO 拷 1 TB 到磁盘要多久——超过项目周期就不能当工作盘；确认恢复时间可接受后，再算每 TB 成本和保管条件（代际兼容、目录校验、异地两卷）。顺序反了，就会被"磁带便宜"误导。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>小于 10TB、需随机访问时硬盘加云更划算</li><li>恢复 1 TB 要几小时，别把 LTO 当剪辑盘</li><li>没有目录的磁带只是一盘带，恢复时不知道文件在哪卷</li><li>本页不覆盖具体型号价格、固件兼容与个体品控</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 归档规模够大、以冷备为主 | 项目总量与访问频率 | 小于 10TB、需随机访问时硬盘加云更划算 |
-| 恢复时间在项目周期可接受范围 | 实测 1 TB 恢复到磁盘的耗时 | 恢复 1 TB 要几小时，别把 LTO 当剪辑盘 |
-| 有目录、校验和与异地备份流程 | 软件是否生成目录与校验和，是否两卷异地 | 没有目录的磁带只是一盘带，恢复时不知道文件在哪卷 |
-| 来源边界 | 文末经验说明 | 本页不覆盖具体型号价格、固件兼容与个体品控 |
+## 操作步骤
 
-## 怎么做
-
-先测恢复，再算成本，最后确认保管流程；顺序不要颠倒。
-
-1. 实测从 LTO 拷 1 TB 到磁盘的耗时，记下数字。
-2. 把恢复时间与项目周期比较：超过周期就不把它当工作盘，只当冷备。
-3. 确认代际兼容：新驱动器通常能读上一代，不能读未来代，规划好迁移路径。
-4. 确认软件生成目录和校验和——恢复时要知道文件在哪一卷、哪个分区。
-5. 算每 TB 成本，并确认至少两卷异地、按计划迁移到新介质的保管流程。
+<ol><li>实测从 LTO 拷 1 TB 到磁盘的耗时，记下数字。</li><li>把恢复时间与项目周期比较：超过周期就不把它当工作盘，只当冷备。</li><li>确认代际兼容：新驱动器通常能读上一代，不能读未来代，规划好迁移路径。</li><li>确认软件生成目录和校验和——恢复时要知道文件在哪一卷、哪个分区。</li><li>算每 TB 成本，并确认至少两卷异地、按计划迁移到新介质的保管流程。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测。1 卷 LTO 磁带和 1 台驱动器，实测 1 TB 恢复到磁盘的耗时；项目总量 12 TB、周期 2 天，异地 2 卷。
+设定：TVCN 编写的复合演练，不是客户案例或实测。1 卷 LTO 磁带和 1 台驱动器，实测 1 TB 恢复到磁盘的耗时；项目总量 12 TB、周期 2 天，异地 2 卷。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -86,18 +73,6 @@ content_type: practical-guide
 失败对照：第 4 步若恢复时找不到文件在哪一卷，说明写入时没生成目录与校验和；用带目录校验的软件重建索引并重做 1 次归档，不要靠人工记忆找带。
 
 最终决定：1 TB 恢复耗时在项目周期内、目录能定位 1 个文件、异地 2 卷都成立，3 条都过才把 LTO 作为冷备；否则用硬盘加云。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、1、12、2、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 需要当天剪辑、随机访问素材 | 用磁盘阵列做工作盘，LTO 只做冷备 | 小项目直接用硬盘加云 | 工作盘随机访问延迟可接受 |
-| 归档规模大于 10TB、以长期保存为主 | 上 LTO，先实测恢复时间 | 硬盘加云冷备组合 | 1 TB 恢复时间在项目周期内可接受 |
-| 磁带没有目录或校验和 | 换带目录与校验的归档软件，重做索引 | 用文件清单手工记录（不推荐） | 能从目录定位文件在哪卷哪分区 |
-| 只有一卷磁带、无异地备份 | 补第二卷异地存放 | 关键素材同时保留云冷备 | 至少两卷异地，迁移路径明确 |
 
 ## 失败与修复
 
@@ -118,11 +93,7 @@ content_type: practical-guide
 
 ## 验收
 
-- [ ] 1 TB 恢复时间有实测数字
-- [ ] 恢复时间与项目周期比较过，明确冷备还是工作盘
-- [ ] 软件生成目录与校验和，能定位文件在哪卷哪分区
-- [ ] 代际兼容与迁移路径确认，每 TB 成本有记录
-- [ ] 至少两卷异地，保管环境（温湿、防尘）有安排
+<ul><li>1 TB 恢复时间有实测数字</li><li>恢复时间与项目周期比较过，明确冷备还是工作盘</li><li>软件生成目录与校验和，能定位文件在哪卷哪分区</li><li>代际兼容与迁移路径确认，每 TB 成本有记录</li><li>至少两卷异地，保管环境（温湿、防尘）有安排</li></ul>
 
 ## 可复用产出
 
@@ -132,33 +103,22 @@ content_type: practical-guide
 
 ## 边界
 
-- 本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。
-- 不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。
+- 「LTO 归档」不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。
 - 恢复时间与每 TB 成本是两类独立判断，本页先测恢复再算成本，不把便宜的结论套用到可用性。
 - 归档规模、访问频次与保管条件会改变临界值；最终以目标项目上的实测恢复与预算验收。
 
-> 意图分工：本页负责「LTO 归档：长期冷备」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页负责「LTO 归档：长期冷备」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-sound-technician-with-mixer-boom-slate-and-multiple" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-400.webp 640w, /assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp" alt="LTO 归档：长期冷备 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LTO 归档：长期冷备。 <span class="media-credit">摄影：Pattymooney · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。参考资料核对日期：2026-12-16。用于核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

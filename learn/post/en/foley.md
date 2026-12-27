@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.foley
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Foley: Steps, Cloth, Doors'
 summary: 'Foley does not add ambience; it rebuilds the sound of visible action: steps,
-  cloth, handles.'
+ cloth, handles.'
 slug: foley
 aliases:
 - foley
@@ -17,9 +17,7 @@ canonical_path: /en/article/foley/
 status: published
 diagram: /images/diagrams/en/foley.svg
 diagram_alt: 'Structure diagram for Foley: Steps, Cloth, Doors.'
-diagram_caption: Watch "Record footsteps, cloth rub, and door handles after" and "Mute
-  the picture and sync each sound to"; judge whether removing one shot makes the scene
-  faster rather than muddier.
+diagram_caption: 'The diagram lays out Foley: Steps, Cloth, Doors as a working sequence: first, Watch 30 seconds muted and mark 3 visible action types; next, Record 3 floor types separately, one foot at a time.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,72 +39,42 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="foley-core">
-  <img src="/images/diagrams/en/foley.svg" alt="Structure diagram for Foley: Steps, Cloth, Doors.">
-  <figcaption>Watch "Record footsteps, cloth rub, and door handles after" and "Mute the picture and sync each sound to"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/foley.svg" alt="Structure diagram for Foley: Steps, Cloth, Doors.">
+ <figcaption>The diagram lays out Foley: Steps, Cloth, Doors as a working sequence: first, Watch 30 seconds muted and mark 3 visible action types; next, Record 3 floor types separately, one foot at a time.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="edit-pacing-core">
-  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Foley: Steps, Cloth, Doors and Pacing Is Not Speed; It Is When They Want the Next Line.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Foley does not add ambience here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Foley: Steps, Cloth, Doors and Pacing Is Not Speed; It Is When They Want the Next Line.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Foley does not add ambience here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Layer contact, movement and ambience separately and mix them independently; do not put everything on one track
+<p><strong>Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.</strong></p>
 
-Conclusion:Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.
+## Sync to action before getting creative
 
-<p><strong>Sync to action before getting creative</strong></p>
 <p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p>
 
-<p><strong>Foley in three layers: feet, cloth, props</strong></p>
+## Foley in three layers: feet, cloth, props
+
 <p>Foley is not "add sound effects"; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
 <ol><li>Feet by surface: wood, concrete, carpet. Record one foot at a time, not both.</li><li>Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue.</li><li>Door handles, cups and paper on a close mic, dry. Leave reverb to the mix.</li></ol>
 <p>Acceptance: with music off, Foley and dialogue alone should tell you body weight and surface. If not, add feet first.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Record footsteps, cloth rustle, and a door handle after the shoot | Foley is not "more sound equals richer." Do not add actions the picture does not show; the audience feels the separation |
-| Field conditions | Field practice: Feet by surface: wood, concrete, carpet | Do not fill every quiet beat with Foley; silence has weight too |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Foley is not "more sound equals richer." Do not add actions the picture does not show; the audience feels the separation.</p>
+<ul><li>Do not fill every quiet beat with Foley; silence has weight too</li></ul>
 
-## Do this
-
-<p>A 30-second hallway scene shows 3 action types: footsteps, cloth rub and a door handle. The mix sounds muddy not because sound is missing but because too much of it covers the words; Foley only covers what the picture shows.</p>
+## How to do it
 
 <ol><li>Watch 30 seconds muted and mark 3 visible action types</li><li>Record 3 floor types separately, one foot at a time</li><li>Keep cloth rub only on visible movement, 12-18 dB under dialogue</li><li>Record the door handle and cup dry on a close mic, with no reverb</li><li>Sync once with picture muted, then once with sound on</li><li>Mix under ambience and dialogue, then check 2 dialogue lines</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 30-second hallway scene with 3 visible action types (footsteps, cloth rub, a door handle), 1 dry close-mic take and cloth 12-18 dB under dialogue, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Watch 30 seconds muted and mark 3 visible action types | 3 action types marked with 0 sounds for unseen actions |
-| 2 | Record 3 floor types separately, one foot at a time | 3 floors with 1 take each and 0 double-foot recordings |
-| 3 | Keep cloth rub only on visible movement, 12-18 dB under dialogue | 2 takes give 1 usable take with 0 words covered |
-| 4 | Record the door handle and cup dry on a close mic, with no reverb | 1 dry take with 0 added reverb |
-| 5 | Sync once with picture muted, then once with sound on | 1 sound per action with 0 sounds arriving half a frame early |
-| 6 | Mix under ambience and dialogue, then check 2 dialogue lines | 2 lines with 0 lost words and 0 midrange fights |
-
-Failure contrast: if step 3 lays cloth rub under the whole 30 seconds, dialogue loses words in the midrange. Pull it back to 12-18 dB under dialogue and keep 1 layer only on visible movement.
-Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry take with 0 reverb and 2 checked lines with 0 lost words; delete sounds for actions the picture never shows.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 3, 1, 12, 18, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Foley is not "more sound equals richer." Do not add actions the picture does not show | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific action |
-| Do not fill every quiet beat with Foley; silence has weight too | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged ("Footsteps, cloth, and door handles each land on a specific action | With the picture muted, every action has a sound and none arrives half a frame early |
-| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently; do not put everything on one track. | Do not fill every quiet beat with Foley; silence has weight too | Under dialogue, words stay clear and Foley does not fight the midrange |
+<p>Illustrative pass for "Foley: Steps, Cloth, Doors": first Watch 30 seconds muted and mark 3 visible action types; next Record 3 floor types separately, one foot at a time; finally Keep cloth rub only on visible movement, 12-18 dB under dialogue. Inspect the output against this pass signal: Footsteps, cloth, and door handles each land on a specific action. Fix the source step for "Foley: Steps, Cloth, Doors" if the signal fails.</p>
 
 ## Failure and fix
 
@@ -118,15 +86,12 @@ Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry tak
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Footsteps, cloth, and door handles each land on a specific action.</li><li><strong>2.</strong> With the picture muted, every action has a sound and none arrives half a frame early.</li><li><strong>3.</strong> Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Footsteps, cloth, and door handles each land on a specific action. | Pass / fail, with date |
+| Check 2 | With the picture muted, every action has a sound and none arrives half a frame early. | Pass / fail, with date |
+| Check 3 | Under dialogue, words stay clear and Foley does not fight the midrange. | Pass / fail, with date |
 
-<ul><li>Footsteps, cloth, and door handles each land on a specific action.</li><li>With the picture muted, every action has a sound and none arrives half a frame early.</li><li>Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Record footsteps, cloth rub, and door handles after". Note one timecode and one difference before keeping it.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Foley is not filling in footsteps; it gives the picture weight. What the audience hears is often not the action but what the action lands on.</p>
 ### Lay the room tone first
@@ -156,12 +121,9 @@ Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry tak
 </figure>
 
 <!-- SOURCES_START -->
-Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Music Editing: Let the Music Follow the Action](https://post.tvcn.org/en/article/music-editing/) sideways.
-
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check terminology and method against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

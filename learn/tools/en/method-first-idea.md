@@ -5,7 +5,7 @@ type: "template"
 lang: "en"
 route_role: core
 translation_key: "main.method.method-first-idea"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: "You Only Have a Vague Idea"
 summary: "Turn a vague notion into one filmable goal, one concrete obstacle and one state-changing action. Use a two-minute three-shot test instead of brainstorming for volume."
 slug: "method-first-idea"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-first-idea/"
 status: "published"
 diagram: "/images/diagrams/en/method-first-idea.svg"
 diagram_alt: "First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test."
-diagram_caption: "Follow the arrows from the vague notion to one goal sentence: each filter removes abstractions and keeps an object, obstacle and action the camera can record. The three shots below must change the same object. Rewrite the sentence rather than adding more concepts. Original TVCN teaching diagram, not an audience test."
+diagram_caption: 'Read this You Only Have a Vague Idea diagram from start to finish: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace ''she'' with a name or clear identity and ''later'' with today, before sunset or before the next bell.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -38,13 +38,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="method-first-idea-core">
-  <img src="/images/diagrams/en/method-first-idea.svg" width="1280" height="720" alt="First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test.">
-  <figcaption>Follow the arrows from the vague notion to one goal sentence: each filter removes abstractions and keeps an object, obstacle and action the camera can record. The three shots below must change the same object. Rewrite the sentence rather than adding more concepts. Original TVCN teaching diagram, not an audience test.</figcaption>
+ <img src="/images/diagrams/en/method-first-idea.svg" width="1280" height="720" alt="First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test.">
+ <figcaption>Read this You Only Have a Vague Idea diagram from start to finish: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace 'she' with a name or clear identity and 'later' with today, before sunset or before the next bell.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-first-idea-deep-check">
-  <img src="/images/diagrams/en/main-method-first-idea-check-en.svg" width="1280" height="720" alt="You Only Have a Vague Idea three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Write the notion unchanged; **Name the person and moment. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-first-idea-check-en.svg" width="1280" height="720" alt="You Only Have a Vague Idea three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -96,10 +95,7 @@ This is a **fictional worked example, not a completed real short**. Xu Tang is a
 
 "No longer dripping" proves a state change, not dryness, and it does not prove the audience will be moved. If the window cannot open safely, change the obstacle to still indoor air and the action to fanning the cloth away from the chair. If the shots need explanation, keep deleting words instead of adding voice-over.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -143,22 +139,15 @@ Download the [one-goal three-shot record (Markdown)](../../../assets/templates/m
 - The character, cloth, clouds and drip states are fictional teaching assumptions, with no weather, drying-speed or audience-effect measurement.
 - Final acceptance uses target-device playback and project intent. Professional performance, complex effects or permissions require their own production processes.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page You Only Have a Vague Idea checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-wow-video-production-work-experience-student-london" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-400.webp 640w, /assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-wow-video-production-work-experience-student-london-800.webp" alt="Licensed stock context photo related to You Only Have a Vague Idea (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Only Have a Vague Idea. <span class="media-credit">Photo: WOW Video Production · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S97] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

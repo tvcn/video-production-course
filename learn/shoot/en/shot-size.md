@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.camera.shot-size
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Shot-Size Record: Match Information, Frame Crop and Viewing Distance"
 summary: "Name what this cut must reveal, then choose shot size from subject occupancy, crop boundaries and viewing distance. Wide, medium and close are outcomes, not templates to apply by name."
@@ -41,12 +41,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="shot-size-core">
   <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Shot-size decision diagram: five crops serve one subject-information task, while subject occupancy, screen size and viewing distance test readability">
-  <figcaption>Look at the five crops on the left: each names the information the audience needs, with the wide retaining door and road and the close-up retaining only the eyes. Use occupancy and viewing conditions on the right to move, change frame or reduce information, then verify at target screen size; do not rely on the label "close-up." Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Choose information first, check crop and viewing conditions, then name the shot size. Original TVCN diagram, not a filmed example.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-shot-size-deep-check">
   <img src="/images/diagrams/en/shoot-shot-size-check-en.svg" width="1280" height="720" alt="Shot-Size Record: Match Information, Frame Crop and Viewing  three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write one information sentence; List boundaries that must remain complete. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -55,9 +54,7 @@ Shot size is not simply camera distance or another name for focal length. It is 
 
 Run a crop test from one composition: check subject-height occupancy, whether hands enter frame, whether environmental reference remains, and whether subtitles or platform crops damage information. Finally, review at the intended screen size and viewing distance. A close-up on a phone may not reveal the eyes, while a wide on a large screen may make the person too small.
 
-> Intent split: this page owns the practical details of shot-size selection, frame cropping and viewing distance; start with <a href="https://shoot.tvcn.org/article/camera-height/">The Camera-Height Record: Measure Eye Level Before Offsetting</a> for the cluster-level judgement of camera height and viewpoint, then return here.
-
-<!-- INTENT_SCOPE -->
+> Intent split: this page owns the practical details of shot-size selection, frame cropping and viewing distance; start with <a href="https://learn.tvcn.org/article/camera-height/">The Camera-Height Record: Measure Eye Level Before Offsetting</a> for the cluster-level judgement of camera height and viewpoint, then return here.
 
 ## When to use it
 
@@ -95,7 +92,7 @@ An equally sized face needs more frame occupancy or less competing information o
 
 ## Worked example
 
-Conditions: this is a teaching setup, not an equipment measurement. The person is 1.70 m tall with arms at their sides; recording frame is 16:9 with 1080 pixels of height. The task is to show the person, a door and the key in the right hand. Target viewing is a 6-inch phone in portrait at about 40 cm; the eye expression is assumed too subtle to lead, so action must remain readable.
+Set-up: this is a teaching setup, not an equipment measurement. The person is 1.70 m tall with arms at their sides; recording frame is 16:9 with 1080 pixels of height. The task is to show the person, a door and the key in the right hand. Target viewing is a 6-inch phone in portrait at about 40 cm; the eye expression is assumed too subtle to lead, so action must remain readable.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -110,10 +107,7 @@ Conditions: this is a teaching setup, not an equipment measurement. The person i
 
 Choose the looser waist-up composition, not the largest close-up. At about 55% frame height it preserves door and right hand; if portrait delivery is unnecessary, reassess the tighter version. Only when the task changes to "read the eyes" should a close-up lead, with door and hand removed as simultaneous goals.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1.70, 16, 9, 1080, 6, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -159,12 +153,6 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 - Every pixel, percentage and viewing distance here is a teaching assumption, not a measurement of a named camera, lens or display.
 - Final acceptance uses readability, action completeness and adjacent-shot continuity in the delivery frame at its intended screen size and distance; a name does not guarantee audience response.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Shot-Size Record: Match Information, Frame Crop and Viewing Distance checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp" alt="Licensed stock context photo related to Shot-Size Record: Match Information, Frame Crop and Viewing Distance (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Shot-Size Record: Match Information, Frame Crop and Viewing Distance. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -176,12 +164,11 @@ Experience page. An AI-assisted desk review of the page Shot-Size Record: Match 
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Official entry registered on 2026-12-16. Checks Checks UK drone flight and privacy limits; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Reference checked 2026-12-16. Covers UK drone flight and privacy limits; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
 <!-- SOURCES_END -->
-

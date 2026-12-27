@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-deadline
-translation_status: reviewed
+translation_status: ai_edited
 title: There Is No Time
 summary: Cut shots and locations, not sound or backup; post can be lean, media cannot.
 slug: method-deadline
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-deadline/
 status: published
 diagram: /images/diagrams/en/method-deadline.svg
 diagram_alt: Structure diagram for There Is No Time.
-diagram_caption: Watch "Split the shot list into must-have and nice-to-have;" and
-  "Merge locations and camera setups to cut moves."; judge whether the symptom can
-  be restated as one observable sentence.
+diagram_caption: 'Follow the arrows for There Is No Time: begin with Split the shot list into must-have and nice-to-have; shoot must-have first; move on to Merge locations and camera setups to cut moves.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,21 +39,19 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-deadline-core">
-  <img src="/images/diagrams/en/method-deadline.svg" alt="Structure diagram for There Is No Time.">
-  <figcaption>Watch "Split the shot list into must-have and nice-to-have;" and "Merge locations and camera setups to cut moves."; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-deadline.svg" alt="Structure diagram for There Is No Time.">
+ <figcaption>Follow the arrows for There Is No Time: begin with Split the shot list into must-have and nice-to-have; shoot must-have first; move on to Merge locations and camera setups to cut moves.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
-  <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of There Is No Time and You Only Have One Room.">
-  <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Cut shots and locations, not sound or backup here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of There Is No Time and You Only Have One Room.">
+ <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Cut shots and locations, not sound or backup here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Write latest decision dates: if the location is not locked by then, switch
-
-Conclusion:Cut shots and locations, not sound or backup; post can be lean, media cannot.
+<p><strong>Cut shots and locations, not sound or backup; post can be lean, media cannot.</strong></p>
 
 <p><strong>Schedule backward from delivery, not forward from the shoot</strong></p>
 <p>Write latest decision dates: if the location is not locked by then, switch; if cast is not confirmed, rewrite.</p>
@@ -75,34 +71,28 @@ Conclusion:Cut shots and locations, not sound or backup; post can be lean, media
 <ul><li>Shoot buffer: weather, location, late talent, two hours.</li><li>Post buffer: software crash, media re-transcode, one day.</li><li>Client buffer: approval delay, one day.</li></ul>
 <p>A buffer is not "if there is time." Put it on the calendar and tell the client, "these days are protected; no new tasks." An unnamed buffer will always be eaten by another meeting.</p>
 
-<p><strong>Alternative</strong></p>
+## Alternative
+
 <p>If "Split the shot list into must-have and nice-to-have; shoot must-have first" is not the main problem, start with "Merge locations and camera setups to cut moves"; only upgrade after both hold.</p>
 
-<p><strong>60-second test</strong></p>
+## 60-second test
+
 <p>Run one 60-second test against check 1: The shot list is split into must-have and nice-to-have; must-have is shot first. If check 2 (Locations and setups are merged and moves reduced) does not change, do not add gear or budget.</p>
 
-<p><strong>When not to use</strong></p>
-<p>This page only covers "There Is No Time"; it does not replace The Ending Has No Force, How to Get the First Client, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+## When not to use
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Cut shots and scenes, not sound and backup | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
-| Field conditions | Field practice: Shoot buffer: weather, location, late talent, two hours | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers "There Is No Time"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered.</p>
+<ul><li>Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers "There Is No Time"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first</li></ul>
 
-## Do this
+## How to do it
 
-<p>Cut shots and scenes, not sound and backup. Post can be lean; media cannot be missing.</p>
-
-<p>Short on time: cut shots and locations, not sound or backup. Post can be leaner; footage cannot be missing.</p><ol><li>Split the shot list into must-have and nice-to-have; shoot must-have first.</li><li>Merge locations and camera setups to cut moves.</li><li>Protect fixed time for backup, meals, and wrap; do not squeeze them.</li></ol>
+<ol><li>Split the shot list into must-have and nice-to-have; shoot must-have first.</li><li>Merge locations and camera setups to cut moves.</li><li>Protect fixed time for backup, meals, and wrap; do not squeeze them.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 time points (client review, platform go-live, latest delivery), 5 backward-scheduled nodes with minimum buffers (2 days before go-live, 1 day before final sign-off, and so on), a 2-column shot list, and 3 fixed time blocks that are never compressed.
+Set-up: 3 time points (client review, platform go-live, latest delivery), 5 backward-scheduled nodes with minimum buffers (2 days before go-live, 1 day before final sign-off, and so on), a 2-column shot list, and 3 fixed time blocks that are never compressed.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -112,18 +102,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 time 
 | 4 | Merge scenes and camera positions to cut the transition count by half | 1 scene group and 1 camera group merge, transitions drop and the story still reads |
 | 5 | Reserve 3 fixed blocks for backup, meals and wrap, excluded from compression | All 3 blocks survive and 0 are eaten by the schedule |
 
-Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage loses 1 backup copy and editing runs on bad media. Return to step 3, cut only nice-to-have shots, restore the 3 fixed blocks and reschedule 5 nodes.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 3, 5, 2, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Rushing does not mean cutting sound and QC. | Split the shot list into must-have and nice-to-have; shoot must-have first" is not the main problem, start with "Merge locations and camera setups to cut moves" | Merge locations and camera setups to cut moves. | The shot list is split into must-have and nice-to-have; must-have is shot first |
-| Do not trade sleep or backup for time; a failure costs more | Protect fixed time for backup, meals, and wrap; do not squeeze them | Do not trade sleep or backup for time; a failure costs more | Locations and setups are merged and moves reduced. |
-| Cut shots and locations | Write latest decision dates: if the location is not locked by then, switch | This page only covers "There Is No Time"; it does not replace The Ending Has No Force, How to Get the First Client, 16mm: Cinema Left the Theater | Time for backup, meals, and wrap is protected. |
+What goes wrong: If step 4 buys 1 day by cutting backup and meals, footage loses 1 backup copy and editing runs on bad media. Return to step 3, cut only nice-to-have shots, restore the 3 fixed blocks and reschedule 5 nodes.
 
 ## Failure and fix
 
@@ -137,9 +116,8 @@ Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage lose
 
 ## Check
 
-<ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li><li>Apply the There Is No Time check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the There Is No Time exercise so another person can repeat it.</li></ul>
+<ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> Not enough time is not a reason to work late. It is a reason to schedule backward and cut scope first.</p>
 ### Schedule backward from delivery
@@ -156,23 +134,16 @@ Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage lose
 <ul><li>Schedule backward from delivery</li><li>Seven stages with dates</li><li>Twenty percent buffer each</li><li>Buffer before the shoot</li><li>Shoot day means material can enter edit</li><li>Cut locations, cameras, versions first</li><li>Must-have and nice-to-have separated</li><li>Visible deliverable every day</li><li>Restore structure before polish</li><li>Every row has an owner</li></ul><p>A deadline is not for staying up late. It is for deciding what does not get made this time.</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o-400.webp 640w, /assets/media/derived/photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o-800.webp" alt="Licensed stock context photo related to There Is No Time (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: There Is No Time. <span class="media-credit">Photo: Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
-
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Schedule backward from delivery, not forward from the shoot" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 <!-- SOURCES_END -->
-
-

@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-conflict-deep-check">
   <img src="/images/diagrams/zh/story-conflict-check-zh.svg" width="1280" height="720" alt="冲突：两个人都得有道理 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写双方目标句；找共同阻力。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：一把备用钥匙
 
-条件：原创虚构短片《空桌》，人物为姐姐林禾、弟弟林川和父亲。三人均为教学虚构；场景只有家中餐桌，时间从傍晚到当晚关门。林禾要把父亲送的旧钥匙交还，以停止替弟弟保管现金；林川要留下钥匙，因为父亲曾让他照顾这家店。门外有房东，十分钟后来收钥匙和账本。以下不来自真实客户，也未做观众测试。
+设定：原创虚构短片《空桌》，人物为姐姐林禾、弟弟林川和父亲。三人均为教学虚构；场景只有家中餐桌，时间从傍晚到当晚关门。林禾要把父亲送的旧钥匙交还，以停止替弟弟保管现金；林川要留下钥匙，因为父亲曾让他照顾这家店。门外有房东，十分钟后来收钥匙和账本。以下不来自真实客户，也未做观众测试。
 
 | 步骤 | 创作操作 | 结果 |
 |---|---|---|
@@ -93,12 +92,9 @@ content_type: practical-guide
 
 最终选择不是“姐姐赢了”，而是她停止无限担保，同时承担公开家庭账目的羞耻；林川保住父亲留下的店，却必须当晚面对欠款。若把门外敲门改成第二天再来，第三轮升级就失效；若林禾偷偷转走全部钱，人物动机会改为夺产，需要重写前两轮。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
 算例：10 页场景里有 2 个角色，每 2 页加 1 个新障碍，转折前共 5 个障碍。
 
-## 决策表
+## 怎么选
 
 | 场面情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -146,10 +142,7 @@ content_type: practical-guide
 - 本文未做观众测试、真实客户验证或高风险场面实拍；不同文化、类型和制作规模需重新判断。
 - 最终以可读剧本或可拍场面中的目标、阻力、代价和结束动作验收，不以外部分数替代内容判断。
 
-<!-- INTENT_SCOPE -->
-<section><h2>意图边界</h2><p>本页负责单场冲突的目标、阻力、代价与升级；同集群先读 <a href="https://story.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a> 建立全片转折判断，再回到本页逐场填写四格。对白潜台词、场面覆盖和构图分别到对应页面，不在本页增加镜头参数。</p></section>
-
-
+<section><h2>意图边界</h2><p>本页负责单场冲突的目标、阻力、代价与升级；同集群先读 <a href="https://learn.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a> 建立全片转折判断，再回到本页逐场填写四格。对白潜台词、场面覆盖和构图分别到对应页面，不在本页增加镜头参数。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-400.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,14 +154,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：John Moffat · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)。
+## 参考与延伸阅读
 
-## 参考与经验说明
-
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
-方法说明：本页的四格、三轮升级与记录表是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只用于展示可检查的因果关系。
+- [S-EXT1] [BBC Writersroom：剧本与冲突写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《冲突：两个人都得有道理》中以目标、障碍和选择组织冲突相关表述；具体条款与参数以官方现行页面为准。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->
-

@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="camera-height-core">
   <img src="/images/diagrams/zh/camera-height.svg" width="1280" height="720" alt="机位高度侧视图：人物眼睛为基准线，低、平、高三个机位标出高度差，下方给出先平视再偏移的决策">
-  <figcaption>图中以镜头光轴和眼睛水平线为比较基准。高度差的正负只说明视角方向，不代表人物必然变大、变小或产生某种情绪；构图、距离、镜头和上下文共同决定结果。图中为 TVCN 原创示意，不是现场图。</figcaption>
+  <figcaption>以镜头光轴与眼睛的高度差判断，不以摄影机顶部或操作者身高判断。先拍平视基线，只有关系任务需要时才保留高低偏移。TVCN 原创示意，不是现场图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-camera-height-deep-check">
   <img src="/images/diagrams/zh/shoot-camera-height-check-zh.svg" width="1280" height="720" alt="机位高度记录：先量眼高，再决定偏移 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：让人物保持实际姿态；标出镜头光轴。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -88,7 +87,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为演算示例，不是客户项目或实测。受访者坐着，眼睛离地 1.20 米；摄影机距眼睛水平距离 2.00 米，使用 50 mm 镜头与固定画幅。初始镜头光轴高 1.35 米。任务是不表现审问感，保留自然交流。
+设定：以下为演算示例，不是客户项目或实测。受访者坐着，眼睛离地 1.20 米；摄影机距眼睛水平距离 2.00 米，使用 50 mm 镜头与固定画幅。初始镜头光轴高 1.35 米。任务是不表现审问感，保留自然交流。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -101,10 +100,7 @@ content_type: practical-guide
 
 最终决定是保留 1.20 m 平视，除非导演明确要求关系偏移。如果受访者站起，眼睛高度改变，就重新测量并移动机身；如果场地无法保持 2.00 m 距离，应重新计算偏移角，不能只搬高低。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1.20、2.00、50、1.35、1、1.20 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -154,10 +150,6 @@ content_type: practical-guide
 - 示例中的 1.20 m、2.00 m、50 mm 与角度均为演算条件，不是 TVCN 实测或拍摄定额。
 - 最终以目标画幅、观看尺寸和连续播放验收；特种支撑与高处拍摄必须另行做安全评估。
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -168,17 +160,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景；不直接证明观众对高、低机位的情绪反应。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；本页几何计算与示例不是该机型的实测结果。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。 · 无公开快照（2026-12-16 查询）
-
-本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。 本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
 
 <!-- SOURCES_END -->
-

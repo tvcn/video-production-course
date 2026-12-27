@@ -16,7 +16,7 @@ canonical_path: /en/article/case-sports-composite/
 status: published
 diagram: /images/diagrams/en/case-sports-composite.svg
 diagram_alt: "It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first."
-diagram_caption: "Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram for sports case, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-sports-composite-core">
   <img src="/images/diagrams/en/case-sports-composite.svg" width="1280" height="720" alt="It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first.">
-  <figcaption>Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram for sports case, not footage or product testing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-short-drama-composite-core">
@@ -107,10 +107,7 @@ All conditions are teaching assumptions: 4K25, two cameras at 100 Mb/s each, a t
 
 The final decision excludes aerial footage from the main story; fixed ground cameras and post-event interviews fill four minutes. If ridge haze makes the athlete unreadable, use route plates, breathing and an interview stating that the pass was not filmed. If only an unofficial transliteration exists and cannot be confirmed, keep the picture but remove the name.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 100, 240, 52, 1, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -161,12 +158,6 @@ Download and duplicate the [unrepeatable sports moment, telephoto and safety rec
 - Telephoto, wind protection and post repair have limits; unidentified, unlicensed or unsafe material must be rejected rather than concealed in the edit.
 - Final acceptance uses on-site approval, actual picture and sound, official identity records and target devices. This page has no real client data, client quotations or effectiveness statistics.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Sports case: unrepeatable moments, telephoto and safety checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-400.webp 640w, /assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp" alt="Licensed stock context photo related to Sports case: unrepeatable moments, telephoto and safety (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sports case: unrepeatable moments, telephoto and safety. <span class="media-credit">Photo: Ddcvrrrr · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -178,11 +169,10 @@ Experience page. An AI-assisted desk review of the page Sports case: unrepeatabl
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

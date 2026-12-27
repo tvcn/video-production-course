@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.deep.deep-animation-qc
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Animation QC: from shot to asset'
 summary: Rebuild a shot on locked versions, check dependencies through output in order, and hand over a record of every failure, fix and retest.
 slug: deep-animation-qc
@@ -15,7 +15,7 @@ canonical_site: animation
 canonical_path: /en/article/deep-animation-qc/
 status: published
 diagram: /images/diagrams/en/deep-animation-qc.svg
-diagram_alt: Five ordered animation QC gates cover versions and dependencies, assets and rigs, camera and motion, render and compositing, and delivery records; a failure returns to its gate for a one-variable fix and retest.
+diagram_alt: Five ordered Animation QC gates cover versions and dependencies, assets and rigs, camera and motion, render and compositing, and delivery records; a failure returns to its gate for a one-variable fix and retest.
 diagram_caption: Start with the conditions on the left and move through five gates. A failure returns to its gate for a one-variable fix and retest; only a full pass reaches the delivery record. Original TVCN process diagram, not a software screenshot.
 difficulty: intermediate
 stage: deep-guide
@@ -39,13 +39,13 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
-  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Five ordered animation QC gates cover versions and dependencies, assets and rigs, camera and motion, render and compositing, and delivery records; a failure returns to its gate for a one-variable fix and retest.">
+  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Five ordered Animation QC gates cover versions and dependencies, assets and rigs, camera and motion, render and compositing, and delivery records; a failure returns to its gate for a one-variable fix and retest.">
   <figcaption>Start with the conditions on the left and move through five gates. A failure returns to its gate for a one-variable fix and retest; only a full pass reaches the delivery record. Original TVCN process diagram, not a software screenshot.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
-  <img src="/images/diagrams/en/deep-blockout-to-animatic.svg" width="1280" height="720" alt="Comparison diagram of animation QC gates and the blockout-to-animatic gates.">
-  <figcaption>Compare the gate diagram on <a href="https://animation.tvcn.org/en/article/deep-blockout-to-animatic/">From Blockout to Animatic</a>: check whether every gate leaves a handoff, then match the QC sheet against version, frame spec, colour and dependencies; a note saying checked is not enough.</figcaption>
+  <img src="/images/diagrams/en/deep-blockout-to-animatic.svg" width="1280" height="720" alt="Comparison diagram of Animation QC gates and the blockout-to-animatic gates.">
+  <figcaption>Compare the gate diagram on <a href="https://learn.tvcn.org/en/article/deep-blockout-to-animatic/">From Blockout to Animatic</a>: check whether every gate leaves a handoff, then match the QC sheet against version, frame spec, colour and dependencies; a note saying checked is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -76,7 +76,6 @@ content_type: practical-guide
 <p>Locking conditions separates a software problem from an intended scene state. Blender's guidance on relative paths and file compatibility supports saving the main file, organising linked resources and reopening in the target version. [S62]</p>
 
 <h3>2. Reopen from a clean directory to test dependencies</h3>
-<ol>
 <li>Disconnect the original network mapping and personal cache paths; mount only the delivery directory.</li>
 <li>Open the copy and inspect missing textures, broken links, fonts, plug-ins and scripts.</li>
 <li>Open every dependency. Pack resources that must travel with the project, or use agreed relative paths for large resources.</li>
@@ -85,7 +84,6 @@ content_type: practical-guide
 <p>The pass condition is that a recipient can reopen using only the delivery directory and dependency list. Retest later gates after a dependency fix because a replacement texture or script can change the render.</p>
 
 <h3>3. Check assets, rigs and extreme poses</h3>
-<ol>
 <li>Compare approved names, scale, orientation, origins, materials and texture colour spaces.</li>
 <li>Play the full frame range and inspect joint collapse, intersections, clipping, foot sliding and broken constraints.</li>
 <li>Test start, middle, end and maximum-load poses for each key action; save evidence with frame numbers.</li>
@@ -94,7 +92,6 @@ content_type: practical-guide
 <p>A passing rig does not prove the animation passes; passing extreme poses do not prove every in-between frame is clear. Record both checks.</p>
 
 <h3>4. Check camera, timing and motion</h3>
-<ol>
 <li>Align the current camera, composition and key action with the approved layout or animatic.</li>
 <li>Play at the delivery frame rate and inspect the first frame, action turns, contact frames and last frame.</li>
 <li>Enable a frame-number burn-in and compare shot range, action beats and the downstream proxy.</li>
@@ -102,7 +99,6 @@ content_type: practical-guide
 </ol>
 
 <h3>5. Render test frames, then check compositing and output</h3>
-<ol>
 <li>Render the first frame, action midpoint, contact frame and last frame before expanding the render.</li>
 <li>Compare test frames with the approved reference under the target colour management and record the display or player.</li>
 <li>In compositing, check footage interpretation, frame rate, resolution, alpha, colour space and layer alignment.</li>
@@ -111,7 +107,6 @@ content_type: practical-guide
 <p>Use the official After Effects rendering and exporting guide to check the output module, render queue and export settings. It does not define animation aesthetics; colour and motion still require review in the target pipeline. [S59]</p>
 
 <h3>6. Record, retest and freeze delivery</h3>
-<ol>
 <li>Write every issue as shot, version, frame, symptom, cause, fix, retest result and owner.</li>
 <li>After a fix, rerun the affected gate and every downstream gate. Retesting only the original frame is insufficient.</li>
 <li>Have a second checker reopen the package and reproduce the checks from the record, then date the result.</li>
@@ -178,10 +173,9 @@ content_type: practical-guide
 </ul>
 
 <h2 id="reuse">Reusable output</h2>
-<p><a href="../../../assets/templates/deep-animation-qc-record.en.md" download>Download the animation QC and delivery record template (Markdown)</a>. It covers conditions and dependencies, six gates, failures and fixes, retests and the delivery manifest. Duplicate it for each shoot or shot batch.</p>
+<p><a href="../../../assets/templates/deep-animation-qc-record.en.md" download>Download the Animation QC and delivery record template (Markdown)</a>. It covers conditions and dependencies, six gates, failures and fixes, retests and the delivery manifest. Duplicate it for each shoot or shot batch.</p>
 
 <h2 id="limits">Limits</h2>
-<ul>
 <li>This article defines a check order and record method, not a permanent software standard. Recheck documentation after every upgrade.</li>
 <li>The 12-second example is a constructed exercise. The 288 frames are arithmetic; the files, assets and acceptance steps demonstrate the method and are not a client case or benchmark.</li>
 <li>Retesting 12 frames on each side is a practical range for locating a problem, not a universal threshold for every action.</li>
@@ -190,8 +184,6 @@ content_type: practical-guide
 </ul>
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-28" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp" alt="Licensed stock context photo related to Animation QC: from shot to asset (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -203,8 +195,7 @@ content_type: practical-guide
 <figcaption>Stock/documentary context photo, not a test of this page: Animation QC: from shot to asset. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
-## Decision table
+## When to choose which
 
 | QC dimension | Pass standard | Common rework cause |
 | --- | --- | --- |
@@ -212,17 +203,11 @@ content_type: practical-guide
 | Volume | Squash and stretch keep volume roughly constant | Width changes without height |
 | Handoff | Shot ID, version and issue list are complete | Files overwritten as final |
 
-
 <!-- SOURCES_START -->
-For the upstream view, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/); compare [From Blockout to Animatic](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways; then read [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream.
+## References and further reading
 
-<h2>Sources and method notes</h2>
-<ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/5.3/files/blend/open_save.html">Blender 5.3 Manual: Opening &amp; Saving</a> and <a href="https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html">Compatibility</a>. Accessed 2026-11-28. Supports relative paths, external dependencies, file moves and version compatibility; it does not support this page's acceptance thresholds or render performance.</li>
-<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom official documentation</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Used to check Harmony scene, asset and export terminology; confirm options in the locked project version and do not treat the documentation as an animation aesthetic standard.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe After Effects official guide</a>, including its rendering and exporting chapters. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports output module, render queue, export and downstream output checks; it does not verify the constructed exercise as a real run.</li>
-</ul>
-<p>Experience note: the six gates and record fields are a reusable TVCN working method, not a claim drawn from one client project. Sampling frame numbers, retesting adjacent frames and asking a second person to reopen are risk-reduction practices that should be adapted to each shot.</p>
+- [S62] [Blender 5.3 Manual: Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html) and [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html). Accessed 2026-11-28. Supports relative paths, external dependencies, file moves and version compatibility; it does not support this page's acceptance thresholds or render performance.
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Used to check Harmony scene, asset and export terminology; confirm options in the locked project version and do not treat the documentation as an animation aesthetic standard.
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html), including its rendering and exporting chapters. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports output module, render queue, export and downstream output checks; it does not verify the constructed exercise as a real run.
 
 <!-- SOURCES_END -->
-

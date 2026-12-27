@@ -47,14 +47,14 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：把规则写在纸上，拍完再对照：哪一镜违反了规则？违反是有意还是失控
+<p><strong>实验影像先立规则：固定机位、重复动作、单一颜色；规则越清楚，效果越强。</strong></p>
 
-结论：实验影像先立规则：固定机位、重复动作、单一颜色；规则越清楚，效果越强。
+## 实验可以怪，但必须有一条可追踪的规则
 
-<p><strong>实验可以怪，但必须有一条可追踪的规则</strong></p>
 <p>把规则写在纸上，拍完再对照：哪一镜违反了规则？违反是有意还是失控？这两个答案决定它留不留。</p>
 
-<p><strong>实验影像模板：一条规则，重复三次，再打破一次</strong></p>
+## 实验影像模板：一条规则，重复三次，再打破一次
+
 <p>实验影像不是“随便拍”。可用的模板要有一个能被观众识别的规则，再用重复建立预期，最后用一次可控的打破制造变化。没有规则，打破也不成立。</p>
 <div class="table-scroll"><table class="template-table"><thead><tr><th>段落</th><th>时长</th><th>画面</th><th>声音</th><th>观众预期</th></tr></thead><tbody>
 <tr><td>规则</td><td>0–15s</td><td>一个固定机位、一个重复动作</td><td>现场声，不配乐</td><td>“我知道它在干什么”</td></tr>
@@ -69,25 +69,18 @@ content_type: practical-guide
 <aside class="template-download"><p><strong>可套用的 Markdown 模板</strong><br>与上方分段表同一套内容，把方括号换成你的镜头即可。</p><a href="../../assets/templates/experimental-template.zh.md" download>下载 .md</a></aside>
 <p>验收：找一个没看过脚本的人，看完问他“规则是什么、哪里被打破”。答得出，模板成立；答不出，先删段落，不要加特效。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：立一条规则：固定机位 10 分钟、只拍一个房间、只用一种颜色；再打破一次 | 反叙事不等于没有结构。观众可以不知道故事，但必须能感到某样东西在累积或改变，否则三分钟后就只剩噪音 |
-| 现场条件 | 现场做法：立一条规则：固定机位 10 分钟、只拍一个房间、只用一种颜色 | 别用“看不懂”当深度；规则不清就是没做。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>反叙事不等于没有结构。观众可以不知道故事，但必须能感到某样东西在累积或改变，否则三分钟后就只剩噪音。</p>
+<ul><li>别用“看不懂”当深度；规则不清就是没做。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>立一条规则：固定机位 10 分钟、只拍一个房间、只用一种颜色；再打破一次。</p>
+## 操作步骤
 
 <ol><li>立一条规则：固定机位 10 分钟、只拍一个房间、只用一种颜色。</li><li>在片中打破它一次。</li><li>用声音或黑场收尾。</li></ol>
 
 ## 完整例子
 
-条件：综合样片与公开案例，不是单一客户项目。立 1 条规则：固定机位 10 分钟、只拍 1 个房间、只用 1 种颜色；按 0–15s 规则段、15–30s 重复 1、30–45s 重复 2、45–55s 打破、55–60s 余波、2s 片尾走 1 遍，找 1 位没看过脚本的人验收。
+设定：综合样片与公开案例，不是单一客户项目。立 1 条规则：固定机位 10 分钟、只拍 1 个房间、只用 1 种颜色；按 0–15s 规则段、15–30s 重复 1、30–45s 重复 2、45–55s 打破、55–60s 余波、2s 片尾走 1 遍，找 1 位没看过脚本的人验收。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -101,34 +94,10 @@ content_type: practical-guide
 
 最终决定：6 段共 60 秒、3 次单变量重复、1 次可指认打破且新人 2 问都答对，才保留这条规则链；任一项不成立先删段落。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、10、1、1、0、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 反叙事不等于没有结构 | 立一条规则：固定机位 10 分钟 | 在片中打破它一次。 | 能用一句话说出全片规则。 |
-| 别用“看不懂”当深度；规则不清就是没做。 | 用声音或黑场收尾。 | 只做到“能用一句话说出全片规则”的形式 | 规则在片中被打破一次，位置可指认。 |
-| 实验影像先立规则：固定机位、重复动作、单一颜色； | 把规则写在纸上，拍完再对照：哪一镜违反了规则？违反是有意还是失控 | 别用“看不懂”当深度；规则不清就是没做。 | 结尾用声音或黑场收住，不是随便停。 |
-
-## 失败与修复
-
-<p>别用“看不懂”当深度；规则不清就是没做。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-experimental.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“能用一句话说出全片规则”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“规则在片中被打破一次，位置可指认”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别用“看不懂”当深度；规则不清就是没做。</li></ul>
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 能用一句话说出全片规则。</li><li><strong>2.</strong> 规则在片中被打破一次，位置可指认。</li><li><strong>3.</strong> 结尾用声音或黑场收住，不是随便停。</li></ul>
 
 <ul><li>能用一句话说出全片规则。</li><li>规则在片中被打破一次，位置可指认。</li><li>结尾用声音或黑场收住，不是随便停。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“立一条规则：固定机位 10 分钟、只拍一个房间、只用一种颜色”和“在片中打破它一次”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 实验影像不是随便拍，是先立一条规则，再让画面在规则里变化。</p>
 ### 先立规则
@@ -145,10 +114,6 @@ content_type: practical-guide
 <ul><li>规则能用一句话说清</li><li>规则简单可重复</li><li>整片只破一次规则</li><li>破的时候声音或剪辑改变</li><li>不靠特效堆</li><li>声音承担结构</li><li>不是从头铺满音乐</li><li>时长一到五分钟</li><li>结尾有停止理由</li><li>可以没有故事但有结束</li></ul><p>实验影像的自由不在“想拍什么拍什么”，在“定一条规则，然后敢只破一次”。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-formats-lighting-designer-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-lighting-designer-6-400.webp 640w, /assets/media/derived/photo-formats-lighting-designer-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-lighting-designer-6-800.webp" alt="实验影像结构：规则先于效果 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：实验影像结构：规则先于效果。 <span class="media-credit">摄影：Christopher Snape · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -159,15 +124,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：实验影像结构：规则先于效果。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [实验影像案例：一条规则，三次重复](https://tvcn.org/article/case-experimental/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)。
-
 ## 参考与延伸阅读
 
 - [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「实验可以怪，但必须有一条可追踪的规则」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
 - [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对「实验影像模板：一条规则，重复三次，再打破一次」一节的术语/方法/规则（奥斯卡档案与修复资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 
 <!-- SOURCES_END -->
-
-

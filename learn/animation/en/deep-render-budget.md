@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-render-budget/
 status: published
 diagram: /images/diagrams/en/deep-render-budget.svg
 diagram_alt: 'Decision map for Render budget: count before you render: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Render: Samples and Noise on the left: set the input with A 50 percent low-sample pass shows whether noise comes from light or material, act with Light and material samples were adjusted separately, and accept with Final noise is traced to a specific source, not brute-forced. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'Follow the arrows for Render budget: count before you render: begin with Render 1 image at 50% sampling and inspect noise from light and material separately; move on to Adjust material sampling once with light sampling fixed, then compare 2 images.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -34,49 +34,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Render time is not a final-stage surprise; resolution, samples, layers and retries are a budget. This page joins Render: Samples and Noise, Cloud Render: Cost and Transfer and Asset Handoff: Names, Versions, Cache into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-render-budget-core">
-  <img src="/images/diagrams/en/deep-render-budget.svg" width="1280" height="720" alt="Decision map for Render budget: count before you render: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Render: Samples and Noise on the left: set the input with A 50 percent low-sample pass shows whether noise comes from light or material, act with Light and material samples were adjusted separately, and accept with Final noise is traced to a specific source, not brute-forced. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-render-budget.svg" width="1280" height="720" alt="Decision map for Render budget: count before you render: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-motion-graphics-core">
-  <img src="/images/diagrams/en/deep-motion-graphics.svg" width="1280" height="720" alt="Comparison diagram of Render budget: count before you render and Motion Graphics Systems: From One Line to a Grammar.">
-  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-motion-graphics/">Motion Graphics Systems: From One Line to a Grammar</a>: check whether Four layers of motion grammar Structure diagram: follow the orde, then verify Render time is not a final-stage surprise here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-motion-graphics.svg" width="1280" height="720" alt="Comparison diagram of Render budget: count before you render and Motion Graphics Systems: From One Line to a Grammar.">
+ <figcaption>Follow the arrows for Render budget: count before you render: begin with Render 1 image at 50% sampling and inspect noise from light and material separately; move on to Adjust material sampling once with light sampling fixed, then compare 2 images.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.
+<p><strong>use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.</strong></p>
+<p>connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.</p>
 
-Conclusion: use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Render: Samples and Noise | Single page, material list and on-site record | Do not brute-force noise with total samples; without the source, render time is spent in the wrong place. |
-| Intermediate result of Cloud Render: Cost and Transfer | Single page, sample or project file | Do not look at price per frame alone; uploading 10 GB can take longer than the render. |
-| Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot repeat the result |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not brute-force noise with total samples; without the source, render time is spent in the wrong place.</li><li>Do not look at price per frame alone; uploading 10 GB can take longer than the render.</li><li>Do not leave assets on a personal desktop; the next person cannot repeat the result</li></ul>
 
 ## How to do it
 
-1. Render 1 image at 50% sampling and inspect noise from light and material separately.
-2. Adjust material sampling once with light sampling fixed, then compare 2 images.
-3. Upload 10 GB and record 1 measured figure each for transfer and queue wait.
-4. Run 100 frames locally and in the cloud, once each, and add upload, queue and render time.
-5. Move project, textures and cache to a shared path with 1 version number.
-6. Attach sampling values and the asset version; ask for 1 re-render at 50% sampling.
+<ol><li>Render 1 image at 50% sampling and inspect noise from light and material separately.</li><li>Adjust material sampling once with light sampling fixed, then compare 2 images.</li><li>Upload 10 GB and record 1 measured figure each for transfer and queue wait.</li><li>Run 100 frames locally and in the cloud, once each, and add upload, queue and render time.</li><li>Move project, textures and cache to a shared path with 1 version number.</li><li>Attach sampling values and the asset version; ask for 1 re-render at 50% sampling.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. Sampling is fixed at 50%, the upload sample at 10 GB, the cost comparison at 100 frames, and assets carry 1 shared version number.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -87,16 +72,7 @@ Conditions: TVCN-written drill, not a client case or a field test. Sampling is f
 | 5 | Project, textures and cache move to a shared path with 1 version | The next person opens the same version with 0 filename questions |
 | 6 | Attach sampling values and asset version; ask for 1 render at 50% | The low-sample result points to the same 1 source |
 
-Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 GB upload and queue costs 10 minutes more than local in step 4, return to the 3-cost rule and rewrite the verdict from measured numbers. Do not leave cache on a personal desktop: when the next person cannot open the same version, the sampling comparison cannot be reproduced either.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Total samples doubled and noise is still there | Render a 50 percent pass and locate noise in light and material separately | Adjust material samples only as a control | The low-sample pass names the source before more budget is spent |
-| Cloud price per frame is lower but the delivery is later | Add the time to upload 10 GB and queue waiting to the quote | Run the same project locally as a control | Upload, queue and render together still beat the local run |
-| Assets sit on a personal desktop and a colleague cannot find the cache | Move scene, textures and cache to a shared path with a version note | Give only the path and naming rule, then ask them to fetch it | They open the same version from the path without asking for filenames |
-| A colleague renders the same file with a different noise pattern | Attach light and material sample values and the asset version to the hand-off | Ask them to render one 50 percent pass first | The low-sample result points to the same source as the hand-off image |
+What goes wrong: if the cloud frame price looks cheaper but 100 frames plus 10 GB upload and queue costs 10 minutes more than local in step 4, return to the 3-cost rule and rewrite the verdict from measured numbers. Do not leave cache on a personal desktop: when the next person cannot open the same version, the sampling comparison cannot be reproduced either.
 
 ## Failure and fix
 
@@ -120,8 +96,6 @@ Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 
 
 <a href="../../assets/templates/deep-render-budget-record.en.md" download>Download the render budget record template (Markdown)</a> Page-specific fields: noise source on 1 image at 50% sampling, 1 material-sampling change, measured 10 GB transfer and queue time, 2 versions of 100 frames, 3-cost total, and 1 shared asset version. Record only measured facts, not "cheaper" without numbers.
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-animation-animafilm-studio-2020-2022" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-400.webp 640w, /assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp" alt="Licensed stock context photo related to Render budget: count before you render (not a test of this page)" width="1280" height="591" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Render budget: count before you render. <span class="media-credit">Photo: Alisahib2001 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -133,12 +107,9 @@ Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Loop design: walk, run and breathing](https://animation.tvcn.org/en/article/deep-loop-cycle-design/) sideways.
-
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check terminology and method against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check terminology and method against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

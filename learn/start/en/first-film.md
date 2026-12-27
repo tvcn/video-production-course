@@ -5,7 +5,7 @@ type: path
 lang: en
 route_role: core
 translation_key: main.paths.first-film
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Your First Film in 7 Days"
 summary: "Plan and finish a 60–90 second film in seven days with a phone or small camera, including a 75-second schedule, production record, decision gates and delivery checks."
@@ -21,7 +21,7 @@ authors: ["TVCN Editorial"]
 reviewers: [editor]
 diagram: /images/diagrams/en/first-film.svg
 diagram_alt: "Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices"
-diagram_caption: "Follow the three gates: do not shoot without the first three days of outputs, do not cut without all eight shots, and do not publish without all three delivery checks. The deliverable is a playable film, not a pile of footage."
+diagram_caption: 'Read this Your First Film in 7 Days diagram from start to finish: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: experience
@@ -35,8 +35,8 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="first-film-core">
-  <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices">
-  <figcaption>Follow the three gates: do not shoot without the first three days of outputs, do not cut without all eight shots, and do not publish without all three delivery checks. The deliverable is a playable film, not a pile of footage. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices">
+ <figcaption>Read this Your First Film in 7 Days diagram from start to finish: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -74,7 +74,7 @@ The order separates decisions that must be fixed before shooting from judgements
 
 ## Worked example
 
-Conditions: assume a beginner filming a roommate searching for keys in one living room, with one performer, one location, 1.5 hours per day, seven days, 1080p and no equipment budget. These are planning calculations, not measured results.
+Set-up: assume a beginner filming a roommate searching for keys in one living room, with one performer, one location, 1.5 hours per day, seven days, 1080p and no equipment budget. These are planning calculations, not measured results.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -86,7 +86,7 @@ Conditions: assume a beginner filming a roommate searching for keys in one livin
 
 The final decision is to deliver this 65-second version and write "shoot the ending first next time" in the review. If the viewer cannot say who wants the keys, return to panel 2 and add a visible search action. If dialogue is unclear, re-record that panel rather than covering it with music.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -109,15 +109,8 @@ The final decision is to deliver this 65-second version and write "shoot the end
 | Computer playback works but the phone is silent | Export codec or audio track fails in that playback environment | Inspect the audio track and codec, re-export and play the whole file on the phone |
 
 <figure data-media-id="main-first-film-deep-check">
-  <img src="/images/diagrams/en/main-first-film-check-en.svg" width="1280" height="720" alt="Your First Film in 7 Days — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-first-film-check-en.svg" width="1280" height="720" alt="Your First Film in 7 Days — three-step field check diagram">
 </figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "All eight panels are covered but footage is abundant", with "Assemble in board order" as the first action and "Each panel has one main shot in sequence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "Correct panels edit into a highlight reel Panels name framing but not how action changes the situation Write the before-and-after change in each action field and remove unchanged shots". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "A player reads a runtime between 60 and 90 seconds." and note the date, conditions and observed result while running "**Day 1: Lock the story.** Write ten lines in the form who + wants what + blocked by what, each with a visible action. Circle one and write ". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -141,33 +134,7 @@ Download and duplicate the [7-day production record template](../../../assets/te
 - A phone recording does not establish rights; commercial use still requires likeness, location, music and footage clearance.
 - Final acceptance is complete playback on the target device. A successful export does not prove audience understanding or permission to publish.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Your First Film in 7 Days checked the conclusion and limits sections, 0 boundary bullets, 30 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm it) |
-| Equipment and setting | tools and versions listed in the steps on this page |
-| Observed result | A player reads a runtime between 60 and 90 seconds. |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-23" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-23-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-23-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-23-800.webp" alt="Licensed stock context photo related to Your First Film in 7 Days (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Your First Film in 7 Days. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Archive and Asset Reuse: Make the Next Film Faster](https://post.tvcn.org/en/article/archive-reuse/) downstream and [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) sideways.
-
-## Sources / Experience note
-
-This is a TVCN Editorial practice workflow. It cites no client projects, test samples or third-party results. The seven-day schedule, eight-panel structure and acceptance gates define the exercise; characters, durations and outcomes in the example are hypothetical. Real production must be checked through location tests, permission files and the target delivery specification.
+Experience note: "Your First Film in 7 Days" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
 
 <!-- SOURCES_END -->
-

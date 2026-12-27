@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.versioning
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Versioning: Never Name It Final'
 summary: Name versions by date, platform, duration, and change reason. Never 'final
-  final.'
+ final.'
 slug: versioning
 aliases:
 - versioning
@@ -17,9 +17,7 @@ canonical_path: /en/article/versioning/
 status: published
 diagram: /images/diagrams/en/versioning.svg
 diagram_alt: 'Structure diagram for Versioning: Never Name It Final.'
-diagram_caption: Watch "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3."
-  and "Log what changed, why, and who approved it."; judge whether removing one shot
-  makes the scene faster rather than muddier.
+diagram_caption: 'This figure maps Versioning: Never Name It Final in order — Name the first export 20261122_web_60s_v1, never final; then Give each change 1 purpose and export the next version at once.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,67 +40,35 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="versioning-core">
-  <img src="/images/diagrams/en/versioning.svg" alt="Structure diagram for Versioning: Never Name It Final.">
-  <figcaption>Watch "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3." and "Log what changed, why, and who approved it."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/versioning.svg" alt="Structure diagram for Versioning: Never Name It Final.">
+ <figcaption>This figure maps Versioning: Never Name It Final in order — Name the first export 20261122_web_60s_v1, never final; then Give each change 1 purpose and export the next version at once.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-asset-management-core">
-  <img src="/images/diagrams/en/deep-asset-management.svg" width="1280" height="720" alt="Comparison diagram of Versioning: Never Name It Final and Asset management: structure, proxies, versions.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-asset-management/">Asset management: structure, proxies, versions</a>: see how structure, proxies and versions are separated, then verify here that your file names carry date, platform, duration and change reason; "final" alone does not count.</figcaption>
+ <img src="/images/diagrams/en/deep-asset-management.svg" width="1280" height="720" alt="Comparison diagram of Versioning: Never Name It Final and Asset management: structure, proxies, versions.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-asset-management/">Asset management: structure, proxies, versions</a>: see how structure, proxies and versions are separated, then verify here that your file names carry date, platform, duration and change reason; "final" alone does not count.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Keep current and previous in the working folder, archive older ones
-
-Conclusion:Name versions by date, platform, duration, and change reason. Never 'final final.'
+<p><strong>Name versions by date, platform, duration, and change reason. Never 'final final.'</strong></p>
 
 <p><strong>Version numbers only go up, with a change note</strong></p>
 <p>Keep current and previous in the working folder, archive older ones. State which version is the master at delivery so the client opens the right file.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control |
-| Field conditions | Field practice: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | Do not use "latest" as a filename; in three months nobody knows what it is latest over |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control.</p>
+<ul><li>Do not use "latest" as a filename; in three months nobody knows what it is latest over</li></ul>
 
-## Do this
-
-<p>A work folder holding v1, v2, v3 and a file called latest tells nobody which version is the master after 3 months. Put 4 fields in the name (date_platform_duration_v3), write 1 reason per change, and keep only the current and previous versions in the work folder.</p>
+## How to do it
 
 <ol><li>Name the first export 20261122_web_60s_v1, never final</li><li>Give each change 1 purpose and export the next version at once</li><li>Write 3 log rows: what changed, why, and who approved it</li><li>Keep v3 and v2 in the work folder and archive v1</li><li>Pick v1 and v3 and name 3 differences</li><li>State v3 as the master and attach 1 change log</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 60-second web cut exported as v1, v2 and v3, with 3 change-log rows, v3 and v2 in the work folder and v1 archived, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Name the first export 20261122_web_60s_v1, never final | 1 filename carries 4 fields: date, platform, duration and version |
-| 2 | Give each change 1 purpose and export the next version at once | 3 exports match 3 purposes with 0 casual extra edits |
-| 3 | Write 3 log rows: what changed, why, and who approved it | 3 rows answer 3 questions with 0 rows saying only optimized |
-| 4 | Keep v3 and v2 in the work folder and archive v1 | 2 current files plus 1 archived file with 0 files named latest |
-| 5 | Pick v1 and v3 and name 3 differences | 3 differences trace to the log with 0 answers from memory |
-| 6 | State v3 as the master and attach 1 change log | 1 master and 1 log with 0 wrong files opened by the client |
-
-Failure contrast: if step 4 leaves v1, v2 and v3 together under a name like latest, 0 people can tell which is the master after 3 months. Keep v3 and v2, archive v1 and attach 1 log with 3 rows.
-Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 archive and 0 wrong files opened; 10 versions in a day with no reasons recorded equal 0 versions.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 60, 3, 1, 20261122, 6, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| More versions is not better. | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3. | Log what changed, why, and who approved it. | The filename contains date, platform, duration, and version and sorts cleanly |
-| Do not use "latest" as a filename; in three months nobody knows what it is latest over | Keep one current delivery and archive the rest; do not rely on memory | Check 1 is only staged ("The filename contains date, platform, duration, and version and sorts cleanly | The log shows why each change happened and who approved it |
-| Name versions by date | Keep current and previous in the working folder, archive older ones | Do not use "latest" as a filename; in three months nobody knows what it is latest over | Pick an old version and you can state how it differs from the current one |
+<p>Teaching run, not field evidence: take a small test job through "Versioning: Never Name It Final" in 3 moves — Name the first export 20261122_web_60s_v1, never final; Give each change 1 purpose and export the next version at once; Write 3 log rows: what changed, why, and who approved it. After export, confirm The filename contains date, platform, duration, and version and sorts cleanly. If this misses on "Versioning: Never Name It Final", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -110,19 +76,16 @@ Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 arc
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The filename contains date, platform, duration, and version and sorts cleanly.</li><li><strong>2.</strong> The log shows why each change happened and who approved it.</li><li><strong>3.</strong> Pick an old version and you can state how it differs from the current one.</li></ul>
-
-<ul><li>The filename contains date, platform, duration, and version and sorts cleanly.</li><li>The log shows why each change happened and who approved it.</li><li>Pick an old version and you can state how it differs from the current one.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.". Note one timecode and one difference before keeping it.</p>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The filename contains date, platform, duration, and version and sorts cleanly. | Pass / fail, with date |
+| Check 2 | The log shows why each change happened and who approved it. | Pass / fail, with date |
+| Check 3 | Pick an old version and you can state how it differs from the current one. | Pass / fail, with date |
 
 ## Reusable output
 
 <a href="../../assets/templates/versioning-record.en.md" download>Download the versioning work record (Markdown)</a>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Version control is not saving more files; it is knowing three months later which one can ship and which was a draft.</p>
 ### Set the naming rule first
@@ -152,13 +115,10 @@ Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 arc
 </figure>
 
 <!-- SOURCES_START -->
-Read [Producing & Management](https://tvcn.org/en/article/path-producing/) upstream, [Asset Handoff: Names, Versions, Cache](https://animation.tvcn.org/en/article/asset-handoff/) downstream and [The Rough Cut: Make the Film Work First](https://post.tvcn.org/en/article/rough-cut/) sideways.
-
 ## References and further reading
 
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Version numbers only go up, with a change note" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check terminology and method against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check terminology and method against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

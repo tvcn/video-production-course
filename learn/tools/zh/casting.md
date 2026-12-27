@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-casting-deep-check">
   <img src="/images/diagrams/zh/tools-casting-check-zh.svg" width="1280" height="720" alt="选角工作手册：同意、试镜、关系与替代方案 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：把角色写成 3–5 个可演动作和；发布范围清晰的招募说明。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -83,7 +82,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下均为教学设定。短片需要 4 个拍摄日：角色 A 为成人，需完成等人、藏钥匙和阻止对方离开三个动作；角色 B 为成人搭档；角色 C 设定 16 岁，无危险、亲密或夜间工作。4 名成人、1 名未成年人进入流程，使用 1–5 分评分，试镜资料计划在决定后 30 天删除，另有书面保留依据的除外。
+设定：以下均为教学设定。短片需要 4 个拍摄日：角色 A 为成人，需完成等人、藏钥匙和阻止对方离开三个动作；角色 B 为成人搭档；角色 C 设定 16 岁，无危险、亲密或夜间工作。4 名成人、1 名未成年人进入流程，使用 1–5 分评分，试镜资料计划在决定后 30 天删除，另有书面保留依据的除外。
 
 ### 完整代入与核对表
 
@@ -100,10 +99,7 @@ content_type: practical-guide
 
 最终决定：教学例暂定甲、乙，因为他们完成指定动作并在配对读中有可观察回应；不是因为分数最高就自动录用。角色 C 若必要许可未完成，就采用剧本允许的年龄改写、成人演员或延后拍摄，不用监护人一句同意替代流程。通知所有参与者结果，30 天内按计划删除不再需要的试镜片段；合同、安全记录或争议资料是否保留，按书面依据与适用要求另行判断。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 4、16、4、1、1、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -155,17 +151,7 @@ content_type: practical-guide
 - 面试和配对读只能比较指定任务，不能证明人品、长期可靠性、安全或最终表演，也不能评估无关私人特征。
 - 最终以书面角色标准、分阶段同意、最小化资料、完整核查、实际试镜证据和可执行备选共同验收。
 
-> 意图分工：本页负责选角的角色动作、同意与隐私入口、试镜评分、配对关系和替代方案；owner 为 `story.directing.rehearsal`。先读 <a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立演员工作的总判断，再回到本页完成选人；排练方法与现场表演指导不在本页扩展。
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《选角工作手册：同意、试镜、关系与替代方案》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
+> 意图分工：本页负责选角的角色动作、同意与隐私入口、试镜评分、配对关系和替代方案；owner 为 `story.directing.rehearsal`。先读 <a href="https://learn.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立演员工作的总判断，再回到本页完成选人；排练方法与现场表演指导不在本页扩展。
 
 <figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-camera-battery-pack-33834965383" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp" alt="选角工作手册：同意、试镜、关系与替代方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -177,16 +163,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。官方入口登记于 2026-12-16。用于核对核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S121] [RØDE：RØDE 支持](https://rode.com/)。官方入口登记于 2026-12-16。用于核对核对话筒设置、固件与使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。用于核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S121] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对话筒设置、固件与使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -47,62 +47,34 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="axis-line-core">
   <img src="/images/diagrams/zh/axis-line.svg" width="1280" height="720" alt="覆盖：别只拍一个角度与轴线记录表：先锁左右，再决定跨轴的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/axis-line/">轴线记录表：先锁左右，再决定跨轴</a>：看“顶视图显示甲乙连线和同侧主机位、反打，另一侧机位用虚线表示”，再回本页核“覆盖不是多拍几条，而是给剪辑留下能救场的不同信息：全景、近景、插入、反打”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/axis-line/">轴线记录表：先锁左右，再决定跨轴</a>：看“顶视图显示甲乙连线和同侧主机位、反打，另一侧机位用虚线表示”，再回本页核“覆盖不是多拍几条，而是给剪辑留下能救场的不同信息：全景、近景、插入、反打”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：开机前按“主镜头—反打—插入”列一张覆盖表
+<p><strong>覆盖不是多拍几条，而是给剪辑留下能救场的不同信息：全景、近景、插入、反打。</strong></p>
 
-结论：覆盖不是多拍几条，而是给剪辑留下能救场的不同信息：全景、近景、插入、反打。
+## 覆盖是给剪辑留选择，不是多拍角度
 
-<p><strong>覆盖是给剪辑留选择，不是多拍角度</strong></p>
 <p>开机前按“主镜头—反打—插入”列一张覆盖表，每项写拍到什么才算过；不要现场看到什么拍什么。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：一场戏拍四条：全景交代空间，中景交代关系，近景交代反应，手部插入交代信息 | 镜头多不等于能剪。所有角度必须共享同一条动作线；演员在每条里做的动作不一致，素材越多越难救 |
-| 现场条件 | 现场做法：先拍一条能看懂全场的全景，至少两条 | 别用同一种景别拍完整场；那不叫覆盖，叫重复 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>镜头多不等于能剪。所有角度必须共享同一条动作线；演员在每条里做的动作不一致，素材越多越难救。</p>
+<ul><li>别用同一种景别拍完整场；那不叫覆盖，叫重复</li></ul>
 
-## 怎么做
-
-<p>同一景别拍八遍不是覆盖。开机前先列 4 类景别 × 2 条 = 8 条的覆盖表，让 4 个信息点各有 2 个景别可选；演员在每条里做同一条动作线，剪辑才救得了场。</p>
+## 操作步骤
 
 <ol><li>开机前列 1 张覆盖表：4 类景别 × 2 条 = 8 条，每条写 1 个信息点。</li><li>先拍 2 条全景交代空间，动作线只留 1 条。</li><li>补 2 条中景与 2 条近景，每条重复同一动作。</li><li>拍 2 条手部插入，各交代 1 个信息点。</li><li>按顺序回放 8 条，给 4 个信息点各挑 2 个景别。</li><li>缺 1 条就当天补拍，不进剪辑后再找。</li></ol>
 
+## 常见错误
+
+<p>「全景、中景、近景、插入四类素材都至少有一条可用」若只当成可做可不做的步骤，问题常会留到交付才暴露。发现检查失败就停下返工，不要继续往后做。</p>
+
 ## 完整例子
 
-条件：1 场戏、4 类景别（全景/中景/近景/手部插入）、每类 2 条共 8 条、1 条动作线、4 个信息点各有 2 个景别可选的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 开机前列 1 张覆盖表：4 类景别 × 2 条 = 8 条，每条写 1 个信息点 | 8 行都填完，0 行写“随便拍” |
-| 2 | 先拍 2 条全景交代空间，动作线只留 1 条 | 2 条全景都看清门和椅，0 条越轴 |
-| 3 | 补 2 条中景与 2 条近景，每条重复同一动作 | 4 条里动作顺序 0 处改动 |
-| 4 | 拍 2 条手部插入，各交代 1 个信息点 | 2 条插入各 1 个信息，0 条依赖旁白 |
-| 5 | 按顺序回放 8 条，给 4 个信息点各挑 2 个景别 | 4 点 × 2 景别 = 8 个选择，0 点只有 1 条 |
-| 6 | 缺 1 条就当天补拍，不进剪辑后再找 | 8 条素材齐备，补拍 0 次拖延 |
-
-失败对照：第 3 步若中景和近景让演员改了动作，4 条素材越剪越乱；回到同一条动作线重拍 2 条，动作顺序 0 处改动。
-
-最终决定：8 条素材、4 个信息点各 2 个景别、1 条动作线、0 条越轴，4 条都过才算覆盖成立；同一景别拍 8 遍不算覆盖。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、4、2、8、1、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 镜头多不等于能剪。所有角度必须共享同一条动作线 | 先拍一条能看懂全场的全景，至少两条。 | 再补中景、近景和手部插入，每个景别至少两条。 | 全景、中景、近景、插入四类素材都至少有一条可用。 |
-| 别用同一种景别拍完整场；那不叫覆盖，叫重复。 | 最后拍反打和过渡镜头，按顺序回放，确认每个信息点都有替代 | 只做到“全景、中景、近景、插入四类素材都至少有一条可用”的形式，换一个机位或场景就重现不了 | 手部或道具插入能独立交代一个信息点，不依赖旁白。 |
-| 覆盖不是多拍几条 | 开机前按“主镜头—反打—插入”列一张覆盖表 | 别用同一种景别拍完整场；那不叫覆盖，叫重复。 | 剪辑台上每个信息点都有两个景别可选，缺一条就要补拍。 |
+<p>教学假设：30 秒门口冲突。开机前列覆盖表：4 类景别乘 2 条共 8 条，每条一个信息；先拍 2 条全景交代空间，再拍 2 中景、2 近景重复同一动作，最后 2 条手部插入；拍完对照表确认没有同景别重复。</p>
 
 ## 失败与修复
 
@@ -112,19 +84,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/coverage-record.zh.md" download>下载覆盖：别只拍一个角度工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 全景、中景、近景、插入四类素材都至少有一条可用。</li><li><strong>2.</strong> 手部或道具插入能独立交代一个信息点，不依赖旁白。</li><li><strong>3.</strong> 剪辑台上每个信息点都有两个景别可选，缺一条就要补拍。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 全景、中景、近景、插入四类素材都至少有一条可用。 | 通过/不通过，记日期 |
+| 检查 2 | 手部或道具插入能独立交代一个信息点，不依赖旁白。 | 通过/不通过，记日期 |
+| 检查 3 | 剪辑台上每个信息点都有两个景别可选，缺一条就要补拍。 | 通过/不通过，记日期 |
 
-<ul><li>全景、中景、近景、插入四类素材都至少有一条可用。</li><li>手部或道具插入能独立交代一个信息点，不依赖旁白。</li><li>剪辑台上每个信息点都有两个景别可选，缺一条就要补拍。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先拍一条能看懂全场的全景，至少两条”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 覆盖不是把每个角度都拍一遍，而是让剪辑在关键时刻有得选。少一个反打，整场戏就只能听声音。</p>
 ### 先保完整动作，再补角度
@@ -141,10 +108,6 @@ content_type: practical-guide
 <ul><li>主机位完整覆盖整场动作</li><li>每组都有全景、中景、近景、插入</li><li>每个角度至少两条</li><li>反打和反应镜头单独列</li><li>运动镜头没有替代覆盖</li><li>检查演员是否被前景挡住</li><li>记录每个镜头实际条数</li><li>收工前补拍缺失的插入</li><li>镜头表拍照发给剪辑</li><li>确认备份后再格式化卡</li></ul><p>覆盖不是拍得多，是拍得全。剪辑需要的那一条，现场往往只差一个角度。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-400.webp 640w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-800.webp" alt="覆盖：别只拍一个角度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：覆盖：别只拍一个角度。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -155,16 +118,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：覆盖：别只拍一个角度。 <span class="media-credit">摄影：W.carter · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「覆盖是给剪辑留选择，不是多拍角度」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

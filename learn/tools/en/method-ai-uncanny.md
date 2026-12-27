@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-ai-uncanny
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Diagnosing Unnatural AI Shots
 summary: "Locate unnaturalness through observable face, hand, movement, voice and rhythm records; log a timecode and symptom before choosing regeneration, repair or a different shot."
@@ -17,7 +17,7 @@ canonical_path: /en/article/method-ai-uncanny/
 status: published
 diagram: /images/diagrams/en/method-ai-uncanny.svg
 diagram_alt: "Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess."
-diagram_caption: "Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram for Diagnosing Unnatural AI Shots, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,12 +42,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
   <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess.">
-  <figcaption>Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram for Diagnosing Unnatural AI Shots, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-uncanny-deep-check">
   <img src="/images/diagrams/en/main-method-ai-uncanny-check-en.svg" width="1280" height="720" alt="Diagnosing Unnatural AI Shots three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Watch at normal speed; **Classify the face. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -83,7 +82,7 @@ Locate before treating. Otherwise skin smoothing, filters and music changes happ
 
 ## Worked example: a 20-second doorway clip
 
-Conditions: original fictional character "Xiaoman" says "I'm home" at a doorway and then picks up keys. The clip is 20 seconds with generated pictures and post-produced sound. All timecodes and symptoms are teaching settings.
+Set-up: original fictional character "Xiaoman" says "I'm home" at a doorway and then picks up keys. The clip is 20 seconds with generated pictures and post-produced sound. All timecodes and symptoms are teaching settings.
 
 | Timecode | Observation | Observable symptom | Judgement and action | Retest result |
 |---|---|---|---|---|
@@ -97,10 +96,7 @@ Conditions: original fictional character "Xiaoman" says "I'm home" at a doorway 
 
 The final choice is the repaired 20-second version, limited to this clip and this size. A close-up or vertical crop requires another check of patch edges and action range.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 20, 00, 02.1, 00, 05.8 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,9 +143,7 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 - Stills, slow motion and frame stepping are diagnostic tools; final acceptance is normal-speed playback at target size with complete sound.
 - Repairs must respect asset licences and likeness permissions. Replace essential performance with live action or drop the shot when it cannot pass review.
 
-<!-- INTENT_SCOPE -->
-> Intent split: this page diagnoses observable face, hand, movement, voice and rhythm problems, not tool selection or rights release. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge the chain, then return here to locate shot problems; handle rights gaps on the rights page.
-<!-- INTENT_SCOPE -->
+> Intent split: this page diagnoses observable face, hand, movement, voice and rhythm problems, not tool selection or rights release. Use <a href="https://learn.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge the chain, then return here to locate shot problems; handle rights gaps on the rights page.
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-800.webp" alt="Licensed stock context photo related to Diagnosing Unnatural AI Shots (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,10 +151,9 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

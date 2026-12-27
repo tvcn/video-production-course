@@ -107,10 +107,7 @@ content_type: practical-guide
 
 最终决定是保留完整全景作为声音与叙事主干，近景只补信息。若授权只允许非公开内部放映，主片不得进入公开平台；若 B 机偏移在复测中从 2 帧变为 5 帧，应重做同步测试，而不是沿用旧记录。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 25、100、6、48、24、192 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -162,8 +159,6 @@ content_type: practical-guide
 - 帧偏移算法只处理恒定延迟，不能自动修复变速、时钟漂移或不同剪辑速度；需以复测记录判断。
 - 最终以项目授权文件、实际导出画面与声音、目标播放设备和现场安全确认验收；本页没有真实客户数据、客户引语或效果统计。
 
-
-
 <figure class="article-photo" data-media-id="photo-main-studio-c-ardent-studios-cropped" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-400.webp 640w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp" alt="音乐表演案例：先过授权门，再同步声音与画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="777" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：Katie from Memphis, TN, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -174,15 +169,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

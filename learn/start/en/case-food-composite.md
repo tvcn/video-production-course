@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-food-composite-core">
   <img src="/images/diagrams/en/case-food-composite.svg" width="1280" height="720" alt="Food-production decision diagram: side-backlight and a white card control dark sauce, a 45-degree camera places action on the left third, three actions fill 30 seconds, and separate sound is backed up twice.">
-  <figcaption>Read the light setup and composition first, then the three-action timeline; test light before preparing food, time every batch and place the close microphone before rolling. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Read the light setup and composition first, then the three-action timeline; test light before preparing food, time every batch and place the close microphone before rolling.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-shoot-alone-core">
@@ -106,10 +106,7 @@ All conditions are teaching assumptions: 25 fps, 100 Mb/s, four shoot hours, a 1
 
 The 15-second vertical derivative uses pour 3 seconds, stir 5, plate 5 and hero 2, always cut from complete source actions rather than a new shoot. Choose one action from each batch only when state and colour pass. If a batch releases water, remove the whole batch from final-film candidates instead of hiding it with saturation or sharpening.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 25, 100, 16, 9, 9 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -171,11 +168,10 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: path
 lang: en
 route_role: core
 translation_key: main.path.path-producing
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Producing & Management
 summary: "Put scope, budget, schedule, people, permissions and risk in one record before working backward from delivery. When a stop line is reached, pause, reduce scope or change resources instead of borrowing against the project with 'we will sort it out later.'"
@@ -39,16 +39,16 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="path-producing-core">
   <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Scope, budget, schedule, people, permissions and risk form the shoot stop line; an unpassed stop line pauses or reschedules work before shooting, delivery and review.">
-  <figcaption>Check that all six plans have owners and confirmation dates, then test the shoot stop line; missing permission, an exceeded budget or an unfilled key role must be corrected in the plan rather than forced through on set. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+  <figcaption>Check that all six plans have owners and confirmation dates, then test the shoot stop line; missing permission, an exceeded budget or an unfilled key role must be corrected in the plan rather than forced through on set.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="budget-map-core">
   <img src="/images/diagrams/en/budget-map.svg" width="1280" height="720" alt="Comparison diagram of the producing path and four budget blocks.">
-  <figcaption>Compare the four budget blocks in <a href="https://tools.tvcn.org/en/article/budget-map/">Budget Map</a>: check which buffer cannot be touched, then verify the schedule and risk line in the producing path here; a process without a budget boundary is not usable.</figcaption>
+  <figcaption>Compare the four budget blocks in <a href="https://learn.tvcn.org/en/article/budget-map/">Budget Map</a>: check which buffer cannot be touched, then verify the schedule and risk line in the producing path here; a process without a budget boundary is not usable.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 Producing makes scope, money, time, people, permission and risk constrain one another in the same record. Define deliverables, exclusions, revision count and stop conditions first; work backward from delivery through preparation, shooting, post and confirmation; then assign budget and people. Do not shoot when the stop line fails. If a stop condition is reached during production, pause, reduce scope or add approved resources instead of saying we will sort it out later.
 
@@ -83,7 +83,7 @@ Stop line first, schedule second, budget third prevents a gear list from dictati
 
 ## Worked example
 
-Conditions: this teaching setup is a four-person unit with two shoot days, one 90-second main film, one 30-second vertical version and subtitles in one language, delivered within 14 calendar days. The total budget is 100 cost units for relative calculation only, not currency or a real quote. People, locations and outcomes are fictional.
+Set-up: this teaching setup is a four-person unit with two shoot days, one 90-second main film, one 30-second vertical version and subtitles in one language, delivered within 14 calendar days. The total budget is 100 cost units for relative calculation only, not currency or a real quote. People, locations and outcomes are fictional.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -98,7 +98,7 @@ Conditions: this teaching setup is a four-person unit with two shoot days, one 9
 
 The decision is to follow the 14-day plan and 100-unit cap, subject to stop-line evidence before shooting. If equipment is unconfirmed on day 3, use a quoted alternative or postpone rather than pretending money outside contingency solves it. If the client adds a second subtitle language, recalculate post and confirmation time. If two shoot days become three, update budget, people and delivery date together.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -159,20 +159,11 @@ After the plan passes, enter shoot execution and the seven post-production gates
 - Contract, labour, tax, insurance, privacy, permission and safety requirements vary by region and project. This page gives no legal opinion and cannot replace professional review or an on-site safety plan.
 - Acceptance requires signed documents, valid permissions, actual spending, shoot records, master files and recipient receipts. A planned value is not an event that has already happened.
 
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Producing & Management checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 11 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

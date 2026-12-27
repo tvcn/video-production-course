@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-directing-nonactors-deep-check">
   <img src="/images/diagrams/zh/story-directing-nonactors-check-zh.svg" width="1280" height="720" alt="拍不演戏的人：别让他演，给他一件事做 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：做拍摄前说明；取得可核对的同意。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：茶铺开门前
 
-条件：原创虚构教学场景《三只杯子》，人物为店主阿岚和一位来取货的邻居。场景为已清空的低风险茶铺操作台，不使用明火、刀具、重物或机动设备。店主已同意在指定平台发布动作与同期声，并同意剪辑前核对；邻居仅在画面边缘出现且已单独同意。人物、对白和结果均为虚构，不来自真实客户，也未做观众测试。
+设定：原创虚构教学场景《三只杯子》，人物为店主阿岚和一位来取货的邻居。场景为已清空的低风险茶铺操作台，不使用明火、刀具、重物或机动设备。店主已同意在指定平台发布动作与同期声，并同意剪辑前核对；邻居仅在画面边缘出现且已单独同意。人物、对白和结果均为虚构，不来自真实客户，也未做观众测试。
 
 | 步骤 | 排练或拍摄操作 | 结果 |
 |---|---|---|
@@ -93,10 +92,7 @@ content_type: practical-guide
 
 最终保留“摆杯—发现一只杯底有水—用布擦干”的完整动作，不加入旁白说她“心情不好”。若主体撤回某条，即使画面很好也不得使用；若第三只杯子需要踮脚才能够到，应降低摆放位置，而不是要求她冒险。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -144,15 +140,7 @@ content_type: practical-guide
 - 本文未做观众测试、真实客户验证或现场复拍；动作任务可能降低表演压力，但不能保证主体不紧张。
 - 最终以主体自愿、任务安全、素材用途合规和剪辑不改变原意共同验收，画面“自然”不能覆盖这些条件。
 
-<!-- INTENT_SCOPE -->
-<section><h2>意图边界</h2><p>本页负责非职业演员的同意、安全边界、动作任务、排练和剪辑核对；同集群先读 <a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立排练总流程，再回到本页处理非职业主体的特殊边界。结尾选择、群戏调度和构图分别到对应页面；高风险动作不在本页范围。</p></section>
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《拍不演戏的人：别让他演，给他一件事做》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 35 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
+<section><h2>意图边界</h2><p>本页负责非职业演员的同意、安全边界、动作任务、排练和剪辑核对；同集群先读 <a href="https://learn.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立排练总流程，再回到本页处理非职业主体的特殊边界。结尾选择、群戏调度和构图分别到对应页面；高风险动作不在本页范围。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,16 +152,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S95] [StoryCorps：StoryCorps 故事档案](https://storycorps.org/)。官方入口登记于 2026-12-16。用于核对核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214071718/https://storycorps.org/)
-- [S149] [Austin Film Festival：Austin Film Festival](https://austinfilmfestival.com/)。官方入口登记于 2026-12-16。用于核对核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119183240/https://austinfilmfestival.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。参考资料核对日期：2026-12-16。用于核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。用于核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S149] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

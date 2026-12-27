@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="call-sheet-core">
   <img src="/images/diagrams/zh/call-sheet.svg" width="1280" height="720" alt="单人拍摄顺序与通告单时间栏的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a>的时间栏：看“一个人到场先做哪件事”，再回本页核自己的拍摄顺序；把通告当形式会让单人拍摄漏掉安全与备份。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/call-sheet/">通告单</a>的时间栏：看“一个人到场先做哪件事”，再回本页核自己的拍摄顺序；把通告当形式会让单人拍摄漏掉安全与备份。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -99,10 +99,7 @@ content_type: practical-guide
 
 最终决定是采用固定机位加预设焦点，不增加无人值守相机。若试走发现杯子必须拿很远、人物在中途需要按录制键，或者焦点无法覆盖完整路线，就改短路线、改机位或安排第二名操作员。500 帧只是时间核算，不代表任何相机实测性能，也不保证自动对焦结果。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 20、2、1、0、4、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -153,15 +150,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：一个人怎么拍。 <span class="media-credit">摄影：Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-单人拍摄也要先排练动作，读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与灯光技术文档入口，用于核对具体设备的录制、对焦与曝光操作；它不是单人拍摄流程的规范，也不证明本文步骤在某一机型上的表现。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对隐私、同意与拍摄风险的编辑原则；它不提供摄影机操作参数，也不替代拍摄地许可。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- 本文的工作顺序、覆盖策略和备份检查是方法整理，不是 TVCN 项目数量或客户成果申报；假设例子没有实拍、设备性能或观众测试数据。
 
 <!-- SOURCES_END -->
-

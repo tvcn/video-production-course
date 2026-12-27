@@ -47,31 +47,20 @@ content_type: practical-guide
 
 ## 先看结论
 
-任务：没有核实的信息，不要用确定语气
+<p><strong>新闻结构先给现场，再给核实；先讲背景，观众已经走了。</strong></p>
 
-结论：新闻结构先给现场，再给核实；先讲背景，观众已经走了。
-
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：每一段只回答一个观众问题。把“为什么会这样”和“接下来会怎样”分开，观众才不会在中段迷路 | 没有核实的信息，不要用确定语气。把“据称”“正在核实”写进画面或旁白，不要用剪辑把不确定变成确定 |
-| 现场条件 | 现场做法：0 到 5 秒给现场 | 别用二手画面当现场；那会毁掉可信度。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>没有核实的信息，不要用确定语气。把“据称”“正在核实”写进画面或旁白，不要用剪辑把不确定变成确定。</p>
+<ul><li>别用二手画面当现场；那会毁掉可信度。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</li></ul>
 
-## 怎么做
-
-<p>每一段只回答一个观众问题。把“为什么会这样”和“接下来会怎样”分开，观众才不会在中段迷路。</p>
-
-<p>0 到 5 秒现场，5 到 15 秒核实，15 到 30 秒背景和影响；信源字幕标清。</p>
+## 操作步骤
 
 <ol><li>0 到 5 秒给现场。</li><li>5 到 15 秒给核实。</li><li>15 到 30 秒给背景和影响，信源字幕标清。</li></ol>
 
 ## 完整例子
 
-条件：综合样片与公开案例，不是单一客户项目。1 条 30 秒短新闻按 0–5 秒现场、5–15 秒核实、15–30 秒背景和影响 3 段走；每段只答 1 个观众问题，未核实信息写“据称/正在核实”，二手画面加角标。
+设定：综合样片与公开案例，不是单一客户项目。1 条 30 秒短新闻按 0–5 秒现场、5–15 秒核实、15–30 秒背景和影响 3 段走；每段只答 1 个观众问题，未核实信息写“据称/正在核实”，二手画面加角标。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -85,40 +74,14 @@ content_type: practical-guide
 
 最终决定：3 段各答 1 问、核实段有 1 个可查信源、未核实处 1 条标注，3 条都过才成片；任一段没核实就停在该段。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、30、0、5、5、15 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 没有核实的信息，不要用确定语气 | 0 到 5 秒给现场。 | 5 到 15 秒给核实。 | 前 5 秒是现场画面或现场声音，不是主播口播。 |
-| 别用二手画面当现场；那会毁掉可信度。 | 15 到 30 秒给背景和影响，信源字幕标清。 | 只做到“前 5 秒是现场画面或现场声音 | 核实段有具体信源、时间和可查记录。 |
-| 新闻结构先给现场 | 没有核实的信息，不要用确定语气 | 别用二手画面当现场；那会毁掉可信度。 | 二手画面有角标，观众能分清。 |
-
-## 失败与修复
-
-<p>别用二手画面当现场；那会毁掉可信度。</p><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-news.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“前 5 秒是现场画面或现场声音，不是主播口播”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“核实段有具体信源、时间和可查记录”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别用二手画面当现场；那会毁掉可信度。</li></ul>
-
 ## 可复用产出
 
 <a href="../../assets/templates/news-structure-record.zh.md" download>下载新闻结构：先给现场，再给核实工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
-
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 前 5 秒是现场画面或现场声音，不是主播口播。</li><li><strong>2.</strong> 核实段有具体信源、时间和可查记录。</li><li><strong>3.</strong> 二手画面有角标，观众能分清。</li></ul>
 
 <ul><li>前 5 秒是现场画面或现场声音，不是主播口播。</li><li>核实段有具体信源、时间和可查记录。</li><li>二手画面有角标，观众能分清。</li></ul>
 
-## 延伸
-
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“0 到 5 秒给现场”和“5 到 15 秒给核实”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 新闻现场先给可核实的事实，再给背景；画面不能替事实下结论。</p>
 ### 先给现场
@@ -135,8 +98,6 @@ content_type: practical-guide
 <ul><li>十秒内给时间地点人物</li><li>有一个可验证细节</li><li>一手素材优先</li><li>二手画面标来源</li><li>截图保留发布时间</li><li>至少两个独立信源</li><li>匿名信源说明原因</li><li>事实与判断分开</li><li>没有煽情音乐代判</li><li>发布前有更正入口</li></ul><p>新闻现场不是比谁拍得狠，是比谁敢把自己能核实的东西放到最前面。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-400.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-800.webp" alt="新闻结构：先给现场，再给核实 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="859" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻结构：先给现场，再给核实。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -147,15 +108,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：新闻结构：先给现场，再给核实。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)。
-
 ## 参考与延伸阅读
 
-- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「现场、核实、影响，一段回答一个问题」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-
-

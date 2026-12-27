@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.sound-post
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Sound Post: Final Mix, Masters and the Receiving Chain"
 summary: "Start from a locked premix, verify routing and channels, master and measure against a written brief, then test the actual encoded file and receiving playback path."
@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="sound-post-core">
   <img src="/images/diagrams/en/sound-post.svg" width="1280" height="720" alt="Final-mix delivery chain: lock the premix, verify routing and channels, create the master, measure loudness and true peak, derive encoded files, then check receiver decoding and playback.">
-  <figcaption>First check that the premix is locked and routing/channels meet the brief, then inspect master measurements and encoded files. For silent or distorted receivers, isolate file, decoding, device and playback path. Original TVCN flow diagram, not a measured interface.</figcaption>
+  <figcaption>First check that the premix is locked and routing/channels meet the brief, then inspect master measurements and encoded files. For silent or distorted receivers, isolate file, decoding, device and playback path.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-sound-post-deep-check">
   <img src="/images/diagrams/en/post-sound-post-check-en.svg" width="1280" height="720" alt="Sound Post: Final Mix, Masters and the Receiving Chain three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Build a delivery card; Lock the input. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -82,7 +81,7 @@ Specifications precede routing because channel errors and duplicated gain contam
 
 ## Worked example: teaching arithmetic for a 90-second stereo master
 
-Conditions: fictional 90-second film at 24 fps and 48 kHz. The recipient's teaching brief requires a 48 kHz/24-bit PCM lossless stereo L/R master, −18 LUFS integrated with ±0.5 LU tolerance, and maximum true peak no higher than −2 dBTP; distribution is AAC 320 kb/s, 48 kHz, 2.0 channels. Every number here is an explicit project-brief assumption, not a platform or broadcast standard.
+Set-up: fictional 90-second film at 24 fps and 48 kHz. The recipient's teaching brief requires a 48 kHz/24-bit PCM lossless stereo L/R master, −18 LUFS integrated with ±0.5 LU tolerance, and maximum true peak no higher than −2 dBTP; distribution is AAC 320 kb/s, 48 kHz, 2.0 channels. Every number here is an explicit project-brief assumption, not a platform or broadcast standard.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -97,10 +96,7 @@ Conditions: fictional 90-second film at 24 fps and 48 kHz. The recipient's teach
 
 Keep lossless master V03 and adjust/retest the distribution encode separately. Do not reuse the master report. If the recipient changes the target to a broadcast specification, 5.1 or a stricter peak ceiling, update the delivery card, routing and measurement method instead of retaining −18 LUFS and stereo assumptions.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 90, 90, 24, 48, 48, 24 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -141,9 +137,8 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 
 <a href="../../../assets/templates/sound-post-record.en.md" download>Download the Final-Mix Master and Receiving-Chain Record (Markdown)</a>
 
-> Intent split: starting from a locked premix, this page handles final mixing, channels, masters and receiving-chain measurement. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Edit-to-premix dialogue/ambience/music layering belongs to sound and is not repeated.
+> Intent split: starting from a locked premix, this page handles final mixing, channels, masters and receiving-chain measurement. Start with <a href="https://learn.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Edit-to-premix dialogue/ambience/music layering belongs to sound and is not repeated.
 
-<!-- INTENT_SCOPE -->
 <section><h2>Intent boundary</h2><p>This page only covers "Sound Post: Final Mix, Masters and the Receiving Chain." It does not redesign dialogue/ambience/music layers or replace sound capture, creative sound design or dialogue premixing.</p></section>
 
 ## Limits
@@ -152,8 +147,6 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 - −18 LUFS, ±0.5 LU, −2 dBTP, 48 kHz/24-bit, AAC 320 kb/s and stereo are fictional teaching-brief assumptions, not universal standards; the current project must use the recipient's written values.
 - Loudness and true-peak compliance do not prove dialogue intelligibility, spatial quality, every-device playback or legal/platform certification; each needs separate acceptance.
 - The example uses documentation and arithmetic only, with no client-file, software, encoder, platform or playback-device test; accept against actual delivery files and receiver-chain receipts.
-
-
 
 <figure class="article-photo" data-media-id="photo-post-video-shooter-at-work" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-800.webp" alt="Licensed stock context photo related to Sound Post: Final Mix, Masters and the Receiving Chain (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -165,14 +158,10 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 <figcaption>Stock/documentary context photo, not a test of this page: Sound Post: Final Mix, Masters and the Receiving Chain. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export; not used to confirm version-specific channel behavior, encoder results, loudness compliance or receiver performance. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

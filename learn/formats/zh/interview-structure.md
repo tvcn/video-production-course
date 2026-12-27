@@ -46,7 +46,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="interview-questions-core">
   <img src="/images/diagrams/zh/interview-questions.svg" width="1280" height="720" alt="采访结构与采访问题改写的动作追问对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/interview-questions/">采访问题改写</a>的动作追问：看“上一次做错的决定”能否带回时间、人物与代价，再回本页核原问题、时间码与同意范围是否同时记录；“你有什么感受”不能进入候选。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/interview-questions/">采访问题改写</a>的动作追问：看“上一次做错的决定”能否带回时间、人物与代价，再回本页核原问题、时间码与同意范围是否同时记录；“你有什么感受”不能进入候选。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -169,7 +169,6 @@ content_type: practical-guide
 <p><a href="../../assets/templates/interview-structure-record.zh.md" download>下载访谈问题与现场记录模板（Markdown）</a>。模板包含问题改写、单双机决策、take 日志、同意范围、补拍和验收；每场访谈复制一份。</p>
 
 <h2 id="limits">边界</h2>
-<ul>
 <li>不要把采访剪成金句串。每句话都要保留上下文；删掉提问只留回答，很容易改变意思。</li>
 <li>本页案例是匿名复合复盘，不是单一客户项目；预算区间不是当前报价，也没有虚构传播数据。</li>
 <li>单机加补拍是诚实的替代方案，不是双机的等价伪装；同时性无法证明时，不能剪成同时发生。</li>
@@ -191,7 +190,7 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：William Murphy · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-## 决策表
+## 怎么选
 
 | 素材类型 | 使用位置 | 判断标准 |
 | --- | --- | --- |
@@ -200,29 +199,9 @@ content_type: practical-guide
 | 反例与限制 | 结尾前 | 说明观点不适用的条件 |
 
 <!-- SOURCES_START -->
-上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/)。
+## 参考与延伸阅读
 
-## 制作路线
-
-按下面 6 个阶段走完，就能把「访谈结构：问题比机位重要」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
-
-| 阶段 | 必读页 | 本阶段交出 |
-|---|---|---|
-| 任务边界 | [访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
-
-AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
-
-<h2>参考与延伸阅读 / 方法依据</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC 编辑准则</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。</li>
-<li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube 社区准则</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。仅支撑发布前平台风险检查，不支撑访谈创意、镜头选择或本文复合案例。</li>
-</ul>
-<p>经验说明：问题改写、单双机决策、现场记录和验收复述是 TVCN 的可复用制作方法，不声称来自某一个真实客户。匿名复合案例只演示结构取舍，不提供可识别的客户事实。</p>
+- [S16] [BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。
+- [S14] [YouTube 社区准则](https://support.google.com/youtube/answer/2801973)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。仅支撑发布前平台风险检查，不支撑访谈创意、镜头选择或本文复合案例。 按下面 6 个阶段走完，就能把「访谈结构：问题比机位重要」从想法做成可交付文件。按六个阶段推进「访谈结构」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。 | 阶段 | 必读页 | 本阶段交出 | |---|---|---|
 
 <!-- SOURCES_END -->
-

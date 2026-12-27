@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-shop-anniversary-zero-budget
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：街边小店周年片（手机零预算）"
 summary: "教学演练，非真实商业委托：1 部手机、1 个下午、6 个特写，完成 30 秒竖版周年片。练习自然光、固定手机与用画面讲清一件事。"
@@ -77,6 +77,8 @@ source_kind: sourced
 
 ## 常见失败与改法
 
+下面逐条列出「教学演练」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
+
 - 开了 3× 数码变焦导致画面发糊：只用 1× 主摄，靠近半步比放大更清楚。
 - 下午窗光变化导致镜头忽明忽暗：锁定曝光，分镜按同一时间段集中拍。
 - 把周年海报拍满全片：观众记住的是人和产品，不是横幅；海报最多出现 1 秒。
@@ -88,9 +90,8 @@ source_kind: sourced
 - [ ] 6 个特写每个至少 2 条，关键动作 3 条。
 - [ ] 导出前检查竖版安全区，文字不贴边。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -98,4 +99,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

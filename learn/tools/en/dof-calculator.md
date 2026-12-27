@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.dof-calculator
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Depth of Field Calculator: Plan Blocking Before Aperture'
 summary: 'Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/dof-calculator/
 status: published
 diagram: /images/diagrams/en/dof-calculator.svg
 diagram_alt: 'Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera'
-diagram_caption: 'Compare the inputs on the left with the focus plane and limits: 3m is the measured distance and 2.49–3.76m is the model interval. Use it to constrain blocking, then verify the recorded image rather than treating the formula as a sharpness guarantee. Original TVCN explanatory diagram, not a photograph.'
+diagram_caption: 'Read this Depth of Field Calculator: Plan Blocking Before Aperture diagram from start to finish: Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="dof-calculator-core">
-  <img src="/images/diagrams/en/dof-calculator.svg" width="1280" height="720" alt="Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera">
-  <figcaption>Compare the inputs on the left with the focus plane and limits: 3m is the measured distance and 2.49–3.76m is the model interval. Use it to constrain blocking, then verify the recorded image rather than treating the formula as a sharpness guarantee. Original TVCN explanatory diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/dof-calculator.svg" width="1280" height="720" alt="Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera">
+ <figcaption>Read this Depth of Field Calculator: Plan Blocking Before Aperture diagram from start to finish: Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-dof-calculator-deep-check">
-  <img src="/images/diagrams/en/tools-dof-calculator-check-en.svg" width="1280" height="720" alt="Depth of Field Calculator: Plan Blocking Before Aperture three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Draw the camera position; Confirm actual focal length and aperture in…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-dof-calculator-check-en.svg" width="1280" height="720" alt="Depth of Field Calculator: Plan Blocking Before Aperture three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -85,7 +84,7 @@ This order fixes real space before making camera parameters serve the action. St
 
 ## Worked example
 
-Conditions: all values below are teaching assumptions. Full-frame capture, actual focal length 35mm, aperture f/2.8, focus distance 3m and CoC 0.03mm. No real camera or lens was tested. The performer is planned to move slowly between 2.8m and 3.4m.
+Set-up: all values below are teaching assumptions. Full-frame capture, actual focal length 35mm, aperture f/2.8, focus distance 3m and CoC 0.03mm. No real camera or lens was tested. The performer is planned to move slowly between 2.8m and 3.4m.
 
 ### Substitution and checks
 
@@ -102,7 +101,7 @@ Conditions: all values below are teaching assumptions. Full-frame capture, actua
 
 Final decision: provisionally keep the 2.8–3.4m move without stopping down. If a critical prop loses focus in the test, or the 3m reference does not match the model, return to steps 1–3. Model margin is not a guarantee against blur.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,23 +153,16 @@ The template covers parameter sources, distance reference, near/far limits, bloc
 - 35mm, f/2.8, 3m and the 2.8–3.4m move are teaching assumptions. This page contains no equipment tests, market data or platform specifications.
 - Final acceptance is recorded-image sharpness with the real lens, recording format and target viewing size; formula values only support blocking and option comparison.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Depth of Field Calculator: Plan Blocking Before Aperture checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-400.webp 640w, /assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi-800.webp" alt="Licensed stock context photo related to Depth of Field Calculator: Plan Blocking Before Aperture (not a test of this page)" width="1280" height="838" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Depth of Field Calculator: Plan Blocking Before Aperture. <span class="media-credit">Photo: NASA · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

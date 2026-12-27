@@ -34,8 +34,8 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。 本页把「渲染：采样与噪点」「云渲染：成本与传输」「资产交接：命名、版本、缓存」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="deep-render-budget-core">
@@ -45,40 +45,26 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-motion-graphics-core">
   <img src="/images/diagrams/zh/deep-motion-graphics.svg" width="1280" height="720" alt="渲染预算：先算，再渲与动效系统：从一条线到一套语法的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“渲染时间不是最后才出现的问题”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“渲染时间不是最后才出现的问题”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：在一次工作会话里把采样定位、云渲染账单和资产交接接成闭环，交出一张写有 50% 低采样结论、10 GB 上传实测和 100 帧成本对比的记录。
+<p><strong>先用 50% 低采样图指出噪点来自灯光还是材质；再实测上传 10 GB 与排队时间；最后把上传、排队、渲染三笔时间相加再和本地比。资产进共享路径并写清版本号，换人能按版本取到同一份。</strong></p>
+<p>在一次工作会话里把采样定位、云渲染账单和资产交接接成闭环，交出一张写有 50% 低采样结论、10 GB 上传实测和 100 帧成本对比的记录。</p>
 
-结论：先用 50% 低采样图指出噪点来自灯光还是材质；再实测上传 10 GB 与排队时间；最后把上传、排队、渲染三笔时间相加再和本地比。资产进共享路径并写清版本号，换人能按版本取到同一份。
+## 适用范围与边界
 
-## 适用条件
+<ul><li>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</li><li>别只看每帧单价；上传 10 GB 的时间可能比渲染还长</li><li>别把资产放在个人桌面；下一个人找不到</li></ul>
 
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 「渲染：采样与噪点」的输入 | 对应单页、素材清单与现场记录 | 别用总采样硬压噪点；找不到来源，时间全烧在渲染上 |
-| 「云渲染：成本与传输」的中间结果 | 对应单页、样片或工程文件 | 别只看每帧单价；上传 10 GB 的时间可能比渲染还长 |
-| 「资产交接：命名、版本、缓存」的交接判据 | 对应单页与第三次复核 | 别把资产放在个人桌面；下一个人找不到 |
-| 记录与回放 | 同一份记录表、同一组条件 | 只记结论不记条件，下一个人无法复做 |
-| 时间与设备 | 通告单、设备清单或工程版本 | 同时改两处，结果无法归因 |
+## 操作步骤
 
-本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。
-
-## 怎么做
-
-1. 渲 1 张 50% 低采样图，分别看灯光和材质的噪点落点。
-2. 只调材质采样 1 次，灯光采样不动，对比 2 张图。
-3. 上传 10 GB 到云端，记下上传耗时和队列等待各 1 个数字。
-4. 100 帧在本地与云端各跑 1 版，把上传、排队、渲染三笔时间相加。
-5. 把工程、贴图和缓存移到共享路径，写清 1 个版本号。
-6. 附采样参数与资产版本，请对方复渲 1 张 50% 图。
+<ol><li>渲 1 张 50% 低采样图，分别看灯光和材质的噪点落点。</li><li>只调材质采样 1 次，灯光采样不动，对比 2 张图。</li><li>上传 10 GB 到云端，记下上传耗时和队列等待各 1 个数字。</li><li>100 帧在本地与云端各跑 1 版，把上传、排队、渲染三笔时间相加。</li><li>把工程、贴图和缓存移到共享路径，写清 1 个版本号。</li><li>附采样参数与资产版本，请对方复渲 1 张 50% 图。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。低采样固定 50%，上传样本固定 10 GB，成本对比固定 100 帧，资产只留 1 个共享版本号。
+设定：TVCN 编写的演练，不是客户案例或实测。低采样固定 50%，上传样本固定 10 GB，成本对比固定 100 帧，资产只留 1 个共享版本号。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -90,15 +76,6 @@ content_type: practical-guide
 | 6 | 附采样参数与资产版本，请对方复渲 1 张 50% 图 | 低采样结果与交接图指向 1 个来源 |
 
 失败对照：第 4 步若云端每帧单价便宜，但 100 帧加上 10 GB 上传与排队后比本地多 10 分钟，回到「三笔账一起算」这条判据，按实测数字改写结论。不要把缓存留在个人桌面，换人打不开同一版本时，采样对照也无法复现。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 总采样翻倍仍压不住噪点 | 先跑 50% 低采样图，分别看灯光和材质落点 | 只调材质采样一版作对照 | 低采样图上能指认噪点来自哪一项，再决定预算花在哪 |
-| 云端每帧单价便宜，交期却更晚 | 把上传 10 GB 的耗时和队列等待一起记进报价表 | 用同一工程在本地跑一遍作对照 | 上传、排队、渲染三笔时间相加后仍比本地短 |
-| 资产在个人桌面，换人找不到缓存 | 把工程、贴图和缓存移到共享路径并写清版本 | 只给对方路径与命名规则，让他自己取一次 | 对方按路径能打开同一版本，不需要问文件名 |
-| 同一工程换人渲染，噪点落点不同 | 交接表附上灯光/材质采样参数与资产版本 | 让对方先渲一张 50% 低采样图 | 低采样结果与交接图指向同一来源 |
 
 ## 失败与修复
 
@@ -122,8 +99,6 @@ content_type: practical-guide
 
 <a href="../../assets/templates/deep-render-budget-record.zh.md" download>下载渲染预算记录模板（Markdown）</a> 模板包含本页专属字段：50% 低采样噪点落点、材质采样 1 次调整、10 GB 上传与排队实测、100 帧两版成本、三笔时间合计、共享路径与 1 个版本号。每份只记录可观察事实，不用「更便宜」这类没有数字支撑的结论。
 
-## 边界
-
 <figure class="article-photo" data-media-id="photo-animation-animafilm-studio-2020-2022" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-400.webp 640w, /assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp" alt="渲染预算：先算，再渲 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="591" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：渲染预算：先算，再渲。 <span class="media-credit">摄影：Alisahib2001 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -135,12 +110,9 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [循环动作：走、跑、呼吸的一次设计](https://animation.tvcn.org/article/deep-loop-cycle-design/)。
-
 ## 参考与延伸阅读
 
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

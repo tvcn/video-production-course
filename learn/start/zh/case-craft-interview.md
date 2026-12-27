@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-craft-interview
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：非遗手艺人访谈（双机位）"
 summary: "教学演练，非真实受访者记录：2 台机位、90 分钟、8 个问题，练习在嘈杂工坊里同时保住声音、手部动作和人物尊严。"
@@ -86,9 +86,8 @@ source_kind: sourced
 - [ ] 8 个问题都至少得到 1 个具体细节或时间。
 - [ ] 已取得受访者与作品出镜同意，并说明用途。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -96,4 +95,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-dialogue-subtext/
 status: published
 diagram: /images/diagrams/en/deep-dialogue-subtext.svg
 diagram_alt: 'Decision map for Dialogue subtext: one person can play: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Subtext: The Thing Under the Line on the left: set the input with Every key line has a contradicting or offsetting action, act with The actor plays the hand and body, not the hidden line aloud, and accept with The audience can name what is said and what is actually wanted. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'This figure maps Dialogue subtext: one person can play in order — Give 1 monologue 1 listener who cannot leave and write 1 visible reaction; then Have the speaker do 1 interrupting action and watch 1 muted playback.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -34,49 +34,34 @@ source_kind: sourced
 content_type: practical-guide
 ---
 <p>Good dialogue does not say the inner truth; a character says one thing and does another. This page joins Subtext: The Thing Under the Line, Monologue: Give It a Listener and a Block and Ensemble Scene: Give Everyone a Task into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="deep-dialogue-subtext-core">
-  <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Decision map for Dialogue subtext: one person can play: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Subtext: The Thing Under the Line on the left: set the input with Every key line has a contradicting or offsetting action, act with The actor plays the hand and body, not the hidden line aloud, and accept with The audience can name what is said and what is actually wanted. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Decision map for Dialogue subtext: one person can play: conditions, three gates, same-condition comparison and acceptance.">
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-silent-scene-core">
-  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of Dialogue subtext: one person can play and The Silent Scene: Tell It Without Dialogue.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify Good dialogue does not say the inner truth here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of Dialogue subtext: one person can play and The Silent Scene: Tell It Without Dialogue.">
+ <figcaption>This figure maps Dialogue subtext: one person can play in order — Give 1 monologue 1 listener who cannot leave and write 1 visible reaction; then Have the speaker do 1 interrupting action and watch 1 muted playback.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task: connect subtext, monologue and group blocking in one session, and deliver a sheet with listener position, reaction action and a character-task table.
+<p><strong>1 listener cannot leave and shows a visible reaction; the speaker does 1 thing that interrupts their own line; removing the listener visibly weakens the monologue. Relationships live in blocking and tasks, not only in dialogue.</strong></p>
+<p>connect subtext, monologue and group blocking in one session, and deliver a sheet with listener position, reaction action and a character-task table.</p>
 
-Conclusion: 1 listener cannot leave and shows a visible reaction; the speaker does 1 thing that interrupts their own line; removing the listener visibly weakens the monologue. Relationships live in blocking and tasks, not only in dialogue.
+## Scope and limits
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Input for Subtext: The Thing Under the Line | Single page, material list and on-site record | Do not let the line speak the subtext; once said, it is no longer subtext. |
-| Intermediate result of Monologue: Give It a Listener and a Block | Single page, sample or project file | Do not play the monologue to a mirror or empty air; without a listener it becomes a speech. |
-| Hand-off gate of Ensemble Scene: Give Everyone a Task | Single page and a third review | Do not line up extras waiting for lines; an empty background makes the space false. |
-| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
-| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+<ul><li>Do not let the line speak the subtext; once said, it is no longer subtext.</li><li>Do not play the monologue to a mirror or empty air; without a listener it becomes a speech.</li><li>Do not line up extras waiting for lines; an empty background makes the space false.</li></ul>
 
 ## How to do it
 
-1. Give 1 monologue 1 listener who cannot leave and write 1 visible reaction.
-2. Have the speaker do 1 interrupting action and watch 1 muted playback.
-3. Turn the hidden meaning into action or pause, leaving only surface dialogue.
-4. Design 2 sets of interfering actions with 1 character task each.
-5. Give 2 background characters 1 scene-related thing each.
-6. Replay once without the listener, then ask the next person to block 1 pass from the task table.
+<ol><li>Give 1 monologue 1 listener who cannot leave and write 1 visible reaction.</li><li>Have the speaker do 1 interrupting action and watch 1 muted playback.</li><li>Turn the hidden meaning into action or pause, leaving only surface dialogue.</li><li>Design 2 sets of interfering actions with 1 character task each.</li><li>Give 2 background characters 1 scene-related thing each.</li><li>Replay once without the listener, then ask the next person to block 1 pass from the task table.</li></ol>
 
 ## Worked example
-
-Conditions: TVCN-written drill, not a client case or a field test. 1 monologue has 1 listener, 2 action sets interfere, 2 background characters have tasks, and the listener is removed for 1 comparison pass.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -87,19 +72,7 @@ Conditions: TVCN-written drill, not a client case or a field test. 1 monologue h
 | 5 | Give 2 background figures 1 scene-related thing each | Each has 1 visible action and 0 stand-waiting |
 | 6 | Remove listener for 1 replay; ask for 1 blocking pass | Monologue weakens; next person names who listens and who does what |
 
-Failure contrast: if viewers know the hidden meaning in step 2 without watching the performance, the line gave it away; swap in 1 conflicting action and replay muted once. Background characters should never queue for lines; each needs 1 task that belongs to the scene.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 2, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A line states the subtext outright, so no performance is needed | Turn the hidden meaning into an action or pause and keep only the surface line | Play it muted and check whether hands and body still carry the meaning | The audience can name what is said and what is actually wanted |
-| The monologue is delivered to a mirror or empty air | Give it a listener who cannot walk away and a visible reaction | Let the listener keep doing their own task while hearing it | Removing the listener makes the monologue clearly weaker |
-| Extras stand in a row waiting for lines and the background is empty | Give every background person a task tied to the scene | Keep two people with tasks and remove the rest for one pass | Each person has at least one visible action |
-| A colleague rebuilds the scene without the relationship | Attach listener position, reaction action and a task sheet | Ask them to block the scene from the task sheet alone | They can point to who listens and what everyone does |
+What goes wrong: if viewers know the hidden meaning in step 2 without watching the performance, the line gave it away; swap in 1 conflicting action and replay muted once. Background characters should never queue for lines; each needs 1 task that belongs to the scene.
 
 ## Failure and fix
 
@@ -123,8 +96,6 @@ Failure contrast: if viewers know the hidden meaning in step 2 without watching 
 
 <a href="../../assets/templates/deep-dialogue-subtext-record.en.md" download>Download the subtext record template (Markdown)</a> Page-specific fields: 1 listener position and reaction, 1 interrupting action, 2 interfering action sets, tasks for 2 background figures, 1 listener-removal comparison, and 1 muted playback. Record only observable facts, not "tense".
 
-## Boundaries
-
 <figure class="article-photo" data-media-id="photo-story-color-video-camera-jvc-ky2000-used-by-tvn" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-400.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp" alt="Licensed stock context photo related to Dialogue subtext: one person can play (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue subtext: one person can play. <span class="media-credit">Photo: Sfs90 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -136,12 +107,9 @@ Failure contrast: if viewers know the hidden meaning in step 2 without watching 
 </figure>
 
 <!-- SOURCES_START -->
-Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) sideways.
-
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check terminology and method against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check terminology and method against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->
-

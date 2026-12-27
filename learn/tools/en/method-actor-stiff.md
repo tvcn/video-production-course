@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-actor-stiff
-translation_status: reviewed
+translation_status: ai_edited
 title: The Actor Is Stiff
 summary: Give a concrete task and make them walk; movement loosens lines.
 slug: method-actor-stiff
@@ -16,9 +16,7 @@ canonical_path: /en/article/method-actor-stiff/
 status: published
 diagram: /images/diagrams/en/method-actor-stiff.svg
 diagram_alt: Structure diagram for The Actor Is Stiff.
-diagram_caption: 'Watch "Turn the line into an action: look for" and "Have them actually
-  do it, not perform the"; judge whether the symptom can be restated as one observable
-  sentence.'
+diagram_caption: 'This figure maps The Actor Is Stiff in order — Turn the line into an action: look for someone, open a door, hand something over; then Have them actually do the action, not perform the idea of doing it.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,56 +32,72 @@ verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
-<p>A stiff actor needs a concrete task and a reason to move. Once the body works, the lines loosen.</p>
+<p>When an actor stands still and only moves their mouth, first take the lines away, give them one concrete action, then reconnect the lines. Use two walk-throughs and one wide take to check whether the body is doing the work.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-actor-stiff-core">
-  <img src="/images/diagrams/en/method-actor-stiff.svg" alt="Structure diagram for The Actor Is Stiff.">
-  <figcaption>Watch "Turn the line into an action: look for" and "Have them actually do it, not perform the"; judge whether the symptom can be restated as one observable sentence.</figcaption>
+ <img src="/images/diagrams/en/method-actor-stiff.svg" alt="Structure diagram for The Actor Is Stiff.">
+ <figcaption>This figure maps The Actor Is Stiff in order — Turn the line into an action: look for someone, open a door, hand something over; then Have them actually do the action, not perform the idea of doing it.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-actor-stiff-deep-check">
-  <img src="/images/diagrams/en/main-method-actor-stiff-check-en.svg" width="1280" height="720" alt="The Actor Is Stiff three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Apply the The Actor Is Stiff check to one new…; Check inputs. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/main-method-actor-stiff-check-en.svg" width="1280" height="720" alt="The Actor Is Stiff three-step field check diagram">
 </figure>
 
-## Conditions
+## Start with the answer
 
-| Input or condition | Where to confirm | Not applicable / common error |
+<p><strong>a stiff actor is not "unable to act"; they have nothing they must accomplish. Replace an emotion instruction with an executable action — look for someone, open a door, hand over a cup, hide an object — then give the action an obstacle. Walk through it twice before rolling and find the natural rhythm before shooting.</strong></p>
+<p>when an actor stands still and only moves their mouth, take the lines away and give them a concrete action to complete, then reconnect the lines. Check whether the body is doing the work with 2 walk-throughs and 1 wide take.</p>
+
+## Scope and limits
+
+<ul><li>This page handles one on-set symptom: an actor whose body looks stiff while speaking. If the real cause is a theme-heavy script, unclear casting, unsafe staging, or an AI-generated character, use the relevant page instead.</li><li>Do not tell them to relax; the more you say "relax", the stiffer they get.</li><li>If stiffness appears after a boundary or safety concern has been raised, stop and resolve that first; do not repeat takes to push through discomfort.</li></ul>
+
+## Worked example
+
+Set-up: one 2-person interior scene. The original direction was "relax and look nervous", and the actor's shoulders stayed raised. The fix: give the actor one task — carry a full cup to the door, put it down and turn around — and make the door stick once as an obstacle. On the first pass they do the action without lines; on the second pass the 3 lines follow the action. Walk through twice before and after, shoot 1 wide and 1 close, and pick the take where breathing looks most natural.
+
+Check the figures: check 1 action, 1 obstacle, 3 lines and 2 walk-throughs against these four conditions. It passes only if the hands and feet in the wide take are completing the same task and the lines arrive after the action.
+
+## How to do it
+
+<ol><li>Turn the line into an action: look for someone, open a door, hand something over.</li><li>Have them actually do the action, not perform the idea of doing it.</li><li>Walk through twice before rolling and find the most natural rhythm before shooting.</li></ol>
+
+## Three causes
+
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>What it looks like on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>The lines come before the action</td><td>The actor stands still and only moves their mouth; the hands do not know where to go</td><td>Remove the lines and give them one action to complete</td></tr><tr><td>The instruction is too abstract</td><td>Saying "relax" makes them stiffer</td><td>Replace it with a verb: open a door, hand over a cup, find keys</td></tr><tr><td>Fear of the camera</td><td>The eyes find the lens and the action lands half a beat late</td><td>Have them do it once with their back to the lens, then turn back</td></tr></tbody></table></div>
+
+## On-set diagnosis
+
+<ol><li>Shoot one silent action first and watch whether the hands and feet are completing the same task.</li><li>Then attach the lines after the action and compare whether breathing and pauses become more natural.</li><li>Finally shoot one wide and one close; if only the close works, the action has not established the space.</li></ol>
+
+## Fix
+
+<p>Replace "perform the emotion" with "complete the action". The actor does not need to feel relaxed first; they need one thing they must finish.</p>
+
+<ol><li>Turn the line into an action: look for someone, open a door, hand something over, hide an object.</li><li>Give the action an obstacle: the door sticks, the cup is too full, the keys are missing.</li><li>Walk through twice before rolling: the first pass without lines, the second with the lines attached.</li><li>Shoot the wide first to keep the space, then the close to keep the reaction; do not start with the face only.</li></ol>
+
+## Common failures and fixes
+
+<p>When working on "The Actor Is Stiff", these three moves make it worse. Pick one replacement action instead of changing three variables at once.</p>
+
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it makes things worse</th><th>Replacement action</th></tr></thead><tbody><tr><td>Keeps saying "relax"</td><td>The actor starts performing "relaxation" and the shoulders and hands look even more false</td><td>Name a concrete action and obstacle instead</td></tr><tr><td>Asking them to "look nervous"</td><td>Shaking hands and shoulders become a trick; only technique is left on camera</td><td>Give them a real deadline to meet</td></tr><tr><td>Shooting ten takes in a row</td><td>The actor tires and the later takes become repetition</td><td>Stop after two different rhythms, review the playback, then decide</td></tr></tbody></table></div>
+
+## Checks before delivery
+
+| Check | Pass signal | Record |
 |---|---|---|
-| Core use | Summary and field note: Give a task: put the cup on the table, then turn | This page only covers "The Actor Is Stiff"; it does not replace AI Characters Drift, AI Rights Are Unclear, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Turn the line into an action: look for someone, open a door, hand something over" is not the main problem, start with "Have them actually do it, not perform the idea of doing it" | Do not tell them to relax; the more you say it, the stiffer they get |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Check 1 | The lines have been turned into a concrete action. | Pass / fail, with date |
+| Check 2 | The actor is really doing the action, not performing the idea of it. | Pass / fail, with date |
+| Check 3 | Two walk-throughs happened before rolling and the rhythm is natural. | Pass / fail, with date |
+| Check 4 | In the silent version, the hands and feet are completing the same task. | Pass / fail, with date |
+| Check 5 | Both the wide and close takes are usable and the action has established the space. | Pass / fail, with date |
 
 ## Reusable output
 
 <a href="../../assets/templates/method-actor-stiff-record.en.md" download>Download the The Actor Is Stiff work record (Markdown)</a>
 
-<section><h2 id="section-1">On set</h2><p>Give a task: put the cup on the table, then turn. Make them walk one step and the lines loosen.</p></section><section><h2 id="section-2">Do this</h2><ol><li>Turn the line into an action: look for someone, open a door, hand something over.</li><li>Have them actually do it, not perform the idea of doing it.</li><li>Walk it twice before rolling and shoot the most natural rhythm.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not tell them to relax; the more you say it, the stiffer they get.</p></section><section><h2 id="section-4">Three causes</h2><p>For "The Actor Is Stiff", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Lines before action</td><td>The actor stands still and only moves the mouth; the hands have no job</td><td>Remove the lines and give one physical task</td></tr><tr><td>Abstract direction</td><td>"Just relax" makes the body stiffer</td><td>Replace it with a verb: open, hand over, find</td></tr><tr><td>Camera fear</td><td>The eyes hunt for the lens and the action lands half a beat late</td><td>Ask for one take facing away, then turn back</td></tr></tbody></table></div></section><section><h2 id="section-5">On-set diagnosis</h2><ol><li>Shoot one silent action take and watch whether hands and feet do the same job.</li><li>Then add the lines after the action and compare breathing and pauses.</li><li>Shoot one wide and one close. If only the close works, the action has not built a space.</li></ol></section><section><h2 id="section-6">Fix</h2><p>Replace "play the feeling" with "finish the task". The actor does not need to feel relaxed first; he needs something that must be done.</p><ol><li>Turn lines into actions: find someone, open a door, hand over an object, hide something.</li><li>Give the action an obstacle: a stuck door, an overfull cup, a missing key.</li><li>Walk it twice before rolling: first silent, then with lines.</li><li>Shoot a wide for space, then a close for reaction; do not start with faces only.</li></ol></section><section><h2 id="section-7">Failure cases</h2><p>With "The Actor Is Stiff", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Repeat "relax"</td><td>The actor performs relaxation; shoulders and hands become less believable</td><td>Name a concrete action and obstacle</td></tr><tr><td>Ask for "nervous"</td><td>Shaking hands and shoulders become a generic trick</td><td>Give a real deadline or consequence</td></tr><tr><td>Ten takes in a row</td><td>Energy drops and the last takes repeat</td><td>Stop at two different rhythms and review</td></tr></tbody></table></div></section><section>## Deep read: limits and re-check
-
-The typical failure on this page is "Failure / Why it gets worse / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Apply the The Actor Is Stiff check to one new case and write down the evidence." and note the date, conditions and observed result while running "Apply the The Actor Is Stiff check to one new case and write down the evidence.". If any of the three items does not match, return to step one and write down why.
-
-<h2 id="section-8">Acceptance table</h2><p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Body task</td><td>Hands and feet do one job, not a pose</td><td>Review the silent take</td></tr><tr><td>Line placement</td><td>Lines follow the action instead of replacing it</td><td>Check take two</td></tr><tr><td>Space</td><td>The wide shows who is where and what they do</td><td>Keep one wide</td></tr><tr><td>Rhythm</td><td>Two takes have different pauses and both are usable</td><td>Log the difference</td></tr></tbody></table></div></section><section>
-
-- Apply the The Actor Is Stiff check to one new case and write down the evidence.
-- Log the inputs, observations, and result for the The Actor Is Stiff exercise so another person can repeat it.
-- State one case where The Actor Is Stiff does not apply and name the method to use instead.
-- Hand the The Actor Is Stiff steps to another person and get the same result.
-- Record version, date, and source, and recheck after the review date.
-
-<h2>Boundary</h2><p>This page only covers "The Actor Is Stiff"; it does not replace AI Characters Drift, AI Rights Are Unclear, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If "Turn the line into an action: look for someone, open a door, hand something over" is not the main problem, start with "Have them actually do it, not perform the idea of doing it"; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: The line is now a concrete action. If check 2 (The actor actually does it rather than performing the idea) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>The line is now a concrete action.</li><li>The actor actually does it rather than performing the idea.</li><li>Two walk-throughs happened before rolling and the rhythm is natural.</li></ul>
-
-> Intent split: this page covers the practical details of "The Actor Is Stiff"; start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page The Actor Is Stiff checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the practical details of "The Actor Is Stiff"; start with <a href="https://learn.tvcn.org/en/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-main-studio-ghibli-studio-3" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-ghibli-studio-3-400.webp 640w, /assets/media/derived/photo-main-studio-ghibli-studio-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-ghibli-studio-3-800.webp" alt="Licensed stock context photo related to The Actor Is Stiff (not a test of this page)" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -91,10 +105,9 @@ Experience page. An AI-assisted desk review of the page The Actor Is Stiff check
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S100] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

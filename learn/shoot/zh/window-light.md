@@ -41,12 +41,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="window-light-core">
   <img src="/images/diagrams/zh/window-light.svg" width="1280" height="720" alt="窗光俯视图：人物侧前受光，摄影机在右，反光板低置补暗侧；右侧是方向、比例、色温、背景四项决策">
-  <figcaption>看左侧光线箭头：窗光先决定人物受光面，反光板只从暗侧补光。再看右侧四步：鼻影方向、同点明暗比、唯一主光、背景分离。机位一变，四步都要重做。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>看左侧光线箭头：窗光先决定人物受光面，反光板只从暗侧补光。再看右侧四步：鼻影方向、同点明暗比、唯一主光、背景分离。机位一变，四步都要重做。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-interview-light-core">
   <img src="/images/diagrams/zh/deep-interview-light.svg" width="1280" height="720" alt="窗光主光检查与访谈布光四步的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-interview-light/">访谈布光</a>的四步：看脸与背景是否差 2 档、补光是否只补暗部，再回本页核 4:1 照明比的演算能否在现场复现；把窗当灯不加方向控制，只会得到平光。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-interview-light/">访谈布光</a>的四步：看脸与背景是否差 2 档、补光是否只补暗部，再回本页核 4:1 照明比的演算能否在现场复现；把窗当灯不加方向控制，只会得到平光。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -109,7 +109,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为照明演算示例，不是现场实测。假设单窗访谈，窗在人物左前，人物与窗连线约 45°，窗距人物约 1.8m；加一层纱帘，室内灯关闭。摄影机在人物右前，使用 85mm 全画幅镜头，机位约 2.5m。使用 60×90cm 白色泡沫板，先放在暗侧胸口高度、距脸约 0.6m。目标是正常肤色的近景，背景比脸略暗但门牌仍可读。
+设定：以下为照明演算示例，不是现场实测。假设单窗访谈，窗在人物左前，人物与窗连线约 45°，窗距人物约 1.8m；加一层纱帘，室内灯关闭。摄影机在人物右前，使用 85mm 全画幅镜头，机位约 2.5m。使用 60×90cm 白色泡沫板，先放在暗侧胸口高度、距脸约 0.6m。目标是正常肤色的近景，背景比脸略暗但门牌仍可读。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -126,10 +126,7 @@ content_type: practical-guide
 
 方向 → 比例 → 色温 → 背景。先确认窗光照到哪一面，再比较同一测点的明暗，再消除混色，最后分配背景亮度。每换机位，模型从头运行。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 45、1、8、2、60、9 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -177,8 +174,6 @@ content_type: practical-guide
 - 色温与肤色最终以目标曝光、白平衡和符合交付标准的监视器验收；未校准屏幕只适合粗看。
 - BT.709 资料用于 HD SDR 色彩与观看条件背景，不证明某一窗光比例，也不替代 HDR 或特定显示器的验证。
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-shooting-autumn" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-400.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-800.webp" alt="一扇窗怎么当主光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：一扇窗怎么当主光。 <span class="media-credit">摄影：George Morland · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -189,17 +184,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：一扇窗怎么当主光。 <span class="media-credit">摄影：maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)。
-
-## 参考与延伸阅读 / 经验说明
-
-本文不声称项目数量、窗数或测试次数；所有数值例子均标明为演算。来源用于设备、标准和观看条件背景，不用来替代现场测光。
+## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及设备术语；不是一窗布光教程，不验证本文现场效果。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-28 访问。用于查找相关标准与制作流程背景；该入口本身不提供本文相机曝光或反光板距离参数。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-28 访问。用于核对 HD SDR 的色域、传递函数与观看条件，支持目标监视器验收一节；不用于证明 4:1 或肤色必然成立，也不替代 HDR 测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 
 <!-- SOURCES_END -->
-

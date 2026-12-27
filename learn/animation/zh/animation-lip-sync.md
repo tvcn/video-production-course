@@ -48,7 +48,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-animation-lip-sync-deep-check">
   <img src="/images/diagrams/zh/animation-animation-lip-sync-check-zh.svg" width="1280" height="720" alt="口型：先对辅音，再画表情 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：确认声音文件、采样率、镜头起点、；先听闭唇音和爆破音的释放。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -125,7 +124,7 @@ content_type: practical-guide
 
 演练说明：以下台词、帧号和偏移用于演示方法，不是语音识别结果、演员口型实测或客户镜头。
 
-条件：英文台词 Meet me by the map.，3 秒，24 fps，总帧数 72，角色半身近景；使用闭、开、圆、咧四组嘴形，并允许一个中性过渡形。音频和镜头已经锁定，句尾留出表情回落时间。
+设定：英文台词 Meet me by the map.，3 秒，24 fps，总帧数 72，角色半身近景；使用闭、开、圆、咧四组嘴形，并允许一个中性过渡形。音频和镜头已经锁定，句尾留出表情回落时间。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -139,10 +138,7 @@ content_type: practical-guide
 
 最终决定：若五个闭唇事件都能在目标帧率下辨认，且表情没有抢在语言前面，才进入最终上色和输出。若 by the 的连读听不清，先请表演者确认发音并重排 f24–f41；不要用更快表情掩盖口型错误。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 3、24、72、1、3、24 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -196,11 +192,9 @@ content_type: practical-guide
 
 ## 继续往下：给已经在拍的人
 
-把口型表与表演原则、动作时间和镜头目的一起交接。需要决定一句动作优先使用哪些原则时读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)；需要调整两张关键姿势之间的重量时读 [动画的时间感：两张原画之间，决定重量](https://animation.tvcn.org/article/animation-timing/)；需要让对白服务于一句话和一个变化时读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+把口型表与表演原则、动作时间和镜头目的一起交接。需要决定一句动作优先使用哪些原则时读 [十二原则：别一次全用](https://his.tvcn.org/article/animation-principles/)；需要调整两张关键姿势之间的重量时读 [动画的时间感：两张原画之间，决定重量](https://learn.tvcn.org/article/animation-timing/)；需要让对白服务于一句话和一个变化时读 [品牌片：先让人相信一句话](https://learn.tvcn.org/article/brand-film/)。
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-corona-virus" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-800.webp" alt="口型：先对辅音，再画表情 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -212,15 +206,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：口型：先对辅音，再画表情。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制、图层和音频预览术语；不把软件功能当作音素映射或表演审美标准。 · 无公开快照（2026-12-16 查询）
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、变形、动画和图像序列概念；不证明本文台词的同步结果，也不代表语音识别能力。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、音频预览和下游输出检查；不支撑本文的闭唇帧号、表情偏移或语言判断。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
-
-方法说明：四组嘴形、声音事件表和表情偏移是 TVCN 的可复用构造演练，未统计客户台词、演员次数或识别准确率。帧号仅用于说明操作顺序，实际项目必须以定稿声音和母语审听为准。
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对二维时间线、关键帧、绘制、图层和音频预览术语；不把软件功能当作音素映射或表演审美标准。
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于交叉核对关键帧、变形、动画和图像序列概念；不证明本文台词的同步结果，也不代表语音识别能力。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对图层时序、音频预览和下游输出检查；不支撑本文的闭唇帧号、表情偏移或语言判断。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->
-

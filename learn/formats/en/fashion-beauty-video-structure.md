@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.fashion.fashion-beauty-video-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Fashion & Beauty Structure: Six Beats'
 summary: Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.
 slug: fashion-beauty-video-structure
@@ -36,7 +36,6 @@ related: [formats.fashion.fashion-beauty-video-template, formats.food.food-video
 source_kind: sourced
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="fashion-beauty-video-structure-core">
@@ -47,48 +46,33 @@ content_type: practical-guide
 
 ## Start with the answer
 
-Task:Fashion and beauty is not a runway clip.
-
-Conclusion:Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.
+<p><strong>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>
-<p>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
+<p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
-<p><strong>Six beats: one job per beat</strong></p>
+## Six beats: one job per beat
+
 <p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Material close-up</li><li>Body movement</li><li>Product enters</li><li>Light shift</li><li>Detail proof</li><li>Attitude ending</li></ol>
 
-<p><strong>How to shoot it: six tasks</strong></p>
+## How to shoot it: six tasks
+
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Material: fabric/skin macro, keep texture</li><li>Movement: turn/raise hand/look back</li><li>Product: hand use, no pack rotation</li><li>Light: same shot soft to hard</li><li>Proof: apply/blend/edge</li><li>End: look/leave, no slogan</li></ul>
 
-## Conditions
+## Field check
 
-Conditions: Fashion and beauty is not a runway clip.
-
-## Do this
-
-Material close-up
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Material close-up | Pass / fail, with date |
+| Check 2 | Body movement | Pass / fail, with date |
+| Check 3 | Product enters | Pass / fail, with date |
+| Check 4 | Light shift | Pass / fail, with date |
+| Check 5 | Detail proof | Pass / fail, with date |
+| Check 6 | Attitude ending | Pass / fail, with date |
 
 ## Worked example
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Material close-up | Each of six beats is one clear sentence. |
-| 2 | Body movement | Beat one is a problem/action, not a logo. |
-| 3 | Product enters | At least one primary shot per beat. |
-| 4 | Light shift | Result has before/after or third party. |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-Worked example: a 30 second beauty cut with 8 shots averages 3.75 seconds per shot; leave 2 seconds for the final pack shot.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Fashion and beauty is not a runway clip. | Material close-up | Body movement | Each of six beats is one clear sentence. |
-| Fashion and beauty is not a runway clip. | Product enters | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
-| Fashion and beauty is not a runway clip. | Fashion and beauty is not a runway clip. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
+<p>Illustrative pass for "Fashion & Beauty Structure: Six Beats": first Material: fabric/skin macro, keep texture; next Movement: turn/raise hand/look back; finally Product: hand use, no pack rotation. Inspect the output against this pass signal: Material close-up. Fix the source step for "Fashion & Beauty Structure: Six Beats" if the signal fails.</p>
 
 ## Failure and fix
 
@@ -104,14 +88,7 @@ Worked example: a 30 second beauty cut with 8 shots averages 3.75 seconds per sh
 
 <figure data-media-id="formats-fashion-beauty-video-structure-deep-check">
   <img src="/images/diagrams/en/formats-fashion-beauty-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "Fashion and beauty is not a runway clip.", with "Material close-up" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "1. Runway walk first: the six beats collapse into posing and the material close-up carries no evidence. Shoot fabric or skin texture first.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
@@ -128,12 +105,9 @@ The typical failure on this page is "1. Runway walk first: the six beats collaps
 </figure>
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Sports Film Structure: Six Beats](https://formats.tvcn.org/en/article/sports-video-structure/) sideways.
-
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.cine-camera
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Cine Camera: Sensor, Mount, Codec'
 summary: Cine cameras are sensor, mount, and codec first; the badge and body do not
-  decide the job.
+ decide the job.
 slug: cine-camera
 aliases:
 - cine-camera
@@ -17,7 +17,7 @@ canonical_path: /en/article/cine-camera/
 status: published
 diagram: /images/diagrams/en/cine-camera.svg
 diagram_alt: 'Structure diagram for Cine Camera: Sensor, Mount, Codec.'
-diagram_caption: 'Watch "record five minutes of 4K 60p on your own lens and card" and "feel the mount heat, then check rolling shutter and shadow noise"; judge whether this camera can carry your project.'
+diagram_caption: 'The diagram lays out Cine Camera: Sensor, Mount, Codec as a working sequence: first, Fit your own PL or EF lens and card, record five minutes 4K 60p at the format you will actually use, without stopping; next, Immediately feel the mount and the heat sinks, then try changing the lens — would you still grab it bare-handed?.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -35,44 +35,32 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="cine-camera-core">
-  <img src="/images/diagrams/en/cine-camera.svg" alt="Structure diagram for Cine Camera: Sensor, Mount, Codec.">
-  <figcaption>Watch "record five minutes of 4K 60p on your own lens and card" and "feel the mount heat, then check rolling shutter and shadow noise"; judge whether this camera can carry your project.</figcaption>
+ <img src="/images/diagrams/en/cine-camera.svg" alt="Structure diagram for Cine Camera: Sensor, Mount, Codec.">
+ <figcaption>The diagram lays out Cine Camera: Sensor, Mount, Codec as a working sequence: first, Fit your own PL or EF lens and card, record five minutes 4K 60p at the format you will actually use, without stopping; next, Immediately feel the mount and the heat sinks, then try changing the lens — would you still grab it bare-handed?.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="camera-choice-core">
-  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of Cine Camera: Sensor, Mount, Codec and How to Choose a Camera: Constraints Before Brands.">
-  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Cine cameras are sensor, mount, and codec first here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of Cine Camera: Sensor, Mount, Codec and How to Choose a Camera: Constraints Before Brands.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Cine cameras are sensor, mount, and codec first here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: record five minutes without stopping on your own lens and card, feel the mount once, then play back for rolling shutter and shadow noise. Only discuss rental price after all three pass.
+<p><strong>a cinema camera is about sensor format, mount ecosystem and recording format first — the badge and body do not decide whether it shoots your project. The order is "prove it records continuously, does not overheat into an unusable mount, and gives usable footage — then ask whether it is a cinema camera." Fail any one item and stop there; do not cover it with "higher class" or a demo reel.</strong></p>
+<p>record five minutes without stopping on your own lens and card, feel the mount once, then play back for rolling shutter and shadow noise. Only discuss rental price after all three pass.</p>
 
-Conclusion: a cinema camera is about sensor format, mount ecosystem and recording format first — the badge and body do not decide whether it shoots your project. The order is "prove it records continuously, does not overheat into an unusable mount, and gives usable footage — then ask whether it is a cinema camera." Fail any one item and stop there; do not cover it with "higher class" or a demo reel.
+## Scope and limits
 
-## Conditions
+<ul><li>A showroom demo reel and vendor specs cannot prove continuous recording or overheating</li><li>A cold two-minute test proves nothing; too hot to change a lens is a real on-set fault</li><li>"It looks cinematic" is not a test of your own footage</li><li>No pricing, mount/firmware compatibility or unit-level QC here</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Your own lens, card and recording format | The PL/EF lenses you own or can rent, a card you can buy, target 4K 60p | A showroom demo reel and vendor specs cannot prove continuous recording or overheating |
-| Mount temperature and lens-change feel | Feel the mount after five minutes versus at power-on | A cold two-minute test proves nothing; too hot to change a lens is a real on-set fault |
-| Tolerance for rolling shutter and shadow noise | A fast pan across straight lines, and shadows lifted in playback | "It looks cinematic" is not a test of your own footage |
-| Source boundary | Experience note at the end | No pricing, mount/firmware compatibility or unit-level QC here |
+## How to do it
 
-## Do this
-
-Run the three tests in order and change only one thing at a time:
-
-1. Fit your own PL or EF lens and card, record five minutes 4K 60p at the format you will actually use, without stopping.
-2. Immediately feel the mount and the heat sinks, then try changing the lens — would you still grab it bare-handed?
-3. Play back: pan quickly across straight lines for rolling shutter, then lift the shadows two stops for noise.
-4. Only after all three pass, discuss rental price, batteries and rigging. Fail any one and stop there.
+<ol><li>Fit your own PL or EF lens and card, record five minutes 4K 60p at the format you will actually use, without stopping.</li><li>Immediately feel the mount and the heat sinks, then try changing the lens — would you still grab it bare-handed?</li><li>Play back: pan quickly across straight lines for rolling shutter, then lift the shadows two stops for noise.</li><li>Only after all three pass, discuss rental price, batteries and rigging. Fail any one and stop there.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test. Fit 1 of your own lenses and 1 card, record 5 minutes of 4K 60p in the project format; prove continuous recording, a safe mount and usable footage before talking rental price.
+Set-up: a TVCN composite drill, not a client case or lab test. Fit 1 of your own lenses and 1 card, record 5 minutes of 4K 60p in the project format; prove continuous recording, a safe mount and usable footage before talking rental price.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -83,21 +71,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. Fit 1 of your
 | 5 | Pass 3 checks before shortlisting; stop at 1 failed check | 3 checks each have 1 tick or 1 stop record |
 | 6 | Ask 1 colleague to repeat the 5-minute test with the same lens | They reach the same verdict with 0 questions |
 
-Failure contrast: if the mount is too hot to grip after 5 minutes, drop 1 format step and record 5 minutes again, or use a mirrorless with an external recorder; retest for 5 minutes and log 1 temperature reading instead of hiding behind "pro grade".
+What goes wrong: if the mount is too hot to grip after 5 minutes, drop 1 format step and record 5 minutes again, or use a mirrorless with an external recorder; retest for 5 minutes and log 1 temperature reading instead of hiding behind "pro grade".
 
 Final decision: pass 3 checks in 2 tests and the camera enters the rental shortlist; an overheating mount or unacceptable wobble means change the model or use a mirrorless with an external recorder.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 5, 6, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Recording stops or drops frames midway although the spec lists the format | Use a card that sustains the write rate, or drop one format step and re-record five minutes | Record externally to faster media | Re-record five minutes at the same format without stopping |
-| The mount is too hot to change a lens after recording | Lower resolution or frame rate and shorten continuous takes | Use a better-cooled body, or add external power and cooling | Re-record the same duration; temperature is logged and the lens can be changed |
-| Straight lines wobble on a fast pan | Avoid fast pans, or switch to a faster-readout body | Use a different shutter angle or reduce motion speed | Pan at the same angle again; the line no longer visibly wobbles |
-| Limited budget or a crew under three | Use a mirrorless with external recording and finish the story first | Rent a cinema camera only for key scenes | Judge on the finished cut, not the camera's class |
 
 ## Failure and fix
 
@@ -118,11 +94,7 @@ With a crew under three, a tight budget, or a single camera that has to move all
 
 ## Check
 
-- [ ] Five minutes of 4K 60p recorded on your own lens and card, and it plays back
-- [ ] Mount temperature logged and the lens can still be changed after recording
-- [ ] Playback can state the rolling-shutter and shadow-noise levels, not just cite a demo reel
-- [ ] Rental price and rigging are discussed only after all three pass
-- [ ] A judgement is made on whether a cinema camera is worth it here (mobility and cost)
+<ul><li>Five minutes of 4K 60p recorded on your own lens and card, and it plays back</li><li>Mount temperature logged and the lens can still be changed after recording</li><li>Playback can state the rolling-shutter and shadow-noise levels, not just cite a demo reel</li><li>Rental price and rigging are discussed only after all three pass</li><li>A judgement is made on whether a cinema camera is worth it here (mobility and cost)</li></ul>
 
 ## Reusable output
 
@@ -132,39 +104,13 @@ The template has a condition sheet, a log for the three tests, failure attributi
 
 ## Limits
 
-- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.
 - No pricing, warranty, mount/firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Continuous recording, mount heat, rolling shutter and shadow noise are four independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Gear, format and crew habits shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
-> Intent split: this page covers the practical details of "Cine Camera: Sensor, Mount, Codec"; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Fit your own PL or EF lens and card |
-| Observed result | Five minutes of 4K 60p recorded on your own lens and card, and it plays back |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-
-
-<figure class="article-photo" data-media-id="photo-tools-editathon-at-bmcc-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-editathon-at-bmcc-02-400.webp 640w, /assets/media/derived/photo-tools-editathon-at-bmcc-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-editathon-at-bmcc-02-800.webp" alt="Licensed stock context photo related to Cine Camera: Sensor, Mount, Codec (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Cine Camera: Sensor, Mount, Codec. <span class="media-credit">Photo: Heathart · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
+> Intent split: this page covers the practical details of "Cine Camera: Sensor, Mount, Codec"; start with <a href="https://learn.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
-
-## Experience note
-
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed lens, card and one continuous 4K 60p recording; it covers the selection and use limits of "Cine Camera: Sensor, Mount, Codec", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and formats are example criteria, not measurements.
+Experience note: "Cine Camera: Sensor, Mount, Codec" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

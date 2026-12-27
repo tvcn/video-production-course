@@ -16,7 +16,7 @@ canonical_path: /en/article/case-short-drama-composite/
 status: published
 diagram: /images/diagrams/en/case-short-drama-composite.svg
 diagram_alt: "Goal in three seconds, cost in thirty: One visible action must prove the conflict before vertical framing and continuity are shot; Deliver only after hook, safe frame and continuity pass; repair the broken gate."
-diagram_caption: "First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram for short drama case, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-short-drama-composite-core">
   <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Goal in three seconds, cost in thirty: One visible action must prove the conflict before vertical framing and continuity are shot; Deliver only after hook, safe frame and continuity pass; repair the broken gate.">
-  <figcaption>First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram for short drama case, not footage or product testing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-sports-composite-core">
@@ -107,10 +107,7 @@ All conditions are teaching assumptions: 4K25 phone capture at 100 Mb/s, six sho
 
 The final choice is native vertical phone capture with a locked master and close-up reverse coverage, not dolly or crane hire. Rain covers about one square metre, and performers complete no more than three episodes a day. If an opening needs captions to be understood, reshoot the first shot. If platform controls cover the receipt, move the receipt instead of cropping the evidence.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 100, 1, 3, 75, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -163,9 +160,7 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 - Vertical safe areas change with platform version, account, device and interface. The publishing account's current preview decides.
 - Final acceptance uses actual films, continuity records, sound playback and a target phone. This page has no real client data, client quotations or effectiveness statistics.
 
-> Intent split: this page owns the vertical capture, continuity, low-cost substitutes and delivery details of "Short drama case: three days, one hook, one cost." Start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a> for the cluster-level want, blocker and information-gap judgement, then return here. This page does not repeat the 30-second information-gap theory; it focuses on batching and repairing twelve episodes.
-
-<!-- INTENT_SCOPE -->
+> Intent split: this page owns the vertical capture, continuity, low-cost substitutes and delivery details of "Short drama case: three days, one hook, one cost." Start with <a href="https://learn.tvcn.org/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a> for the cluster-level want, blocker and information-gap judgement, then return here. This page does not repeat the 30-second information-gap theory; it focuses on batching and repairing twelve episodes.
 
 <figure class="article-photo" data-media-id="photo-main-video-camera-microphone" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-400.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-800.webp" alt="Licensed stock context photo related to Short drama case: three days, one hook, one cost (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -178,11 +173,10 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

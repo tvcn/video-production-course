@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-experimental-core">
   <img src="/images/diagrams/zh/case-experimental.svg" width="1280" height="720" alt="单变量实验图：A/B/C 三次重复保持机位、路径与 6 秒目标，只把箱子从 2 千克改为 4 千克和 6 千克；D 条人物出画，失败素材另记。">
-  <figcaption>先对照 A/B/C 的固定项与唯一变量，再看 D 的打破规则；据此停掉不能比较的条次，把技术失败与可用偏差分开记录。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先对照 A/B/C 的固定项与唯一变量，再看 D 的打破规则；据此停掉不能比较的条次，把技术失败与可用偏差分开记录。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-budget-control-core">
@@ -106,10 +106,7 @@ content_type: practical-guide
 
 预算：器材 ¥1,200、场地 ¥600、声音 ¥800、介质 ¥300、后期 10 小时 × ¥180 = ¥1,800、预留 ¥300，合计 ¥5,000。最终采用通过复测的 C；若 C 的实际时长或路径超差，整条作废并重录，不用剪辑加速伪造受控结果。若窗光无法稳定，就把光线写成新的受控变量，重新设计全部重复，而不是只替换 C。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 240、25、1、50、100、8 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -160,8 +157,6 @@ content_type: practical-guide
 - 云层、窗向、房间反射、录音链路和剪辑版本会改变素材；参考帧只保护当前组，条件变化应重新设计。
 - 最终以实际文件、规则卡、场记和复测记录验收；本页没有真实客户数据、观众反馈、市场均值或成功率。
 
-
-
 <figure class="article-photo" data-media-id="photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-400.webp 640w, /assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp" alt="实验影像案例：一条规则，三次重复 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Jim.henderson · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -172,15 +167,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

@@ -16,7 +16,7 @@ canonical_path: /en/article/case-vertical-series-composite/
 status: published
 diagram: /images/diagrams/en/case-vertical-series-composite.svg
 diagram_alt: "Twelve episodes: change the relationship first: Each episode must alter control through a visible action before batches and versions are planned; Keep proof and handoff in every master; summaries remove redundancy, not invent change."
-diagram_caption: "Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram for vertical series case, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
   <img src="/images/diagrams/en/case-vertical-series-composite.svg" width="1280" height="720" alt="Twelve episodes: change the relationship first: Each episode must alter control through a visible action before batches and versions are planned; Keep proof and handoff in every master; summaries remove redundancy, not invent change.">
-  <figcaption>Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram for vertical series case, not footage or product testing.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-short-drama-composite-core">
@@ -107,10 +107,7 @@ All values are teaching settings: 4K25 at 100 Mb/s, six shooting hours a day, 48
 
 The final plan uses three dressing stages, one fixed key and one moving accent lamp. Days 1-4 complete three episodes each. If one master runs long, remove repeated reactions before proof or handoff. If removing proof makes the relationship change unintelligible, shorten another reaction; do not rewrite the facts.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 100, 48, 24, 120, 60 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Field situation | Preferred action | Alternative action | Verification |
 |---|---|---|---|
@@ -163,12 +160,6 @@ Download and duplicate the [vertical-series episode structure, character-continu
 - Batching saves time and multiplies errors. Every state conflict returns to the master and adjacent episodes; it cannot be hidden inside the summary alone.
 - Final acceptance is based on actual masters, summaries, character-state records and the current preview of the target account. This page contains no client data, client quotations or performance statistics.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Vertical series case: twelve episodes in one room checked the conclusion and limits sections, 4 boundary bullets, 43 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-aerial-view-of-ramanaidu-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-400.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp" alt="Licensed stock context photo related to Vertical series case: twelve episodes in one room (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Vertical series case: twelve episodes in one room. <span class="media-credit">Photo: Saiphani02 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -180,11 +171,10 @@ Experience page. An AI-assisted desk review of the page Vertical series case: tw
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

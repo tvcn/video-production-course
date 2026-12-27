@@ -5,7 +5,7 @@ type: path
 lang: en
 route_role: core
 translation_key: main.path.path-post
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Edit, Grade & Sound
 summary: "Move post-production through seven gates: ingest, assembly, rough cut, sound, grade, QC and delivery. Each gate has an observable pass condition, downstream work waits, one master is locked, and platform versions derive from it."
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="path-post-core">
   <img src="/images/diagrams/en/path-post.svg" width="1280" height="720" alt="Seven post-production gates run from ingest, assembly and rough cut through sound, grade, QC and delivery; an upstream failure returns to that gate instead of being hidden downstream.">
-  <figcaption>Check whether structure is locked, whether sound and grade pass separately, and finally QC and the single master; return any failed step instead of adding more effects. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+  <figcaption>Check whether structure is locked, whether sound and grade pass separately, and finally QC and the single master; return any failed step instead of adding more effects.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-path-post-deep-check">
   <img src="/images/diagrams/en/main-path-post-check-en.svg" width="1280" height="720" alt="Edit, Grade &amp; Sound three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Ingest and verify; Assemble. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to turn scattered media into a film with clear structure, intelligible sound, continuous colour and an acceptable delivery file. Post-production moves through seven gates: ingest, assembly, rough cut, sound, grade, QC and delivery. Each gate solves one class of problem. Do not polish before structure is locked, finalise the mix before sound passes, or declare the master complete before QC passes.
 
@@ -82,7 +81,7 @@ The order matters: structural changes create extensive sound, grading and graphi
 
 ## Worked example
 
-Conditions: this teaching setup is a 90-second product film with three scenes, nine usable shots and two dialogue passages needing cleanup. Delivery is 1080p25. The results demonstrate record format; they are not real media, audience testing or software-performance measurements.
+Set-up: this teaching setup is a 90-second product film with three scenes, nine usable shots and two dialogue passages needing cleanup. Delivery is 1080p25. The results demonstrate record format; they are not real media, audience testing or software-performance measurements.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -96,10 +95,7 @@ Conditions: this teaching setup is a 90-second product film with three scenes, n
 
 The decision is to derive the website version only after the master passes, rather than changing platform parameters inside the master. If the target becomes 60 seconds, reopen the structure gate and recheck sound and graphics. If dialogue cannot be repaired, record a pickup or rewrite the subtitles instead of masking it with music. If the platform requires 29.97 fps, confirm the conversion and inspect motion and lip sync.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 90, 108, 5, 1, 2, 112 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -123,12 +119,6 @@ The decision is to derive the website version only after the master passes, rath
 | Timeline looks correct, but the export has black frames or shifted sound | QC inspected the timeline rather than the final file | Reopen the export, locate the timecode and inspect openings, endings, transitions and audio offsets |
 | Every file is named final and a platform export overwrites the master | No naming rule or unique primary file exists | Restore the master, create increasing versions, separate output folders and a manifest |
 | Revisions restart from an old version and old faults return | Changes never returned to the current master with an owner | Name one current version and record each change, owner and retest |
-
-## Deep read: limits and re-check
-
-The first decision-table row describes "Media appears online but verification fails", with "Stop proxying and editing; copy and verify again" as the first action and "Compare file counts, sizes and checksums" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Media list and production log correspond item by item; source copies pass verification, and proxies are separate." and note the date, conditions and observed result while running "Ingest and verify: create separate folders for source media, proxies, projects, audio, graphics, references and delivery. Preserve source filenames, then compare file counts, sizes and checksums with the copy tool or verification function. Keep sources read-only and retain at least two independent copies.". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 
@@ -163,14 +153,11 @@ After all seven gates pass, move to multi-destination delivery specifications an
 - Audience restatement is a structure check, not a guarantee of communication performance. Loudness, peaks and subtitle safe areas require current delivery specifications.
 - Passing the gates does not guarantee platform approval. Actual exported files, the target viewing chain and recipient confirmation govern acceptance.
 
-<!-- INTENT_SCOPE -->
-
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

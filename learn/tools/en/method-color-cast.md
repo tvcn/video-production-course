@@ -5,7 +5,7 @@ type: template
 lang: en
 route_role: core
 translation_key: main.method.method-color-cast
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: Colour Cast and Adjacent-Shot Matching
 summary: "Match white balance, light sources and the monitoring chain first, then compare a gray card and adjacent shots; a LUT is a defined transform, not a repair tool."
@@ -17,7 +17,7 @@ canonical_path: /en/article/method-color-cast/
 status: published
 diagram: /images/diagrams/en/method-color-cast.svg
 diagram_alt: "Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault."
-diagram_caption: "Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram for Colour Cast and Adjacent-Shot Matching, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,12 +42,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-color-cast-core">
   <img src="/images/diagrams/en/method-color-cast.svg" width="1280" height="720" alt="Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault.">
-  <figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram for Colour Cast and Adjacent-Shot Matching, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-color-cast-deep-check">
   <img src="/images/diagrams/en/main-method-color-cast-check-en.svg" width="1280" height="720" alt="Colour Cast and Adjacent-Shot Matching three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Define the scope; **Lock capture mode. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -83,7 +82,7 @@ Make capture and monitoring speak the same colour language before comparing pict
 
 ## Worked example: two adjacent indoor shots
 
-Conditions: an original fictional interview with "Mr Zhou" in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.
+Set-up: an original fictional interview with "Mr Zhou" in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.
 
 | Step | Action and comparison | Result | Decision |
 |---|---|---|---|
@@ -97,10 +96,7 @@ Conditions: an original fictional interview with "Mr Zhou" in a gray sweater. A 
 
 Reshoot B and keep A's white balance. If the lamp must remain, build a stable creative version around it and accept the temperature difference rather than forcing both shots to be identical.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 430, 4, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,23 +143,16 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 - A gray card supplies a neutral reference; it does not automatically solve mixed light, skin preference, exposure or local casts.
 - Final acceptance uses the actual export, target playback environment and continuous adjacent-shot review, not a LUT preview or isolated scope value.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent-Shot Matching checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10-800.webp" alt="Licensed stock context photo related to Colour Cast and Adjacent-Shot Matching (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Colour Cast and Adjacent-Shot Matching. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
+- [S100] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

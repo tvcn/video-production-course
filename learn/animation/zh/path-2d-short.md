@@ -55,9 +55,9 @@ content_type: practical-guide
 <a href="../../assets/templates/path-2d-short-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：15 秒、12 镜、24fps、7 天。复算：15 秒 × 24fps = 360 帧；360 ÷ 12 镜 = 每镜 30 帧，即 1.25 秒；4 个阶段各交 1 份文件共 4 份，加上母版共 5 件交付物。复测：导出后检查时间线总长 360 帧，12 镜无缺帧。
+设定：15 秒、12 镜、24fps、7 天。复算：15 秒 × 24fps = 360 帧；360 ÷ 12 镜 = 每镜 30 帧，即 1.25 秒；4 个阶段各交 1 份文件共 4 份，加上母版共 5 件交付物。复测：导出后检查时间线总长 360 帧，12 镜无缺帧。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 7 天 2D 短片路径第 4 天还没画完分镜 | 砍到 8 镜，每镜保留 1.5 秒 | 分镜表在 1 小时内补齐 |
@@ -66,20 +66,15 @@ content_type: practical-guide
 | 合成为赶工花掉 2 天 | 颜色只分 3 层并锁定背景色 | 第 7 天 18 点前导出母版 |
 
 ## 失败与修复
+
+下面逐条列出「7 天 2D 短片学习路径」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：分镜顺序读不懂；原因：12 镜没有编号和方向；修复：给每镜补镜号、入出点与运动箭头。
 - 症状：样片动作忽快忽慢；原因：部分镜头帧数不一致；修复：统一每镜 30 帧并重排时间线。
 - 症状：字幕压到人物；原因：字幕固定居中；修复：移到画面下方安全区并留 8% 边距。
 
 <figure data-media-id="animation-path-2d-short-deep-check">
   <img src="/images/diagrams/zh/animation-path-2d-short-check-zh.svg" width="1280" height="720" alt="7 天 2D 短片学习路径 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“7 天 2D 短片路径第 4 天还没画完分镜”，优先动作是“砍到 8 镜，每镜保留 1.5 秒”，验证时看“分镜表在 1 小时内补齐”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“7 天按 2/2/2/1 推进，每日有 1 条完成记录”作为第一项，配合“第 1–2 天把故事压成一句话，写清 15 秒内谁想要什么、被什么挡住，产出 1 页梗概。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 7 天按 2/2/2/1 推进，每日有 1 条完成记录
@@ -91,24 +86,8 @@ content_type: practical-guide
 
 ## 同站延伸
 <a href="../path-3d-shot/">5 天 3D 单镜头学习路径</a> · <a href="../template-animatic-sheet/">动画样片表：6 镜节奏检查模板</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 个人、7 天、15 秒、12 镜（确认方式：日历按 2/2/2/1 天拆分） |
-| 设备与环境 | 第 1–2 天把故事压成一句话 |
-| 观测结果 | 7 天按 2/2/2/1 推进，每日有 1 条完成记录 |
-| 失效条件 | 症状：分镜顺序读不懂；原因：12 镜没有编号和方向；修复：给每镜补镜号、入出点与运动箭头。 |
-
-<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-10" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp" alt="7 天 2D 短片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：7 天 2D 短片学习路径。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《7 天 2D 短片学习路径》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

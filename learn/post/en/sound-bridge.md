@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.sound-bridge
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Let Sound Cross the Cut: J-cuts and L-cuts"
 summary: "Make the hard picture cut work first, then let next-scene sound arrive early or previous-scene sound linger only where needed; verify purpose, overlap frames and dialogue collisions."
@@ -24,7 +24,7 @@ authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/sound-bridge.svg
 diagram_alt: "Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone."
-diagram_caption: "Inspect how picture cuts relate to audio starts and ends, then decide whether the bridge carries place, emotion or information; dialogue must not collide accidentally and the muted picture must work. Original TVCN timeline diagram, not an actual software interface."
+diagram_caption: 'Follow the arrows for Let Sound Cross the Cut: J-cuts and L-cuts: begin with Make a hard-cut version and watch it muted. Mark the exact timecode where viewers lose place, emotion or information; move on to Assign one task to the problem point.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,17 +41,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="sound-bridge-core">
-  <img src="/images/diagrams/en/sound-bridge.svg" width="1280" height="720" alt="Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone.">
-  <figcaption>Inspect how picture cuts relate to audio starts and ends, then decide whether the bridge carries place, emotion or information; dialogue must not collide accidentally and the muted picture must work. Original TVCN timeline diagram, not an actual software interface.</figcaption>
+ <img src="/images/diagrams/en/sound-bridge.svg" width="1280" height="720" alt="Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone.">
+ <figcaption>Follow the arrows for Let Sound Cross the Cut: J-cuts and L-cuts: begin with Make a hard-cut version and watch it muted. Mark the exact timecode where viewers lose place, emotion or information; move on to Assign one task to the problem point.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="transitions-core">
-  <img src="/images/diagrams/en/transitions.svg" width="1280" height="720" alt="Comparison diagram of Let Sound Cross the Cut: J-cuts and L-cuts and Transitions: Mark Time, Do Not Hide It.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/transitions/">Transitions: Mark Time, Do Not Hide It</a>: check whether Ask whether the hard cut explains time, then verify Make the hard picture cut work first here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/transitions.svg" width="1280" height="720" alt="Comparison diagram of Let Sound Cross the Cut: J-cuts and L-cuts and Transitions: Mark Time, Do Not Hide It.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/transitions/">Transitions: Mark Time, Do Not Hide It</a>: check whether Ask whether the hard cut explains time, then verify Make the hard picture cut work first here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 A sound bridge should keep viewers oriented in place, emotion or information as picture changes. It should not decorate every transition. First decide whether the hard picture cut works; where it fails, choose one bridge: next-scene sound enters before the cut for a J-cut, or previous-scene sound continues across it for an L-cut. Information and syllables determine length. Twelve to twenty-four frames is a starting test, not a standard.
 
@@ -85,7 +85,7 @@ Hard cut first, then locate, then bridge, prevents a default effect. Every bridg
 
 ## Worked example: two bridges in one scene
 
-Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 00:00:00:00; picture cuts fixed at 12:00 and 28:00, with source timecodes from each clip's own origin. Arithmetic: J lead 12:00−11:00=1 second=24 frames; L tail 29:00−28:00=1 second=24 frames.
+Set-up: a fictional interior dialogue at 24 fps non-drop-frame starting at 00:00:00:00; picture cuts fixed at 12:00 and 28:00, with source timecodes from each clip's own origin. Arithmetic: J lead 12:00−11:00=1 second=24 frames; L tail 29:00−28:00=1 second=24 frames.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -95,13 +95,10 @@ Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 0
 | 4 | L-cut: A source 01:20:00-01:22:00 of 48 frames placed at 27:00-29:00 | Picture leaves at 28:00 while A holds 24 frames with 0 speech overlap |
 | 5 | Crossfade 6 frames of shared ambience on each side of both cuts | Joins stay continuous with 0 truncation of tails, breaths or first consonants |
 
-Failure contrast: if step 5 clips a consonant, the audio cut landed mid-syllable or the fade covered the attack. Restore the full source range and move the 6-frame fade to stable ambience; do not apply one bridge length everywhere.
+What goes wrong: if step 5 clips a consonant, the audio cut landed mid-syllable or the fade covered the attack. Restore the full source range and move the 6-frame fade to stable ambience; do not apply one bridge length everywhere.
 Final decision: 24-frame lead and tail, 0 clipped consonants and 0 dialogue overlap; if B's line reveals the answer, shorten the lead to 6-12 frames and use a picture reaction instead.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 24, 00, 00, 00, 00, 12 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -150,8 +147,7 @@ The template evaluates each candidate cut as a hard cut first, then records brid
 - The example claims no client screening, comprehension improvement or on-machine rerun; frame counts demonstrate placement for the given fictional timeline only.
 - ITU-R BS.1770 concerns loudness and true-peak measurement, not the creative effect of J/L timing. Avid material supports timeline audio operation entry points, not bridge superiority.
 
-<p>For the repair-order overview, read <a href="https://post.tvcn.org/en/article/sound-post/">Fix the Noise Before You Build a Mood</a>, then return here for sound across picture cuts.</p>
-<!-- INTENT_SCOPE -->
+<p>For the repair-order overview, read <a href="https://learn.tvcn.org/en/article/sound-post/">Fix the Noise Before You Build a Mood</a>, then return here for sound across picture cuts.</p>
 
 ## Deep dive
 
@@ -167,8 +163,6 @@ In dialogue, a J-cut can let a listener's reaction be heard first, while an L-cu
 
 If every transition leads by one second, viewers soon expect "hear first, see second" and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp" alt="Licensed stock context photo related to Let Sound Cross the Cut: J-cuts and L-cuts (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Let Sound Cross the Cut: J-cuts and L-cuts. <span class="media-credit">Photo: Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -179,14 +173,10 @@ If every transition leads by one second, viewers soon expect "hear first, see se
 <figcaption>Stock/documentary context photo, not a test of this page: Let Sound Cross the Cut: J-cuts and L-cuts. <span class="media-credit">Photo: Eric Hordes · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio-clip and editing entry points; feature names and linked behavior require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

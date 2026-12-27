@@ -42,12 +42,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
   <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="同样的下落距离分成匀速与加速两种时间表：加速版的中间姿势在起点附近更密、在落地前更疏。先比较间距，再用接触帧和停顿决定动作是否成立。">
-  <figcaption>看同一时刻两种间距的位置差，就能判断哪一版表达了加速。若静音读不出重量，先改关键姿势与接触帧，不要直接叠运动模糊或音效。图中为 TVCN 原创时间示意，不是物理仿真。</figcaption>
+  <figcaption>看同一时刻两种间距的位置差，就能判断哪一版表达了加速。若静音仍读不出重量，先改关键姿势与接触帧，不要直接叠运动模糊或音效。图中为 TVCN 原创时间示意，不是物理仿真。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="动画时间轨与走路循环接触帧的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“加速版是否在落地前留出稀疏采样”，再比本页两张原画之间的位置差；接触帧不落在预期格子就是时间感失败。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“加速版是否在落地前留出稀疏采样”，再比本页两张原画之间的位置差；接触帧不落在预期格子就是时间感失败。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -112,7 +112,7 @@ content_type: practical-guide
 
 构造演练说明：以下金属片、位移和帧号用于演示时间表，不是物理仿真、客户镜头或观众测试结果。
 
-条件：一个金属片在无风桌面被手指推出，向左加速 288 个画面单位后接触桌沿并停止；24 fps，2 秒，48 帧；先只画七个关键姿势，不加入回弹和运动模糊。位置以起始中心为 0，桌沿接触中心为 288。
+设定：一个金属片在无风桌面被手指推出，向左加速 288 个画面单位后接触桌沿并停止；24 fps，2 秒，48 帧；先只画七个关键姿势，不加入回弹和运动模糊。位置以起始中心为 0，桌沿接触中心为 288。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -126,7 +126,7 @@ content_type: practical-guide
 
 最终决定：选择 A 版进入补画，因为它在保持总距离和总帧数不变时，前段慢起、后段快落、接触停止更清楚。若实际镜头要求匀减速、弹跳或风阻，应改变关键姿势与受力假设，再重排整张时间表。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -181,17 +181,15 @@ content_type: practical-guide
 
 ## 继续往下：给已经在拍的人
 
-把时间表与脚步接触一起使用时，读 [走路循环：脚落地那一下](https://animation.tvcn.org/article/animation-walk/)；需要让观众预知方向时，读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)；需要把时间服务于人物变化时，读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
+把时间表与脚步接触一起使用时，读 [走路循环：脚落地那一下](https://learn.tvcn.org/article/animation-walk/)；需要让观众预知方向时，读 [预备动作：让观众先知道](https://learn.tvcn.org/article/anticipation/)；需要把时间服务于人物变化时，读 [纪录模板：一个人、一件事、一个变化](https://learn.tvcn.org/article/documentary-template/)。
 
-要理解时间分配如何变成可见重量，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
+要理解时间分配如何变成可见重量，先读 [动画史：从赛璐珞到 3D](https://his.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 
 Blender 文档用于核对关键帧、插值和曲线术语；Britannica 用于核对动画技术与历史的背景。它们不提供本文物体的真实重量，也不证明构造时间表已经通过观众测试。逐段用途见下方来源与方法说明。
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-still-shot-cystic-artery" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-800.webp" alt="动画的时间感：两张原画之间，决定重量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -203,14 +201,10 @@ Blender 文档用于核对关键帧、插值和曲线术语；Britannica 用于�
 <figcaption>图库/纪实示意，不是本页实测：动画的时间感：两张原画之间，决定重量。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对动画作为逐帧制作技术的背景和概念；不支撑本文的重量判断、停顿帧数或任何物理参数。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
-- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对关键帧、插值、曲线和时间线术语；不把软件默认曲线当作材质模型，也不证明本文构造动作的审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-
-方法说明：本文的时间表与验收顺序是 TVCN 的可复用构造演练，未统计客户项目、观众人数或测试次数。所有位移用于展示帧间隔与局部速度的关系，实际动作必须按镜头条件重算。
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对动画作为逐帧制作技术的背景和概念；不支撑本文的重量判断、停顿帧数或任何物理参数。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对关键帧、插值、曲线和时间线术语；不把软件默认曲线当作材质模型，也不证明本文构造动作的审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 <!-- SOURCES_END -->
-

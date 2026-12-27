@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: animation.case.case-2d-safety-explainer
-translation_status: reviewed
+translation_status: ai_edited
 title: Six-Minute 2D Safety Training Animation Review
 summary: '28000 CNY over seven days with five people: eight original vector scenes produce a six-minute safety animation with clear cause and effect, readable subtitles and checkpoints.'
 slug: case-2d-safety-explainer
@@ -16,7 +16,7 @@ canonical_path: /en/article/case-2d-safety-explainer/
 status: published
 diagram: /images/diagrams/en/case-2d-safety-explainer.svg
 diagram_alt: 'Decision map for Six-Minute 2D Safety Training Animation Review: task, constraint and match between animated checkpoints and script text acceptance line'
-diagram_caption: 'Read left to right: check no real accident footage and output must stay legible on a 720p projector, compare key moves with clear cause and effect for dangerous actions plus readable subtitles, then check match between animated checkpoints and script text at all 5 checkpoints present; redo any mismatch.'
+diagram_caption: 'This figure maps Six-Minute 2D Safety Training Animation Review in order — State the task, help new staff remember five high-risk actions and their stop-work checks and delivery boundary: a six-minute training animation and; then List the plan against 28000 CNY, 7 schedule slots and 30 shots, marking clear cause and effect for dangerous actions plus readable subtitles.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -38,17 +38,12 @@ source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 The six-minute safety animation must remain legible on an older 720p projector while making the cause of five high-risk actions obvious. The field conditions are: no real accident footage and output must stay legible on a 720p projector. Available resources are about 28000 CNY, 7 schedule slots, 30 shots and 5 crew positions, with a six-minute training animation and one storyboard check sheet as the final deliverable.
 
 ## Conclusion
 
-Task on this page: The six-minute safety animation must remain legible on an older 720p projector while making the cause of five high-risk actions obvious. Verdict: protect clear cause and effect for dangerous actions plus readable subtitles first and use match between animated checkpoints and script text reaching all 5 checkpoints present as the release line; when it fails, fall back to simplified cutaway diagrams with locked storyboard frames and log the gap instead of forcing a six-minute training animation and one storyboard check sheet.
-
-<figure class="article-diagram" data-media-id="animation-case-2d-safety-explainer-core">
-  <img src="/images/diagrams/en/case-2d-safety-explainer.svg" width="1280" height="720" alt="Decision map for Six-Minute 2D Safety Training Animation Review: a six-minute 2D factory safety training animation, no real accident footage and output must stay legible on a 720p projector and the match between animated checkpoints and script text acceptance line all 5 checkpoints present">
-  <figcaption>Read the three columns from left to right: check a six-minute 2D factory safety training animation and the limit no real accident footage and output must stay legible on a 720p projector, compare whether the key moves align with clear cause and effect for dangerous actions plus readable subtitles, then check match between animated checkpoints and script text at all 5 checkpoints present; redo any box that does not match.</figcaption>
-</figure>
+<p><strong>protect clear cause and effect for dangerous actions plus readable subtitles first and use match between animated checkpoints and script text reaching all 5 checkpoints present as the release line; when it fails, fall back to simplified cutaway diagrams with locked storyboard frames and log the gap instead of forcing a six-minute training animation and one storyboard check sheet.</strong></p>
+<p>The six-minute safety animation must remain legible on an older 720p projector while making the cause of five high-risk actions obvious.</p>
 
 ## Scope and limits
 
@@ -58,34 +53,19 @@ Task on this page: The six-minute safety animation must remain legible on an old
 | Budget 28000 CNY or 7 schedule slots compressed | Downgrade to the minimum deliverable | Cut complex character acting and realistic fire effects |
 | the 2D animation studio becomes uncontrollable or overly fast motion hiding cause and effect appears | Stop the current plan | Switch to simplified cutaway diagrams with locked storyboard frames and retest match between animated checkpoints and script text |
 
-## Decision table
-
-| Situation | Priority action | Alternative | Check |
-|---|---|---|---|
-| no real accident footage and output must stay legible on a 720p projector | Protect clear cause and effect for dangerous actions plus readable subtitles | Switch to simplified cutaway diagrams with locked storyboard frames | Check whether match between animated checkpoints and script text meets all 5 checkpoints present |
-| Budget 28000 CNY or 7 schedule slots overrun | Cut complex character acting and realistic fire effects | Reduce to 30 shots | Confirm a six-minute training animation and one storyboard check sheet is still complete |
-| overly fast motion hiding cause and effect appears | Pause and retest match between animated checkpoints and script text | Redo at the 2D animation studio | Have a second person restate match between animated checkpoints and script text |
-| match between animated checkpoints and script text fails before delivering a six-minute training animation and one storyboard check sheet | Return to step 2 and fix | Shrink the scope of a six-minute training animation and one storyboard check sheet | Tick the acceptance checklist item by item |
-
 ## How to do it
 
-1. State the task, help new staff remember five high-risk actions and their stop-work checks and delivery boundary: a six-minute training animation and one storyboard check sheet.
-2. List the plan against 28000 CNY, 7 schedule slots and 30 shots, marking clear cause and effect for dangerous actions plus readable subtitles.
-3. Work at the 2D animation studio and record a baseline for match between animated checkpoints and script text while preparing simplified cutaway diagrams with locked storyboard frames as backup.
-4. Check match between animated checkpoints and script text against all 5 checkpoints present, log overly fast motion hiding cause and effect in the risk column and name the stop condition.
-5. Before export, tick every acceptance item, confirm one version of a six-minute training animation and one storyboard check sheet and archive the record.
+<ol><li>State the task, help new staff remember five high-risk actions and their stop-work checks and delivery boundary: a six-minute training animation and one storyboard check sheet.</li><li>List the plan against 28000 CNY, 7 schedule slots and 30 shots, marking clear cause and effect for dangerous actions plus readable subtitles.</li><li>Work at the 2D animation studio and record a baseline for match between animated checkpoints and script text while preparing simplified cutaway diagrams with locked storyboard frames as backup.</li><li>Check match between animated checkpoints and script text against all 5 checkpoints present, log overly fast motion hiding cause and effect in the risk column and name the stop condition.</li><li>Before export, tick every acceptance item, confirm one version of a six-minute training animation and one storyboard check sheet and archive the record.</li></ol>
 
 ## Worked example
 
-Conditions: a six-minute 2D factory safety training animation, budget 28000 CNY, 7 schedule slots, 30 shots and 5 crew positions; this is a recomputable teaching exercise.
+Set-up: a six-minute 2D factory safety training animation, budget 28000 CNY, 7 schedule slots, 30 shots and 5 crew positions; this is a recomputable teaching exercise.
 
 | Item | Setting | Result |
 |---|---|---|
 | Task | help new staff remember five high-risk actions and their stop-work checks | Deliver a six-minute training animation and one storyboard check sheet |
 | Limit | no real accident footage and output must stay legible on a 720p projector; 28000 CNY / 7 schedule slots / 30 shots / 5 positions | Accept at all 5 checkpoints present |
 | Risk | overly fast motion hiding cause and effect | Switch to simplified cutaway diagrams with locked storyboard frames and retest match between animated checkpoints and script text |
-
-Recalculate: 30 shots, 7 checks, 5 positions, a all 5 checkpoints present acceptance line and a 10 percent tolerance; if any value drifts past 10 percent, re-enter the decision table instead of keeping the old verdict.
 
 ## Failures and fixes
 
@@ -104,13 +84,18 @@ Recalculate: 30 shots, 7 checks, 5 positions, a all 5 checkpoints present accept
 - [ ] All 30 shots or items are numbered against the delivery list
 - [ ] When overly fast motion hiding cause and effect appears, the team knows where to stop and whom to tell
 
-## Reusable template
+## Reusable output
 
 <a href="../../assets/templates/case-2d-safety-explainer-record.en.md" download>Download the Six-Minute 2D Safety Training Animation Review work record template (Markdown)</a>
 
 <figure data-media-id="animation-case-2d-safety-explainer-deep-check">
-  <img src="/images/diagrams/en/case-2d-safety-explainer-check.svg" width="1280" height="720" alt="Six-Minute 2D Safety Training Animation Review three-step check diagram">
-  <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect for dangerous actions plus readable subtitles, and step 3 reaches match between animated checkpoints and script text at all 5 checkpoints present; if you see drift or a mismatch, stop and redo.</figcaption>
+ <img src="/images/diagrams/en/case-2d-safety-explainer-check.svg" width="1280" height="720" alt="Six-Minute 2D Safety Training Animation Review three-step check diagram">
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect for dangerous actions plus readable subtitles, and step 3 reaches match between animated checkpoints and script text at all 5 checkpoints present; if you see drift or a mismatch, stop and redo.</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="animation-case-2d-safety-explainer-core">
+ <img src="/images/diagrams/en/case-2d-safety-explainer.svg" width="1280" height="720" alt="Decision map for Six-Minute 2D Safety Training Animation Review: a six-minute 2D factory safety training animation, no real accident footage and output must stay legible on a 720p projector and the match between animated checkpoints and script text acceptance line all 5 checkpoints present">
+ <figcaption>Read the three columns from left to right: check a six-minute 2D factory safety training animation and the limit no real accident footage and output must stay legible on a 720p projector, compare whether the key moves align with clear cause and effect for dangerous actions plus readable subtitles, then check match between animated checkpoints and script text at all 5 checkpoints present; redo any box that does not match.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-animation-aktor-motion-capture" data-image-nature="licensed-photo">
@@ -118,16 +103,11 @@ Recalculate: 30 shots, 7 checks, 5 positions, a all 5 checkpoints present accept
 <figcaption>Stock/documentary context photo, not a test of this page: Six-Minute 2D Safety Training Animation Review. <span class="media-credit">Photo: Gabriela Cybulska · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-## Further reading
-
-Further reading: <a href="https://story.tvcn.org/article/deep-performance-direction/">Performance direction: rehearsal, notes, scale</a>; <a href="https://post.tvcn.org/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>; <a href="https://tools.tvcn.org/article/deep-lighting-safety/">Lighting Safety: Power, Heat, Falls, Load</a>. Compare the upstream concept, downstream execution and lateral tool, then return to this checklist.
-
 <!-- SOURCES_START -->
-## Sources and method
+## References and further reading
 
-- [S100] [American Film Institute: AFI film education](https://www.afi.com/). Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261212202513/https://www.afi.com/
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
-- [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern.
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: support
 translation_key: formats.interview.interview-structure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Interview Structure: The Question Matters More'
 summary: Rewrite vague questions into specific experiences, choose one or two cameras from the action and evidence needed, and keep a traceable question and shot log.
 slug: interview-structure
@@ -47,7 +47,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="interview-questions-core">
   <img src="/images/diagrams/en/interview-questions.svg" width="1280" height="720" alt="Comparison diagram of interview structure and action-based question rewrites.">
-  <figcaption>Compare the action-based follow-up in <a href="https://story.tvcn.org/en/article/interview-questions/">Interview Questions</a>: check whether asking about a past mistake brings back time, people and cost, then verify here that the original question, timecode and consent scope were recorded together; how-do-you-feel cannot enter the cut.</figcaption>
+  <figcaption>Compare the action-based follow-up in <a href="https://learn.tvcn.org/en/article/interview-questions/">Interview Questions</a>: check whether asking about a past mistake brings back time, people and cost, then verify here that the original question, timecode and consent scope were recorded together; how-do-you-feel cannot enter the cut.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -170,7 +170,6 @@ content_type: practical-guide
 <p><a href="../../../assets/templates/interview-structure-record.en.md" download>Download the interview question and field record template (Markdown)</a>. It covers question rewrites, the one- or two-camera decision, take logs, consent scope, pickups and acceptance. Duplicate it for each session.</p>
 
 <h2 id="limits">Limits</h2>
-<ul>
 <li>Do not cut the interview into quote confetti. Every line keeps its context; removing the question and keeping the answer can change the meaning.</li>
 <li>The case is an anonymised composite, not one client project. Its budget band is not a current quote and it contains no invented distribution figures.</li>
 <li>One camera plus pickups is an honest alternative, not a disguised equivalent of two-camera coverage. If simultaneity cannot be proved, do not edit it as simultaneous.</li>
@@ -192,7 +191,7 @@ content_type: practical-guide
 <figcaption>Stock/documentary context photo, not a test of this page: Interview Structure: The Question Matters More. <span class="media-credit">Photo: William Murphy · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-## Decision table
+## When to choose which
 
 | Material type | Placement | Test |
 | --- | --- | --- |
@@ -201,27 +200,9 @@ content_type: practical-guide
 | Counterexample | Before the ending | States where the claim does not apply |
 
 <!-- SOURCES_START -->
-Read [Dialogue](https://story.tvcn.org/en/article/dialogue/) upstream, [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [Documentary Short](https://formats.tvcn.org/en/article/documentary/) sideways.
+## References and further reading
 
-## Production route
-
-Follow these six stages to take "Interview Structure: The Question Matters More" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
-
-| Stage | Required reading | Artifact |
-|---|---|---|
-| Set the brief | [Interview Structure: The Question Matters More](https://formats.tvcn.org/en/article/interview-structure/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
-| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) | `structure.md` |
-| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
-| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
-| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
-| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
-
-<h2>Sources and method notes</h2>
-<ul>
-<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.</li>
-<li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube Community Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports only the pre-publication platform risk check, not interview craft, camera choices or the composite case.</li>
-</ul>
-<p>Experience note: question rewrites, camera decisions, field records and acceptance recall are reusable TVCN production methods, not claims from one real client. The anonymised composite demonstrates structure only and supplies no identifiable client facts.</p>
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.
+- [S14] [YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports only the pre-publication platform risk check, not interview craft, camera choices or the composite case. Follow these six stages to take "Interview Structure: The Question Matters More" from idea to a deliverable file. At each stage for Interview Structure, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery. | Stage | Required reading | Artifact | |---|---|---|
 
 <!-- SOURCES_END -->
-

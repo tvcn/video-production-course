@@ -53,16 +53,16 @@ content_type: practical-guide
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「产品广告：把15秒做成问题、证据和一个动作」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「产品广告：把15秒做成问题、证据和一个动作」从想法做成可交付文件。按六个阶段推进「产品广告」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
-| 任务边界 | [产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
-| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [产品广告模板：三秒问题、十秒证明](https://formats.tvcn.org/article/product-ad-template/) | `structure.md` |
-| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
-| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
-| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
-| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+| 任务边界 | [产品广告：把15秒做成问题、证据和一个动作](https://learn.tvcn.org/article/product-ad/), [来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/), [产品广告模板：三秒问题、十秒证明](https://learn.tvcn.org/article/product-ad-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://his.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://his.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
 AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判断是否可生成，生成镜头逐镜标注。
 
@@ -111,7 +111,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 以下按同一任务形态重写为假设演算，不是客户复盘，也没有预算、转化或试看数据。兼容标题用于抑制旧复合案例再次注入；“失败”只指使用场景尚未准备好，不指虚构的产品缺陷。
 
-条件：一件未贴牌的便携折叠边桌、一张桌子、一双手、原生竖屏设备；主张限定为“不用工具即可展开”。不使用负载、耐用、速度或价格承诺，不添加真人证言。
+设定：一件未贴牌的便携折叠边桌、一张桌子、一双手、原生竖屏设备；主张限定为“不用工具即可展开”。不使用负载、耐用、速度或价格承诺，不添加真人证言。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -123,10 +123,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 
 最终决定：保留这条单卖点结构。如果展开动作在七秒内看不清，就删掉结果镜或改为两个清晰机位；如果必须剪掉关键支撑步骤才能成立，就延长版本或改写主张，不用“一秒展开”替代证据。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 15、1、0、3、3、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -185,14 +182,10 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于发布前核对平台限制；不是广告效果或产品证据标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明15秒结构、转化率或比较方法。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明15秒结构、转化率或比较方法。
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代广告主张、证据和地区合规审查。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- 本页证据链、分镜和折叠边桌例子是教学示例，不是TVCN客户复盘；没有实拍、预算、样本量、转化或性能数据。
 
 <!-- SOURCES_END -->
-

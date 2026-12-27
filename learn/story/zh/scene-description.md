@@ -16,7 +16,7 @@ canonical_path: /article/scene-description/
 status: published
 diagram: /images/diagrams/zh/scene-description.svg
 diagram_alt: 场景描述：只写镜头拍得到的的结构示意图。
-diagram_caption: 看“把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声”和“删掉“他很焦虑”，换成一个动作：抖腿、反复看门”两处，判断人物想要的東西能不能用一个动作说出来。
+diagram_caption: '看《场景描述：只写镜头拍得到的》这张流程图时按箭头走：把 1 页场景改成只写可见可听：谁坐哪、手里拿什么、窗外什么声；接着，每段只留 1–2 个动作，删掉纯装饰物。页面里的检查项就按这个顺序逐项核对。'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,67 +39,35 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="scene-description-core">
   <img src="/images/diagrams/zh/scene-description.svg" alt="场景描述：只写镜头拍得到的的结构示意图。">
-  <figcaption>看“把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声”和“删掉“他很焦虑”，换成一个动作：抖腿、反复看门”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
+  <figcaption>看《场景描述：只写镜头拍得到的》这张流程图时按箭头走：把 1 页场景改成只写可见可听：谁坐哪、手里拿什么、窗外什么声；接着，每段只留 1–2 个动作，删掉纯装饰物。页面里的检查项就按这个顺序逐项核对。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="storyboard-core">
   <img src="/images/diagrams/zh/storyboard.svg" width="1280" height="720" alt="场景描述：只写镜头拍得到的与分镜表：把一句话拆成 8 个能拍的镜头的对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/storyboard/">分镜表：把一句话拆成 8 个能拍的镜头</a>：看“一句话故事展开为八格：空间、目标、阻碍、反应、行动、代价、余波和收束”，再回本页核“场景描述只写镜头拍得到的东西：光、动作、物件、声音”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/storyboard/">分镜表：把一句话拆成 8 个能拍的镜头</a>：看“一句话故事展开为八格：空间、目标、阻碍、反应、行动、代价、余波和收束”，再回本页核“场景描述只写镜头拍得到的东西：光、动作、物件、声音”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：每段描述控制在一到两个动作，给导演和美术留出空间
+<p><strong>场景描述只写镜头拍得到的东西：光、动作、物件、声音；心理活动留给演员。</strong></p>
 
-结论：场景描述只写镜头拍得到的东西：光、动作、物件、声音；心理活动留给演员。
+## 只写摄影机能看到和听到的
 
-<p><strong>只写摄影机能看到和听到的</strong></p>
 <p>每段描述控制在一到两个动作，给导演和美术留出空间；不要替他们决定墙纸颜色和镜头焦距。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声。删掉他很焦虑，让演员用抖腿或反复看表演出来 | 可拍不等于流水账。每个物件都要有用：推动动作、说明关系或制造阻碍；纯装饰的道具，删 |
-| 现场条件 | 现场做法：把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声 | 别让人物说出主题；主题一出口，戏就死了 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>可拍不等于流水账。每个物件都要有用：推动动作、说明关系或制造阻碍；纯装饰的道具，删。</p>
+<ul><li>别让人物说出主题；主题一出口，戏就死了</li></ul>
 
-## 怎么做
-
-<p>场景描述只写摄影机能拍到、录音机能录到的东西。一段 1–2 个动作，把“他很焦虑”换成抖腿或反复看门；摄影与录音各读 1 遍，能标出机位和该收的声音。</p>
+## 操作步骤
 
 <ol><li>把 1 页场景改成只写可见可听：谁坐哪、手里拿什么、窗外什么声。</li><li>每段只留 1–2 个动作，删掉纯装饰物。</li><li>删掉“他很焦虑”，换成抖腿或反复看门。</li><li>给每个留下的物件标 1 个用途：推动、关系或阻碍。</li><li>摄影与录音各读 1 遍，标出机位与要收的声音。</li><li>读完后确认人物没说出主题。</li></ol>
 
 ## 完整例子
 
-条件：1 页场景、每段 1–2 个动作、1 个状态换成动作、2 个物件各有 1 个用途、摄影与录音各读 1 遍的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 把 1 页场景改成只写可见可听：谁坐哪、手里拿什么、窗外什么声 | 1 页里 0 句心理描写 |
-| 2 | 每段只留 1–2 个动作，删掉纯装饰物 | 3 段各 1–2 个动作，装饰物 0 个 |
-| 3 | 删掉“他很焦虑”，换成抖腿或反复看门 | 1 个状态换成 1 个动作，0 处形容词 |
-| 4 | 给每个留下的物件标 1 个用途：推动、关系或阻碍 | 2 个物件各 1 个用途，0 个摆设 |
-| 5 | 摄影与录音各读 1 遍，标出机位与要收的声音 | 2 个部门各 1 遍，3 处标记 |
-| 6 | 读完后确认人物没说出主题 | 0 句主题台词，主题由动作读出 |
-
-失败对照：第 3 步若只写“他很焦虑”，演员没有动作可演；换成抖腿与反复看门 2 个动作，再读 1 遍确认 0 句心理描写。
-
-最终决定：1 页可见可听、每段 1–2 个动作、2 个物件各有用途、2 部门能标机位与声音，4 条都过才算场景描述可用；主题 0 处由人物说出。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、2、1、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 可拍不等于流水账 | 把一页场景改成只写可见可听：谁坐在哪 | 删掉“他很焦虑”，换成一个动作：抖腿、反复看门。 | 每句描述都能被拍到或录到，没有心理独白。 |
-| 别让人物说出主题；主题一出口，戏就死了。 | 读一遍，确认每句都能被摄影机或录音机拍到。 | 只做到“每句描述都能被拍到或录到 | 焦虑、犹豫这类状态都换成了具体动作。 |
-| 场景描述只写镜头拍得到的东西：光、动作、物件、声音； | 每段描述控制在一到两个动作，给导演和美术留出空间 | 别让人物说出主题；主题一出口，戏就死了。 | 摄影和录音读一页，能标出机位和该收的声音。 |
+<p>教学假设：1 页餐厅场景。改成只写可见可听：谁坐哪、手里拿什么、窗外什么声；每段留 1 到 2 个动作；把“他很焦虑”改成抖腿和反复看门；给每个物件标用途：推动、关系或阻碍。</p>
 
 ## 失败与修复
 
@@ -109,19 +77,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/scene-description-record.zh.md" download>下载场景描述：只写镜头拍得到的工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每句描述都能被拍到或录到，没有心理独白。</li><li><strong>2.</strong> 焦虑、犹豫这类状态都换成了具体动作。</li><li><strong>3.</strong> 摄影和录音读一页，能标出机位和该收的声音。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 每句描述都能被拍到或录到，没有心理独白。 | 通过/不通过，记日期 |
+| 检查 2 | 焦虑、犹豫这类状态都换成了具体动作。 | 通过/不通过，记日期 |
+| 检查 3 | 摄影和录音读一页，能标出机位和该收的声音。 | 通过/不通过，记日期 |
 
-<ul><li>每句描述都能被拍到或录到，没有心理独白。</li><li>焦虑、犹豫这类状态都换成了具体动作。</li><li>摄影和录音读一页，能标出机位和该收的声音。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声”和“删掉“他很焦虑”，换成一个动作：抖腿、反复看门”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 场景描述只写镜头拍得到的东西；观众看见什么，才是剧本写了什么。</p>
 ### 删掉心理形容词
@@ -138,8 +101,6 @@ content_type: practical-guide
 <ul><li>每段只写一个动作</li><li>没有心理形容词</li><li>没有“气氛”这类空词</li><li>每个动作镜头拍得到</li><li>道具第一次出现就有用</li><li>空间关系写清楚</li><li>光线和声音能看见或听见</li><li>动作之间留空行</li><li>人名第一次出现写全</li><li>读一遍，演员知道手放哪</li></ul><p>场景描述不是散文，是给镜头和演员的施工图。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-400.webp 640w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp" alt="场景描述：只写镜头拍得到的 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -150,15 +111,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：CopperHerons35 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [改稿：先删解释，再补动作](https://story.tvcn.org/article/rewrite-pass/)。
-
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「只写摄影机能看到和听到的」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。用于核对「只写摄影机能看到和听到的」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

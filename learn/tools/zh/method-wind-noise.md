@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-wind-noise-core">
   <img src="/images/diagrams/zh/method-wind-noise.svg" width="1280" height="720" alt="外景风噪控制图：咪头避风、防风罩、身体挡风、衣物隔离、耳机监听和不可用录音补录闸门。">
-  <figcaption>看左侧的麦克风与风向、中间的身体挡风和衣物隔离、右侧的耳机监听与补录闸门；据此判断录音是否可用，不把后期降噪当成现场失误的补救承诺。TVCN 原创示意，非实拍。</figcaption>
+  <figcaption>看左侧的麦克风与风向、中间的身体挡风和衣物隔离、右侧的耳机监听与补录闸门；据此判断录音是否可用，不把后期降噪当成现场失误的补救承诺。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-wind-noise-deep-check">
   <img src="/images/diagrams/zh/main-method-wind-noise-check-zh.svg" width="1280" height="720" alt="外景风噪 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**分离噪声来源；**判断风向。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -98,7 +97,7 @@ content_type: practical-guide
 
 如果同一句话在墙边仍听不清关键词，不继续叠加降噪，改为补录、换位或把该句改成画面说明。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -142,34 +141,7 @@ content_type: practical-guide
 - 后期降噪不保证恢复被风吞掉的字；最终以实际录音中的关键词、辅音和完整句可懂度验收。
 - 强风、雷电、交通和结构风险优先安全撤离；本页不替代场地许可、设备说明与现场安全负责人。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《外景风噪》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 能判断主要风向（确认方式：现场观察、纸巾或皮肤感受） |
-| 设备与环境 | **分离噪声来源 |
-| 观测结果 | 已区分风撞咪头、衣物摩擦和操作噪声。 |
-| 失效条件 | 条件变化或验收项对不上时失效 |
-
-<figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp" alt="外景风噪 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外景风噪。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-
 <!-- SOURCES_START -->
-上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [录音机：32-bit 浮点](https://tools.tvcn.org/article/field-recorder/)，横向读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)。
-
-## 经验说明
-
-本页没有外部来源。依据是 4 个匿名字景访谈与口播项目复盘，条件是使用领夹或枪麦并可现场监听；只覆盖麦克风、防风、位置、衣物和补录判断。不含风速测量、设备横评、后期修复保证或高风险环境作业指导。
+《外景风噪》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

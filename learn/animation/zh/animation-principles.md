@@ -46,38 +46,30 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-animation-acting-core">
   <img src="/images/diagrams/zh/deep-animation-acting.svg" width="1280" height="720" alt="十二原则：别一次全用与动画表演：给角色一个意图的对照示意图。">
-  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“十二原则不是十二个滤镜”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“十二原则不是十二个滤镜”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：先把关键姿势画对，再谈跟随和重叠
+<p><strong>十二原则不是十二个滤镜；一个动作先用一个原则解释，观众才看得懂。</strong></p>
 
-结论：十二原则不是十二个滤镜；一个动作先用一个原则解释，观众才看得懂。
+## 一次只用两三条原则
 
-<p><strong>一次只用两三条原则</strong></p>
 <p>先把关键姿势画对，再谈跟随和重叠。姿势错了，再加原则也只是把错误动得更顺。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：选一个动作：角色伸手拿杯；只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲 | 写实动画不需要夸张的挤压。原则服务重量和意图，不服务“看起来像动画” |
-| 现场条件 | 现场做法：选一个动作：角色伸手拿杯 | 别一次套十二原则；动作会变成抽筋 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>写实动画不需要夸张的挤压。原则服务重量和意图，不服务“看起来像动画”。</p>
+<ul><li>别一次套十二原则；动作会变成抽筋</li></ul>
 
-## 怎么做
-
-<p>选一个动作：角色伸手拿杯；只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲；不要同时加挤压拉伸。</p>
+## 操作步骤
 
 <ol><li>选一个动作：角色伸手拿杯。</li><li>只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲。</li><li>不要同时加挤压拉伸；一次只验证一个原则。</li></ol>
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。1 个动作（伸手拿杯），只用 2 条原则（预备 + 缓入缓出），12 帧 = 5 帧预备 + 3 帧动作 + 4 帧缓冲。
+设定：TVCN 编写的演练，不是客户案例或实测。1 个动作（伸手拿杯），只用 2 条原则（预备 + 缓入缓出），12 帧 = 5 帧预备 + 3 帧动作 + 4 帧缓冲。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -89,40 +81,14 @@ content_type: practical-guide
 
 失败对照：第 3 步若同时加挤压拉伸等 4 条原则，12 帧动作会变成抽筋；减回 2 条，只留预备与缓入缓出再放 12 帧。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、12、5、3、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 写实动画不需要夸张的挤压 | 选一个动作：角色伸手拿杯。 | 只用预备和缓入缓出 | 一个动作只用了一个主要原则，能说出它解决什么。 |
-| 别一次套十二原则；动作会变成抽筋。 | 不要同时加挤压拉伸；一次只验证一个原则。 | 只做到“一个动作只用了一个主要原则 | 预备、动作、缓冲三段的帧数是写下来的，不是随手画。 |
-| 十二原则不是十二个滤镜； | 先把关键姿势画对，再谈跟随和重叠 | 别一次套十二原则；动作会变成抽筋。 | 删掉这个原则后，动作明显更难读，说明它真的有用。 |
-
-## 失败与修复
-
-<p>别一次套十二原则；动作会变成抽筋。</p>
-
-<p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“一个动作只用了一个主要原则，能说出它解决什么”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“预备、动作、缓冲三段的帧数是写下来的，不是随手画”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别一次套十二原则；动作会变成抽筋。</li></ul>
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 一个动作只用了一个主要原则，能说出它解决什么。</li><li><strong>2.</strong> 预备、动作、缓冲三段的帧数是写下来的，不是随手画。</li><li><strong>3.</strong> 删掉这个原则后，动作明显更难读，说明它真的有用。</li></ul>
-
 <ul><li>一个动作只用了一个主要原则，能说出它解决什么。</li><li>预备、动作、缓冲三段的帧数是写下来的，不是随手画。</li><li>删掉这个原则后，动作明显更难读，说明它真的有用。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>条件：一个跳跃动作。动作：先画 3 个关键姿势，只用预备和跟随两条原则。通过信号：光看姿势就能读出角色要往哪跳。失败现象：姿势错了，十二条原则全上也只是把错误动得更顺。下一步：擦掉跟随帧，重画关键姿势再谈原则。</p>
 
 ## 可复用产出
 
 <a href="../../assets/templates/animation-principles-record.zh.md" download>下载animation principles工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 6 分钟。</strong> 动画十二原则不是十二条都要用，是每次挑三条，把动作说清楚。</p>
 ### 先挑三条
@@ -141,8 +107,6 @@ content_type: practical-guide
 <ul><li>一个镜头只挑三条</li><li>挤压拉伸说明材质</li><li>预备说明意图</li><li>跟随说明惯性</li><li>跳前蹲打前收</li><li>落地后头发衣服继续</li><li>预备两到四帧试</li><li>先画正常比例</li><li>只夸张一处</li><li>删一条看还成不成立</li></ul><p>原则用对，观众看到的是角色在想什么；原则用多，观众看到的是你在炫技。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-taller-de-stop-motion" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-taller-de-stop-motion-400.webp 640w, /assets/media/derived/photo-animation-taller-de-stop-motion-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-taller-de-stop-motion-800.webp" alt="十二原则：别一次全用 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：十二原则：别一次全用。 <span class="media-credit">摄影：Consultorlab · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -153,15 +117,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：十二原则：别一次全用。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)。
-
 ## 参考与延伸阅读
 
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「一次只用两三条原则」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 <!-- SOURCES_END -->
-
-

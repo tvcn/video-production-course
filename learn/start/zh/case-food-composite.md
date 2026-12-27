@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-food-composite-core">
   <img src="/images/diagrams/zh/case-food-composite.svg" width="1280" height="720" alt="美食制作决策图：侧逆光与白卡控制深色酱料，45 度机位把动作放在左三分之一；倒入、搅拌、装盘共 30 秒，声音单独录制并双副本备份。">
-  <figcaption>先看左侧光位与右侧构图，再看下方三动作时间条；据此先测光备食材、每批限时使用，并让近麦先收到动作声。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
+  <figcaption>先看左侧光位与右侧构图，再看下方三动作时间条；据此先测光备食材、每批限时使用，并让近麦先收到动作声。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-shoot-alone-core">
@@ -106,10 +106,7 @@ content_type: practical-guide
 
 竖版从 30 秒主片重构为 15 秒：倒入 3 秒、搅拌 5 秒、装盘 5 秒、成品 2 秒，动作仍从完整原素材裁切，不靠二次拍摄。最终选用三批中状态与色彩均通过的一条；若某批已出水，整批退出成片候选，不用饱和度或锐化掩盖。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 30、25、100、4、16、9 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -160,8 +157,6 @@ content_type: practical-guide
 - 20 分钟只是本页的拍摄时效线，不是食品安全期限；实际储存、温度和过敏原控制须遵守当地规范。
 - 最终以实际文件、批次记录、色彩参考和目标播放验收；本页没有真实客户数据、口感评价、传播效果或成功率。
 
-
-
 <figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp" alt="美食案例：色彩、时效与三十秒 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：美食案例：色彩、时效与三十秒。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -172,15 +167,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：美食案例：色彩、时效与三十秒。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

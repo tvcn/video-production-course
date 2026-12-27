@@ -41,12 +41,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="b-roll-core">
   <img src="/images/diagrams/zh/b-roll.svg" width="1280" height="720" alt="一句五点出摊的示例原话对应闹钟、推车、蒸笼和旧秤四个镜头，右侧列出整体、局部、动作与声音验收">
-  <figcaption>沿上方原话向下看：时间、动作、过程和细节分别有可见对象。再看右侧：每个名词补齐整体、局部、动作，动作留前后十秒，每处录三十秒环境声；离场前按此补拍。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>沿上方原话向下看：时间、动作、过程和细节分别有可见对象。再看右侧：每个名词补齐整体、局部、动作，动作留前后十秒，每处录三十秒环境声；离场前按此补拍。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="shot-list-core">
   <img src="/images/diagrams/zh/shot-list.svg" width="1280" height="720" alt="B-roll 四个可见动作与拍摄清单可执行列的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/shot-list/">拍摄清单</a>的可执行列：看“每天五点出摊”能否拆成闹钟、推车、蒸笼、旧秤四个可见动作，再回本页数动作前后十秒是否都覆盖；只拍氛围镜头无法证明这句话。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/shot-list/">拍摄清单</a>的可执行列：看“每天五点出摊”能否拆成闹钟、推车、蒸笼、旧秤四个可见动作，再回本页数动作前后十秒是否都覆盖；只拍氛围镜头无法证明这句话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -120,7 +120,7 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 
 ## 完整例子
 
-条件：以下为流程演算示例，不是客户项目、采访证言或现场实测。假设一段人物原话说：“我五点出摊，先蒸第一笼，再用旧秤称。”现场有一个可进入的摊位、一辆推车、一只闹钟、一个蒸笼和一把旧秤；取得人物与场地拍摄许可。主镜头为 16:9、25fps，B-roll 使用相同规格。可用时间 35 分钟。
+设定：以下为流程演算示例，不是客户项目、采访证言或现场实测。假设一段人物原话说：“我五点出摊，先蒸第一笼，再用旧秤称。”现场有一个可进入的摊位、一辆推车、一只闹钟、一个蒸笼和一把旧秤；取得人物与场地拍摄许可。主镜头为 16:9、25fps，B-roll 使用相同规格。可用时间 35 分钟。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -137,10 +137,7 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 
 一条蒸汽镜头很漂亮，却没有显示人物与蒸笼的关系，也不能对应“先蒸第一笼”的时间顺序。它可以作为短气氛镜头，但不能当作过程证据。修复是补一条人物揭盖、蒸汽出现和手离开的完整动作，并保留前后手柄。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 16、9、2、35、1、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -198,10 +195,6 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 - B-roll 能提供视觉对应，但不能单独证明时间、因果或数量；事实核对仍以可靠来源和完整记录为准。
 - 最终以主镜头规格、目标画幅、动作可读性、声音质量和许可范围验收；本页不替代法律、安全和录音专业判断。
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -212,17 +205,11 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 <figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [剪辑节奏：毛边与共同倒计时](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [拍摄清单：写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)。
-
-## 参考与延伸阅读 / 经验说明
-
-本文不声称客户项目数、拍摄次数或素材测试量；镜头数量与时间均为演算示例。来源用于设备和录制规格语境，不把设备规格当作 B-roll 有效性证据。
+## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及制作术语；不是 B-roll 清单教程，不验证本文时间预算。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景；不是独立素材测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。 · 无公开快照（2026-12-16 查询）
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.principles.animation-principles
-translation_status: reviewed
+translation_status: ai_edited
 title: 'The Twelve Principles: Use One at a Time'
 summary: The twelve principles are not filters. Use one to explain one action; otherwise
-  the audience sees noise.
+ the audience sees noise.
 slug: animation-principles
 aliases:
 - animation-principles
@@ -17,9 +17,7 @@ canonical_path: /en/article/animation-principles/
 status: published
 diagram: /images/diagrams/en/animation-principles.svg
 diagram_alt: 'Structure diagram for The Twelve Principles: Use One at a Time.'
-diagram_caption: 'Watch "Choose one action: a character reaches for a" and "Use only
-  anticipation and ease in/out: five frames"; judge whether the speed split between
-  foreground, midground and background reads in one move.'
+diagram_caption: 'This figure maps The Twelve Principles: Use One at a Time in order — Choose one action: a character reaches for a cup; then Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,9 +32,9 @@ sources:
 - S12
 - S62
 test_context: 'Review setup: Windows 11; public Blender 4.x / After Effects 2025 workflows;
-  not every version behaves the same.'
+ not every version behaves the same.'
 known_failures: 'Known failures: plugin/version gaps break rigs or renders; font and
-  asset licenses need separate checks.'
+ asset licenses need separate checks.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
@@ -45,44 +43,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="animation-principles-core">
-  <img src="/images/diagrams/en/animation-principles.svg" alt="Structure diagram for The Twelve Principles: Use One at a Time.">
-  <figcaption>Watch "Choose one action: a character reaches for a" and "Use only anticipation and ease in/out: five frames"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+ <img src="/images/diagrams/en/animation-principles.svg" alt="Structure diagram for The Twelve Principles: Use One at a Time.">
+ <figcaption>This figure maps The Twelve Principles: Use One at a Time in order — Choose one action: a character reaches for a cup; then Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-animation-acting-core">
-  <img src="/images/diagrams/en/deep-animation-acting.svg" width="1280" height="720" alt="Comparison diagram of The Twelve Principles: Use One at a Time and Animation Acting: Give the Character an Intention.">
-  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-animation-acting/">Animation Acting: Give the Character an Intention</a>: check whether Four beats of animation acting Structure diagram: follow the ord, then verify The twelve principles are not filters here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-animation-acting.svg" width="1280" height="720" alt="Comparison diagram of The Twelve Principles: Use One at a Time and Animation Acting: Give the Character an Intention.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-animation-acting/">Animation Acting: Give the Character an Intention</a>: check whether Four beats of animation acting Structure diagram: follow the ord, then verify The twelve principles are not filters here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Fix the key pose before discussing follow-through and overlap.
+<p><strong>The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.</strong></p>
 
-Conclusion:The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.
+## Use two or three principles at a time
 
-<p><strong>Use two or three principles at a time</strong></p>
 <p>Fix the key pose before discussing follow-through and overlap. If the pose is wrong, more principles only animate the error more smoothly.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Pick one action: a character reaches for a cup | Realistic animation does not need exaggerated squash. Principles serve weight and intention, not "looking like animation." |
-| Field conditions | Field practice: Choose one action: a character reaches for a cup | Do not apply all twelve principles at once; the action becomes a spasm |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not "looking like animation."</p>
+<ul><li>Do not apply all twelve principles at once; the action becomes a spasm</li></ul>
 
-## Do this
+## How to do it
 
-<p>Pick one action: a character reaches for a cup. Use anticipation and ease in and out only: five frames of anticipation, three of action, four of settle. Do not add squash and stretch at the same time.</p>
-
-<p>The twelve principles are not twelve filters; use one principle per action so the audience can read it.</p><ol><li>Choose one action: a character reaches for a cup.</li><li>Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.</li><li>Do not add squash and stretch at the same time; test one principle per pass.</li></ol>
+<ol><li>Choose one action: a character reaches for a cup.</li><li>Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.</li><li>Do not add squash and stretch at the same time; test one principle per pass.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 action (reach for a cup), 2 principles (anticipation and ease), and 12 frames = 5 of anticipation + 3 of action + 4 of settle.
+Set-up: 1 action (reach for a cup), 2 principles (anticipation and ease), and 12 frames = 5 of anticipation + 3 of action + 4 of settle.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -92,40 +82,16 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 actio
 | 4 | Remove anticipation (1 principle) and replay 12 frames | With 1 principle gone the action reads worse, proving it matters |
 | 5 | Replay the same 12 frames from 1 new camera | The 5/3/4 segments stay readable across 2 cameras |
 
-Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a spasm. Cut back to 2 principles, keep anticipation and ease, then replay 12 frames.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 12, 5, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | One action uses one main principle and you can say what it solves |
-| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time; test one principle per pass. | Check 1 is only staged ("One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
-| The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action becomes a spasm | Remove the principle and the action reads worse, proving it mattered |
-
-## Failure and fix
-
-<p>Do not apply all twelve principles at once; the action becomes a spasm.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("One action uses one main principle and you can say what it solves"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Anticipation, action, and settle have written frame counts, not random drawing"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
+What goes wrong: If step 3 adds 4 principles at once, the 12 frames turn into a spasm. Cut back to 2 principles, keep anticipation and ease, then replay 12 frames.
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> One action uses one main principle and you can say what it solves.</li><li><strong>2.</strong> Anticipation, action, and settle have written frame counts, not random drawing.</li><li><strong>3.</strong> Remove the principle and the action reads worse, proving it mattered.</li></ul>
-
 <ul><li>One action uses one main principle and you can say what it solves.</li><li>Anticipation, action, and settle have written frame counts, not random drawing.</li><li>Remove the principle and the action reads worse, proving it mattered.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong>Condition: one jump. Action: draw three key poses using only anticipation and follow-through. Pass signal: the poses alone show where the character will jump. Failure: with wrong poses, all twelve principles only smooth out the error. Next: erase the follow-through frames and redraw the key poses first.</p>
 
 ## Reusable output
 
 <a href="../../assets/templates/animation-principles-record.en.md" download>Download the animation principles work record (Markdown)</a>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 6 minutes.</strong> The twelve principles are not twelve boxes to tick. Pick three per shot and make the action clear.</p>
 ### Pick three
@@ -155,12 +121,9 @@ Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a
 </figure>
 
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) downstream and [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) sideways.
-
 ## References and further reading
 
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use two or three principles at a time" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check terminology and method against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 <!-- SOURCES_END -->
-

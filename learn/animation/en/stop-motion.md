@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.stop-motion.stop-motion
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Stop Motion: One Frame at a Time"
 summary: "Count exposures and per-frame travel before locking camera, lights, exposure and set, then prove stability with a test; includes a constructed 48-exposure example, decisions and a downloadable shoot record."
@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/stop-motion.svg
 diagram_alt: "Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production."
-diagram_caption: "Check whether the four locks on the left share one settings record, then reproduce each travel segment on the right with a ruler. After a failed test, change one variable and reshoot; do not replace on-set diagnosis with post stabilisation. Original TVCN process diagram, not location footage."
+diagram_caption: 'Read this Stop Motion: One Frame at a Time diagram from start to finish: Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,17 +43,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="stop-motion-core">
-  <img src="/images/diagrams/en/stop-motion.svg" width="1280" height="720" alt="Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production.">
-  <figcaption>Check whether the four locks on the left share one settings record, then reproduce each travel segment on the right with a ruler. After a failed test, change one variable and reshoot; do not replace on-set diagnosis with post stabilisation. Original TVCN process diagram, not location footage.</figcaption>
+ <img src="/images/diagrams/en/stop-motion.svg" width="1280" height="720" alt="Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production.">
+ <figcaption>Read this Stop Motion: One Frame at a Time diagram from start to finish: Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="stop-motion-set-core">
-  <img src="/images/diagrams/en/stop-motion-set.svg" width="1280" height="720" alt="Comparison diagram of stop-motion exposure travel and set perspective lines.">
-  <figcaption>Compare the perspective lines in <a href="https://animation.tvcn.org/en/article/stop-motion-set/">Stop-motion Set</a>: check whether the scale stays in place after camera, light and exposure are locked, then recount exposures and travel here; a drifting set wastes the move.</figcaption>
+ <img src="/images/diagrams/en/stop-motion-set.svg" width="1280" height="720" alt="Comparison diagram of stop-motion exposure travel and set perspective lines.">
+ <figcaption>Compare the perspective lines in <a href="https://learn.tvcn.org/en/article/stop-motion-set/">Stop-motion Set</a>: check whether the scale stays in place after camera, light and exposure are locked, then recount exposures and travel here; a drifting set wastes the move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is to capture a stable, repeatable stop-motion sequence with clear contact, while recording every exposure and change. Count total exposures first, then lock camera, lights, exposure and set. A short test must prove that those conditions survive continuous capture. There is no universal number of millimetres per frame; shot scale, frame rate and an action test determine it.
 
@@ -116,7 +116,7 @@ Continuous light does not guarantee flicker-free capture, and manual exposure do
 
 Exercise disclosure: the model, travel, equipment and acceptance conditions below demonstrate the process. They are not real lighting, capture-efficiency or client-project measurements. Enter every pass only after performing the work.
 
-Conditions: a wooden block travels right along a horizontal track and stops; 24 fps, 2 seconds, 48 exposures, 1920 × 1080; locked-off camera, continuous light and manual camera settings; total travel 120 mm. The ruler is parallel to the track and marked on the block's movement plane.
+Set-up: a wooden block travels right along a horizontal track and stops; 24 fps, 2 seconds, 48 exposures, 1920 × 1080; locked-off camera, continuous light and manual camera settings; total travel 120 mm. The ruler is parallel to the track and marked on the block's movement plane.
 
 | Step | Calculation or action | Result or pass criterion |
 |---|---|---|
@@ -132,7 +132,7 @@ Conditions: a wooden block travels right along a horizontal track and stops; 24 
 
 Final decision: hand the section to edit or sound only after the stability test, 47 travel records, 48 exposures and playback review pass. A change to track length, shot scale or action purpose requires a new travel chart; do not copy the millimetre values.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -183,17 +183,15 @@ Final decision: hand the section to edit or sound only after the stability test,
 
 ## Go deeper: for people already shooting
 
-Read [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/article/stop-motion-motion-blur/) for two-pass motion blur, [Stop-Motion Set: Scale and Perspective](https://animation.tvcn.org/article/stop-motion-set/) for set scale and perspective lines, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when production choices must serve one message.
+Read [Stop-Motion Motion Blur: Shoot It Twice](https://learn.tvcn.org/article/stop-motion-motion-blur/) for two-pass motion blur, [Stop-Motion Set: Scale and Perspective](https://learn.tvcn.org/article/stop-motion-set/) for set scale and perspective lines, and [Brand Film: Make Them Believe One Sentence](https://learn.tvcn.org/article/brand-film/) when production choices must serve one message.
 
-To see why stop-motion locks physical conditions first, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
+To see why stop-motion locks physical conditions first, read [Animation History: from cel to 3D](https://his.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 
 Kodak material explains the background of film exposure and scanning, the Blender manual checks image-sequence playback and frame-rate concepts, and Britannica checks the background of stop motion as a technique. None supplies measured fixture, camera or track parameters for this example. Passage-level uses appear in the sources and method notes below.
 
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp" alt="Licensed stock context photo related to Stop Motion: One Frame at a Time (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -205,15 +203,11 @@ Kodak material explains the background of film exposure and scanning, the Blende
 <figcaption>Stock/documentary context photo, not a test of this page: Stop Motion: One Frame at a Time. <span class="media-credit">Photo: iNK Stories · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks background concepts in film exposure, specifications and scanning. Film material is not treated as digital-camera, LED-dimmer or shutter documentation and does not verify this example's lighting stability. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks image sequences, timelines, frame rates and frame-by-frame playback. It does not prescribe set lighting, model travel or capture efficiency. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks stop motion as a frame-by-frame technique. It does not support this page's equipment choices, millimetre travel or acceptance thresholds. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
-
-Method note: the lock order, travel calculations and record fields are a reusable TVCN constructed exercise. No shoot-day, shot-count or client-project total is claimed. Test results must come from actual work; the article's pass criteria are not presented as completed measurements.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks background concepts in film exposure, specifications and scanning. Film material is not treated as digital-camera, LED-dimmer or shutter documentation and does not verify this example's lighting stability. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks image sequences, timelines, frame rates and frame-by-frame playback. It does not prescribe set lighting, model travel or capture efficiency. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks stop motion as a frame-by-frame technique. It does not support this page's equipment choices, millimetre travel or acceptance thresholds. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 
 <!-- SOURCES_END -->
-

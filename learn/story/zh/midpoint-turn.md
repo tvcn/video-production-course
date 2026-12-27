@@ -16,7 +16,7 @@ canonical_path: /article/midpoint-turn/
 status: published
 diagram: /images/diagrams/zh/midpoint-turn.svg
 diagram_alt: 中点转向：换方法，不换目标的结构示意图。
-diagram_caption: 看“写一张 A4：左栏旧办法，右栏新办法，目标那一行不变”和“两栏各写三个具体动作，能在画面上看出区别”两处，判断人物想要的東西能不能用一个动作说出来。
+diagram_caption: '看《中点转向：换方法，不换目标》这张流程图时按箭头走：在 A4 上写 1 行目标，中点前后完全一样；接着，左栏写旧办法 3 个动作：等他开口、发消息、翻旧照片。页面里的检查项就按这个顺序逐项核对。'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,67 +39,35 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="midpoint-turn-core">
   <img src="/images/diagrams/zh/midpoint-turn.svg" alt="中点转向：换方法，不换目标的结构示意图。">
-  <figcaption>看“写一张 A4：左栏旧办法，右栏新办法，目标那一行不变”和“两栏各写三个具体动作，能在画面上看出区别”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
+  <figcaption>看《中点转向：换方法，不换目标》这张流程图时按箭头走：在 A4 上写 1 行目标，中点前后完全一样；接着，左栏写旧办法 3 个动作：等他开口、发消息、翻旧照片。页面里的检查项就按这个顺序逐项核对。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="three-act-core">
   <img src="/images/diagrams/zh/three-act.svg" width="1280" height="720" alt="中点转向：换方法，不换目标与三幕片的骨架：把人物往墙上逼的对照示意图。">
-  <figcaption>对照<a href="https://story.tvcn.org/article/three-act/">三幕片的骨架：把人物往墙上逼</a>：看“第一幕建立目标与触发，第二幕加压、尝试、失败并改变方法，第三幕用既有选择兑现后果”，再回本页核“中点不是反转剧情，而是人物换一种办法去要同一个东西”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/three-act/">三幕片的骨架：把人物往墙上逼</a>：看“第一幕建立目标与触发，第二幕加压、尝试、失败并改变方法，第三幕用既有选择兑现后果”，再回本页核“中点不是反转剧情，而是人物换一种办法去要同一个东西”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：检查方法：把中点前后各写一句“他打算怎么做”
+<p><strong>中点不是反转剧情，而是人物换一种办法去要同一个东西。</strong></p>
 
-结论：中点不是反转剧情，而是人物换一种办法去要同一个东西。
+## 换方法，不换目标
 
-<p><strong>换方法，不换目标</strong></p>
 <p>检查方法：把中点前后各写一句“他打算怎么做”。如果两句只是“更努力”，说明没有转向；如果第二句是一个新动作，转向成立。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：中点写一张 A4：左栏写人物原来的办法，右栏写新办法，目标那一行不变 | 不要用新角色或新信息替主角做决定。中点必须由他自己的动作完成，否则结尾的选择没有重量 |
-| 现场条件 | 现场做法：写一张 A4：左栏旧办法，右栏新办法，目标那一行不变 | 别把中点写成反转；目标没变，方法变了，才叫转向 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>不要用新角色或新信息替主角做决定。中点必须由他自己的动作完成，否则结尾的选择没有重量。</p>
+<ul><li>别把中点写成反转；目标没变，方法变了，才叫转向</li></ul>
 
-## 怎么做
-
-<p>中点不换目标，只换办法。一张 A4：目标行 1 条前后不变，左栏旧办法 3 个动作，右栏新办法 3 个动作。观众静音看 1 遍就能说出方法变了。</p>
+## 操作步骤
 
 <ol><li>在 A4 上写 1 行目标，中点前后完全一样。</li><li>左栏写旧办法 3 个动作：等他开口、发消息、翻旧照片。</li><li>右栏写新办法 3 个动作：放回钥匙、关掉手机、出门。</li><li>中点只由主角 1 人完成，不靠新角色或新信息。</li><li>拍出来让观众静音看 1 遍说出方法变了。</li><li>结尾选择能追到这次转向。</li></ol>
 
 ## 完整例子
 
-条件：1 张 A4、1 行目标前后不变、左右两栏各 3 个可拍动作、1 个由主角独立完成的转向、1 位观众静音看 1 遍的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 在 A4 上写 1 行目标，中点前后完全一样 | 1 行目标，2 次抄写 0 处改动 |
-| 2 | 左栏写旧办法 3 个动作：等他开口、发消息、翻旧照片 | 3 个动作，0 个抽象词 |
-| 3 | 右栏写新办法 3 个动作：放回钥匙、关掉手机、出门 | 3 个动作，与左栏 0 处重复 |
-| 4 | 中点只由主角 1 人完成，不靠新角色或新信息 | 1 个动作触发，0 处外力代做 |
-| 5 | 拍出来让观众静音看 1 遍说出方法变了 | 1 位观众说对，0 句“我变了” |
-| 6 | 结尾选择能追到这次转向 | 1 条因果链，0 处凭空决定 |
-
-失败对照：第 2 步若左右两栏只写“更努力”，3 个动作都是同一办法的加强，转向 0 处发生；右栏换成 3 个新动作，重拍 1 段。
-
-最终决定：1 行目标不变、两栏各 3 个可拍动作、0 处外力代做、陌生人静音 1 遍说出方法变化，4 条都过才算中点转向成立。
-
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、3、1、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 不要用新角色或新信息替主角做决定 | 写一张 A4：左栏旧办法，右栏新办法，目标那一行不变。 | 两栏各写三个具体动作，能在画面上看出区别。 | 中点前后目标那一行完全一样，没有偷偷换目标。 |
-| 别把中点写成反转；目标没变，方法变了，才叫转向。 | 拍出来让观众看到方法换了，而不是只听他说“我变了”。 | 只做到“中点前后目标那一行完全一样 | 左右两栏各有三个可拍动作，方法差异看得见。 |
-| 中点不是反转剧情 | 检查方法：把中点前后各写一句“他打算怎么做” | 别把中点写成反转；目标没变，方法变了，才叫转向。 | 观众不看台词也能说出他换了什么办法。 |
+<p>教学假设：10 分钟短片。A4 写同一行目标：拿回钥匙；左栏写旧办法三个动作——等他开口、发消息、翻旧照片；右栏写新办法三个动作——放回钥匙、关机、出门；中点由主角一人完成，不加新角色。</p>
 
 ## 失败与修复
 
@@ -109,19 +77,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/midpoint-turn-record.zh.md" download>下载中点转向：换方法，不换目标工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 中点前后目标那一行完全一样，没有偷偷换目标。</li><li><strong>2.</strong> 左右两栏各有三个可拍动作，方法差异看得见。</li><li><strong>3.</strong> 观众不看台词也能说出他换了什么办法。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 中点前后目标那一行完全一样，没有偷偷换目标。 | 通过/不通过，记日期 |
+| 检查 2 | 左右两栏各有三个可拍动作，方法差异看得见。 | 通过/不通过，记日期 |
+| 检查 3 | 观众不看台词也能说出他换了什么办法。 | 通过/不通过，记日期 |
 
-<ul><li>中点前后目标那一行完全一样，没有偷偷换目标。</li><li>左右两栏各有三个可拍动作，方法差异看得见。</li><li>观众不看台词也能说出他换了什么办法。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“写一张 A4：左栏旧办法，右栏新办法，目标那一行不变”和“两栏各写三个具体动作，能在画面上看出区别”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 中点不是反转，是人物换方法；目标还在，路不能再用。</p>
 ### 中点先问方法
@@ -138,8 +101,6 @@ content_type: practical-guide
 <ul><li>中点换的是方法不是目标</li><li>前半段的方法先有效</li><li>中点证明旧方法失效</li><li>新方法有学习成本</li><li>代价能拍出来</li><li>旧盟友或旧资源失去</li><li>后半段不能用旧方法</li><li>新方法从旧目标长出来</li><li>中点后节奏明显改变</li><li>四行表没有缺行</li></ul><p>中点不是让故事更复杂，是让人物不能再走原来的路。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-story-middle-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-400.webp 640w, /assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-800.webp" alt="中点转向：换方法，不换目标 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：中点转向：换方法，不换目标。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -150,15 +111,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：中点转向：换方法，不换目标。 <span class="media-credit">摄影：Poorlarry · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)，下游读 [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/)，横向读 [障碍升级：同一堵墙越收越紧](https://story.tvcn.org/article/obstacle-escalation/)。
-
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

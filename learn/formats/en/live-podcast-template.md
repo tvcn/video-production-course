@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: formats.live-podcast.live-podcast-template
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Live & Podcast Template: One Sheet to Shoot'
 summary: 'A one-sheet live & podcast plan: six beats, picture, sound, duration, and pass line; fill it before rolling and run the set from it.'
 slug: live-podcast-template
@@ -48,6 +48,8 @@ content_type: practical-guide
 
 ## Failure and fix
 
+The failures below cover the most common ways Live & Podcast Template goes wrong; each symptom names its cause and the check that proves the fix.
+
 | Symptom | Real cause | Fix |
 |---|---|---|
 | The episode opens with a logo sting and the question arrives late | The Opening beat was filled with branding instead of the question | Start on the question straight, live; pass only if "No intro" holds in the first ten seconds |
@@ -60,16 +62,8 @@ content_type: practical-guide
 
 <h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who delivers the question and the counter-example and which segment can stand alone; put those two rows first. After each unit, note the real duration and cut point. Archive the sheet with both audio backups at wrap.</p><figure data-media-id="formats-live-podcast-template-deep-check">
   <img src="/images/diagrams/en/formats-live-podcast-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
-  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Deep read: limits and re-check
-
-The typical failure on this page is "The episode opens with a logo sting and the question arrives late The Opening beat was filled with branding instead of the question Start on the question straight, live; pass only if "No intro" holds in the first ten sec". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Live & Podcast Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Live & Podcast Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
-
-<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the counter-example has at least two takes, and both hosts with their pauses have separate backups. Anything missing is a next-day pickup, not something editing can invent.</p></p><h2>Check</h2><ul><li>One row per beat; question and counter-example stay separate.</li><li>Picture names who speaks and to which line, not "insightful."</li><li>Sound names both hosts and pauses with separate backups.</li><li>Pass line is judgeable, e.g. "this unit stands alone when cut."</li><li>Record rows needing both hosts first.</li><li>Archive the sheet, unit footage and audio backups at wrap.</li></ul>
-
-<section><h2>Boundary</h2><p>This page only covers "Live & Podcast Template: One Sheet to Shoot"; it does not replace Music Video Breakdown: Map Song Structure to Image, Music Video Structure: The Song Is the Timeline, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
 
 <a href="../../assets/templates/live-podcast-template-record.en.md" download>Download the live podcast template work record (Markdown)</a>
@@ -90,14 +84,22 @@ The typical failure on this page is "The episode opens with a logo sting and the
 2. Mark 2 camera angles and 1 main audio source, and assign an operator to each.
 3. Run a 30-second rehearsal and cut any beat that has no picture change or no clear speaker.
 
-<!-- SOURCES_START -->
-Read [Live Streaming Kit](https://tvcn.org/en/article/tool-card-live-kit/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) sideways.
+## Checks before rolling
 
+- [ ] Pass line met: No intro
+- [ ] Pass line met: Complete question
+- [ ] Pass line met: Story complete
+- [ ] Pass line met: Views collide
+- [ ] Pass line met: One line
+- [ ] Pass line met: Question left
+- [ ] The sheet was sent to every crew member 24 hours before the shoot.
+- [ ] Every row can be cut together; if a pass line is only a style label, rewrite it as a visible test.
+
+<!-- SOURCES_START -->
 ## References and further reading
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Filling example: hardest first" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check terms, method and boundaries against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check terms, method and boundaries against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terms, method and boundaries against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->
-

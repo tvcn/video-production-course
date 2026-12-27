@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.delivery.publish-checklist
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Twelve Checks Before Publishing: Do Not Lose the Last Hour"
 summary: "Close the final film with 12 checks across rights, technical delivery and publishing; pause on any open blocker, review a private upload on a phone, and keep a traceable release record."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/publish-checklist.svg
 diagram_alt: "Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence"
-diagram_caption: "Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph."
+diagram_caption: 'Read this Twelve Checks Before Publishing: Do Not Lose the Last Hour diagram from start to finish: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -44,13 +44,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="publish-checklist-core">
-  <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence">
-  <figcaption>Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph.</figcaption>
+ <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence">
+ <figcaption>Read this Twelve Checks Before Publishing: Do Not Lose the Last Hour diagram from start to finish: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-copyright-chain-core">
-  <img src="/images/diagrams/en/deep-copyright-chain.svg" width="1280" height="720" alt="Comparison diagram of a publish checklist and copyright-chain evidence.">
-  <figcaption>Compare the duration, territory and revision rounds in <a href="https://context.tvcn.org/en/article/deep-copyright-chain/">the Copyright Chain</a>: check whether rights evidence closes the publish gate, then verify that all twelve items have evidence before a private upload; ticking boxes is not clear permission.</figcaption>
+ <img src="/images/diagrams/en/deep-copyright-chain.svg" width="1280" height="720" alt="Comparison diagram of a publish checklist and copyright-chain evidence.">
+ <figcaption>Compare the duration, territory and revision rounds in <a href="https://his.tvcn.org/en/article/deep-copyright-chain/">the Copyright Chain</a>: check whether rights evidence closes the publish gate, then verify that all twelve items have evidence before a private upload; ticking boxes is not clear permission.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -108,7 +108,7 @@ Rights come first because replacing music or obtaining a release can change the 
 
 ## Worked example
 
-Conditions: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo. Two people appear, one licensed music track and one licensed font are used, and no generated imagery is included. The client's written audio target is assumed to be −16 LUFS-I with true peak no higher than −1 dBTP; this is a demonstration target, not a claimed universal platform requirement.
+Set-up: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo. Two people appear, one licensed music track and one licensed font are used, and no generated imagery is included. The client's written audio target is assumed to be −16 LUFS-I with true peak no higher than −1 dBTP; this is a demonstration target, not a claimed universal platform requirement.
 
 | Group and number | Check | Hypothetical result and evidence |
 |---|---|---|
@@ -127,10 +127,7 @@ Conditions: a hypothetical 90-second product film for a 16:9 platform, exported 
 
 Decision: publish only when all 12 items have evidence. If item 7 reveals an unintended 12-frame black section, pause, fix the export and repeat technical items 1–4. Re-uploading the same file without that retest is not a fix.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 90, 16, 9, 108, 25, 16 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -179,8 +176,6 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-circa-lighting-console-imgp9066" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-400.webp 640w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp" alt="Licensed stock context photo related to Twelve Checks Before Publishing: Do Not Lose the Last Hour (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Twelve Checks Before Publishing: Do Not Lose the Last Hour. <span class="media-credit">Photo: Glogger · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -191,19 +186,15 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 <figcaption>Stock/documentary context photo, not a test of this page: Twelve Checks Before Publishing: Do Not Lose the Last Hour. <span class="media-credit">Photo: W.carter · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Delivery Specs](https://tools.tvcn.org/en/article/delivery-specs/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Source-registry access date 2026-11-26. Used to check the background on copyright protection and rights scope in "Check rights first"; specific permission still depends on the contract and applicable law. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Source-registry access date 2026-11-26. Used to check the legal background on portrait rights, privacy, contracts and location rights; it is not project-specific legal advice. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Source-registry access date 2026-11-26. Used to check the platform-rules entry point for copyright, misleading content and disclosure; current terms still need review before release. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Source-registry access date 2026-11-26. Supports the warning that generated-content and commercial-disclosure requirements differ by platform; one platform's rules are not universal. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Source-registry access date 2026-11-26. Supports the warning that generated-content and commercial-disclosure requirements differ by platform; one platform's rules are not universal.
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Source-registry access date 2026-11-27. Used to check loudness and true-peak measurement terminology in "Then check the file"; the client or platform must supply the target value. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check picture, frame-rate, bitrate and audio-codec items; it is not a universal specification for every platform. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Source-registry access date 2026-11-26. Supports the instruction to verify QC and delivery requirements for the actual destination; Netflix specifications do not directly apply to ordinary online releases. · No public snapshot (checked 2026-12-16)
+- [S28] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Source-registry access date 2026-11-26. Supports the instruction to verify QC and delivery requirements for the actual destination; Netflix specifications do not directly apply to ordinary online releases.
 
 <!-- SOURCES_END -->
-

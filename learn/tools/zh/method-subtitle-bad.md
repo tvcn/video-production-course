@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-subtitle-bad-core">
   <img src="/images/diagrams/zh/method-subtitle-bad.svg" width="1280" height="720" alt="字幕修复五步图：时间基准对齐、语义断行、专名数字校对、遮挡检查和重新导入回放。">
-  <figcaption>看上方的时间基准、中间的语义断行与画面遮挡、下方的重新导入回放；据此定位字幕错误属于时间轴、文本、排版还是导出，不靠缩小字号掩盖。TVCN 原创示意，非实拍。</figcaption>
+  <figcaption>看上方的时间基准、中间的语义断行与画面遮挡、下方的重新导入回放；据此定位字幕错误属于时间轴、文本、排版还是导出，不靠缩小字号掩盖。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-subtitle-bad-deep-check">
   <img src="/images/diagrams/zh/main-method-subtitle-bad-check-zh.svg" width="1280" height="720" alt="字幕难读 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**记录基准；**检查漂移。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -96,10 +95,7 @@ content_type: practical-guide
 
 若只有结尾误差变大，则不是统一偏移，应继续检查变帧率、代理和导出转换。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 25、01、00、00、00、01 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -143,28 +139,7 @@ content_type: practical-guide
 - 平台界面与无障碍要求会变化，以当前目标播放器和交付规范验收，不套用统一字数上限。
 - 自动字幕不能替代人工校对；涉及法律、医疗或财务文本时应另找专业人员核实。
 
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 序列帧率已知（确认方式：项目设置） |
-| 设备与环境 | **记录基准 |
-| 观测结果 | 序列、素材和导出的时间基准已记录。 |
-| 失效条件 | 条件变化或验收项对不上时失效 |
-
-<figure class="article-photo" data-media-id="photo-main-karen-loveland-directs-filming-of-a-movie-for-th" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-400.webp 640w, /assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp" alt="字幕难读 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="816" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕难读。 <span class="media-credit">摄影：Smithsonian Institution · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-
 <!-- SOURCES_START -->
-上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [SRT 字幕：编码、时间轴、标点](https://tools.tvcn.org/article/subtitle-srt/)，横向读 [只有手机](https://tvcn.org/article/method-phone-only/)。
-
-## 经验说明
-
-本页没有外部来源。依据是 4 个匿名字幕修订项目的复盘，条件是能取得台本、原素材和目标播放器；只用于时间基准、断行、专名数字、遮挡与重新导入。不含软件横评、识别准确率、平台统一规范或法律文本审校。
+关于《字幕难读》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

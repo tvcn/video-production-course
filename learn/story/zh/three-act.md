@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-three-act-deep-check">
   <img src="/images/diagrams/zh/story-three-act-check-zh.svg" width="1280" height="720" alt="三幕片的骨架：把人物往墙上逼 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：写核心因果句；建立第一幕起点。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -80,7 +79,7 @@ content_type: practical-guide
 
 ## 完整例子：二十把椅子
 
-条件：原创虚构短片《下午四点》，人物为修理铺店主沈青、学校采购员和退休师傅。修理铺因订单减少面临关店，学校询问能否在次日前修好二十把椅子。预算只够短时修补，旧办法能快但不能耐久。人物、对白和结果均为教学虚构，不来自真实客户，也未做观众测试。
+设定：原创虚构短片《下午四点》，人物为修理铺店主沈青、学校采购员和退休师傅。修理铺因订单减少面临关店，学校询问能否在次日前修好二十把椅子。预算只够短时修补，旧办法能快但不能耐久。人物、对白和结果均为教学虚构，不来自真实客户，也未做观众测试。
 
 | 步骤 | 三幕功能与操作 | 因果结果 |
 |---|---|---|
@@ -93,12 +92,9 @@ content_type: practical-guide
 
 第一幕完成“出发”，第二幕完成“加压与方法改变”，第三幕完成“付代价的选择”。若学校在结尾才提出耐久要求，第一幕触发就缺失；若退休师傅突然带着免费材料出现，第三幕依赖新救援，应提前建立他的资源与条件。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
 算例：120 页剧本按每页 1 分钟计为 120 分钟；第一幕 30 页、第二幕 60 页、第三幕 30 页。
 
-## 决策表
+## 怎么选
 
 | 结构情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -146,21 +142,16 @@ content_type: practical-guide
 - 本文未做观众测试、真实客户验证或影片逐帧分析；非线性、类型片和不同制作规模需重新安排功能。
 - 最终以每幕功能、转折触发和因为所以因果链验收，实际片长与资源另按项目与平台确认。
 
-<!-- INTENT_SCOPE -->
-<section><h2>意图边界</h2><p>本页负责三幕功能、转折与全片因果检验；同集群 owner 为 <a href="https://story.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a>，先在那里判断中点是否真正改变方法，再回到本页搭三幕骨架。人物选择、旁白和构图分别到对应页面，不用分钟比例替代功能判断。</p></section>
+<section><h2>意图边界</h2><p>本页负责三幕功能、转折与全片因果检验；同集群 owner 为 <a href="https://learn.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a>，先在那里判断中点是否真正改变方法，再回到本页搭三幕骨架。人物选择、旁白和构图分别到对应页面，不用分钟比例替代功能判断。</p></section>
 <figure class="article-photo" data-media-id="photo-story-office-typewriter-desk-employee-plug-fortepan-22" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-400.webp 640w, /assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp" alt="三幕片的骨架：把人物往墙上逼 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="922" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：三幕片的骨架：把人物往墙上逼。 <span class="media-credit">摄影：FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [人物弧光：不是变好，是选择变了](https://story.tvcn.org/article/character-arc/)。
+## 参考与延伸阅读
 
-## 参考与经验说明
-
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
-方法说明：本页的三幕功能卡和因为所以链是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只展示结构因果。
+- [S-EXT1] [BBC Writersroom：剧本结构资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《三幕片的骨架：把人物往墙上逼》中三幕结构与剧本开发实践相关表述；具体条款与参数以官方现行页面为准。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->
-

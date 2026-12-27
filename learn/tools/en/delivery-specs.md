@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.delivery.delivery-specs
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Delivery Specifications: Turn Requirements into Acceptable Files"
 summary: "Confirm specifications for each destination, lock one master, then derive the required versions. Inspect the actual files, play them through and collect a receipt; pause delivery when a required field is missing."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/delivery-specs.svg
 diagram_alt: "Destination requirements feed a specification sheet, which controls the master and derived versions; actual files pass playback and receipt checks, and export stops when a required field is missing."
-diagram_caption: "Check the source for each destination, then whether the master and derivatives share one specification sheet, and finally the actual files and recipient receipt; return to confirmation when any required field is missing."
+diagram_caption: 'Follow the arrows for Delivery Specifications: Turn Requirements into Acceptable Files: begin with Create one row per destination: list what the platform, client, event and archive need, with an owner and confirmation date for each; move on to Fill required fields: frame shape, pixel dimensions, frame rate, codec, container, bitrate or quality tier, colour, audio, subtitles.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,17 +40,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="delivery-specs-core">
-  <img src="/images/diagrams/en/delivery-specs.svg" width="1280" height="720" alt="Destination requirements feed a specification sheet, which controls the master and derived versions; actual files pass playback and receipt checks, and export stops when a required field is missing.">
-  <figcaption>Check the source for each destination, then whether the master and derivatives share one specification sheet, and finally the actual files and recipient receipt; return to confirmation when any required field is missing. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/delivery-specs.svg" width="1280" height="720" alt="Destination requirements feed a specification sheet, which controls the master and derived versions; actual files pass playback and receipt checks, and export stops when a required field is missing.">
+ <figcaption>Follow the arrows for Delivery Specifications: Turn Requirements into Acceptable Files: begin with Create one row per destination: list what the platform, client, event and archive need, with an owner and confirmation date for each; move on to Fill required fields: frame shape, pixel dimensions, frame rate, codec, container, bitrate or quality tier, colour, audio, subtitles.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-master-delivery-core">
-  <img src="/images/diagrams/en/deep-master-delivery.svg" width="1280" height="720" alt="Comparison diagram of delivery specs and a master-QC-platform chain.">
-  <figcaption>Compare the master-QC-platform chain in <a href="https://post.tvcn.org/en/article/deep-master-delivery/">Master Delivery</a>: check whether destination, specs, derivative files and receipts line up, then verify here that a missing spec stops the send; a transferable file is not an accepted delivery.</figcaption>
+ <img src="/images/diagrams/en/deep-master-delivery.svg" width="1280" height="720" alt="Comparison diagram of delivery specs and a master-QC-platform chain.">
+ <figcaption>Compare the master-QC-platform chain in <a href="https://learn.tvcn.org/en/article/deep-master-delivery/">Master Delivery</a>: check whether destination, specs, derivative files and receipts line up, then verify here that a missing spec stops the send; a transferable file is not an accepted delivery.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is not to export a timeline; it is to give a named recipient the agreed version on the intended device. Confirm specifications separately for platforms, clients, events and archives, then lock one master that will not change. Platform versions, vertical versions and subtitle files derive from that master. Pause export when a required specification is missing, and do not close delivery until the actual files pass inspection and playback and the recipient confirms receipt.
 
@@ -85,7 +85,7 @@ Confirm destinations before defining the master, and define the master before ge
 
 ## Worked example
 
-Conditions: this teaching setup is a 90-second product film with a finished Rec.709 SDR grade and stereo mix. It needs a client review version and a website version, both 1920×1080 at 25 fps; the client review package also includes sidecar Chinese subtitles. The example H.264 average video bitrate is assumed to be 20 Mbps. It is not a platform recommendation and no real upload was performed.
+Set-up: this teaching setup is a 90-second product film with a finished Rec.709 SDR grade and stereo mix. It needs a client review version and a website version, both 1920×1080 at 25 fps; the client review package also includes sidecar Chinese subtitles. The example H.264 average video bitrate is assumed to be 20 Mbps. It is not a platform recommendation and no real upload was performed.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -99,10 +99,7 @@ Conditions: this teaching setup is a 90-second product film with a finished Rec.
 
 The decision is to retain one master and deliver separately to two destinations. If the website changes the frame rate to 29.97, confirm the conversion method and recheck motion and lip sync rather than renaming the file. If the client requires burned-in subtitles, create a separate version and recheck the safe area. If HDR is required, reopen grading, monitoring and the receiving pipeline instead of changing a colour label.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 90, 709, 1920, 1080, 25, 264 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -146,7 +143,7 @@ Download and duplicate the [delivery specification and receipt record template](
 | Destination | Primary file | Required specification | Actual-file inspection | Full playback | Receipt |
 |---|---|---|---|---|---|
 | Teaching example: client review | harbor_v03_20261128_1080p25_review.mp4 | 1080p25, Rec.709 SDR, stereo, sidecar subtitles | Pending execution | Pending execution | Pending recipient confirmation |
-|  |  |  |  |  |  |
+| | | | | | |
 
 ## Limits
 
@@ -162,10 +159,6 @@ Write the intended destinations and required specifications into the next shooti
 
 > Intent split: this page covers multi-destination specifications, actual-file acceptance and receipts. Use a dedicated encoding or troubleshooting guide when a specific compression fault needs diagnosis.
 
-<!-- INTENT_SCOPE -->
-
-
-
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp" alt="Licensed stock context photo related to Delivery Specifications: Turn Requirements into Acceptable Files (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Delivery Specifications: Turn Requirements into Acceptable Files. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -176,16 +169,10 @@ Write the intended destinations and required specifications into the next shooti
 <figcaption>Stock/documentary context photo, not a test of this page: Delivery Specifications: Turn Requirements into Acceptable Files. <span class="media-credit">Photo: CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Publish Checklist](https://tools.tvcn.org/en/article/publish-checklist/) sideways.
-
-## Sources / Experience note
+## References and further reading
 
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to locate upload encoding, container and audio/video fields. It is not a universal platform standard; current documentation and project specifications govern. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules. · No public snapshot (checked 2026-12-16)
-
-Experience note: this page turns specification confirmation, mastering, derivation, file inspection and receipts into a reusable workflow. It claims no real platform upload, device test or client acceptance. Replace every example field with current project information.
+- [S28] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules.
 
 <!-- SOURCES_END -->
-

@@ -29,7 +29,6 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 ---
 <!-- DEEP_DIVE_START -->
-<p>任务：围绕“混光拍摄：LED 日光片与窗光对不齐时的 3 个修正”，混光校验 3 步：减少光源到 2 个、把色温调到同一数值或试拍找最近档、用灰卡锁白平衡再看肤色。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
 <figure data-media-id="shoot-mixed-color-led-daylight-core">
@@ -39,7 +38,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-shoot-mixed-color-led-daylight-deep-check">
   <img src="/images/diagrams/zh/shoot-shoot-mixed-color-led-daylight-check-zh.svg" width="1280" height="720" alt="混光拍摄：LED 日光片与窗光对不齐时的 3 个修正 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：减光源；校色温。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -49,7 +47,6 @@ content_type: practical-guide
 | 条件 | 确认方式 | 不适用 |
 |---|---|---|
 | 混光拍摄：LED 日光片与窗光对不齐时的 3 个修正相关的实际制作任务 | 按本页 4 步执行，并用 1 个数值算例复算 | 超出本页范围的法律意见或设备维修 |
-| 已有基础素材或可测场景 | 按示例口径记录输入、计算与复测结果 | 没有原始参数且无法复测的项目 |
 
 ## 怎么做
 1. 减光源：关掉室内顶灯或窗边杂光，只留窗光与 LED 2 个主光，减少不可控色温。
@@ -59,44 +56,35 @@ content_type: practical-guide
 <a href="../../assets/templates/shoot-mixed-color-led-daylight-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：窗光 5600K、LED 标称 5600K 但实测偏绿 +10、2 个光源。复算：2 个光源比 3 个减少 33.3% 不可控混光；偏绿 +10 通过品红 -10 抵消；灰卡占画面中心 30% 面积、拍 2 秒即 48 帧（24fps）用于读取。复测：对照片脸部色偏与背景交界 2 项都自然才算通过。
+设定：窗光 5600K、LED 标称 5600K 但实测偏绿 +10、2 个光源。复算：2 个光源比 3 个减少 33.3% 不可控混光；偏绿 +10 通过品红 -10 抵消；灰卡占画面中心 30% 面积、拍 2 秒即 48 帧（24fps）用于读取。复测：对照片脸部色偏与背景交界 2 项都自然才算通过。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
-| 混光拍摄：LED 日光片与窗光对不齐时的 3 个修正第1步：减光源出现偏差 | 停在第1步核对输入与记录，再决定是否继续 | 按第1步“减光源”重做并留下 1 条可复算结果 |
-| 混光拍摄：LED 日光片与窗光对不齐时的 3 个修正第2步：校色温出现偏差 | 停在第2步核对输入与记录，再决定是否继续 | 按第2步“校色温”重做并留下 1 条可复算结果 |
-| 混光拍摄：LED 日光片与窗光对不齐时的 3 个修正第3步：锁白平衡出现偏差 | 停在第3步核对输入与记录，再决定是否继续 | 按第3步“锁白平衡”重做并留下 1 条可复算结果 |
-| 混光拍摄：LED 日光片与窗光对不齐时的 3 个修正第4步：看肤色与背景出现偏差 | 停在第4步核对输入与记录，再决定是否继续 | 按第4步“看肤色与背景”重做并留下 1 条可复算结果 |
+| 「减光源」这一步没有达到记录要求 | 先停下核对「减光源」的输入与记录，确认问题来源后再继续 | 重做「减光源」并留下 1 条可复算结果 |
+| 「校色温」这一步没有达到记录要求 | 先停下核对「校色温」的输入与记录，确认问题来源后再继续 | 重做「校色温」并留下 1 条可复算结果 |
+| 「锁白平衡」这一步没有达到记录要求 | 先停下核对「锁白平衡」的输入与记录，确认问题来源后再继续 | 重做「锁白平衡」并留下 1 条可复算结果 |
+| 「看肤色与背景」这一步没有达到记录要求 | 先停下核对「看肤色与背景」的输入与记录，确认问题来源后再继续 | 重做「看肤色与背景」并留下 1 条可复算结果 |
 
 ## 失败与修复
-- 症状：减光源没有留下可核对记录；原因：跳过了第1步的输入与口径确认；修复：回到第1步重做，补 1 个输入、1 次计算与 1 次复测。
-- 症状：校色温没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
-- 症状：锁白平衡没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“混光拍摄：LED 日光片与窗光对不齐时的 3 个修正第1步：减光源出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“减光源”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：减光源：关掉室内顶灯或窗边杂光，只留窗光与 LED 2 个主光，减少不可控色温。”作为第一项，配合“减光源：关掉室内顶灯或窗边杂光，只留窗光与 LED 2 个主光，减少不可控色温。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+- 「减光源」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「减光源」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。
+- 「校色温」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「校色温」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。
+- 「锁白平衡」没有留下可核对的输入、结果或复测记录：通常是为了赶进度跳过该步的确认；回到「锁白平衡」按步骤重做，把 1 个输入、1 次计算和 1 次复测补齐，再往下走。
 
 ## 验收
 - [ ] 第1步完成：减光源：关掉室内顶灯或窗边杂光，只留窗光与 LED 2 个主光，减少不可控色温。
 - [ ] 第2步完成：校色温：把 LED 从 5600K 逐档调到与窗光实测接近，若仍偏绿品用绿色/品红补偿 ±10 点试拍 1 条。
 - [ ] 第3步完成：锁白平衡：让演员拿灰卡在机位前受光，拍 2 秒并用自定义白平衡读取，不要用自动白平衡。
 - [ ] 第4步完成：看肤色与背景：回放确认脸部肤色自然、窗与 LED 交界处没有明显色块边界，导出 1 条对照再正式拍。
-- [ ] 按示例复算 1 次并复测 1 次，结果落在设定误差内
 
 ## 同站延伸
 <a href="../shoot-scene-length-min-prize/">现场保护：1 个镜头最少拍几秒才够剪</a> · <a href="../shoot-night-street-exposure/">夜市实拍：没有补光时高感光度怎么设不糊</a>
-<p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
 <figure class="article-photo" data-media-id="photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-400.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp" alt="混光拍摄：LED 日光片与窗光对不齐时的 3 个修正 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：混光拍摄：LED 日光片与窗光对不齐时的 3 个修正。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class Zachary Guth · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《混光拍摄：LED 日光片与窗光对不齐时的 3 个修正》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
 
 <!-- SOURCES_END -->
-

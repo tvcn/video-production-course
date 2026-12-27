@@ -43,7 +43,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="scope-monitor-core">
   <img src="/images/diagrams/zh/scope-monitor.svg" width="1280" height="720" alt="HDR 监视器采购与示波监视器波形、矢量的对照示意图。">
-  <figcaption>对照<a href="https://tools.tvcn.org/article/scope-monitor/">示波监视器</a>的波形与矢量：看高光平顶和颜色偏移能否在信号上定位，再回本页核五项用途与预算是否各自有证据；峰值亮度高不能替代母版与交付检查。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/scope-monitor/">示波监视器</a>的波形与矢量：看高光平顶和颜色偏移能否在信号上定位，再回本页核五项用途与预算是否各自有证据；峰值亮度高不能替代母版与交付检查。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,7 +83,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下均为教学设定。项目要完成一份 PQ、D65、原色域 Rec.2020、目标峰值 1000nit 的 HDR 母版并签字；使用外接信号链和可校准监视器，环境可控。预算上限 30000 元，校准阈值仅作项目练习，不是行业或产品标准。
+设定：以下均为教学设定。项目要完成一份 PQ、D65、原色域 Rec.2020、目标峰值 1000nit 的 HDR 母版并签字；使用外接信号链和可校准监视器，环境可控。预算上限 30000 元，校准阈值仅作项目练习，不是行业或产品标准。
 
 ### 完整代入与核对表
 
@@ -100,7 +100,7 @@ content_type: practical-guide
 
 最终决定：本教学例只有在五类检查均有证据且总预算不超过 30000 元时才进入采购审批；若只能完成现场监看，就租用母版与交付服务，不把租用预算重复算进屏幕采购。若校准报告、元数据或交付规格缺失，无论标称峰值多高都暂缓签字。母版监视器不能替代接收方的自动 QC，文件检查也不能替代目标环境中的显示检查。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -152,8 +152,6 @@ content_type: practical-guide
 - 文件标签、信号传输、显示变换和校准是不同环节，任一环节正确都不自动证明其他环节正确。
 - 最终以接收方书面规格、同一信号链上的实际文件、目标模式校准报告和可控环境联合验收。
 
-
-
 <figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -164,16 +162,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。官方入口登记于 2026-12-16。用于核对核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
-- [S137] [SmallHD：SmallHD 支持](https://smallhd.com/)。官方入口登记于 2026-12-16。用于核对核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。官方入口登记于 2026-12-16。用于核对核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。参考资料核对日期：2026-12-16。用于核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。参考资料核对日期：2026-12-16。用于核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

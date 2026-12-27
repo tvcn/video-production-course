@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.production.slate-continuity
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Slate and Continuity: Make Every Take Traceable for the Edit"
 summary: "Keep scene, shoot day, shot, setup, take, match status and changes in one record chain. Compare references and action boundaries, then write preferred ranges and changes back to the media handoff before wrap."
@@ -41,12 +41,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="slate-continuity-core">
   <img src="/images/diagrams/en/slate-continuity.svg" width="1280" height="720" alt="Continuity record chain: scene and shoot day connect shot, setup and take; references and action boundaries lead to preferred ranges and change write-back">
-  <figcaption>Look at the top identity chain: scene and shoot day determine the unique shot, setup and take, while card and file identifiers form a separate index that must correspond. The three lower checks are reference state, action before entry and action after exit; use them to mark matchable, pickup required or alternate only, then write every wardrobe, prop and lighting change back. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>The record covers more than the slate: match status, preferred action and destination of every change. Original TVCN diagram, not a filmed setup.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-slate-continuity-deep-check">
   <img src="/images/diagrams/en/shoot-slate-continuity-check-en.svg" width="1280" height="720" alt="Slate and Continuity: Make Every Take Traceable for the Edit three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Agree numbering before the first take; Capture references at every setup. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -91,7 +90,7 @@ Viewers notice discontinuity in action and state, not only in an isolated object
 
 ## Worked example
 
-Conditions: this is a teaching setup, not a live-set measurement. Fictional scene S2, shot M3, spans shoot days 2026-11-28 and 2026-11-29. Setup A is the two-shot dialogue master; setup B is the reverse. Lin Xia holds a half-full cup in her right hand and wears a blue coat with the second button open. Camera A files are on CARD003.
+Set-up: this is a teaching setup, not a live-set measurement. Fictional scene S2, shot M3, spans shoot days 2026-11-28 and 2026-11-29. Setup A is the two-shot dialogue master; setup B is the reverse. Lin Xia holds a half-full cup in her right hand and wears a blue coat with the second button open. Camera A files are on CARD003.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -106,10 +105,7 @@ Conditions: this is a teaching setup, not a live-set measurement. Fictional scen
 
 Handoff keeps D1/A/T02 as the primary candidate and D2/B/T03 as the reverse candidate, both sharing wet cuff and half-full cup. T01's cuff discovery is not a reason to discard it; it is a version change that must be written back. If the director chooses a dry-cuff version, every related shot needs a matching pickup or reshoot.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2026, 11, 28, 2026, 11, 29 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -155,12 +151,6 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 - Three-second handles are a practical starting point, not a universal rule for every action, interview or safety requirement; longer actions need more room.
 - Final acceptance uses original media, boundary playback, department acknowledgement and a test edit; this page does not replace backup verification or formal role rules.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Slate and Continuity: Make Every Take Traceable for the Edit checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-15" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp" alt="Licensed stock context photo related to Slate and Continuity: Make Every Take Traceable for the Edit (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Slate and Continuity: Make Every Take Traceable for the Edit. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -172,12 +162,11 @@ Experience page. An AI-assisted desk review of the page Slate and Continuity: Ma
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-- [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/civil-drones). Official entry registered on 2026-12-16. Checks Checks EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/civil-drones). Reference checked 2026-12-16. Covers EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

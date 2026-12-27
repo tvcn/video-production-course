@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.screenplay.character-arc
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Character Arc: Not Better, Different Choices"
 summary: "Build an arc from three observable choices under the same pressure: let the old habit cause a consequence, let a new choice fail, then prove change with a visible cost and different states at the beginning and end."
@@ -22,7 +22,7 @@ authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/character-arc.svg
 diagram_alt: "Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open."
-diagram_caption: "Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as \"becomes braver\" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Read this Character Arc: Not Better, Different Choices diagram from start to finish: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="character-arc-core">
-  <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open.">
-  <figcaption>Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as "becomes braver" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open.">
+ <figcaption>Read this Character Arc: Not Better, Different Choices diagram from start to finish: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-character-arc-deep-check">
-  <img src="/images/diagrams/en/story-character-arc-check-en.svg" width="1280" height="720" alt="Character Arc: Not Better, Different Choices three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Find the default reaction; Write the old benefit. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/story-character-arc-check-en.svg" width="1280" height="720" alt="Character Arc: Not Better, Different Choices three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Show why the old habit works, then let similar pressure produce a different choi
 
 ## Worked example: the gear before opening
 
-Conditions: from the original fictional short *Twelve Minutes Past Midnight*: watchmaker Zhou Cheng and apprentice Xiaoman. All scenes stay at the repair bench and repeat one pressure before opening: an important movement must be ready on time. People, dialogue and outcomes are invented for teaching; this is not a client story and no audience test was run.
+Set-up: from the original fictional short *Twelve Minutes Past Midnight*: watchmaker Zhou Cheng and apprentice Xiaoman. All scenes stay at the repair bench and repeat one pressure before opening: an important movement must be ready on time. People, dialogue and outcomes are invented for teaching; this is not a client story and no audience test was run.
 
 | Step | Observable choice | Cost and changed state |
 |---|---|---|
@@ -94,12 +93,9 @@ Conditions: from the original fictional short *Twelve Minutes Past Midnight*: wa
 
 The state change is not "confidence becomes bravery." His hands move from covering the part to showing the crack; the bench moves from sole use to shared use; the record moves from blank to public explanation. If the final scene only has him say "I trust you," neither action nor cost changes. If the failed attempt comes entirely from a power cut, the old habit did not shape growth.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
 Worked example: a 90 minute film gives 30 minutes to Act 1, 45 minutes to Act 2 and 15 minutes to Act 3; mark 3 turns at 25%, 50% and 75%.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -147,10 +143,7 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 - No audience test, client validation or filmed rerun was performed; culture, genre, runtime and character function change the detail required.
 - Final acceptance uses observable opening/closing choices, cost and changed states, not adjectives in a biography or praise from others.
 
-<!-- INTENT_SCOPE -->
-<section><h2>Scope</h2><p>This page handles changing choices, cost and opening/closing states under repeated pressure. Start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the character's desire and whole-story stakes, then return here to design three choices. Subtext, directing children and composition belong to their own pages.</p></section>
-
-
+<section><h2>Scope</h2><p>This page handles changing choices, cost and opening/closing states under repeated pressure. Start with <a href="https://learn.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the character's desire and whole-story stakes, then return here to design three choices. Subtext, directing children and composition belong to their own pages.</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-400.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp" alt="Licensed stock context photo related to Character Arc: Not Better, Different Choices (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,14 +155,10 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 <figcaption>Stock/documentary context photo, not a test of this page: Character Arc: Not Better, Different Choices. <span class="media-credit">Photo: sandro bisotti · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Edit Manipulation: Which Sentence Was Cut?](https://context.tvcn.org/en/article/edit-manipulation/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Three Acts: Put the Character Against a Wall](https://story.tvcn.org/en/article/three-act/) sideways.
+## References and further reading
 
-## Sources and method note
-
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
-Method note: "default reaction—old benefit—failed retreat—final cost" is an original teaching check, not an external research conclusion. No project count or audience data is claimed; the example demonstrates observable causality only.
+- [S-EXT1] [BBC Writersroom: script and character writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the character goals, change and scriptwriting practice statements in "Character Arc: Not Better, Different Choices"; follow the current official page for exact terms and values.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26.
 
 <!-- SOURCES_END -->
-

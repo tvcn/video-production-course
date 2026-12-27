@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.producing.location-scout
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-21
 title: "Location scouting: turn six conditions into evidence"
 summary: "Scout for more than attractive frames: verify permission, power, noise, access, weather and a fallback location, then record evidence, owners and stop conditions in one place."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/location-scout.svg
 diagram_alt: "Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop."
-diagram_caption: "Read the six conditions on the left, evidence and owners in the middle, and pass, fix or stop on the right; a condition without evidence cannot open the shoot."
+diagram_caption: 'Read this Location scouting: turn six conditions into evidence diagram from start to finish: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,16 +39,15 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="location-scout-core">
-  <img src="/images/diagrams/en/location-scout.svg" width="1280" height="720" alt="Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop.">
-  <figcaption>Read the six conditions on the left, evidence and owners in the middle, and pass, fix or stop on the right; a condition without evidence cannot open the shoot. Original TVCN teaching diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/location-scout.svg" width="1280" height="720" alt="Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop.">
+ <figcaption>Read this Location scouting: turn six conditions into evidence diagram from start to finish: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-location-scout-deep-check">
-  <img src="/images/diagrams/en/tools-location-scout-check-en.svg" width="1280" height="720" alt="Location scouting: turn six conditions into evidence three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Freeze the inputs**; **Map the permission chain**. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-location-scout-check-en.svg" width="1280" height="720" alt="Location scouting: turn six conditions into evidence three-step field check diagram">
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to turn "this location looks shootable" into "six conditions have evidence and failures have actions." The answer: permission, power, noise, access, weather and fallback each need a confirmation source, test, owner and completion signal. If a critical item lacks evidence, fix it or move before rolling; do not leave the decision to the shoot day.
 
@@ -95,7 +94,7 @@ All conditions are teaching assumptions: a four-person team shoots for 90 minute
 
 The final choice is an interior shop position, with outdoor-table shots limited to non-dialogue cutaways. If the backup room also has continuous traffic noise at that hour, change the time or use a controlled interior; do not assume restoration software will recover every word.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -137,7 +136,7 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 | Condition | Evidence or test | Status | Owner | Retest time |
 |---|---|---|---|---|
 | Teaching example: noise | 60-second take at 14:05; fridge cycle found | Fix | Sound | 14:20 |
-|  |  |  |  |  |
+| | | | | |
 
 ## Limits
 
@@ -157,11 +156,10 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

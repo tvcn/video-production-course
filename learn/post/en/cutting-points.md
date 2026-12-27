@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.cutting-points
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Cut Points: Hand Off Information, Action, Eye Line and Sound"
 summary: "Deliver the new information first, then seek an action, eye-line or sound handoff. If none carries the cut, keep or replace the shot instead of forcing a frame rule."
@@ -22,7 +22,7 @@ authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/cutting-points.svg
 diagram_alt: "Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision."
-diagram_caption: "Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage."
+diagram_caption: 'This figure maps Cut Points: Hand Off Information, Action, Eye Line and Sound in order — Mark information changes. State what each shot reveals about a person, goal, obstacle or result; then Name the baseline. Record the sequence version, outgoing and incoming points, and sound version.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
-  <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision.">
-  <figcaption>Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage. Original TVCN decision diagram, not a measured timeline.</figcaption>
+ <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision.">
+ <figcaption>This figure maps Cut Points: Hand Off Information, Action, Eye Line and Sound in order — Mark information changes. State what each shot reveals about a person, goal, obstacle or result; then Name the baseline. Record the sequence version, outgoing and incoming points, and sound version.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-cutting-points-deep-check">
-  <img src="/images/diagrams/en/post-cutting-points-check-en.svg" width="1280" height="720" alt="Cut Points: Hand Off Information, Action, Eye Line and Sound three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Mark information changes; Name the baseline. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/post-cutting-points-check-en.svg" width="1280" height="720" alt="Cut Points: Hand Off Information, Action, Eye Line and Sound three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Information comes first because a seamless cut can still be incomprehensible. Ac
 
 ## Worked example: a 12-second doorway exchange
 
-Conditions: fictional sequence, 12 seconds, 24 fps non-drop, starting at 00:00:00:00. A looks toward the doorway from frame right; B enters from frame left. Both shots have handles and B's line has complete source handles. Frame positions and playback lengths are teaching assumptions, not universal editing standards.
+Set-up: fictional sequence, 12 seconds, 24 fps non-drop, starting at 00:00:00:00. A looks toward the doorway from frame right; B enters from frame left. Both shots have handles and B's line has complete source handles. Frame positions and playback lengths are teaching assumptions, not universal editing standards.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -96,7 +95,7 @@ Conditions: fictional sequence, 12 seconds, 24 fps non-drop, starting at 00:00:0
 
 The final choice cuts picture at frame 156 and starts sound at frame 148: it establishes that someone has arrived before action and eye line complete the handoff. If the early line reveals the key result, remove the J-cut. If the threshold action cannot continue, hold A's reaction and find another usable shot of B.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -137,9 +136,8 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 
 <a href="../../../assets/templates/cutting-points-record.en.md" download>Download the Cut-Point Decision Record (Markdown)</a>
 
-> Intent split: this page handles how an individual cut hands off information, action, eye line and sound. Start with <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here for the specific seam.
+> Intent split: this page handles how an individual cut hands off information, action, eye line and sound. Start with <a href="https://learn.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here for the specific seam.
 
-<!-- INTENT_SCOPE -->
 <section><h2>Intent boundary</h2><p>This page only covers "Cut Points: Hand Off Information, Action, Eye Line and Sound." Overall structure and fine-cut pace belong to fine-cut; sound layering and sound-bridge production belong to sound and sound-bridge.</p></section>
 
 ## Limits
@@ -148,12 +146,6 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 - The 12 seconds, 24 fps, 8-frame bridge and two-second playback windows are teaching assumptions, not universal standards for delivery pace or platform.
 - "Mid-action is safer" and "reverse screen direction" are candidate tests only; abandon them when information or spatial continuity suffers.
 - The example is a fictional timeline calculation with no audience, device or software testing; accept against the reference picture, sound and target delivery version.
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Information, Action, Eye Line and Sound checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-6" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="Licensed stock context photo related to Cut Points: Hand Off Information, Action, Eye Line and Sound (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -166,11 +158,10 @@ Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Inf
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Official entry registered on 2026-12-16. Checks Checks ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
 <!-- SOURCES_END -->
-

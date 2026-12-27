@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: story.interview.interview-questions
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Stop Asking \"How Did You Feel\": Ask for an Action"
 summary: "Turn broad feelings into locatable time, action, objects and exact words; follow concrete nouns after a short pause, log consent on set and verify facts before using a quotation."
@@ -44,7 +44,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-interview-questions-deep-check">
   <img src="/images/diagrams/en/story-interview-questions-check-en.svg" width="1280" height="720" alt="Stop Asking &quot;How Did You Feel&quot;: Ask for an Action three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Write the film&#x27;s question in one sentence; Before recording. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -61,7 +60,6 @@ content_type: practical-guide
 | The subject's relationship to that decision | Pre-interview, biography, public records | Treating an observer as a firsthand witness |
 | Memory access | Pre-interview, dates and objects, language habits | Applying pressure or treating uncertainty as dishonesty |
 | Consent and privacy boundaries | Pre-recording explanation, written or recorded agreement, local requirements | Asking only "May I film?" without covering platform, anonymity and off-limit topics |
-| Time and equipment | Schedule, audio settings, headphone check | An overlong question list or continuing long answers with damaged sound |
 | Language and subtitles | Preferred language, translation plan | Asking complex follow-ups in a language the subject does not command |
 
 This page suits documentary, portrait and oral-history interviews. It does not cover leading prompts, legal or ethical review, or the idea that more detail is always better. Trauma, children, medical topics and high-risk secrets need a separate protection process.
@@ -98,7 +96,7 @@ Action gives memory a handle, an object gives detail a location and exact words 
 
 ## Worked example
 
-Conditions: a composite example written by TVCN, not a real subject or client case; topic: "Why close a community repair shop after twelve years"; one 30-minute interview; one subject, one interviewer, one main camera and a lavalier microphone. Every sample answer below is written for demonstration and is not a quotation from a real person.
+Set-up: a composite example written by TVCN, not a real subject or client case; topic: "Why close a community repair shop after twelve years"; one 30-minute interview; one subject, one interviewer, one main camera and a lavalier microphone. Every sample answer below is written for demonstration and is not a quotation from a real person.
 
 Timing budget: consent and condition check 3 minutes, background warm-up 4, key scene 8, detail follow-ups 7, fact verification 4, boundary check and close 4, for 30 minutes total.
 
@@ -122,10 +120,7 @@ Sample question ladder:
 
 Final decision: build the candidate around turning the price board, the key, the neighbor's exact words and not turning around. If the closing date cannot be verified, omit it from subtitles. If the neighbor's name is not cleared, use "neighbor" and record why. The timing is a design budget, not a guaranteed interview result.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 30, 3, 4, 8, 7, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -185,11 +180,7 @@ The template contains the film question, consent boundary, question ladder, fiel
 
 Separate "recordable," "quotable" and "publishable." Permission to record does not imply permission to broadcast, and clearance for one passage does not clear the subject's name, employer or family information.
 
-> Intent split: this page covers interview questions, detail follow-ups and consent; read [Interview Structure: The Question Matters More](https://story.tvcn.org/en/article/interview-structure/) first for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-
+> Intent split: this page covers interview questions, detail follow-ups and consent; read [Interview Structure: The Question Matters More](https://learn.tvcn.org/en/article/interview-structure/) first for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-story-t-te-t-te-production" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-400.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-800.webp" alt="Licensed stock context photo related to Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -201,15 +192,10 @@ Separate "recordable," "quotable" and "publishable." Permission to record does n
 <figcaption>Stock/documentary context photo, not a test of this page: Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action. <span class="media-credit">Photo: Press Information Department · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Interview Two-Camera Kit](https://tvcn.org/en/article/tool-card-interview-kit/) upstream, [Interview Structure: The Question Matters More](https://formats.tvcn.org/en/article/interview-structure/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
+## References and further reading
 
-## Sources / Experience note
-
+- [S-EXT1] [Society of Professional Journalists: Code of Ethics](https://www.spj.org/ethicscode.asp) — checked 2026-12-27. Supports the consent, accuracy, privacy and harm in interviews statements in "Stop Asking \"How Did You Feel\": Ask for an Action"; follow the current official page for exact terms and values.
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports consent, fairness, accuracy, privacy and harm principles; it does not prescribe this page's question formulas, three-second pause, 30-minute budget or interview results. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- Experience boundary: this page discloses no named projects, real subjects or measured samples. Questions, answers, durations and candidate structures demonstrate an executable method and do not represent a client's interview result.
-- Adapt the method to the pre-interview, subject's language, location sound, local law and the production's consent process. For sensitive experiences, prioritise the subject's right to stop and review.
 
 <!-- SOURCES_END -->
-

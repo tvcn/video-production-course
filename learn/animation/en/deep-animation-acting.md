@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.deep-animation-acting
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Animation Acting: Give the Character an Intention'
 summary: 'A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.'
 slug: deep-animation-acting
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-animation-acting/
 status: published
 diagram: /images/diagrams/en/deep-animation-acting.svg
 diagram_alt: 'Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.'
-diagram_caption: 'Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.'
+diagram_caption: 'Read this Animation Acting: Give the Character an Intention diagram from start to finish: Write one intention: not ''open the door'' but ''check whether someone is inside''; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,48 +38,39 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-animation-acting-core">
-  <img src="/images/diagrams/en/deep-animation-acting.svg" alt="Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.">
-  <figcaption>Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.</figcaption>
+ <img src="/images/diagrams/en/deep-animation-acting.svg" alt="Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.">
+ <figcaption>Read this Animation Acting: Give the Character an Intention diagram from start to finish: Write one intention: not 'open the door' but 'check whether someone is inside'; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="2d-animation-core">
-  <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="Comparison diagram of Animation Acting: Give the Character an Intention and 2D Animation: Keyframes, Breakdowns, Loops.">
-  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/2d-animation/">2D Animation: Keyframes, Breakdowns, Loops</a>: check whether Five key poses state the beginning, then verify A character that moves is not necessarily acting here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="Comparison diagram of Animation Acting: Give the Character an Intention and 2D Animation: Keyframes, Breakdowns, Loops.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/2d-animation/">2D Animation: Keyframes, Breakdowns, Loops</a>: check whether Five key poses state the beginning, then verify A character that moves is not necessarily acting here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A 3D short shot: the character walks to a door, stops, opens it and enters the dark
+<p><strong>A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.</strong></p>
 
-Conclusion:A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A 3D short shot: the character walks to a door, stops, opens it and enters the dark. The animator keys four poses: stand, reach, pull, step. The motion is smooth; the director says it looks like a robot. The character does not hesitate, listen or decide anything before opening.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Visible intention:</strong> the audience can say what the character wants before the door opens: enter, escape, check if someone is inside.</li><li><strong>Anticipation:</strong> the body first goes the other way or holds, then acts; without it, the motion feels pushed.</li><li><strong>Eyes have a target:</strong> the eyes reach the handle, the gap or the peephole before the hand; eyes and hand arriving together look fake.</li><li><strong>Reaction changes the body:</strong> after the door opens, weight, breath or hand position changes; without reaction, the action is only completed.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Write one intention: not "open the door" but "check whether someone is inside"; the intention must be testable by one action.</li><li>Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.</li><li>Order the eyes: eyes to the target, head turns, hand arrives last; separate the three times, not one frame.</li><li>Add breakdowns: two or three between key poses to decide how weight transfers; do not rely only on curves.</li><li>Shoot reference: perform it yourself or with an actor on a phone; do not copy, watch the moment the body decides.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This suits character shots, narrative animation and performance-led 3D or 2D. It is not for pure physical cycles such as walk or run, or effects simulation, which depend more on curves and physics. Acting cannot replace rigging either: if a body part has no controller, no intention can be animated. Check the rig before discussing performance |
-| Field conditions | Field practice: Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This suits character shots, narrative animation and performance-led 3D or 2D. It is not for pure physical cycles such as walk or run, or effects simulation, which depend more on curves and physics. Acting cannot replace rigging either: if a body part has no controller, no intention can be animated. Check the rig before discussing performance.</p>
 
-## Do this
-
-Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside
-
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 4 key poses (stand, reach, pull, step) plus 2 breakdowns, eyes/head/hand arriving at 3 separate times, and 1 phone reference take.
+Set-up: 4 key poses (stand, reach, pull, step) plus 2 breakdowns, eyes/head/hand arriving at 3 separate times, and 1 phone reference take.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -89,18 +80,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 4 key p
 | 4 | Set 3 arrival times: eyes first, head second, hand last | Eyes, head and hand land on 3 different frames, 0 on the same frame |
 | 5 | Shoot 1 phone reference and compare all 6 poses | Reference and animation agree on 2 key decisions |
 
-Failure contrast: If step 2 makes eyes, head and hand arrive on the same frame, the action reads robotic. Split the 3 arrivals across 3 frames, then replay 6 poses to confirm the weight shift.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 4, 2, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This suits character shots, narrative animation and performance-led 3D or 2D | Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | Anticipation: the body first goes the other way or holds, then acts | The audience can say what the character wants before the action |
-| This suits character shots, narrative animation and performance-led 3D or 2D | Eyes have a target: the eyes reach the handle, the gap or the peephole before the hand | Only key poses: stand, reach, pull and step are accurate, but the body has no process of deciding | At least one anticipation group precedes the action; it does not start directly |
-| A character that moves is not necessarily acting. | A 3D short shot: the character walks to a door, stops, opens it and enters the dark | Expression before action: the face shows surprise before the hand reaches the door | Eyes, head and hand arrive at three separate times. |
+What goes wrong: If step 2 makes eyes, head and hand arrive on the same frame, the action reads robotic. Split the 3 arrivals across 3 frames, then replay 6 poses to confirm the weight shift.
 
 ## Failure and fix
 
@@ -112,11 +92,10 @@ Failure contrast: If step 2 makes eyes, head and hand arrive on the same frame, 
 
 ## Check
 
-<ul><li>The audience can say what the character wants before the action.</li><li>At least one anticipation group precedes the action; it does not start directly.</li><li>Eyes, head and hand arrive at three separate times.</li><li>After the action, the body shows a reaction change.</li><li>Apply the Animation Acting: Give the Character an Intention check to one new case and write down the evidence.</li></ul>
+<ul><li>The audience can say what the character wants before the action.</li><li>At least one anticipation group precedes the action; it does not start directly.</li><li>Eyes, head and hand arrive at three separate times.</li><li>After the action, the body shows a reaction change.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Animation Acting in two different conditions, then gives a counterexample and a reusable model. For Animation Acting, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: realistic acting
 <p>Realistic animation needs small intentions and fine reactions. Do not give the character "I am sad"; give "I want to set the cup down steadily, but my hand shakes". The audience sees the hand and feels the sadness. Realistic acting works by suppression: the more the character hides, the more the audience sees.</p><p>Reference should film someone not acting: have them do a real task such as tying a shoe, finding keys or answering a phone; watch where they pause. The animator copies the position of the pause, not the expression. When the pause is right, the face can do very little.</p>
 ### Condition B: stylised acting
@@ -138,12 +117,9 @@ Failure contrast: If step 2 makes eyes, head and hand arrive on the same frame, 
 </figure>
 
 <!-- SOURCES_START -->
-Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) sideways.
-
-## Further reading
+## References and further reading
 
 - [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 
 <!-- SOURCES_END -->
-

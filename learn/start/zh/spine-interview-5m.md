@@ -29,19 +29,16 @@ sources: [S102, S148, S97]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.ad.product-ad, context.law.music-license]
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：2 人采访小组、1 天、1 位受访者、1 个安静房间、2 台机位、6 个段落合计 300 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 
 <!-- DIAGRAM_START -->
 
 ## 先看结论
 
-任务：2 人小组用 1 天、2 台机位完成 5 分钟访谈成片，围绕 1 位受访者的「第一次独立接手项目」讲清经历、冲突、转折和现状。
+<p><strong>6 个段落按 20+80+80+70+40+10 秒相加为 300 秒；两台机位各 6 段共 12 条素材，按 3-2-1 备份；每个问题只问一件事，不用封闭式提问替受访者下结论。</strong></p>
+<p>2 人小组用 1 天、2 台机位完成 5 分钟访谈成片，围绕 1 位受访者的「第一次独立接手项目」讲清经历、冲突、转折和现状。</p>
 
-结论：6 个段落按 20+80+80+70+40+10 秒相加为 300 秒；两台机位各 6 段共 12 条素材，按 3-2-1 备份；每个问题只问一件事，不用封闭式提问替受访者下结论。
-
-## 适用条件
+## 适用范围与边界
 
 - 适用于 2 人小组、1 天、1 位受访者、1 个固定房间的双机访谈演练。
 - 受访者必须同意拍摄、剪辑和公开展示的用途；敏感身份或未授权内容不拍。
@@ -71,27 +68,14 @@ content_type: practical-guide
 
 复算：6 个段落分别 20 秒、80 秒、80 秒、70 秒、40 秒、10 秒，20+80+80+70+40+10=300 秒；A 机与 B 机各 6 段共 12 条素材，按 3 份、2 种介质、1 份异地保存；每段准备 2 个追问，6 段共 12 个追问问题；按每秒 4 字统计，300 秒成片字幕不超过 1,200 字，剪辑前先把受访者回答里重复的「然后」删掉。
 
-## 怎么做
+## 操作步骤
 
-1. 第 1 天上午写 6 段结构：20 秒定位、80 秒经历、80 秒冲突、70 秒转折、40 秒现状、10 秒收束，并准备每段 2 个追问。
-2. 开机前确认受访者同意范围、房间底噪和双机同步方式；先录 20 秒房间底噪与拍手同步。
-3. 双机同时录 S01–S06，A 机保全景，B 机保近景；每段至少留 2 条可用回答，不打断受访者。
-4. 收工前按 3-2-1 备份 12 条素材，把每段可用回答的时间码写进 `shoot-log.md`。
-5. 第 2 天按 6 段结构粗剪到 `intv300_v1-cut`，加字幕到 `intv300_v2-sub`，通过 7 道门后导出 `intv300_master`。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 验证方式 |
-|---|---|---|
-| 受访者回答里出现未授权第三方身份 | 暂停公开，改写、打码或删掉该段 | 公证同意范围与最终画面逐项核对 |
-| B 机近景失焦但 A 机可用 | 保留 A 机并补拍口播衔接，不硬插失焦镜头 | 每个用到 S02–S04 的镜头有可用机位 |
-| 一次回答超过 80 秒 | 截取回答里一个完整因果段，把背景经历移到 S02 | 每段时长回到 20/80/80/70/40/10 |
-| 受访者只给封闭式一句话 | 改用「当时你先做了什么」的开放追问 | 每段至少得到 1 个可复述的动作细节 |
+<ol><li>第 1 天上午写 6 段结构：20 秒定位、80 秒经历、80 秒冲突、70 秒转折、40 秒现状、10 秒收束，并准备每段 2 个追问。</li><li>开机前确认受访者同意范围、房间底噪和双机同步方式；先录 20 秒房间底噪与拍手同步。</li><li>双机同时录 S01–S06，A 机保全景，B 机保近景；每段至少留 2 条可用回答，不打断受访者。</li><li>收工前按 3-2-1 备份 12 条素材，把每段可用回答的时间码写进 `shoot-log.md`。</li><li>第 2 天按 6 段结构粗剪到 `intv300_v1-cut`，加字幕到 `intv300_v2-sub`，通过 7 道门后导出 `intv300_master`。</li></ol>
 
 ## 6 阶段作业表
 
 ### 阶段 1 · 任务边界（第 1 天上午）
-- 必读：[访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/)、[来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)。
+- 必读：[访谈结构：问题比机位重要](https://learn.tvcn.org/article/interview-structure/)、[来源核查：这条视频最初是谁发的](https://his.tvcn.org/article/source-check/)。
 - 动作：确定受访者、主题和 6 段结构，写清哪些内容不拍、不公开。
 - 产物：`brief.md`：受访者、主题、300 秒、6 段、同意范围。
 - 模板字段：`client-brief` 的受访者 / 主题 / 禁区 / 用途四栏。
@@ -102,7 +86,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 2 · 结构设计（第 1 天上午）
-- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)、[访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/)。
+- 必读：[分镜表：把一句话拆成 8 个能拍的镜头](https://learn.tvcn.org/article/storyboard/)、[访谈结构：问题比机位重要](https://learn.tvcn.org/article/interview-structure/)。
 - 动作：把 6 段分配到 S01–S06，安排 A 机全景与 B 机近景，准备 12 个追问。
 - 产物：`shot-sheet.csv`（6 行）+ `structure.md`。
 - 模板字段：`shot-list` 的段号 / 机位 / 景别 / 问题四栏。
@@ -113,7 +97,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 3 · 开机准备（第 1 天上午）
-- 必读：[场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)、[采访同意与肖像授权](https://context.tvcn.org/article/portrait-rights/)。
+- 必读：[场地许可：纸要写什么](https://his.tvcn.org/article/location-release/)、[采访同意与肖像授权](https://his.tvcn.org/article/portrait-rights/)。
 - 动作：布置房间、关闭空调和震动源、固定双机，先录 20 秒房间底噪和拍手同步。
 - 产物：`prep-checklist.md` + 同意书与场地证据。
 - 模板字段：`release` 的受访者 / 用途 / 期限 / 证据栏。
@@ -128,7 +112,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 4 · 拍摄（第 1 天下午）
-- 必读：[拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)、[覆盖：把关键动作拍到能剪](https://shoot.tvcn.org/article/coverage/)。
+- 必读：[拍摄清单写到别人能替你执行](https://learn.tvcn.org/article/shot-list/)、[覆盖：把关键动作拍到能剪](https://learn.tvcn.org/article/coverage/)。
 - 动作：按 6 段提问双机同时录制，A 机全景、B 机近景；每段至少留 2 条可用回答。
 - 产物：`shoot-log.md` + `intv300_S01_A_t01.mp4`、`intv300_S01_B_t01.mp4` 等。
 - 模板字段：`call-sheet` 的段号 / 机位 / 条次 / 备份位置。
@@ -139,7 +123,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 5 · 后期（第 2 天）
-- 必读：[字幕：让静音观看也能读懂](https://post.tvcn.org/article/subtitles/)、[母版与版本管理](https://post.tvcn.org/article/mastering/)。
+- 必读：[字幕：让静音观看也能读懂](https://learn.tvcn.org/article/subtitles/)、[母版与版本管理](https://learn.tvcn.org/article/mastering/)。
 - 动作：按 6 段粗剪到 `intv300_v1-cut`，统一音频底噪，加字幕导出 `intv300_v2-sub`。
 - 产物：`edit-handoff.md` + 字幕文件。
 - 模板字段：`subtitle-cps` 的时间码 / 字数 / 读速栏。
@@ -163,7 +147,7 @@ content_type: practical-guide
 </figure>
 
 ### 阶段 6 · 交付复盘（第 2 天）
-- 必读：[交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
+- 必读：[交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/)、[发布与运营](https://tvcn.org/article/path-distribution/)。
 - 动作：导出唯一母版 `intv300_master`，派生横屏版、字幕版和封面，填写交付清单。
 - 产物：`delivery-manifest.md` + `review.md`。
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
@@ -180,13 +164,10 @@ content_type: practical-guide
 ## 三级练习（同一受访者主题与 S01–S06）
 
 ### L1 照做（10 分钟）
-<p><strong>10 分钟练习：</strong>条件：本页固定双机和 300 秒 6 段结构。动作：按 20+80+80+70+40+10 秒摆好 6 段，录 20 秒样片。通过信号：6 段相加 300 秒，每段有 1 个开放问题。失败现象：问题只能答是或否。下一步：把问题改成「当时你先做了什么」，重录该段。</p>
 
 ### L2 换一个变量（20 分钟）
-<p><strong>10 分钟练习：</strong>条件：保留 300 秒和双机，只把 S03 的冲突从项目延期换成预算被砍。动作：重录 S03 两条，其余段号时间码不变。通过信号：回答里出现一个具体时间与动作，S03 为 80 秒。失败现象：受访者开始评价某个人。下一步：把问题改成对自己动作的追问，再录两条。</p>
 
 ### L3 迁移到自己的素材（45 分钟）
-<p><strong>10 分钟练习：</strong>条件：用自己拍过的一段访谈和双机素材。动作：按本页模板写 `intv300-question.csv`，为 6 段各写 2 个开放问题与可用回答时间码。通过信号：12 行问题都能追到具体回答。失败现象：某段只有立场没有细节。下一步：补一个关于时间、地点或动作的追问，或删掉该段。</p>
 
 ## 交付门（缺一不可）
 
@@ -206,30 +187,14 @@ content_type: practical-guide
 
 模板含 6 段时长、12 个问题、双机素材表与 6 项验收；每次演练复制一份。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“受访者回答里出现未授权第三方身份”，优先动作是“暂停公开，改写、打码或删掉该段”，验证时看“公证同意范围与最终画面逐项核对”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“失败现象：S03 两分钟回答都停在态度判断，没有一个具体时间、动作或结果。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“6 段 20+80+80+70+40+10 秒相加为 300 秒”作为第一项，配合“第 1 天上午写 6 段结构：20 秒定位、80 秒经历、80 秒冲突、70 秒转折、40 秒现状、10 秒收束，并准备每段 2 个追问。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
-- [ ] 6 段 20+80+80+70+40+10 秒相加为 300 秒
-- [ ] 双机各 6 段共 12 条素材，3-2-1 备份完成
-- [ ] 每段至少 1 个开放问题和 1 个可复述回答
-- [ ] 同意范围覆盖公开用途，敏感信息已处理
-- [ ] 字幕不挡表情，静音观看能理解冲突
-- [ ] 母版、字幕版、封面与回执名称带版本号
 
-## 参考与延伸阅读 / 经验说明
+<ul><li>6 段 20+80+80+70+40+10 秒相加为 300 秒</li><li>双机各 6 段共 12 条素材，3-2-1 备份完成</li><li>每段至少 1 个开放问题和 1 个可复述回答</li><li>同意范围覆盖公开用途，敏感信息已处理</li><li>字幕不挡表情，静音观看能理解冲突</li><li>母版、字幕版、封面与回执名称带版本号</li></ul>
 
-- 方法判据来自 [访谈结构](https://formats.tvcn.org/article/interview-structure/)、[分镜表](https://story.tvcn.org/article/storyboard/) 与 [采访同意与肖像授权](https://context.tvcn.org/article/portrait-rights/) 等页面；平台规则以原页登记为准。
+## 参考与延伸阅读
+
+- 方法判据来自 [访谈结构](https://learn.tvcn.org/article/interview-structure/)、[分镜表](https://learn.tvcn.org/article/storyboard/) 与 [采访同意与肖像授权](https://his.tvcn.org/article/portrait-rights/) 等页面；平台规则以原页登记为准。
 - 300 秒、双机、6 段与 12 条素材是演练数据，不代表真实受访者或项目效果。
-
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《贯通主干：5 分钟双机访谈》做了一次桌面复核：核对结论、适用条件、固定数据、6 阶段作业表、10 处图解、6 项验收与记录模板是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <figure class="article-photo" data-media-id="photo-main-studio-a" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-a-400.webp 640w, /assets/media/derived/photo-main-studio-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-a-800.webp" alt="贯通主干：5 分钟双机访谈 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -237,13 +202,10 @@ content_type: practical-guide
 </figure>
 
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

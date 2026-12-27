@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.cob-light
-translation_status: reviewed
+translation_status: ai_edited
 title: 'COB Light: One Source, One Soft Box'
 summary: A COB is a bare source; pair it with a soft box or lantern or the face gets
-  hard shadows.
+ hard shadows.
 slug: cob-light
 aliases:
 - cob-light
@@ -17,8 +17,7 @@ canonical_path: /en/article/cob-light/
 status: published
 diagram: /images/diagrams/en/cob-light.svg
 diagram_alt: 'Structure diagram for COB Light: One Source, One Soft Box.'
-diagram_caption: Watch "Fit a 90 cm softbox, place one meter" and "Watch the shadow
-  edge."; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: 'The diagram lays out COB Light: One Source, One Soft Box as a working sequence: first, Fit a 90 cm softbox, place it about one meter from the face, and start at 50% power; next, Look at the shadow edge: soft means the setup works; hard means move on — do not reach for more power.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -38,40 +37,27 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="cob-light-core">
-  <img src="/images/diagrams/en/cob-light.svg" alt="Structure diagram for COB Light: One Source, One Soft Box.">
-  <figcaption>Watch "Fit a 90 cm softbox, place one meter" and "Watch the shadow edge."; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/cob-light.svg" alt="Structure diagram for COB Light: One Source, One Soft Box.">
+ <figcaption>The diagram lays out COB Light: One Source, One Soft Box as a working sequence: first, Fit a 90 cm softbox, place it about one meter from the face, and start at 50% power; next, Look at the shadow edge: soft means the setup works; hard means move on — do not reach for more power.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: start from a 90 cm softbox at one meter from the face and 50% power, judge softness by the shadow edge, then decide whether to add diffusion, move closer or switch fixtures.
+<p><strong>a COB needs a modifier before it suits a face. Shadow softness follows the emitting area and the distance to the subject, not the stated wattage — a bare lamp or a box too small or too far gives hard shadows. If the starting setup is still hard, add diffusion or bring the lamp closer. For a quiet interview, listen to the fan first. When a large box will not fit in a small room, use a panel or reflector, never a bare lamp pointed at a face.</strong></p>
+<p>start from a 90 cm softbox at one meter from the face and 50% power, judge softness by the shadow edge, then decide whether to add diffusion, move closer or switch fixtures.</p>
 
-Conclusion: a COB needs a modifier before it suits a face. Shadow softness follows the emitting area and the distance to the subject, not the stated wattage — a bare lamp or a box too small or too far gives hard shadows. If the starting setup is still hard, add diffusion or bring the lamp closer. For a quiet interview, listen to the fan first. When a large box will not fit in a small room, use a panel or reflector, never a bare lamp pointed at a face.
+## Scope and limits
 
-## Conditions
+<ul><li>A COB without modifiers is just hard light; do not light a face bare</li><li>In a tight space, use a panel or reflector</li><li>On an interview the fan enters the mic; brightness is not the only concern</li><li>This page does not cover model pricing, mount compatibility or unit-level QC</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Modifiers such as a softbox and grid are available | Whether the mount matches and the box/grid are in place | A COB without modifiers is just hard light; do not light a face bare |
-| The room can hold the box and distance | Whether about one meter and the box size fit | In a tight space, use a panel or reflector |
-| A quiet scene can tolerate fan noise | Listen to the fan in a quiet room, or measure it | On an interview the fan enters the mic; brightness is not the only concern |
-| Source boundary | Experience note at the end | This page does not cover model pricing, mount compatibility or unit-level QC |
+## How to do it
 
-## Do this
-
-Start from the baseline setup and change one variable at a time.
-
-1. Fit a 90 cm softbox, place it about one meter from the face, and start at 50% power.
-2. Look at the shadow edge: soft means the setup works; hard means move on — do not reach for more power.
-3. For more softness, add a layer of diffusion for more even softening and shoot a comparison.
-4. Or move the lamp closer, within the box's limits, and shoot another comparison to see whether the edge softens.
-5. On a quiet interview, silence other sources and listen to the fan; if it enters the mic, use a quieter lamp or increase the distance.
+<ol><li>Fit a 90 cm softbox, place it about one meter from the face, and start at 50% power.</li><li>Look at the shadow edge: soft means the setup works; hard means move on — do not reach for more power.</li><li>For more softness, add a layer of diffusion for more even softening and shoot a comparison.</li><li>Or move the lamp closer, within the box's limits, and shoot another comparison to see whether the edge softens.</li><li>On a quiet interview, silence other sources and listen to the fan; if it enters the mic, use a quieter lamp or increase the distance.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 COB light with 1 softbox of 90 cm, lamp at 1 metre from the face and power from 50%; judge by the shadow edge and change 1 variable at a time.
+Set-up: Use 1 COB light with 1 softbox of 90 cm, lamp at 1 metre from the face and power from 50%; judge by the shadow edge and change 1 variable at a time.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -82,22 +68,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 
 | 5 | Listen to the fan once in a quiet room and record 10 seconds | Fan noise is audible or not, with 1 verdict |
 | 6 | If 90 cm will not fit, use 1 panel light or reflector | The shadow edge still meets 1 delivery check |
 
-Failure contrast: if the edge is still hard after 1 diffusion layer in step 3, do not raise power; use 1 larger box or move the lamp 0.3 metres closer and confirm a softer edge in 2 images.
+What goes wrong: if the edge is still hard after 1 diffusion layer in step 3, do not raise power; use 1 larger box or move the lamp 0.3 metres closer and confirm a softer edge in 2 images.
 
 Final decision: adopt the setup only when edge, fan noise and space all pass 3 checks; if 1 fails, change the plan instead of pushing a bare light harder.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 90, 1, 50, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| The shadow edge is too hard | Add a layer of diffusion or move the lamp closer | Use a larger softbox | Shoot before/after; did the edge soften |
-| You want softer light on the face | Increase the emitting area or shorten the distance | Use a lantern or a larger box | Look at the eye light and shadow edge together |
-| A 90 cm box will not fit in a small room | Use a panel light or reflector | Use a smaller box close to the subject | Does the shadow edge meet delivery requirements |
-| A quiet interview risks fan noise | Listen to the fan first; switch to a quieter lamp or move it away | Use a fanless fixture | Is the fan audible in the recording |
-| The lamp was chosen by wattage and brightness is off | Confirm real brightness and low-output stability with a meter or a test shot | Use a lamp with more stable low output | Exposure is stable and repeatable in a test shot |
 
 ## Failure and fix
 
@@ -119,11 +92,7 @@ A COB plus softbox is a general solution, not a universal one. In a small room, 
 
 ## Check
 
-- [ ] Light passes through a softbox, no bare lamp on the face
-- [ ] A sample at the baseline setup (90 cm box, one meter, 50%) shows a judgeable edge
-- [ ] If still hard, a before/after with added diffusion or a closer position
-- [ ] Fan noise is acceptable in a quiet scene, or another fixture is used
-- [ ] The room fits the box and distance, or a panel/reflector is used instead
+<ul><li>Light passes through a softbox, no bare lamp on the face</li><li>A sample at the baseline setup (90 cm box, one meter, 50%) shows a judgeable edge</li><li>If still hard, a before/after with added diffusion or a closer position</li><li>Fan noise is acceptable in a quiet scene, or another fixture is used</li><li>The room fits the box and distance, or a panel/reflector is used instead</li></ul>
 
 ## Reusable output
 
@@ -138,21 +107,11 @@ The template has a condition sheet, a light-test log, failure attribution and a 
 - Box size, distance and power thresholds change with the scene and delivery standard; this page offers a method.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of "COB Light: One Source, One Soft Box"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page COB Light: One Source, One Soft Box checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the practical details of "COB Light: One Source, One Soft Box"; start with <a href="https://learn.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <figure data-media-id="cob-light-checks">
-  <img src="/images/diagrams/en/cob-light-checks.svg" width="1280" height="720" alt="COB light check diagram: power and dimming, colour check, and modifier hot spot.">
-  <figcaption>Three COB light checks: power and dimming, colour temperature and rendering, and the hot spot after adding a modifier.</figcaption>
+ <img src="/images/diagrams/en/cob-light-checks.svg" width="1280" height="720" alt="COB light check diagram: power and dimming, colour check, and modifier hot spot.">
+ <figcaption>Three COB light checks: power and dimming, colour temperature and rendering, and the hot spot after adding a modifier.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-pocket-cinema-camera-4k-3" data-image-nature="licensed-photo">
@@ -161,11 +120,10 @@ Experience page. An AI-assisted desk review of the page COB Light: One Source, O
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

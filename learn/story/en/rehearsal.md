@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: story.directing.rehearsal
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Rehearsal: Block First, Lines Later'
 summary: Block first, scripts in hand. Once the body is in the right place, the lines
-  have somewhere to land.
+ have somewhere to land.
 slug: rehearsal
 aliases:
 - rehearsal
@@ -17,9 +17,7 @@ canonical_path: /en/article/rehearsal/
 status: published
 diagram: /images/diagrams/en/rehearsal.svg
 diagram_alt: 'Structure diagram for Rehearsal: Block First, Lines Later.'
-diagram_caption: Watch "Spend the first twenty minutes on blocking only," and "Walk
-  the actor through three times without lines,"; judge whether the want can be said
-  with one visible action.
+diagram_caption: 'Follow the arrows for Rehearsal: Block First, Lines Later: begin with Spend 20 minutes on blocking and tape door, chair and camera at 3 marks; move on to Walk the actor twice without lines, only actions and pauses.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,67 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="rehearsal-core">
-  <img src="/images/diagrams/en/rehearsal.svg" alt="Structure diagram for Rehearsal: Block First, Lines Later.">
-  <figcaption>Watch "Spend the first twenty minutes on blocking only," and "Walk the actor through three times without lines,"; judge whether the want can be said with one visible action.</figcaption>
+ <img src="/images/diagrams/en/rehearsal.svg" alt="Structure diagram for Rehearsal: Block First, Lines Later.">
+ <figcaption>Follow the arrows for Rehearsal: Block First, Lines Later: begin with Spend 20 minutes on blocking and tape door, chair and camera at 3 marks; move on to Walk the actor twice without lines, only actions and pauses.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-performance-direction-core">
-  <img src="/images/diagrams/en/deep-performance-direction.svg" width="1280" height="720" alt="Comparison diagram of Rehearsal: Block First, Lines Later and Performance direction: rehearsal, notes, scale.">
-  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-performance-direction/">Performance direction: rehearsal, notes, scale</a>: check whether Four steps: write the objective and obstacle, then verify Block first, scripts in hand here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-performance-direction.svg" width="1280" height="720" alt="Comparison diagram of Rehearsal: Block First, Lines Later and Performance direction: rehearsal, notes, scale.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-performance-direction/">Performance direction: rehearsal, notes, scale</a>: check whether Four steps: write the objective and obstacle, then verify Block first, scripts in hand here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Walk camera and sound through too, checking positions, mic and light
+<p><strong>Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.</strong></p>
 
-Conclusion:Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.
+## Rehearse blocking, not the whole performance
 
-<p><strong>Rehearse blocking, not the whole performance</strong></p>
 <p>Walk camera and sound through too, checking positions, mic and light. Space problems found in rehearsal are worth more than performance notes.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera | Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes |
-| Field conditions | Field practice: Spend the first twenty minutes on blocking only, taping door, chair, and camera | Do not shout "be natural" from behind the monitor; the actor cannot execute that |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes.</p>
+<ul><li>Do not shout "be natural" from behind the monitor; the actor cannot execute that</li></ul>
 
-## Do this
-
-<p>Spend the first 20 minutes on blocking only: 3 tape marks for door, chair and camera. Walk twice without lines and add them on the third pass. Camera and sound walk together once to check 3 blockers; no rehearsal take goes into the cut.</p>
+## How to do it
 
 <ol><li>Spend 20 minutes on blocking and tape door, chair and camera at 3 marks</li><li>Walk the actor twice without lines, only actions and pauses</li><li>Add lines on the third pass and confirm they land on established positions</li><li>Walk camera and sound together once to check 3 blockers: frame, mic and light</li><li>Keep 0 rehearsal takes in the cut and keep 1 blocking diagram</li><li>Ask the actor for 1 sentence on what the character wants all scene</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of 20 minutes of blocking, 3 tape marks, 2 passes without lines plus a third with lines, 1 joint camera-and-sound walk checking 3 blockers and 0 rehearsal takes in the cut, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Spend 20 minutes on blocking and tape door, chair and camera at 3 marks | 3 marks with 0 lines in the first 20 minutes |
-| 2 | Walk the actor twice without lines, only actions and pauses | 2 passes without words with pauses landing on actions |
-| 3 | Add lines on the third pass and confirm they land on established positions | 3 passes with lines only on the third and 0 restaging |
-| 4 | Walk camera and sound together once to check 3 blockers: frame, mic and light | 2 departments walking 1 pass with 0 blockers in 3 checks |
-| 5 | Keep 0 rehearsal takes in the cut and keep 1 blocking diagram | 0 takes misused with 1 diagram another person can follow |
-| 6 | Ask the actor for 1 sentence on what the character wants all scene | 1 sentence with 0 vague notes like be more natural |
-
-Failure contrast: if step 4 leaves sound out of the walk, the mic gets blocked on the real take. Walk camera and sound together once and remark the 3 positions before rolling.
-Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 joint department walk and 0 rehearsal takes used; otherwise the rehearsal is not done.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 20, 3, 2, 1, 3, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Rehearsal is not a take. | Spend the first twenty minutes on blocking only, taping door, chair, and camera | Walk the actor through three times without lines, only action and pauses | The first two passes have no lines, only positions and actions |
-| Do not shout "be natural" from behind the monitor; the actor cannot execute that | Add lines on the third pass and confirm they land on established positions | Check 1 is only staged ("The first two passes have no lines, only positions and actions | On the third pass, pauses still land on actions. |
-| Block first | Walk camera and sound through too, checking positions, mic and light | Do not shout "be natural" from behind the monitor; the actor cannot execute that | The actor can state what they want throughout the scene. |
+<p>Dry-run example for "Rehearsal: Block First, Lines Later" (not a measurement): begin with Spend 20 minutes on blocking and tape door, chair and camera at 3 marks; then Walk the actor twice without lines, only actions and pauses; then Add lines on the third pass and confirm they land on established positions. Verify one pass signal: The first two passes have no lines, only positions and actions. For "Rehearsal: Block First, Lines Later", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -113,15 +80,12 @@ Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 join
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first two passes have no lines, only positions and actions.</li><li><strong>2.</strong> On the third pass, pauses still land on actions.</li><li><strong>3.</strong> The actor can state what they want throughout the scene.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The first two passes have no lines, only positions and actions. | Pass / fail, with date |
+| Check 2 | On the third pass, pauses still land on actions. | Pass / fail, with date |
+| Check 3 | The actor can state what they want throughout the scene. | Pass / fail, with date |
 
-<ul><li>The first two passes have no lines, only positions and actions.</li><li>On the third pass, pauses still land on actions.</li><li>The actor can state what they want throughout the scene.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Spend the first twenty minutes on blocking only," and "Walk the actor through three times without lines,". Cut every explanation and ask one person to retell what the character wants.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Rehearsal is not line practice. It lets the body learn the space and the action first.</p>
 ### Block first, lines later
@@ -144,12 +108,9 @@ Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 join
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
-
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rehearse blocking, not the whole performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rehearse blocking, not the whole performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: case
 lang: zh
 route_role: core
 translation_key: main.case.case-guesthouse-opening
-translation_status: reviewed
+translation_status: source
 translation_reviewed: 2026-12-18
 title: "教学演练：民宿开业片横竖同拍"
 summary: "教学演练，非真实开业委托：2 种画幅、3 间房、10 个镜头，练习一次拍摄同时交付横版主片与竖版种草片。"
@@ -76,6 +76,8 @@ source_kind: sourced
 
 ## 常见失败与改法
 
+下面逐条列出「教学演练」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
+
 - 竖版直接从横版中心裁，房间显得又窄又空：竖版用手机退后拍或用 4K 高像素重构图，留足上下空间。
 - 每个房间都拍成同样角度：按“窗—床—使用动作”分工，换焦段或前景制造差别。
 - 窗户过曝丢失景致：先保高光，室内用反光板或手机闪光灯柔光补 1 档，必要时拍两条曝光。
@@ -87,9 +89,8 @@ source_kind: sourced
 - [ ] 每个房间至少 1 个使用动作镜头。
 - [ ] 横竖素材已按房间号备份并核对音画同步。
 
-## 来源与延伸阅读
-
 <!-- SOURCES_START -->
+## 参考与延伸阅读
 
 - [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
@@ -97,4 +98,3 @@ source_kind: sourced
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。
 
 <!-- SOURCES_END -->
-

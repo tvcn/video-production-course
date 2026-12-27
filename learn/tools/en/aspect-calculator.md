@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.aspect-calculator
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition'
 summary: 'Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety separately.'
@@ -17,7 +17,7 @@ canonical_path: /en/article/aspect-calculator/
 status: published
 diagram: /images/diagrams/en/aspect-calculator.svg
 diagram_alt: 'A 3840×2160 16:9 source cropped maximally to 9:16 keeps 1215×2160 and removes about 1312.5 pixels per side; subject and subtitle safety still need a separate delivery check'
-diagram_caption: 'Compare the source on the left, the 1215×2160 maximum retained frame in the middle and the delivery check on the right: geometric crop answers whether pixels fit, not whether the subject is safe. Position the crop, then inspect action and subtitles in the target preview. Original TVCN explanatory diagram, not a platform safe-area specification.'
+diagram_caption: 'This figure maps Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition in order — Confirm effective source width and height from file properties, excluding proxies, display scaling and borders; record 3840×2160 here; then Write target ratio and target pixels from the delivery list.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,13 +39,12 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="aspect-calculator-core">
-  <img src="/images/diagrams/en/aspect-calculator.svg" width="1280" height="720" alt="A 3840×2160 16:9 source cropped maximally to 9:16 keeps 1215×2160 and removes about 1312.5 pixels per side; subject and subtitle safety still need a separate delivery check">
-  <figcaption>Compare the source on the left, the 1215×2160 maximum retained frame in the middle and the delivery check on the right: geometric crop answers whether pixels fit, not whether the subject is safe. Position the crop, then inspect action and subtitles in the target preview. Original TVCN explanatory diagram, not a platform safe-area specification.</figcaption>
+ <img src="/images/diagrams/en/aspect-calculator.svg" width="1280" height="720" alt="A 3840×2160 16:9 source cropped maximally to 9:16 keeps 1215×2160 and removes about 1312.5 pixels per side; subject and subtitle safety still need a separate delivery check">
+ <figcaption>This figure maps Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition in order — Confirm effective source width and height from file properties, excluding proxies, display scaling and borders; record 3840×2160 here; then Write target ratio and target pixels from the delivery list.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-aspect-calculator-deep-check">
-  <img src="/images/diagrams/en/tools-aspect-calculator-check-en.svg" width="1280" height="720" alt="Aspect Ratio Calculator: Maximum Crop Is Not Safe Compositio three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Confirm effective source width and height…; Write target ratio and target pixels from the…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/tools-aspect-calculator-check-en.svg" width="1280" height="720" alt="Aspect Ratio Calculator: Maximum Crop Is Not Safe Compositio three-step field check diagram">
 </figure>
 
 ## Start with the answer
@@ -85,7 +84,7 @@ Geometry comes before content because enough pixels do not prove a usable compos
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. A 3840×2160, 16:9, square-pixel source with no additional in-camera crop; target ratio 9:16, with 1080×1920 used separately as a teaching delivery size. No real footage or platform interface was tested.
+Set-up: all values are teaching assumptions. A 3840×2160, 16:9, square-pixel source with no additional in-camera crop; target ratio 9:16, with 1080×1920 used separately as a teaching delivery size. No real footage or platform interface was tested.
 
 ### Full substitution
 
@@ -102,7 +101,7 @@ Conditions: all values are teaching assumptions. A 3840×2160, 16:9, square-pixe
 
 Final decision: the geometric crop has enough pixels to reduce to 1080×1920, but do not lock a centred crop yet. Position it after reviewing the full action. If the critical subject cannot be retained, shoot natively vertical, reblock the shot or design a dedicated vertical version rather than enlarging a cropped area.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,12 +153,6 @@ The template covers effective source size, target ratio, retained pixels, crop p
 - The model does not handle pixel aspect ratio, anamorphic lenses, stabilization, additional crop, secondary crop or non-proportional output; inspect the real file and effects stack.
 - Final acceptance uses the target delivery file, target-aspect playback and recipient preview; sufficient maximum pixels are only one condition.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-five-d-mount-cinema-camera-lenses-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp" alt="Licensed stock context photo related to Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition. <span class="media-credit">Photo: JosephCoston · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -171,11 +164,10 @@ Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator:
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

@@ -40,12 +40,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-subtitle-delivery-core">
   <img src="/images/diagrams/zh/deep-subtitle-delivery.svg" width="1280" height="720" alt="锁定母版后，SDH、多语言字幕与音频描述分轨制作，再按目标地区和播放器验收的流程图。">
-  <figcaption>先按发布地区和目标播放器确定格式与安全区，再决定哪些轨分开交付；图中三条支路不能合并成一张双语小字字幕。图中为 TVCN 原创流程示意，不是平台界面或实拍。</figcaption>
+  <figcaption>先按发布地区和目标播放器确定格式与安全区，再决定哪些轨分开交付；图中三条支路不能合并成一张双语小字字幕。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
   <img src="/images/diagrams/zh/cutting-points.svg" width="1280" height="720" alt="字幕交付：SDH、多语、音频描述与剪辑点：信息、动作、视线与声音的交接的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>：看“四个判断区域依次为信息、动作、视线和声音”，再回本页核“把锁定画面、对白、重要声音和画面信息分成可验收的交付物”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>：看“四个判断区域依次为信息、动作、视线和声音”，再回本页核“把锁定画面、对白、重要声音和画面信息分成可验收的交付物”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -98,7 +98,7 @@ content_type: practical-guide
 
 <h2>完整例子：75 秒双 SDH 与中文音频描述</h2>
 
-条件：虚构练习，1920×1080、25 fps、起始 00:00:00:00、总长 75 秒。林岚在厨房找钥匙，画外关门声，跑向门口；brief 要求简中 SDH、英文 SDH、中文音频描述脚本和 1 条完整描述混音。
+设定：虚构练习，1920×1080、25 fps、起始 00:00:00:00、总长 75 秒。林岚在厨房找钥匙，画外关门声，跑向门口；brief 要求简中 SDH、英文 SDH、中文音频描述脚本和 1 条完整描述混音。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -141,16 +141,12 @@ content_type: practical-guide
 <p><a href="../../assets/templates/deep-subtitle-delivery-record.zh.md" download>下载字幕交付记录模板（Markdown）</a></p>
 
 <h2>边界</h2>
-<ul>
 <li>两行以内、项目阅读速度上限等是制作约束，不是所有地区和平台的统一规则；最终数值必须由项目 brief 与目标规格确认。</li>
 <li>SDH、翻译字幕和音频描述服务不同观众任务。外语翻译不能自动补足重要声音，描述脚本也不能自动成为可播放的完整音轨。</li>
 <li>字幕自动转写、机器翻译和语音合成可以生成初稿，但说话人、术语、时间窗和最终播放仍需人工复核。</li>
 <li>本文没有进行客户验收、平台上传测试或真人可读性测试；示例只演示可复算的文件与时间码结构。</li>
 <li>W3C 资料用于格式和可及性概念，不构成任何平台的创意推荐或审核保证；社区准则不作为本页方法的来源。</li>
 </ul>
-<!-- INTENT_SCOPE -->
-
-
 
 <figure class="article-photo" data-media-id="photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-400.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="698" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,16 +158,13 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
-<!-- SOURCES_START -->
-上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [声音混音：对白、响度、拟音](https://post.tvcn.org/article/deep-sound-mix/)。
-
-<h2>参考与延伸阅读</h2>
-<ul>
-<li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C：WebVTT 规范</a> — 2026-11-28 访问。用于核对 WebVTT 的时间码、cue 与轨道文本结构；不用于证明某平台接受该格式，也不验证示例阅读速度。</li>
-<li>[S06] <a href="https://www.w3.org/WAI/media/av/captions/">W3C：字幕与说明指南</a> — 2026-11-28 访问。用于核对字幕、说话人、重要声音和可及性任务的概念；具体格式、行数和播放方式仍以项目与目标地区规格为准。</li>
-</ul>
-
-<!-- SOURCES_END -->
 <!-- DEEP_DIVE_END -->
 
+<!-- SOURCES_START -->
+## 参考与延伸阅读
+
+- [S-EXT1] [Ofcom：电视与点播无障碍服务指南（字幕与音频描述）](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — 2026-12-27 核对。用于支撑《字幕交付：SDH、多语、音频描述》中字幕准确性、可读性与音频描述的质量要求相关表述；具体条款与参数以官方现行页面为准。
+- [S68] [W3C：WebVTT 规范](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。用于核对 WebVTT 的时间码、cue 与轨道文本结构；不用于证明某平台接受该格式，也不验证示例阅读速度。
+- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-28 访问。用于核对字幕、说话人、重要声音和可及性任务的概念；具体格式、行数和播放方式仍以项目与目标地区规格为准。 参考与延伸阅读
+
+<!-- SOURCES_END -->

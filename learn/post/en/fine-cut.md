@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.fine-cut
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Fine Cut: Remove the Rough Edges'
 summary: Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.
 slug: fine-cut
@@ -16,7 +16,7 @@ canonical_path: /en/article/fine-cut/
 status: published
 diagram: /images/diagrams/en/fine-cut.svg
 diagram_alt: 'Structure diagram for Fine Cut: Remove the Rough Edges.'
-diagram_caption: 'Watch "Find three burrs per scene: a cut half" and "Fix only those three categories without adding shots."; judge whether removing one shot makes the scene faster rather than muddier.'
+diagram_caption: 'This figure maps Fine Cut: Remove the Rough Edges in order — Cut the 40-second scene into 4 segments, each carrying 1 idea; then Mark the 3 burr types: early cut, overlapped breath, empty shot.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,66 +39,36 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="fine-cut-core">
-  <img src="/images/diagrams/en/fine-cut.svg" alt="Structure diagram for Fine Cut: Remove the Rough Edges.">
-  <figcaption>Watch "Find three burrs per scene: a cut half" and "Fix only those three categories without adding shots."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+ <img src="/images/diagrams/en/fine-cut.svg" alt="Structure diagram for Fine Cut: Remove the Rough Edges.">
+ <figcaption>This figure maps Fine Cut: Remove the Rough Edges in order — Cut the 40-second scene into 4 segments, each carrying 1 idea; then Mark the 3 burr types: early cut, overlapped breath, empty shot.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
-  <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Fine Cut: Remove the Rough Edges and Dialogue Editing: Let the Pause Speak.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Fine cutting is not adding effects here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Fine Cut: Remove the Rough Edges and Dialogue Editing: Let the Pause Speak.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Fine cutting is not adding effects here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:After every cut ask what the audience knows less.
+<p><strong>Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.</strong></p>
 
-Conclusion:Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.
+## Fine cut trims edges, not structure
 
-<p><strong>Fine cut trims edges, not structure</strong></p>
 <p>After every cut ask what the audience knows less. If cause and effect survive, the cut works. If a caption must explain it, go back to the rough cut.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Find three rough edges per scene: a cut half a frame early, overlapping breaths, an extra second of air | Shorter is not automatically better. Remove every breath and pause and the character becomes a machine; keep the pauses that carry relationship |
-| Field conditions | Field practice: Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Do not hide structure problems with fancy transitions; a wipe cannot save a drag |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Shorter is not automatically better. Remove every breath and pause and the character becomes a machine; keep the pauses that carry relationship.</p>
+<ul><li>Do not hide structure problems with fancy transitions; a wipe cannot save a drag</li></ul>
 
-## Do this
-
-<p>A 40-second interview leaves 3 burrs in the rough cut: a cut half a frame early, an overlapping breath, and an empty shot 1 second too long. Viewers cannot name the problem, but half of them check a phone; the fault sits in the joins, not the structure.</p>
+## How to do it
 
 <ol><li>Cut the 40-second scene into 4 segments, each carrying 1 idea</li><li>Mark the 3 burr types: early cut, overlapped breath, empty shot</li><li>Push the early cut back by half a frame, leave 0.3 seconds of breath, trim the empty shot from 1.5 to 0.5 seconds</li><li>Fix only those 3 cuts; add no shots and no transitions</li><li>Let 2 strangers watch once and note the second they check a phone</li></ol>
 
 ## Worked example
 
-Conditions: a composite drill of a 40-second interview with 3 burrs (a cut half a frame early, an overlapping breath, an empty shot 1 second too long) and 2 viewers watching once each, not a client case.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Cut the 40-second scene into 4 segments, each carrying 1 idea | 4 segments with 1 idea each and 0 repeated lines |
-| 2 | Mark the 3 burr types: early cut, overlapped breath, empty shot | 3 points with 0 guessed beats |
-| 3 | Push the early cut back by half a frame, leave 0.3 seconds of breath, trim the empty shot from 1.5 to 0.5 seconds | 0.3 seconds of breath with 0.5 seconds left in the empty shot |
-| 4 | Fix only those 3 cuts; add no shots and no transitions | runtime falls from 40 to 38.5 seconds with 0 added shots |
-| 5 | Let 2 strangers watch once and note the second they check a phone | 2 viewers finish the 38.5 seconds with 0 phone checks or a stated reason |
-
-Failure contrast: if step 3 removes every breath, the 40 seconds drop to 34 and the person sounds like a machine. Restore 0.3 seconds between lines and fix only the 3 burr types.
-Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewers with 0 phone checks; if a line needs a caption to make sense, go back to the rough cut.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 40, 3, 1, 2, 1, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Shorter is not automatically better. | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Fix only those three categories without adding shots. | Each scene loses at least three specific burrs and cuts no longer bite |
-| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone; fix that second. | Check 1 is only staged ("Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
-| Fine cutting is not adding effects; | After every cut ask what the audience knows less. | Do not hide structure problems with fancy transitions; a wipe cannot save a drag | The stranger checks the phone less, or you can name why the drag remains |
+<p>Short test run for "Fine Cut: Remove the Rough Edges", not a real client record: start with Cut the 40-second scene into 4 segments, each carrying 1 idea; continue with Mark the 3 burr types: early cut, overlapped breath, empty shot; land on Push the early cut back by half a frame, leave 0.3 seconds of breath, trim the empty shot from 1.5 to 0.5 seconds. Then verify Each scene loses at least three specific burrs and cuts no longer bite. If "Fine Cut: Remove the Rough Edges" fails, return to the controlling step and rerun.</p>
 
 ## Failure and fix
 
@@ -110,15 +80,12 @@ Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewer
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each scene loses at least three specific burrs and cuts no longer bite.</li><li><strong>2.</strong> Breaths and pauses connect without a line being cut in half.</li><li><strong>3.</strong> The stranger checks the phone less, or you can name why the drag remains.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Each scene loses at least three specific burrs and cuts no longer bite. | Pass / fail, with date |
+| Check 2 | Breaths and pauses connect without a line being cut in half. | Pass / fail, with date |
+| Check 3 | The stranger checks the phone less, or you can name why the drag remains. | Pass / fail, with date |
 
-<ul><li>Each scene loses at least three specific burrs and cuts no longer bite.</li><li>Breaths and pauses connect without a line being cut in half.</li><li>The stranger checks the phone less, or you can name why the drag remains.</li></ul>
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Find three burrs per scene: a cut half". Note one timecode and one difference before keeping it.</p>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> The rough cut answers "is it clear?" The fine cut answers "does it flow, does it sting, and is anything extra?"</p>
 ### Fix four kinds of cut first
@@ -144,13 +111,10 @@ Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewer
 </figure>
 
 <!-- SOURCES_START -->
-Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [The Rough Cut: Make the Film Work First](https://post.tvcn.org/en/article/rough-cut/) sideways.
-
 ## References and further reading
 
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fine cut trims edges, not structure" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check terminology and method against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check terminology and method against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

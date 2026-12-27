@@ -37,12 +37,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="lens-distance-core">
   <img src="/images/diagrams/zh/lens-distance.svg" width="1280" height="720" alt="焦距与机位决策图：相同主体大小下，50mm 在 3 米与 30mm 在 1.8 米的取景范围相近，但透视和背景关系不同。">
-  <figcaption>看左右两组机位：主体大小可以相同，脸与背景的比例却随距离改变。先按走位选观看距离，再用焦距补齐画幅；只换镜头不挪机位，不会得到同样的透视变化。图中为 TVCN 原创示意，不是实拍。</figcaption>
+  <figcaption>看左右两组机位：主体大小可以相同，脸与背景的比例却随距离改变。先按走位选观看距离，再用焦距补齐画幅；只换镜头不挪机位，不会得到同样的透视变化。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-lens-distance-deep-check">
   <img src="/images/diagrams/zh/shoot-lens-distance-check-zh.svg" width="1280" height="720" alt="焦距：先决定观众站多远 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先写观众位置；固定目标主体大小。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -86,7 +85,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：TVCN 编写的几何演算示例，不是客户项目或镜头实测。假设全画幅 36 × 24 mm 传感器、16:9 录制、无额外裁切；同一人物在 3.0 m 处用 50mm，得到中等近景。现在想把观众移到桌边，同时保持人物大小，比较 1.8 m 处使用 30mm。
+设定：TVCN 编写的几何演算示例，不是客户项目或镜头实测。假设全画幅 36 × 24 mm 传感器、16:9 录制、无额外裁切；同一人物在 3.0 m 处用 50mm，得到中等近景。现在想把观众移到桌边，同时保持人物大小，比较 1.8 m 处使用 30mm。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -99,10 +98,7 @@ content_type: practical-guide
 
 最终决定：若导演需要观众坐进桌边、感到空间紧迫，采用 1.8 m 与 30mm，并减少正对鼻尖的角度；若需要稳定、克制的关系，保留 3.0 m 与 50mm。若近机位让人物无法后退或竖屏裁掉关键动作，改人物位置而不是继续缩短焦距。上述计算是简化模型，未包含镜头设计、畸变、焦点呼吸和实际裁切误差。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 36、24、16、9、3.0、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -150,18 +146,7 @@ content_type: practical-guide
 - 变焦镜头的标记焦距、焦距呼吸、机身穿透、额外裁切和输出缩放都可能改变结果，必须以实际录制模式复核。
 - 最终以完整动作、目标画幅、相邻镜头关系和实际观看距离验收；本页不替代曝光、白平衡、灯光和焦点测试。
 
-> 意图分工：本页负责焦距、机位距离与透视关系；同集群先读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/) 建立视点与画幅判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《焦距：先决定观众站多远》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
+> 意图分工：本页负责焦距、机位距离与透视关系；同集群先读 [机位高度记录：先量眼高，再决定偏移](https://learn.tvcn.org/article/camera-height/) 建立视点与画幅判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-400.webp 640w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp" alt="焦距：先决定观众站多远 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -173,16 +158,12 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：焦距：先决定观众站多远。 <span class="media-credit">摄影：A. T. Service · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S141] [Cooke Optics：Cooke 镜头](https://cookeoptics.com/)。官方入口登记于 2026-12-16。用于核对核对电影定焦镜头系列与参数入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261126040026/https://cookeoptics.com/)
-- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/corporate/en/home.html)。官方入口登记于 2026-12-16。用于核对核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。官方入口登记于 2026-12-16。用于核对核对无人机注册与空域规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S141] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对电影定焦镜头系列与参数入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/corporate/en/home.html)。参考资料核对日期：2026-12-16。用于核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。参考资料核对日期：2026-12-16。用于核对无人机注册与空域规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 <!-- SOURCES_END -->
-

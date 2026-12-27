@@ -45,59 +45,34 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="exposure-core">
   <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="快门角度：运动模糊与曝光三角：先把高光保住的对照示意图。">
-  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“快门角度控制运动模糊”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“快门角度控制运动模糊”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：快门和灯光要匹配：50Hz 地区用 1/50 或 1/100，避免 1/60 造成滚动黑带
+<p><strong>快门角度控制运动模糊；180 度是常态，不是唯一答案。</strong></p>
 
-结论：快门角度控制运动模糊；180 度是常态，不是唯一答案。
+## 180 度是起点，不是法律
 
-<p><strong>180 度是起点，不是法律</strong></p>
 <p>快门和灯光要匹配：50Hz 地区用 1/50 或 1/100，避免 1/60 造成滚动黑带。</p>
 
-## 适用条件
-
-| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
-|---|---|---|
-| 核心用途 | 摘要与现场说明：25p 下用 180 度快门，也就是 1/50。要更利落的动作可以用 90 度，要更多拖影可以用 360 度，但不要和电网频率打架 | 快门不是曝光工具。曝光不够时先加灯或开光圈，不要靠降快门救；慢快门会让动作糊成泥 |
-| 现场条件 | 现场做法：25p 下用 180 度，也就是 1/50 快门 | 别所有动作都用 180 度；也别让快门和 50Hz 灯光打架 |
-| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+## 适用范围与边界
 
 <p>快门不是曝光工具。曝光不够时先加灯或开光圈，不要靠降快门救；慢快门会让动作糊成泥。</p>
+<ul><li>别所有动作都用 180 度；也别让快门和 50Hz 灯光打架</li></ul>
 
-## 怎么做
-
-<p>25p 下 180 度就是 1/50，90 度是 1/100，360 度是 1/25。三个角度各拍 1 条，在 50Hz 灯光下回放 3 遍；出现滚动黑带就改回 1/50，不用快门去救曝光。</p>
+## 操作步骤
 
 <ol><li>按 25p × 180° 算出 1/50，写进场记。</li><li>拍 1 条 180° / 1/50 作基准。</li><li>拍 1 条 90° / 1/100，看动作是否更利落。</li><li>拍 1 条 360° / 1/25，看拖影是否还在可控范围。</li><li>在 50Hz 灯光下回放 3 条，查频闪与滚动黑带。</li><li>曝光不足先加灯或开光圈，不靠降快门救。</li></ol>
 
+## 常见错误
+
+<p>这里的常见错误是跳过「快门值能从帧率和角度算出来，不是凭感觉拧」。一旦失败，回到上一步重做，不要用剪辑或说明补漏洞。</p>
+
 ## 完整例子
 
-条件：25p 项目、180°=1/50 / 90°=1/100 / 360°=1/25 三档、50Hz 现场灯光、3 条试拍各回放 1 遍的复合演练，不是客户案例。
-
-| 步骤 | 操作 | 可观察结果 |
-|---|---|---|
-| 1 | 按 25p × 180° 算出 1/50，写进场记 | 1 个算式成立，0 处凭感觉拧快门 |
-| 2 | 拍 1 条 180° / 1/50 作基准 | 1 条基准素材，运动模糊自然 |
-| 3 | 拍 1 条 90° / 1/100，看动作是否更利落 | 2 条素材可对比，1 条更利落且 0 处频闪 |
-| 4 | 拍 1 条 360° / 1/25，看拖影是否还在可控范围 | 3 条素材各 1 个模糊级别，0 条动作糊成泥 |
-| 5 | 在 50Hz 灯光下回放 3 条，查频闪与滚动黑带 | 3 条回放 0 处 banding，1/60 出问题即改 1/50 |
-| 6 | 曝光不足先加灯或开光圈，不靠降快门救 | 快门 0 处为曝光让路，画面 0 处糊 |
-
-失败对照：第 5 步若用 1/60 在 50Hz 灯光下拍，回放会出现滚动黑带；改成 1/50 重拍 1 条，再回放 2 遍确认 0 banding。
-
-最终决定：1 个可复算快门值、3 档角度各 1 条素材、3 条回放 0 黑带、0 处用快门救曝光，4 条都过才算快门角度选对。
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 快门不是曝光工具 | 25p 下用 180 度，也就是 1/50 快门。 | 要更利落的动作可用 90 度，要更多拖影可用 360 度 | 快门值能从帧率和角度算出来，不是凭感觉拧。 |
-| 别所有动作都用 180 度 | 在 50Hz 灯光下试拍，确认没有频闪或banding。 | 只做到“快门值能从帧率和角度算出来 | 动作的拖影程度符合要利落还是要柔和的选择。 |
-| 快门角度控制运动模糊； | 快门和灯光要匹配：50Hz 地区用 1/50 或 1/100，避免 1/60 造成滚动黑带 | 别所有动作都用 180 度 | 在现场灯光下回放，没有频闪、banding 或滚动黑带。 |
+<p>教学假设：25p 室内动作。按 25 乘 180 度算得 1/50 写进场记；拍 1/50 基准，再拍 90 度 1/100 和 360 度 1/25 各一条；并排回放看动作利落还是拖影，选定后全片统一。</p>
 
 ## 失败与修复
 
@@ -107,19 +82,14 @@ content_type: practical-guide
 
 <a href="../../assets/templates/shutter-angle-record.zh.md" download>下载快门角度：运动模糊工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
-
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 快门值能从帧率和角度算出来，不是凭感觉拧。</li><li><strong>2.</strong> 动作的拖影程度符合要利落还是要柔和的选择。</li><li><strong>3.</strong> 在现场灯光下回放，没有频闪、banding 或滚动黑带。</li></ul>
+| 检查项 | 合格信号 | 记录 |
+|---|---|---|
+| 检查 1 | 快门值能从帧率和角度算出来，不是凭感觉拧。 | 通过/不通过，记日期 |
+| 检查 2 | 动作的拖影程度符合要利落还是要柔和的选择。 | 通过/不通过，记日期 |
+| 检查 3 | 在现场灯光下回放，没有频闪、banding 或滚动黑带。 | 通过/不通过，记日期 |
 
-<ul><li>快门值能从帧率和角度算出来，不是凭感觉拧。</li><li>动作的拖影程度符合要利落还是要柔和的选择。</li><li>在现场灯光下回放，没有频闪、banding 或滚动黑带。</li></ul>
-
-## 延伸
-
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“25p 下用 180 度，也就是 1/50 快门”；比较高光、肤色和背景，选一条能直接剪的。</p>
-
-<!-- DEEP_DIVE_START -->
 ## 深读
 <p><strong>约 5 分钟。</strong> 快门角度决定运动模糊；先把动作拍自然，再谈风格。</p>
 ### 180 度是起点
@@ -134,8 +104,6 @@ content_type: practical-guide
 <ul><li>先确认项目帧率</li><li>按两倍帧率算快门</li><li>50Hz 灯光用 1/50 或 1/100</li><li>60Hz 灯光用 1/60 或 1/120</li><li>快速动作拍一条回放</li><li>升格前先算进光</li><li>升格前确认灯不闪</li><li>ND 和光圈一起重算</li><li>动作片留一点拖影</li><li>不要用高快门掩盖坏动作</li></ul><p>快门先服务动作，再服务风格；动作不清楚，风格就是噪音。</p>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-18" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp" alt="快门角度：运动模糊 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：快门角度：运动模糊。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -146,16 +114,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：快门角度：运动模糊。 <span class="media-credit">摄影：Sebastiaan ter Burg from Utrecht, The Netherlands · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「180 度是起点，不是法律」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 
 <!-- SOURCES_END -->
-
-

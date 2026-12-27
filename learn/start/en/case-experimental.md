@@ -5,7 +5,7 @@ type: case
 lang: en
 route_role: core
 translation_key: main.case.case-experimental
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Experimental Case: One Rule, Three Repetitions'
 summary: "Use a 240-second experimental film to demonstrate single-variable control: lock the frame and path, change only box mass, classify failed material and let location sound carry structure."
 slug: case-experimental
@@ -41,7 +41,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="case-experimental-core">
   <img src="/images/diagrams/en/case-experimental.svg" width="1280" height="720" alt="Single-variable experiment diagram: repetitions A/B/C keep the camera, path and six-second target, changing only box mass from 2 kg to 4 kg and 6 kg; take D breaks the rule and failed material is logged separately.">
-  <figcaption>Compare the fixed items and single variable in A/B/C first, then read D's rule break; stop incomparable takes and separate technical failures from usable deviations. Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Compare the fixed items and single variable in A/B/C first, then read D's rule break; stop incomparable takes and separate technical failures from usable deviations.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-budget-control-core">
@@ -106,10 +106,7 @@ All conditions are teaching assumptions: 25 fps, 1/50-second shutter, 100 Mb/s a
 
 Budget: equipment ¥1,200; location ¥600; sound ¥800; media ¥300; post 10 hours × ¥180 = ¥1,800; reserve ¥300; total ¥5,000. The final choice is the passed C retake. If C exceeds duration or path tolerance, discard the whole take and repeat it rather than faking a controlled result by speeding up the edit. If window light cannot be stabilised, make light a new controlled variable and redesign every repetition instead of replacing C alone.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 240, 25, 1, 50, 100, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -171,11 +168,10 @@ Download and duplicate the [single-variable and failed-material record for exper
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

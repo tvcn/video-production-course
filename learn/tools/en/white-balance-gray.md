@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.tutorial.white-balance-gray
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Gray Card White Balance: Mixed Light'
 summary: A gray card neutralizes mixed light; place it where the subject stands before
-  reading.
+ reading.
 slug: white-balance-gray
 aliases:
 - white-balance-gray
@@ -17,9 +17,7 @@ canonical_path: /en/article/white-balance-gray/
 status: published
 diagram: /images/diagrams/en/white-balance-gray.svg
 diagram_alt: 'Structure diagram for Gray Card White Balance: Mixed Light.'
-diagram_caption: Watch "Place the gray card at the subject position" and "Set manual
-  white balance and shoot."; judge whether the spec maps to one concrete shooting
-  problem.
+diagram_caption: 'Read this Gray Card White Balance: Mixed Light diagram from start to finish: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,128 +31,48 @@ related: [tools.capability.wireless-video, tools.capability.zoom-lens, shoot.cam
 source_kind: experience
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 <p>White balance is not clicking on sky or a white wall. Place the card at the face position, facing camera, in the same light as the subject. Under mixed light it represents one direction only.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="white-balance-gray-core">
-  <img src="/images/diagrams/en/white-balance-gray.svg" alt="Structure diagram for Gray Card White Balance: Mixed Light.">
-  <figcaption>Watch "Place the gray card at the subject position" and "Set manual white balance and shoot."; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/white-balance-gray.svg" alt="Structure diagram for Gray Card White Balance: Mixed Light.">
+ <figcaption>Read this Gray Card White Balance: Mixed Light diagram from start to finish: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Shoot one per light position or color temperature; calibrate in post, then fine-tune skin
-
-Conclusion:A gray card neutralizes mixed light; place it where the subject stands before reading.
+<p><strong>A gray card neutralizes mixed light; place it where the subject stands before reading.</strong></p>
 
 <p><strong>Put the gray card where the subject is lit</strong></p>
 <p>Shoot one per light position or color temperature; calibrate in post, then fine-tune skin.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Place the grey card where the subject stands and let the light hit it | A gray card cannot turn two temperatures into one. With cool window and warm lamp, decide which to keep, then unify with fill or gel |
-| Field conditions | Field practice: Place the gray card at the subject position with light falling on it | Do not balance under a lamp and then shoot by the window; position changes the mix |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>A gray card cannot turn two temperatures into one. With cool window and warm lamp, decide which to keep, then unify with fill or gel.</p>
+<ul><li>Do not balance under a lamp and then shoot by the window; position changes the mix</li></ul>
 
-## Do this
+## How to do it
 
-<p>Place the grey card where the subject stands and let the light hit it. Set manual white balance, then shoot and check skin.</p>
-
-<p>Gray-card white balance solves neutrality under mixed light; put the card where the subject stands, then read it.</p><ol><li>Place the gray card at the subject position with light falling on it.</li><li>Set manual white balance and shoot.</li><li>Check skin for any cast.</li></ol>
+<ol><li>Place the gray card at the subject position with light falling on it.</li><li>Set manual white balance and shoot.</li><li>Check skin for any cast.</li></ol>
 
 ## Worked example
 
-Conditions: A gray card neutralizes mixed light;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Place the gray card at the subject position with light falling on it | The gray card sits at the subject position, not under the lamp |
-| 2 | Set manual white balance and shoot | A manual white-balance sample shows judgeable skin. |
-| 3 | Check skin for any cast | Mixed-light cast is removed or explicitly logged. |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-Worked example: under tungsten at 3200 kelvin set the camera to 3200 kelvin; under daylight at 5600 kelvin set 5600 kelvin and recheck 3 shots.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A gray card cannot turn two temperatures into one. | Place the gray card at the subject position with light falling on it | Set manual white balance and shoot. | The gray card sits at the subject position, not under the lamp |
-| Do not balance under a lamp and then shoot by the window | Check skin for any cast. | Check 1 is only staged ("The gray card sits at the subject position, not under the lamp | A manual white-balance sample shows judgeable skin. |
-| A gray card neutralizes mixed light; | Shoot one per light position or color temperature; calibrate in post, then fine-tune skin | Do not balance under a lamp and then shoot by the window | Mixed-light cast is removed or explicitly logged. |
-
-## Failure and fix
-
-<p>Do not balance under a lamp and then shoot by the window; position changes the mix.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The gray card sits at the subject position, not under the lamp"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A manual white-balance sample shows judgeable skin"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not balance under a lamp and then shoot by the window; position changes the mix.</li></ul>
+<p>Short test run for "Gray Card White Balance: Mixed Light", not a real client record: start with Place the gray card at the subject position with light falling on it; continue with Set manual white balance and shoot; land on Check skin for any cast. Then verify The gray card sits at the subject position, not under the lamp. If "Gray Card White Balance: Mixed Light" fails, return to the controlling step and rerun.</p>
 
 ## Reusable output
 
 <a href="../../assets/templates/white-balance-gray-record.en.md" download>Download the Gray Card White Balance: Mixed Light work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "A gray card cannot turn two temperatures into one.", with "Place the gray card at the subject position with light falling on it" as the first action and "The gray card sits at the subject position, not under the lamp" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place the gray card at the subject position with light falling on it.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The gray card sits at the subject position, not under the lamp.</li><li><strong>2.</strong> A manual white-balance sample shows judgeable skin.</li><li><strong>3.</strong> Mixed-light cast is removed or explicitly logged.</li></ul>
-
-<ul><li>The gray card sits at the subject position, not under the lamp.</li><li>A manual white-balance sample shows judgeable skin.</li><li>Mixed-light cast is removed or explicitly logged.</li></ul>
-
-> Intent split: this page covers the practical details of "Gray Card White Balance: Mixed Light"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-## Extend
-
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the gray card at the subject position". Record two numbers: what you need and what the gear actually gives.</p>
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Gray Card White Balance: Mixed Light checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
-## Retest record
-
-| Field | Record |
-|---|---|
-| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
-| Conditions | Input or condition (confirm by: Where to confirm) |
-| Equipment and setting | Place the gray card at the subject position with |
-| Observed result | log each item in the acceptance checklist |
-| Failure condition | the page no longer applies when conditions change or checks fail |
-
-<figure class="article-photo" data-media-id="photo-tools-photo-studio-set-up-at-museum-to-photograph-objects" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-400.webp 640w, /assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-800.webp" alt="Licensed stock context photo related to Gray Card White Balance: Mixed Light (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Gray Card White Balance: Mixed Light. <span class="media-credit">Photo: Myotus · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-tools-etc-ion-xe20" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-etc-ion-xe20-400.webp 640w, /assets/media/derived/photo-tools-etc-ion-xe20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-etc-ion-xe20-800.webp" alt="Licensed stock context photo related to Gray Card White Balance: Mixed Light (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>Stock/documentary context photo, not a test of this page: Gray Card White Balance: Mixed Light. <span class="media-credit">Photo: Masonvanmeurs · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
-</figure>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | The gray card sits at the subject position, not under the lamp. | Pass / fail, with date |
+| Check 2 | A manual white-balance sample shows judgeable skin. | Pass / fail, with date |
+| Check 3 | Mixed-light cast is removed or explicitly logged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.
-
-## Experience note
-
-Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Gray Card White Balance: Mixed Light", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note: "Gray Card White Balance: Mixed Light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
 
 <!-- SOURCES_END -->
-

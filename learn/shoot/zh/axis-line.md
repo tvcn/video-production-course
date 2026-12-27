@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="axis-line-core">
   <img src="/images/diagrams/zh/axis-line.svg" width="1280" height="720" alt="顶视轴线图：主机位与反打留在同一侧，跨轴机位在另一侧；下方列出人物移动、摄影机移动和中立镜头三种桥接方式">
-  <figcaption>实线表示已建立的屏幕左右，虚线表示未经桥接的跨轴。决策不是“能不能到对面”，而是“观众是否看见位置关系改变”；没有这个过程，就留同侧或补桥接镜头。图中为 TVCN 原创示意，不是现场图。</figcaption>
+  <figcaption>先看主机位与反打是否在人物连线同侧；若已跨到另一侧，必须找到观众看得见的移动过程或真正中立的镜头，否则回同侧补拍。TVCN 原创示意，不是现场图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-axis-line-deep-check">
   <img src="/images/diagrams/zh/shoot-axis-line-check-zh.svg" width="1280" height="720" alt="轴线记录表：先锁左右，再决定跨轴 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：用胶带、粉笔或可移除标记确定甲、；拍一条主机位全景。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -92,7 +91,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-条件：以下为演算示例，不是客户项目或实测。甲、乙在桌边相距约 2 米对视；摄影机使用 50 mm 镜头，主机位在两人连线南侧，甲在画面左、乙在画面右。计划拍一条双人全景、两条反打、一条桌面手部特写和一条乙站起的镜头。所有机位均留在南侧；只有乙站起后的摄影机需要移到北侧。
+设定：以下为演算示例，不是客户项目或实测。甲、乙在桌边相距约 2 米对视；摄影机使用 50 mm 镜头，主机位在两人连线南侧，甲在画面左、乙在画面右。计划拍一条双人全景、两条反打、一条桌面手部特写和一条乙站起的镜头。所有机位均留在南侧；只有乙站起后的摄影机需要移到北侧。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -105,10 +104,7 @@ content_type: practical-guide
 
 最终决定是南侧拍主体，乙站起后用连续移动完成一次跨轴。如果现场没有跟随拍摄空间，就删掉北侧版本，改用南侧反打与中性特写完成对话。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 2、50、1、2、3、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -156,10 +152,6 @@ content_type: practical-guide
 - 50 mm、2 米和机位方向只用于演算示例，不代表现场实测或唯一答案。
 - 最终以连续播放的画面为准；现场俯视图用于预防，不替代成片验收。
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-jan-parti" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-400.webp 640w, /assets/media/derived/photo-shoot-jan-parti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -170,17 +162,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)，横向读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/)。
-
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。仅作为摄影机与镜头系统术语背景；本页的轴线、桥接与剪辑判断来自通用制作方法整理，ARRI 页面不直接证明这些规则。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；不把官方规格当作轴线规则或现场效果的实测。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断本页示例的现场表现。 · 无公开快照（2026-12-16 查询）
-
-本页没有声称客户项目、观众测试或跨轴效果实测；示例为演算条件，最终需在实际镜头与剪辑中复核。
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断本页示例的现场表现。 本页没有声称客户项目、观众测试或跨轴效果实测；示例为演算条件，最终需在实际镜头与剪辑中复核。
 
 <!-- SOURCES_END -->
-

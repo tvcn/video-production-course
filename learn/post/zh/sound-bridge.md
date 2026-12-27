@@ -22,8 +22,8 @@ tools: [editor]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/zh/sound-bridge.svg
-diagram_alt: 声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。"
-diagram_caption: 先看画面切点与音频起止是否错开，再判断桥的是地点、情绪还是信息；对白不能无意相撞，静音版也必须成立。图中为 TVCN 原创时间线示意，不是实际软件界面。"
+diagram_alt: '声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。'
+diagram_caption: '看《声音先走：J-cut 与 L-cut》这张流程图时按箭头走：先做硬切版并静音观看。记下观众失去地点、情绪或信息的具体时间码；没有丢失感，就保留硬切；接着，给问题点选一个任务。只写“让观众提前知道厨房”“让上一句话留在听话者脸上”或“提前听见来电者”中的一项。页面里的检查项就按这个顺序逐项核对。'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,12 +41,12 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="sound-bridge-core">
   <img src="/images/diagrams/zh/sound-bridge.svg" width="1280" height="720" alt="声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。">
-  <figcaption>先看画面切点与音频起止是否错开，再判断桥的是地点、情绪还是信息；对白不能无意相撞，静音版也必须成立。图中为 TVCN 原创时间线示意，不是实际软件界面。</figcaption>
+  <figcaption>看《声音先走：J-cut 与 L-cut》这张流程图时按箭头走：先做硬切版并静音观看。记下观众失去地点、情绪或信息的具体时间码；没有丢失感，就保留硬切；接着，给问题点选一个任务。只写“让观众提前知道厨房”“让上一句话留在听话者脸上”或“提前听见来电者”中的一项。页面里的检查项就按这个顺序逐项核对。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="transitions-core">
   <img src="/images/diagrams/zh/transitions.svg" width="1280" height="720" alt="声音先走：J-cut 与 L-cut与转场：不是遮住时间，是交代时间的对照示意图。">
-  <figcaption>对照<a href="https://post.tvcn.org/article/transitions/">转场：不是遮住时间，是交代时间</a>：看“先问硬切能否交代时间、地点和人物”，再回本页核“先让画面硬切成立，再只在不顺的一处让下一场声音提前或上一场声音延后”；两处对不上就回到原始记录。</figcaption>
+  <figcaption>对照<a href="https://learn.tvcn.org/article/transitions/">转场：不是遮住时间，是交代时间</a>：看“先问硬切能否交代时间、地点和人物”，再回本页核“先让画面硬切成立，再只在不顺的一处让下一场声音提前或上一场声音延后”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -84,7 +84,7 @@ content_type: practical-guide
 
 ## 完整例子：同一场戏的两个声音桥
 
-条件：虚构室内对话，24 fps 非丢帧，00:00:00:00 起；2 个画面切点固定在 12:00 和 28:00，所有源时间码按各自素材起点算。核算：J-cut 前量 12:00−11:00=1 秒=24 帧，L-cut 后量 29:00−28:00=1 秒=24 帧。
+设定：虚构室内对话，24 fps 非丢帧，00:00:00:00 起；2 个画面切点固定在 12:00 和 28:00，所有源时间码按各自素材起点算。核算：J-cut 前量 12:00−11:00=1 秒=24 帧，L-cut 后量 29:00−28:00=1 秒=24 帧。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -98,10 +98,7 @@ content_type: practical-guide
 
 最终决定：两桥前量/后量各 24 帧、0 处辅音截断、0 处对白重叠，3 条都过才保留；若 B 台词揭示答案，把前量缩到 6–12 帧改用画面反应。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 24、00、00、00、00、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -150,8 +147,7 @@ content_type: practical-guide
 - 示例没有声称客户试映、观众理解率提升或软件实机复跑；帧数只证明给定时间线的落点关系。
 - ITU-R BS.1770 用于说明响度与真峰值属于另一测量环节，不验证 J/L 的创意效果；Avid 资料只用于核对时间线音频操作入口。
 
-<p>同集群可先读<a href="https://post.tvcn.org/article/sound-post/">声音后期先修噪声，再谈氛围</a>建立修复顺序，再回到本页处理切点声音。</p>
-<!-- INTENT_SCOPE -->
+<p>同集群可先读<a href="https://learn.tvcn.org/article/sound-post/">声音后期先修噪声，再谈氛围</a>建立修复顺序，再回到本页处理切点声音。</p>
 
 ## 深读
 
@@ -167,8 +163,6 @@ content_type: practical-guide
 
 如果每个转场都提前 1 秒，观众很快就会预期“先听见、后看见”，桥变成套路。可复用模型是：硬切 → 找迷路 → 写一个任务 → 加一种声音 → 有声、静音、仅声音三遍复验。写不出任务，就撤掉桥。
 
-
-
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp" alt="声音先走：J-cut 与 L-cut 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -179,14 +173,10 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Eric Hordes · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
-
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接；不用于证明桥长、淡入淡出或 J/L 的创意效果。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
 - [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段和编辑操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->
-

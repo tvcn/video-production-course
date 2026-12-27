@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: tools.camera.camera-choice
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "How to Choose a Camera: Constraints Before Brands"
 summary: "Turn delivery format, recording duration, mobility, lenses, power, media and total budget into hard conditions before comparing candidates; a camera that fails a hard condition does not enter the spec ranking."
@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/camera-choice.svg
 diagram_alt: "Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them."
-diagram_caption: "Check the sources for the six constraints at the top, then pass delivery, shooting-day and system-cost gates in the middle; compare candidates at the bottom only after all gates pass, and change the plan when any hard condition fails. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: 'Read this How to Choose a Camera: Constraints Before Brands diagram from start to finish: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,17 +42,17 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="camera-choice-core">
-  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them.">
-  <figcaption>Check the sources for the six constraints at the top, then pass delivery, shooting-day and system-cost gates in the middle; compare candidates at the bottom only after all gates pass, and change the plan when any hard condition fails. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them.">
+ <figcaption>Read this How to Choose a Camera: Constraints Before Brands diagram from start to finish: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
-  <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Comparison diagram of camera choice and camera-lens kit constraints.">
-  <figcaption>Compare the six constraints in <a href="https://tools.tvcn.org/en/article/deep-camera-lens-kit/">the camera-lens kit</a>: check whether delivery, duration, mobility, lenses, power/storage and budget are settled before brands, then verify the three gates here; comparing brands first makes the choice unreviewable.</figcaption>
+ <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Comparison diagram of camera choice and camera-lens kit constraints.">
+ <figcaption>Compare the six constraints in <a href="https://learn.tvcn.org/en/article/deep-camera-lens-kit/">the camera-lens kit</a>: check whether delivery, duration, mobility, lenses, power/storage and budget are settled before brands, then verify the three gates here; comparing brands first makes the choice unreviewable.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The task is not to find the camera with the highest specifications. It is to find a system that completes delivery on a real shooting day. Write delivery format, maximum recording duration, mobility, lenses, power, media and total budget as verifiable hard conditions before comparing candidates. The body is only one part of the system: lenses, cards, batteries, monitoring, audio, support, backup and service determine whether the day can run. Brand preference or one impressive specification must not cancel a failed hard condition.
 
@@ -94,7 +94,7 @@ Hard conditions before test shoots prevent demo images and peak specifications f
 
 ## Worked example
 
-Conditions: this teaching setup requires 4K25, 10-bit, 4:2:2 interview delivery, a 90-minute longest take, six hours of planned daily recording and about two hours of handheld work. Two lenses are already owned and the budget ceiling is 100 cost units. Cost units compare relative totals only; they are not currency or real quotes. All three candidates and test outcomes are fictional.
+Set-up: this teaching setup requires 4K25, 10-bit, 4:2:2 interview delivery, a 90-minute longest take, six hours of planned daily recording and about two hours of handheld work. Two lenses are already owned and the budget ceiling is 100 cost units. Cost units compare relative totals only; they are not currency or real quotes. All three candidates and test outcomes are fictional.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -108,10 +108,7 @@ Conditions: this teaching setup requires 4K25, 10-bit, 4:2:2 interview delivery,
 
 The final decision is to rent candidate A for the project rather than buy immediately. If delivery changes to 4K60, reopen format, thermal, media and budget conditions. For a 12-hour interview, revalidate power and heat. If the owned lenses do not fit, include adapters or replacement lenses in system cost instead of judging the body alone.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 10, 4, 2, 2, 90 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -153,7 +150,7 @@ Download and duplicate the [camera selection and test template](../../../assets/
 | Candidate system | Target format | Longest continuous recording | Complete weight | System cost | Hard-condition result | Evidence |
 |---|---|---|---:|---:|---|---|
 | Teaching example: Candidate A | 4K25 / 10-bit 4:2:2 | Passed 90-minute simulated test | To be weighed | 92 units | Pass | Simulated test record |
-|  |  |  |  |  |  |  |
+| | | | | | | |
 
 ## Limits
 
@@ -162,11 +159,7 @@ Download and duplicate the [camera selection and test template](../../../assets/
 - Published runtime, continuous recording and thermal behaviour depend on temperature, mode, accessories and firmware. Public specifications do not replace a full shooting day.
 - Used shutter count is only one data point and cannot prove sensor, mount, port or recording-chain health. Final acceptance requires inspection, actual files, service terms and the target viewing chain.
 
-> Intent split: this page covers camera selection and full-system acceptance; read [Buying a Camera: Budget Before Body](https://tools.tvcn.org/en/article/buy-camera-budget/) first for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-
+> Intent split: this page covers camera selection and full-system acceptance; read [Buying a Camera: Budget Before Body](https://learn.tvcn.org/en/article/buy-camera-budget/) first for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="Licensed stock context photo related to How to Choose a Camera: Constraints Before Brands (not a test of this page)" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -178,18 +171,12 @@ Download and duplicate the [camera selection and test template](../../../assets/
 <figcaption>Stock/documentary context photo, not a test of this page: How to Choose a Camera: Constraints Before Brands. <span class="media-credit">Photo: F123 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Camera-Lens Kit](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) sideways.
-
-## Sources / Experience note
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. It is not a universal brand ranking. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check public recording formats, frame rates and licence limits for one model. It is not a physical test or purchase recommendation. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check public formats, ports, power and cooling information for one model. Project testing is still required. · No public snapshot (checked 2026-12-16)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check public formats, ports, power and cooling information for one model. Project testing is still required.
 - [ARRI: AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — Accessed 2026-11-28. Used to distinguish sensor mode, recording format and distribution format, and to explain how sensor mode affects lens coverage and recording data rate.
 
-Experience note: public specifications screen candidates, while teaching examples demonstrate calculations and elimination. This page contains no candidate-camera tests, client cases or real prices. Actual files, a complete shooting day and project delivery specifications govern.
-
 <!-- SOURCES_END -->
-

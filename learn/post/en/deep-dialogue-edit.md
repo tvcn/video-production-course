@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.deep-dialogue-edit
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Dialogue Editing: Let the Pause Speak'
 summary: 'Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.'
 slug: deep-dialogue-edit
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-dialogue-edit/
 status: published
 diagram: /images/diagrams/en/deep-dialogue-edit.svg
 diagram_alt: 'Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.'
-diagram_caption: 'Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.'
+diagram_caption: 'Follow the arrows for Dialogue Editing: Let the Pause Speak: begin with Rough-cut information first: each line keeps who wants what and who blocks whom; remove repeated explanation. Do not fix sound first; move on to Keep one overlap: let two people fight for the same sentence so the audience hears conflict, not lines.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,48 +38,39 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-dialogue-edit-core">
-  <img src="/images/diagrams/en/deep-dialogue-edit.svg" alt="Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.">
-  <figcaption>Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.</figcaption>
+ <img src="/images/diagrams/en/deep-dialogue-edit.svg" alt="Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.">
+ <figcaption>Follow the arrows for Dialogue Editing: Let the Pause Speak: begin with Rough-cut information first: each line keeps who wants what and who blocks whom; remove repeated explanation. Do not fix sound first; move on to Keep one overlap: let two people fight for the same sentence so the audience hears conflict, not lines.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="edit-pacing-core">
-  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Dialogue Editing: Let the Pause Speak and Pacing Is Not Speed; It Is When They Want the Next Line.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Dialogue editing is not smoothing audio here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Dialogue Editing: Let the Pause Speak and Pacing Is Not Speed; It Is When They Want the Next Line.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Dialogue editing is not smoothing audio here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did"
+<p><strong>Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.</strong></p>
 
-Conclusion:Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did". The rough cut cleans both lines, so the audience hears the wife finish, then the husband start. The argument becomes two people taking turns. The director says it is not real but does not know the cut caused it.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Does the pause carry information:</strong> after the pause, the listener changes; a pause with no change is only empty time.</li><li><strong>Enough reaction shots:</strong> the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands.</li><li><strong>Breath removed:</strong> every line butts against the next and the characters have no lungs; one breath gives the audience time to judge.</li><li><strong>Overlap flattened:</strong> real arguments interrupt; turning everything into turns lowers the conflict.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Rough-cut information first: each line keeps who wants what and who blocks whom; remove repeated explanation. Do not fix sound first.</li><li>Keep one overlap: let two people fight for the same sentence so the audience hears conflict, not lines.</li><li>Cut on reaction: halfway through a line, cut to the listener's face; show what the line does.</li><li>Keep breath: at least 0.3–0.5 seconds per exchange; place the pause around an action, not inside a sentence.</li><li>Mix last: match dialogue levels, then handle sibilance and room tone; do not fill pauses with music.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses |
-| Field conditions | Field practice: Does the pause carry information: after the pause, the listener changes | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses.</p>
 
-## Do this
-
-Does the pause carry information: after the pause, the listener changes
-
 ## Worked example
 
-Conditions: a composite drill of a kitchen argument with 2 cameras, not a client case. One overlap: the wife says "you never listen" as the husband says "I did"; each exchange keeps 0.3-0.5 seconds of breath, pauses sit before or after actions, and levels are unified last.
+Set-up: a composite drill of a kitchen argument with 2 cameras, not a client case. One overlap: the wife says "you never listen" as the husband says "I did"; each exchange keeps 0.3-0.5 seconds of breath, pauses sit before or after actions, and levels are unified last.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -89,19 +80,8 @@ Conditions: a composite drill of a kitchen argument with 2 cameras, not a client
 | 4 | Keep 0.3-0.5 seconds of breath per exchange, pause before or after actions | 2 breath positions each appear once with 0 mid-sentence pauses |
 | 5 | Check once with music off, then unify dialogue levels | Conflict holds with no music and levels have 0 jumps |
 
-Failure contrast: if step 4 cleans every line and removes all breaths, the characters sound like machines. Restore 0.3-0.5 seconds per exchange with pauses around actions; do not fill pauses with music.
+What goes wrong: if step 4 cleans every line and removes all breaths, the characters sound like machines. Restore 0.3-0.5 seconds per exchange with pauses around actions; do not fill pauses with music.
 Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath and the scene holding with music off; if no one is shown listening, reshoot before cutting.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 0.3, 0.5, 1, 1, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This suits performed dialogue with exchanges. | Does the pause carry information: after the pause, the listener changes | Enough reaction shots: the speaker can be off-screen, but the listener must be on | At least one overlap remains, and the audience can hear who interrupts whom |
-| This suits performed dialogue with exchanges. | Breath removed: every line butts against the next and the characters have no lungs | Every line cut clean: the scene sounds like a news read | Each exchange has a reaction shot, not only the speaker. |
-| Dialogue editing is not smoothing audio. | A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did" | All breath removed: the characters sound like machines and the audience holds its breath too | The pause changes the character, not just the timing. |
 
 ## Failure and fix
 
@@ -113,11 +93,10 @@ Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath an
 
 ## Check
 
-<ul><li>At least one overlap remains, and the audience can hear who interrupts whom.</li><li>Each exchange has a reaction shot, not only the speaker.</li><li>The pause changes the character, not just the timing.</li><li>With music off, the dialogue still works.</li><li>Apply the Dialogue Editing: Let the Pause Speak check to one new case and write down the evidence.</li></ul>
+<ul><li>At least one overlap remains, and the audience can hear who interrupts whom.</li><li>Each exchange has a reaction shot, not only the speaker.</li><li>The pause changes the character, not just the timing.</li><li>With music off, the dialogue still works.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Dialogue Editing in two different conditions, then gives a counterexample and a reusable model. For Dialogue Editing, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: argument or conflict
 <p>The core of an argument is interruption. Do not give every line a complete turn; let the next line enter before the previous ends. One overlap tells the audience neither will yield. You do not need many: one is enough; the second is shorter and harder; the third can go suddenly quiet and let silence become pressure.</p><p>A pause in an argument is not rest; it is a wind-up. One person stops, the other thinks they have won; the longer the pause, the heavier the next line. Put the pause on an action: put down a cup, turn, open a door. Do not put it inside a sentence, or it looks like a forgotten line.</p>
 ### Condition B: intimate or quiet dialogue
@@ -139,12 +118,9 @@ Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath an
 </figure>
 
 <!-- SOURCES_START -->
-Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Blocking: Let the Body Tell the Story](https://shoot.tvcn.org/en/article/blocking/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
-
-## Further reading
+## References and further reading
 
 - [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
-- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 
 <!-- SOURCES_END -->
-

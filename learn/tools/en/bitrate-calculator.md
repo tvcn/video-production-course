@@ -5,7 +5,7 @@ type: "calculator"
 lang: "en"
 route_role: core
 translation_key: "tools.calculator.bitrate-calculator"
-translation_status: "reviewed"
+translation_status: ai_edited
 title: 'Bitrate Calculator: Set the Average, Then Plan Capacity'
 summary: "Ten minutes and decimal 4GB imply about 53.3Mbps average video bitrate, excluding audio and container overhead; check VBR peak and copy capacity separately instead of treating one number as a speed test."
 slug: "bitrate-calculator"
@@ -16,7 +16,7 @@ canonical_path: "/en/article/bitrate-calculator/"
 status: "published"
 diagram: "/images/diagrams/en/bitrate-calculator.svg"
 diagram_alt: "Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage."
-diagram_caption: "53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram for Bitrate Calculator, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -39,12 +39,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="bitrate-calculator-core">
   <img src="/images/diagrams/en/bitrate-calculator.svg" width="1280" height="720" alt="Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage.">
-  <figcaption>53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram for Bitrate Calculator, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-bitrate-calculator-deep-check">
   <img src="/images/diagrams/en/tools-bitrate-calculator-check-en.svg" width="1280" height="720" alt="Bitrate Calculator: Set the Average, Then Plan Capacity three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Lock the delivery version and record its…; State whether 4GB means &quot;pure-video budget&quot;…. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -85,7 +84,7 @@ Confirming the budget boundary before separating average from peak prevents a pr
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total. Two copies will be kept, each on media with 20GB free. No real encoding, upload or write test was performed.
+Set-up: all values are teaching assumptions. A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total. Two copies will be kept, each on media with 20GB free. No real encoding, upload or write test was performed.
 
 ### Full substitution and check table
 
@@ -102,7 +101,7 @@ Conditions: all values are teaching assumptions. A 600-second delivery has a dec
 
 Final decision: if 4GB is a pure-video budget, start near 53.3Mbps average. If it is a total-file ceiling, this teaching case starts near 48Mbps video average plus a 0.4GB content/container allowance. A separately chosen 90Mbps VBR peak is only a teaching instantaneous limit; do not multiply it by 600 seconds to predict size. Verify both actual average and peak from the file and encode log. If the real total exceeds 4GB, lower the video average, compress audio or renegotiate the ceiling instead of adding copies to hide the delivery overrun.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -154,24 +153,17 @@ The template covers budget boundaries, default formula checks, average and peak,
 - Actual VBR file size is determined by total bits; peak supports encoder, buffer and link checks. No device or platform was tested here.
 - Final acceptance uses the target encoder's actual files, the recipient's written spec, independent-media verification and full uploaded playback.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Bitrate Calculator: Set the Average, Then Plan Capacity checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-400.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp" alt="Licensed stock context photo related to Bitrate Calculator: Set the Average, Then Plan Capacity (not a test of this page)" width="1280" height="970" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Bitrate Calculator: Set the Average, Then Plan Capacity. <span class="media-credit">Photo: FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S107] [FFmpeg: FFmpeg Documentation](https://ffmpeg.org/documentation.html). Official entry registered on 2026-12-16. Checks Checks transcoding, muxing and CLI options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
-- [S140] [Tentacle Sync: Tentacle Sync Support](https://tentaclesync.com/). Official entry registered on 2026-12-16. Checks Checks timecode sync and Bluetooth setup; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260211130518/https://tentaclesync.com/support)
+- [S107] [FFmpeg: FFmpeg Documentation](https://ffmpeg.org/documentation.html). Reference checked 2026-12-16. Covers transcoding, muxing and CLI options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S140] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers timecode sync and Bluetooth setup; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

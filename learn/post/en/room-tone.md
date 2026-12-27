@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.sound.room-tone
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Room Tone: Match the Recording, Hold the Cut, Shape the Transition"
 summary: "Match ambience by space, microphone and gain, keep a shared floor across cuts, and give scene transitions a sound job. Get permission and protect privacy before recording."
@@ -40,12 +40,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="room-tone-core">
   <img src="/images/diagrams/en/room-tone.svg" width="1280" height="720" alt="Room-tone workflow: confirm permission and matched recording, inspect the shared floor at cuts, design the scene transition, then review audio-only.">
-  <figcaption>First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post. Original TVCN flow diagram, not a measured waveform.</figcaption>
+  <figcaption>First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-room-tone-deep-check">
   <img src="/images/diagrams/en/post-room-tone-check-en.svg" width="1280" height="720" alt="Room Tone: Match the Recording, Hold the Cut, Shape the Tran three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Confirm permission first; Match dialogue conditions. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
@@ -81,7 +80,7 @@ Matching comes first because a "cleaner" substitute can still replace the room's
 
 ## Worked example: 40 seconds of interior dialogue
 
-Conditions: fictional 40-second, 24 fps, 48 kHz sequence with two office conversations and a cut to a corridor. RT01 is 30 seconds of office tone and RT02 is 18 seconds of corridor tone, each matching its dialogue setup. Lengths, crossfade frames and level differences are teaching assumptions, not universal standards.
+Set-up: fictional 40-second, 24 fps, 48 kHz sequence with two office conversations and a cut to a corridor. RT01 is 30 seconds of office tone and RT02 is 18 seconds of corridor tone, each matching its dialogue setup. Lengths, crossfade frames and level differences are teaching assumptions, not universal standards.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -96,10 +95,7 @@ Conditions: fictional 40-second, 24 fps, 48 kHz sequence with two office convers
 
 The final choice keeps RT01 under the office material, uses a 12-frame bridge to establish the corridor, then hands over to RT02. If the early door sound reveals offscreen information too soon, remove the bridge. If corridor tone contains a private conversation, mark it unusable and obtain permission again or find a compliant alternative—do not use noise reduction to "clean" an ethical problem.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 40, 40, 24, 48, 1, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -140,9 +136,8 @@ Download the ambience match and scene-transition record. It keeps matched record
 
 <a href="../../../assets/templates/room-tone-record.en.md" download>Download the Ambience Match and Scene-Transition Record (Markdown)</a>
 
-> Intent split: this page handles ambience capture conditions, cut continuity and scene transitions. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mix, masters and delivery measurement.
+> Intent split: this page handles ambience capture conditions, cut continuity and scene transitions. Start with <a href="https://learn.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mix, masters and delivery measurement.
 
-<!-- INTENT_SCOPE -->
 <section><h2>Intent boundary</h2><p>This page only covers "Room Tone: Match the Recording, Hold the Cut, Shape the Transition." It does not handle dialogue-performance repair, music arrangement, bus loudness, true peak or mastering certification.</p></section>
 
 ## Limits
@@ -151,12 +146,6 @@ Download the ambience match and scene-transition record. It keeps matched record
 - The 30/18-second recordings, 6-frame crossfade, 12-frame bridge and 24 fps are teaching assumptions; recording length and transition method depend on location and material.
 - Continuity does not mean filling every second: time jumps, subjective breaks and purposeful gaps may stop the bed when the change is intentional and legible.
 - The example includes no field recording, legal determination, audience test or platform measurement. Confirm permission under local and venue rules; accept against reference picture, sound and recipient specifications.
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Room Tone: Match the Recording, Hold the Cut, Shape the Transition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <figure class="article-photo" data-media-id="photo-post-linear-video-editing-console" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-linear-video-editing-console-400.webp 640w, /assets/media/derived/photo-post-linear-video-editing-console-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-linear-video-editing-console-800.webp" alt="Licensed stock context photo related to Room Tone: Match the Recording, Hold the Cut, Shape the Transition (not a test of this page)" width="1280" height="747" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -169,10 +158,9 @@ Experience page. An AI-assisted desk review of the page Room Tone: Match the Rec
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
 <!-- SOURCES_END -->
-

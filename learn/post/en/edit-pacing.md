@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: post.editing.edit-pacing
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: "Pacing Is Not Speed; It Is When They Want the Next Line"
 summary: "Map each shot to a question, answer and new question, then remove repetition, cut on action and hold reactions; judge A/B versions with identical sound instead of chasing shorter average shots."
@@ -48,11 +48,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
   <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Pacing Is Not Speed; It Is When They Want the Next Line and Dialogue Editing: Let the Pause Speak.">
-  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Map each shot to a question here; if the two do not match, return to the source record.</figcaption>
+  <figcaption>Compare <a href="https://learn.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Map each shot to a question here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Task and answer
+## Start with the answer
 
 The pacing task is not to maximize cuts per minute. It is to make viewers ask a question when the story needs a question and give them time to understand when understanding is required. The practical order is to map each shot to a question and answer, remove repeated information, cut on visible action, then hold the reactions that need processing time. Average shot length describes the result; it is not an acceptance standard.
 
@@ -86,7 +86,7 @@ Information precedes cut points, and cut points precede music, because sound cha
 
 ## Worked example: a 40-second rainy-night key search becomes 31 seconds
 
-Conditions: a fictional scene at 25 fps non-drop-frame starting at 00:00:00:00 with 6 shots; V0 is a sequential assembly and S04 has 3 unused seconds of handle. Arithmetic: 40−2−3−6+3−1=31 seconds.
+Set-up: a fictional scene at 25 fps non-drop-frame starting at 00:00:00:00 with 6 shots; V0 is a sequential assembly and S04 has 3 unused seconds of handle. Arithmetic: 40−2−3−6+3−1=31 seconds.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -97,10 +97,10 @@ Conditions: a fictional scene at 25 fps non-drop-frame starting at 00:00:00:00 w
 | 5 | S05 footprints 7 seconds and S06 door handle trimmed from 6 to 5 | 4+5+10+7+5=31 seconds matching the arithmetic |
 | 6 | Make A/B versions changing only cut points with the sound version locked | 1 record states which version reveals the next question sooner |
 
-Failure contrast: if step 4 also shortens S04 to chase an average duration, viewers cannot read the cue. Restore 10 seconds of recognition space and trim S01 instead; do not cut by a fixed number of seconds.
+What goes wrong: if step 4 also shortens S04 to chase an average duration, viewers cannot read the cue. Restore 10 seconds of recognition space and trim S01 instead; do not cut by a fixed number of seconds.
 Final decision: 31 seconds total, S03 removed, 1 recognition space in S04 and identical sound in A/B; after locking, check 0 subtitle or dialogue drift.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -148,8 +148,7 @@ The record template separates pacing judgement into a question chain, shot durat
 - The example claims no client screening, retention improvement or on-machine rerun. Thirty-one seconds demonstrates arithmetic for the given fictional footage, not a target for every film.
 - Official software documentation supports timeline, trimming and playback terminology, not the claim that these pacing rules necessarily improve a film.
 
-<p>For the cluster-level fine-cut judgement, read <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a>, then return here for pacing.</p>
-<!-- INTENT_SCOPE -->
+<p>For the cluster-level fine-cut judgement, read <a href="https://learn.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a>, then return here for pacing.</p>
 
 ## Go deeper: for people already shooting
 
@@ -161,8 +160,6 @@ The first pass covers information: mark what each shot asks and answers. The sec
 
 Take thirty seconds of footage. Cut a baseline at natural shot endings, duplicate it, then change only one action cut or one reaction duration. Use identical sound in both versions and play them consecutively. Write one sentence for each version explaining when the viewer learns the next step. If no information difference can be identified, the change is preference rather than evidence for a pacing conclusion.
 
-
-
 <figure class="article-photo" data-media-id="photo-post-film-editing-workstation" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-400.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-800.webp" alt="Licensed stock context photo related to Pacing Is Not Speed; It Is When They Want the Next Line (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Pacing Is Not Speed; It Is When They Want the Next Line. <span class="media-credit">Photo: Marcel Oosterwijk · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -173,15 +170,11 @@ Take thirty seconds of footage. Cut a baseline at natural shot endings, duplicat
 <figcaption>Stock/documentary context photo, not a test of this page: Pacing Is Not Speed; It Is When They Want the Next Line. <span class="media-credit">Photo: Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) upstream, [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) downstream and [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and playback terminology; not used to prove shot-removal rules, reaction durations or example outcomes. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 - [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Used to check project timeline and editing entry points; linked-clip and proxy behavior still require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 - [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->
-

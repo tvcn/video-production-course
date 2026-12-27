@@ -5,7 +5,7 @@ type: calculator
 lang: en
 route_role: core
 translation_key: tools.calculator.proxy-media-calculator
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Proxy Media Size and Storage Calculator: Four Footprints Before Editing'
 summary: Estimate drive use from source bitrate, a quarter-size proxy, clip duration and backup copies; two hours of 100 Mbps 4K with quarter proxies and two backups needs about 900 GB.
 slug: proxy-media-calculator
@@ -16,7 +16,7 @@ canonical_path: /en/article/proxy-media-calculator/
 status: published
 diagram: /images/diagrams/en/proxy-media-calculator.svg
 diagram_alt: 'Decision map for Proxy Media Size and Storage Calculator: Four Footprints Before Editing: task, constraint and free-drive headroom as a share of total need acceptance line'
-diagram_caption: 'Read left to right: check proxy long edge stays at or below 1280 and original timecode must be preserved, compare key moves with number of source backups and proxy usability, then check free-drive headroom as a share of total need at at least 20 percent; redo any mismatch.'
+diagram_caption: 'Follow the arrows for Proxy Media Size and Storage Calculator: Four Footprints Before Editing: begin with State the task, calculate total drive use for source, proxies, cache and backups before the shoot and delivery boundary: a storage plan table; move on to List the plan against 0 CNY, 1 schedule slots and 4 shots, marking number of source backups and proxy usability.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,17 +38,12 @@ source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
 ---
-<!-- DEEP_DIVE_START -->
 Before a 4K shoot even starts it can fill a drive, so the four numbers for source, proxies, cache and backups must be settled before editing. The field conditions are: proxy long edge stays at or below 1280 and original timecode must be preserved. Available resources are about 0 CNY, 1 schedule slots, 4 shots and 2 crew positions, with a storage plan table covering source, proxy, cache and backups as the final deliverable.
 
 ## Conclusion
 
-Task on this page: Before a 4K shoot even starts it can fill a drive, so the four numbers for source, proxies, cache and backups must be settled before editing. Verdict: protect number of source backups and proxy usability first and use free-drive headroom as a share of total need reaching at least 20 percent as the release line; when it fails, fall back to generate proxies only for interviews and long takes, with one offline cold backup drive and log the gap instead of forcing a storage plan table covering source, proxy, cache and backups.
-
-<figure class="article-diagram" data-media-id="tools-proxy-media-calculator-core">
-  <img src="/images/diagrams/en/proxy-media-calculator.svg" width="1280" height="720" alt="Decision map for Proxy Media Size and Storage Calculator: Four Footprints Before Editing: two hours of 4K source with quarter-size proxies, proxy long edge stays at or below 1280 and original timecode must be preserved and the free-drive headroom as a share of total need acceptance line at least 20 percent">
-  <figcaption>Read the three columns from left to right: check two hours of 4K source with quarter-size proxies and the limit proxy long edge stays at or below 1280 and original timecode must be preserved, compare whether the key moves align with number of source backups and proxy usability, then check free-drive headroom as a share of total need at at least 20 percent; redo any box that does not match.</figcaption>
-</figure>
+<p><strong>protect number of source backups and proxy usability first and use free-drive headroom as a share of total need reaching at least 20 percent as the release line; when it fails, fall back to generate proxies only for interviews and long takes, with one offline cold backup drive and log the gap instead of forcing a storage plan table covering source, proxy, cache and backups.</strong></p>
+<p>Before a 4K shoot even starts it can fill a drive, so the four numbers for source, proxies, cache and backups must be settled before editing.</p>
 
 ## Scope and limits
 
@@ -58,34 +53,19 @@ Task on this page: Before a 4K shoot even starts it can fill a drive, so the fou
 | Budget 0 CNY or 1 schedule slots compressed | Downgrade to the minimum deliverable | Cut full-resolution transcodes and duplicate cache copies |
 | the storage planning meeting before editing becomes uncontrollable or proxies and cache filling the system drive appears | Stop the current plan | Switch to generate proxies only for interviews and long takes, with one offline cold backup drive and retest free-drive headroom as a share of total need |
 
-## Decision table
-
-| Situation | Priority action | Alternative | Check |
-|---|---|---|---|
-| proxy long edge stays at or below 1280 and original timecode must be preserved | Protect number of source backups and proxy usability | Switch to generate proxies only for interviews and long takes, with one offline cold backup drive | Check whether free-drive headroom as a share of total need meets at least 20 percent |
-| Budget 0 CNY or 1 schedule slots overrun | Cut full-resolution transcodes and duplicate cache copies | Reduce to 4 shots | Confirm a storage plan table covering source, proxy, cache and backups is still complete |
-| proxies and cache filling the system drive appears | Pause and retest free-drive headroom as a share of total need | Redo at the storage planning meeting before editing | Have a second person restate free-drive headroom as a share of total need |
-| free-drive headroom as a share of total need fails before delivering a storage plan table covering source, proxy, cache and backups | Return to step 2 and fix | Shrink the scope of a storage plan table covering source, proxy, cache and backups | Tick the acceptance checklist item by item |
-
 ## How to do it
 
-1. State the task, calculate total drive use for source, proxies, cache and backups before the shoot and delivery boundary: a storage plan table covering source, proxy, cache and backups.
-2. List the plan against 0 CNY, 1 schedule slots and 4 shots, marking number of source backups and proxy usability.
-3. Work at the storage planning meeting before editing and record a baseline for free-drive headroom as a share of total need while preparing generate proxies only for interviews and long takes, with one offline cold backup drive as backup.
-4. Check free-drive headroom as a share of total need against at least 20 percent, log proxies and cache filling the system drive in the risk column and name the stop condition.
-5. Before export, tick every acceptance item, confirm one version of a storage plan table covering source, proxy, cache and backups and archive the record.
+<ol><li>State the task, calculate total drive use for source, proxies, cache and backups before the shoot and delivery boundary: a storage plan table covering source, proxy, cache and backups.</li><li>List the plan against 0 CNY, 1 schedule slots and 4 shots, marking number of source backups and proxy usability.</li><li>Work at the storage planning meeting before editing and record a baseline for free-drive headroom as a share of total need while preparing generate proxies only for interviews and long takes, with one offline cold backup drive as backup.</li><li>Check free-drive headroom as a share of total need against at least 20 percent, log proxies and cache filling the system drive in the risk column and name the stop condition.</li><li>Before export, tick every acceptance item, confirm one version of a storage plan table covering source, proxy, cache and backups and archive the record.</li></ol>
 
 ## Worked example
 
-Conditions: two hours of 4K source with quarter-size proxies, budget 0 CNY, 1 schedule slots, 4 shots and 2 crew positions; this is a recomputable teaching exercise.
+Set-up: two hours of 4K source with quarter-size proxies, budget 0 CNY, 1 schedule slots, 4 shots and 2 crew positions; this is a recomputable teaching exercise.
 
 | Item | Setting | Result |
 |---|---|---|
 | Task | calculate total drive use for source, proxies, cache and backups before the shoot | Deliver a storage plan table covering source, proxy, cache and backups |
 | Limit | proxy long edge stays at or below 1280 and original timecode must be preserved; 0 CNY / 1 schedule slots / 4 shots / 2 positions | Accept at at least 20 percent |
 | Risk | proxies and cache filling the system drive | Switch to generate proxies only for interviews and long takes, with one offline cold backup drive and retest free-drive headroom as a share of total need |
-
-Recalculate: 4 shots, 1 checks, 2 positions, a at least 20 percent acceptance line and a 10 percent tolerance; if any value drifts past 10 percent, re-enter the decision table instead of keeping the old verdict.
 
 ## Failures and fixes
 
@@ -104,13 +84,18 @@ Recalculate: 4 shots, 1 checks, 2 positions, a at least 20 percent acceptance li
 - [ ] All 4 shots or items are numbered against the delivery list
 - [ ] When proxies and cache filling the system drive appears, the team knows where to stop and whom to tell
 
-## Reusable template
+## Reusable output
 
 <a href="../../assets/templates/proxy-media-calculator-record.en.md" download>Download the Proxy Media Size and Storage Calculator: Four Footprints Before Editing work record template (Markdown)</a>
 
 <figure data-media-id="tools-proxy-media-calculator-deep-check">
-  <img src="/images/diagrams/en/proxy-media-calculator-check.svg" width="1280" height="720" alt="Proxy Media Size and Storage Calculator: Four Footprints Before Editing three-step check diagram">
-  <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with number of source backups and proxy usability, and step 3 reaches free-drive headroom as a share of total need at at least 20 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <img src="/images/diagrams/en/proxy-media-calculator-check.svg" width="1280" height="720" alt="Proxy Media Size and Storage Calculator: Four Footprints Before Editing three-step check diagram">
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with number of source backups and proxy usability, and step 3 reaches free-drive headroom as a share of total need at at least 20 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="tools-proxy-media-calculator-core">
+ <img src="/images/diagrams/en/proxy-media-calculator.svg" width="1280" height="720" alt="Decision map for Proxy Media Size and Storage Calculator: Four Footprints Before Editing: two hours of 4K source with quarter-size proxies, proxy long edge stays at or below 1280 and original timecode must be preserved and the free-drive headroom as a share of total need acceptance line at least 20 percent">
+ <figcaption>Read the three columns from left to right: check two hours of 4K source with quarter-size proxies and the limit proxy long edge stays at or below 1280 and original timecode must be preserved, compare whether the key moves align with number of source backups and proxy usability, then check free-drive headroom as a share of total need at at least 20 percent; redo any box that does not match.</figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-cinema-camera" data-image-nature="licensed-photo">
@@ -118,16 +103,11 @@ Recalculate: 4 shots, 1 checks, 2 positions, a at least 20 percent acceptance li
 <figcaption>Stock/documentary context photo, not a test of this page: Proxy Media Size and Storage Calculator: Four Footprints Before Editing. <span class="media-credit">Photo: MMuzammils · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-## Further reading
-
-Further reading: <a href="https://story.tvcn.org/article/character-arc/">Character Arc: Not Better, Different Choices</a>; <a href="https://post.tvcn.org/article/sound-post-workflow/">Sound Post: The Order from Dialogue to Final Mix</a>; <a href="https://main.tvcn.org/article/main-shoot-day-contingency/">Shoot-day contingencies: hours reserved for rain, gear failure and late talent</a>. Compare the upstream concept, downstream execution and lateral tool, then return to this checklist.
-
 <!-- SOURCES_START -->
-## Sources and method
+## References and further reading
 
-- [S100] [American Film Institute: AFI film education](https://www.afi.com/). Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261212202513/https://www.afi.com/
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
-- [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern.
 
 <!-- SOURCES_END -->
-

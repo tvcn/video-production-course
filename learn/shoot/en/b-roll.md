@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: shoot.production.b-roll
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'B-roll: Give the Sentence a Picture'
 summary: 'Turn a line into time, place, action and objects, then cover each information unit with whole, detail and action frames. Includes a worked example, decisions, fixes, wrap checks, a scene photograph and pickup record.'
@@ -27,7 +27,7 @@ reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/b-roll.svg
 diagram_alt: 'An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks'
-diagram_caption: 'Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving.'
+diagram_caption: 'The diagram lays out B-roll: Give the Sentence a Picture as a working sequence: first, Copy the line and circle time, place, person, action and object; next, Give every information unit one question: does it answer environment, action, time or relationship? If none, demote it to atmosphere or remove it.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -46,13 +46,13 @@ content_type: practical-guide
 ## Diagram
 
 <figure class="article-diagram" data-media-id="b-roll-core">
-  <img src="/images/diagrams/en/b-roll.svg" width="1280" height="720" alt="An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks">
-  <figcaption>Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+ <img src="/images/diagrams/en/b-roll.svg" width="1280" height="720" alt="An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks">
+ <figcaption>The diagram lays out B-roll: Give the Sentence a Picture as a working sequence: first, Copy the line and circle time, place, person, action and object; next, Give every information unit one question: does it answer environment, action, time or relationship? If none, demote it to atmosphere or remove it.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="shot-list-core">
-  <img src="/images/diagrams/en/shot-list.svg" width="1280" height="720" alt="Comparison diagram of four visible B-roll actions and an executable shot list.">
-  <figcaption>Compare the executable columns in <a href="https://shoot.tvcn.org/en/article/shot-list/">Shot List</a>: check whether the line about setting up at five can be split into four visible actions: alarm, cart, steamer and old scale, then count the ten seconds before and after each action here; mood footage alone does not prove the line.</figcaption>
+ <img src="/images/diagrams/en/shot-list.svg" width="1280" height="720" alt="Comparison diagram of four visible B-roll actions and an executable shot list.">
+ <figcaption>Compare the executable columns in <a href="https://learn.tvcn.org/en/article/shot-list/">Shot List</a>: check whether the line about setting up at five can be split into four visible actions: alarm, cart, steamer and old scale, then count the ten seconds before and after each action here; mood footage alone does not prove the line.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -118,15 +118,15 @@ Room tone maintains spatial continuity but must not fabricate a place or time. R
 ## Scene note: registered licensed photograph
 
 <figure class="article-photo" data-media-id="red-carpet-photographer">
-  <img src="../../../assets/media/photos/red-carpet-photographer.jpg" alt="A photographer raises a camera at the edge of a red-carpet event">
-  <figcaption>This registered licensed photograph only illustrates the scene of a photographer working at the edge of an event. It is not a test image for this page and does not prove the shot count, duration or steps here. The builder adds creator and licence information automatically.</figcaption>
+ <img src="../../../assets/media/photos/red-carpet-photographer.jpg" alt="A photographer raises a camera at the edge of a red-carpet event">
+ <figcaption>This registered licensed photograph only illustrates the scene of a photographer working at the edge of an event. It is not a test image for this page and does not prove the shot count, duration or steps here. The builder adds creator and licence information automatically.</figcaption>
 </figure>
 
 The photograph shows a working scene, not a B-roll acceptance sample. Do not describe its equipment, people, location or actions as results tested on this page.
 
 ## Worked example
 
-Conditions: this is a process calculation example, not a client project, testimony or field test. Assume a line: "I set up at five, steam the first batch, then weigh with the old scale." One accessible stall has a cart, alarm clock, steamer and old scale, and person and location permissions are in place. Main footage is 16:9 at 25fps; B-roll uses the same specification. Available time is 35 minutes.
+Set-up: this is a process calculation example, not a client project, testimony or field test. Assume a line: "I set up at five, steam the first batch, then weigh with the old scale." One accessible stall has a cart, alarm clock, steamer and old scale, and person and location permissions are in place. Main footage is 16:9 at 25fps; B-roll uses the same specification. Available time is 35 minutes.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -143,10 +143,7 @@ For the alarm unit, capture the clock in the stall as the whole, the 05:00 displ
 
 A steam shot looks beautiful but reveals no relationship between person and steamer and cannot establish the order in "steam the first batch." It may work as brief atmosphere, not process evidence. Add a complete action in which the person lifts the lid, steam appears and the hand leaves, with handles on both sides.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 16, 9, 2, 35, 1, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -204,10 +201,6 @@ List only three lines per main location: space, action and environmental change.
 - B-roll can provide visual correspondence but cannot alone prove time, causality or quantity. Fact-checking still requires reliable sources and complete records.
 - Final acceptance uses main-camera specifications, target frame, action readability, sound quality and permission scope. This page does not replace legal, safety or specialist sound judgement.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp" alt="Licensed stock context photo related to B-roll: Give the Sentence a Picture (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: B-roll: Give the Sentence a Picture. <span class="media-credit">Photo: ŠJů · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -218,17 +211,11 @@ List only three lines per main location: space, action and environmental change.
 <figcaption>Stock/documentary context photo, not a test of this page: B-roll: Give the Sentence a Picture. <span class="media-credit">Photo: U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Edit Rhythm](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Shot List](https://shoot.tvcn.org/en/article/shot-list/) sideways.
-
-## Sources / Experience note
-
-No client-project count, number of shoots or amount of tested footage is claimed. Shot counts and timing are calculation examples. Sources support equipment and recording-specification context only; equipment specifications are not evidence of B-roll effectiveness.
+## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and production terminology; it is not a B-roll checklist tutorial and does not verify the time budget here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for keeping main footage and B-roll consistent; it is not an independent footage test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to frame, frame-rate and file handoff; it does not prove that a shot supports the main line. · No public snapshot (checked 2026-12-16)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to frame, frame-rate and file handoff; it does not prove that a shot supports the main line.
 
 <!-- SOURCES_END -->
-

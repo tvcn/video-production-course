@@ -5,10 +5,10 @@ type: tool
 lang: en
 route_role: core
 translation_key: tools.capability.speedbooster
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Speed Booster: Wider Angle, Faster Aperture'
 summary: 'A speed booster squeezes a full-frame lens onto a smaller sensor: wider
-  view, about one stop faster, softer edges.'
+ view, about one stop faster, softer edges.'
 slug: speedbooster
 aliases:
 - speedbooster
@@ -17,9 +17,7 @@ canonical_path: /en/article/speedbooster/
 status: published
 diagram: /images/diagrams/en/speedbooster.svg
 diagram_alt: 'Structure diagram for Speed Booster: Wider Angle, Faster Aperture.'
-diagram_caption: Watch "Same position and lens, shoot with and without" and "Compare
-  angle, exposure, and corner sharpness."; judge whether the spec maps to one concrete
-  shooting problem.
+diagram_caption: 'Read this Speed Booster: Wider Angle, Faster Aperture diagram from start to finish: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -38,45 +36,32 @@ content_type: practical-guide
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="speedbooster-core">
-  <img src="/images/diagrams/en/speedbooster.svg" alt="Structure diagram for Speed Booster: Wider Angle, Faster Aperture.">
-  <figcaption>Watch "Same position and lens, shoot with and without" and "Compare angle, exposure, and corner sharpness."; judge whether the spec maps to one concrete shooting problem.</figcaption>
+ <img src="/images/diagrams/en/speedbooster.svg" alt="Structure diagram for Speed Booster: Wider Angle, Faster Aperture.">
+ <figcaption>Read this Speed Booster: Wider Angle, Faster Aperture diagram from start to finish: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="buy-lens-first-core">
-  <img src="/images/diagrams/en/buy-lens-first.svg" width="1280" height="720" alt="Comparison diagram of Speed Booster: Wider Angle, Faster Aperture and Buy the Lens First: Focal Length, Aperture, Breathing.">
-  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a>: see how focal length, aperture and breathing trade off, then verify here that after adding the speed booster the edges hold and the aperture really gains about one stop; counting the multiplier alone is not enough.</figcaption>
+ <img src="/images/diagrams/en/buy-lens-first.svg" width="1280" height="720" alt="Comparison diagram of Speed Booster: Wider Angle, Faster Aperture and Buy the Lens First: Focal Length, Aperture, Breathing.">
+ <figcaption>Compare <a href="https://learn.tvcn.org/en/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a>: see how focal length, aperture and breathing trade off, then verify here that after adding the speed booster the edges hold and the aperture really gains about one stop; counting the multiplier alone is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: with the same position, lens and in-camera settings, shoot once with and once without the booster; compare angle, light gain and corner sharpness separately, then decide whether the adapter is worth using.
+<p><strong>a booster's gain (wider view, about one stop) and its cost (soft edges, vignetting, focus compatibility) must be judged apart. Paired with a fast lens wide open, the edge cost is most visible; if corners soften, stop down rather than forcing wide open. If what you actually need is native autofocus, stabilization or low weight, buy a lens for the correct mount instead.</strong></p>
+<p>with the same position, lens and in-camera settings, shoot once with and once without the booster; compare angle, light gain and corner sharpness separately, then decide whether the adapter is worth using.</p>
 
-Conclusion: a booster's gain (wider view, about one stop) and its cost (soft edges, vignetting, focus compatibility) must be judged apart. Paired with a fast lens wide open, the edge cost is most visible; if corners soften, stop down rather than forcing wide open. If what you actually need is native autofocus, stabilization or low weight, buy a lens for the correct mount instead.
+## Scope and limits
 
-## Conditions
+<ul><li>The wrong ratio vignettes; a booster is not a universal adapter</li><li>Some wide lenses protrude and simply will not fit</li><li>Do not trust specs alone; compatibility varies by firmware</li><li>This page does not cover model pricing, mount compatibility or unit-level QC</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| The full-frame lens covers the smaller sensor at the right ratio | Image circle versus adapter ratio | The wrong ratio vignettes; a booster is not a universal adapter |
-| The lens rear does not touch the booster element | Check rear clearance before mounting | Some wide lenses protrude and simply will not fit |
-| Autofocus and stabilization work in a real test | Shoot after mounting and check AF speed and stabilization | Do not trust specs alone; compatibility varies by firmware |
-| Source boundary | Experience note at the end | This page does not cover model pricing, mount compatibility or unit-level QC |
+## How to do it
 
-## Do this
-
-One same-position comparison, measuring gain and cost separately.
-
-1. Fix camera position, focal length and in-camera settings; shoot without the booster.
-2. Mount the booster without moving position or settings; shoot again.
-3. Compare angle: how much wider is the framing?
-4. Compare light: use a histogram or waveform to confirm the gain is close to one stop, not "it looks brighter."
-5. Compare corner sharpness: zoom in on the corners for softening or vignetting; if soft, stop down one stop and shoot a comparison.
+<ol><li>Fix camera position, focal length and in-camera settings; shoot without the booster.</li><li>Mount the booster without moving position or settings; shoot again.</li><li>Compare angle: how much wider is the framing?</li><li>Compare light: use a histogram or waveform to confirm the gain is close to one stop, not "it looks brighter."</li><li>Compare corner sharpness: zoom in on the corners for softening or vignetting; if soft, stop down one stop and shoot a comparison.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement. 1 full-frame prime and 1 smaller-sensor body, shot from the same position with and without the booster, with camera settings unchanged.
+Set-up: a TVCN-authored composite drill, not a client case or lab measurement. 1 full-frame prime and 1 smaller-sensor body, shot from the same position with and without the booster, with camera settings unchanged.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -86,21 +71,8 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 | 4 | Zoom into 4 corners for sharpness and vignetting | 1 corner with softening or vignetting can be pointed out |
 | 5 | If edges are soft, stop down 1 stop and shoot 1 more frame | 2 frames before and after the stop-down decide which to use |
 
-Failure contrast: if the histogram barely moves in step 3 but the take is called one stop faster, exposure was judged by eye. Return to the histogram and measure the real gain; do not write "looks brighter" into acceptance.
+What goes wrong: if the histogram barely moves in step 3 but the take is called one stop faster, exposure was judged by eye. Return to the histogram and measure the real gain; do not write "looks brighter" into acceptance.
 Final decision: use the booster for angle and light when 4 corners and focus compatibility hold; if the edge cost is too high, stop down 1 stop or fit a native lens.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| You want a wider angle and more light | Mount the booster, compare angle and exposure at the same position | Use a shorter native wide lens | Histogram confirms the light gain is near the stated stop |
-| Corners soften, vignetting shows | Stop down one stop and compare | Use a lens with better coverage, or no adapter | Zoom into corners; soft and firm are distinguishable |
-| Autofocus slows or fails | Test AF speed; if unacceptable, switch to a native lens | Use manual focus and give up stabilization expectations | AF tracks the subject in a real take |
-| Lens rear hits the booster element | Stop; check the compatibility list | Use a lens with a recessed rear | Check clearance before mounting; do not force it |
-| You need light weight and reliable IBIS | Buy a native lens for the mount | Use the adapter only with specific lenses | Weight and focus behavior meet the need |
 
 ## Failure and fix
 
@@ -122,11 +94,7 @@ A booster's value is reusing full-frame lenses on a smaller body, saving the cos
 
 ## Check
 
-- [ ] One frame each with and without the booster, same position, lens and settings
-- [ ] Wider angle and light gain quantified, not judged by eye
-- [ ] Corner sharpness and vignetting inspected zoomed in
-- [ ] If soft, a before/after at a stopped-down aperture
-- [ ] Autofocus and stabilization confirmed in a real test
+<ul><li>One frame each with and without the booster, same position, lens and settings</li><li>Wider angle and light gain quantified, not judged by eye</li><li>Corner sharpness and vignetting inspected zoomed in</li><li>If soft, a before/after at a stopped-down aperture</li><li>Autofocus and stabilization confirmed in a real test</li></ul>
 
 ## Reusable output
 
@@ -141,17 +109,7 @@ The template has a condition sheet, a with/without comparison log, failure attri
 - Ratio, stop gain and edge behavior change with body, lens and aperture; this page offers a measurement method.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of "Speed Booster: Wider Angle, Faster Aperture"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
-
-<!-- INTENT_SCOPE -->
-
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Speed Booster: Wider Angle, Faster Aperture checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+> Intent split: this page covers the practical details of "Speed Booster: Wider Angle, Faster Aperture"; start with <a href="https://learn.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <figure class="article-photo" data-media-id="photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-400.webp 640w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-800.webp" alt="Licensed stock context photo related to Speed Booster: Wider Angle, Faster Aperture (not a test of this page)" width="1280" height="822" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,11 +117,10 @@ Experience page. An AI-assisted desk review of the page Speed Booster: Wider Ang
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Official entry registered on 2026-12-16. Checks Checks cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261202231613/https://www.sigma-global.com/en/cine-lenses/)
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Reference checked 2026-12-16. Covers cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261202231613/https://www.sigma-global.com/en/cine-lenses/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

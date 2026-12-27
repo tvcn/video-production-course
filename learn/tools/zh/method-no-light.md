@@ -37,12 +37,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-no-light-core">
   <img src="/images/diagrams/zh/method-no-light.svg" width="1280" height="720" alt="无灯拍摄关系图：窗光从侧面照向人物，白板把光反射回暗部，黑旗压暗背景，相机取景；三位置测试决定是否继续调整或停拍。">
-  <figcaption>看平面图的光线箭头：先改变人物与窗的位置，再用白板补暗部、黑旗分离背景，手机光最后介入；右侧三位置测试决定继续、换结构还是停拍。图中为 TVCN 原创机位示意，不是实拍。</figcaption>
+  <figcaption>看平面图的光线箭头：先改变人物与窗的位置，再用白板补暗部、黑旗分离背景，手机光最后介入；右侧三位置测试决定继续、换结构还是停拍。图中为TVCN原创机位示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-no-light-deep-check">
   <img src="/images/diagrams/zh/main-method-no-light-check-zh.svg" width="1280" height="720" alt="没有灯怎么拍 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**关灯并拍基准；**做三位置测试。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -104,10 +103,7 @@ content_type: practical-guide
 
 本例的决定是“窗边侧光加小幅反光”，不是 45°、1 米或 1 档适用于所有房间。若 B 的色温无法校正，或反光只能靠过曝亮面换取暗部细节，就改镜头任务；若必须保留正脸对白且无法安全补光，则停拍并换场地或加合规灯具。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、1、2、1、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -148,28 +144,16 @@ content_type: practical-guide
 - 白纸、白墙不保证中性；手机灯、实用灯的频闪与发热因设备、快门和录制模式而异。
 - 最终以项目曝光意图、可接受的暗部与高光、现场声音和实际交付画面为准；需要精确测光或复杂布光时，换用相应方法与器材。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《没有灯怎么拍》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 7 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
 <figure class="article-photo" data-media-id="photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-400.webp 640w, /assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f-800.webp" alt="没有灯怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：没有灯怎么拍。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

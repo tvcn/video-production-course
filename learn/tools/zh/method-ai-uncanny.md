@@ -46,7 +46,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-ai-uncanny-deep-check">
   <img src="/images/diagrams/zh/main-method-ai-uncanny-check-zh.svg" width="1280" height="720" alt="AI 不自然感诊断 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**正常速度看全片；**脸部分类。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -82,7 +81,7 @@ content_type: practical-guide
 
 ## 完整例子：20 秒门口片段
 
-条件：原创虚构人物“小满”在门口说一句“我回来了”，随后拿起钥匙。片段 20 秒，含生成画面与后期声音；以下时间码和现象均为教学设定。
+设定：原创虚构人物“小满”在门口说一句“我回来了”，随后拿起钥匙。片段 20 秒，含生成画面与后期声音；以下时间码和现象均为教学设定。
 
 | 时间码 | 观察方式 | 可观察现象 | 判断与处理 | 复测结果 |
 |---|---|---|---|---|
@@ -96,10 +95,7 @@ content_type: practical-guide
 
 最终采用修补后的 20 秒版本，但把结论限定为“此片段、此尺寸可用”。若改为面部特写或竖屏裁切，必须重新检查修补边缘与动作范围。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 20、20、00、02.1、00、05.8 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -146,25 +142,17 @@ content_type: practical-guide
 - 静帧、慢放和逐帧只是诊断手段，最终以目标尺寸正常速度与完整声音为准。
 - 修补必须遵守素材许可与人物授权；无法通过复核的关键表演应改用实拍或放弃该镜头。
 
-<!-- INTENT_SCOPE -->
-> 意图分工：本页只诊断生成内容中可观察的脸、手、动作、声音与节奏问题，不负责工具选型或权利放行。先在 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路，再回本页定位片段问题；权利缺口另查权利页。
-<!-- INTENT_SCOPE -->
-
-
+> 意图分工：本页只诊断生成内容中可观察的脸、手、动作、声音与节奏问题，不负责工具选型或权利放行。先在 <a href="https://learn.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路，再回本页定位片段问题；权利缺口另查权利页。
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-13" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-800.webp" alt="AI 不自然感诊断 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 不自然感诊断。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [美国版权局：版权与人工智能](https://www.copyright.gov/ai/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
 <!-- SOURCES_END -->
-

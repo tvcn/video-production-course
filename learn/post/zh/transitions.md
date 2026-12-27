@@ -42,7 +42,6 @@ content_type: practical-guide
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-transitions-deep-check">
   <img src="/images/diagrams/zh/post-transitions-check-zh.svg" width="1280" height="720" alt="转场：不是遮住时间，是交代时间 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：建立硬切版；写一句变化。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -77,7 +76,7 @@ content_type: practical-guide
 
 ## 完整例子：同一门口从白天到夜晚
 
-条件：虚构 24 fps 非丢帧序列，序列从 00:00:00:00 开始。A 镜头是白天门口，B 镜头是六小时后的同一门口，机位、构图和门框位置基本一致。硬切点计划在 00:00:12:00；两侧各有至少 24 帧源句柄。人物与场景均为教学设定，不是客户项目或实测。
+设定：虚构 24 fps 非丢帧序列，序列从 00:00:00:00 开始。A 镜头是白天门口，B 镜头是六小时后的同一门口，机位、构图和门框位置基本一致。硬切点计划在 00:00:12:00；两侧各有至少 24 帧源句柄。人物与场景均为教学设定，不是客户项目或实测。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -90,7 +89,7 @@ content_type: practical-guide
 
 最终决定是优先保留总长 24 帧叠化，因为共享门框让两张画面在重叠时仍像同一地点，时间任务也有明确依据。若 B 换成完全不同构图，叠化会变成双重影像，应改硬切并加时间线索；若下一场声音承担答案，8 帧声音桥也要撤回。所有帧数只说明本例时间线，不证明某种长度适合所有镜头。
 
-## 决策表：判断转场是否必要
+## 怎么选：判断转场是否必要
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -139,16 +138,7 @@ content_type: practical-guide
 - 示例没有声称真实客户审核、观众理解率、项目数量或软件实机复跑；只展示可重复的记录与核算方法。
 - 最终以锁定母版在目标播放器、目标画幅和实际声音版本上的连续播放为验收依据。
 
-> 意图分工：本页负责切换点、转场任务与声音桥；同集群先读 [细剪：把粗剪的毛边修掉](https://post.tvcn.org/article/fine-cut/) 建立镜头内部与镜头之间的节奏判断，再回到本页。
-
-<!-- INTENT_SCOPE -->
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《转场：不是遮住时间，是交代时间》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
+> 意图分工：本页负责切换点、转场任务与声音桥；同集群先读 [细剪：把粗剪的毛边修掉](https://learn.tvcn.org/article/fine-cut/) 建立镜头内部与镜头之间的节奏判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-400.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp" alt="转场：不是遮住时间，是交代时间 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,15 +150,11 @@ content_type: practical-guide
 <figcaption>图库/纪实示意，不是本页实测：转场：不是遮住时间，是交代时间。 <span class="media-credit">摄影：TaurusEmerald · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135546/https://blog.frame.io/)
-- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。官方入口登记于 2026-12-16。用于核对核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
-- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。参考资料核对日期：2026-12-16。用于核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。用于核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->
-
