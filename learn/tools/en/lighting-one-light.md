@@ -16,7 +16,7 @@ canonical_path: /en/article/lighting-one-light/
 status: published
 diagram: /images/diagrams/en/lighting-one-light.svg
 diagram_alt: 'Structure diagram for One-Light Portrait: Direction First.'
-diagram_caption: 'Read this One-Light Portrait: Direction First diagram from start to finish: Place the light at 45 degrees, one meter from the face; after that, Shoot one frame and watch the nose shadow.'
+diagram_caption: 'Diagram at a glance — One-Light Portrait: Direction First: Place the light at 45 degrees, one meter from the face; after that, Shoot one frame and watch the nose shadow.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,12 +36,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="lighting-one-light-core">
  <img src="/images/diagrams/en/lighting-one-light.svg" alt="Structure diagram for One-Light Portrait: Direction First.">
- <figcaption>Read this One-Light Portrait: Direction First diagram from start to finish: Place the light at 45 degrees, one meter from the face; after that, Shoot one frame and watch the nose shadow.</figcaption>
+ <figcaption>Diagram at a glance — One-Light Portrait: Direction First: Place the light at 45 degrees, one meter from the face; after that, Shoot one frame and watch the nose shadow.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Set direction first: 45 degrees, side, or backlight; then softness and intensity.</strong></p>
 
 ## One lamp sets direction; bounce fills
@@ -80,6 +79,6 @@ content_type: practical-guide
 | Check 3 | Softbox size is chosen after direction is confirmed. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "One-Light Portrait: Direction First" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “One-Light Portrait: Direction First” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

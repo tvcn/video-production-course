@@ -17,7 +17,7 @@ canonical_path: /en/article/speedbooster/
 status: published
 diagram: /images/diagrams/en/speedbooster.svg
 diagram_alt: 'Structure diagram for Speed Booster: Wider Angle, Faster Aperture.'
-diagram_caption: 'Read this Speed Booster: Wider Angle, Faster Aperture diagram from start to finish: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.'
+diagram_caption: 'How Speed Booster: Wider Angle, Faster Aperture works, step by step: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,7 +37,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="speedbooster-core">
  <img src="/images/diagrams/en/speedbooster.svg" alt="Structure diagram for Speed Booster: Wider Angle, Faster Aperture.">
- <figcaption>Read this Speed Booster: Wider Angle, Faster Aperture diagram from start to finish: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.</figcaption>
+ <figcaption>How Speed Booster: Wider Angle, Faster Aperture works, step by step: Fix camera position, focal length and in-camera settings; shoot without the booster; after that, Mount the booster without moving position or settings; shoot again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="buy-lens-first-core">
@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a booster's gain (wider view, about one stop) and its cost (soft edges, vignetting, focus compatibility) must be judged apart. Paired with a fast lens wide open, the edge cost is most visible; if corners soften, stop down rather than forcing wide open. If what you actually need is native autofocus, stabilization or low weight, buy a lens for the correct mount instead.</strong></p>
 <p>with the same position, lens and in-camera settings, shoot once with and once without the booster; compare angle, light gain and corner sharpness separately, then decide whether the adapter is worth using.</p>
 

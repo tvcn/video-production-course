@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/shoot-scene-space-check-en.svg" width="1280" height="720" alt="Scene-Space Record: Measure People, Furniture, Entrances and three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 Use coordinates before decoration: where the person stands, what area furniture occupies, where the entrance is, who looks at whom and where the camera sits. Props explain a person; positional relationships make the action readable. Neither replaces the other.
 
 Apply "three messages, five coordinates, two paths": give each shot at most three priority messages; locate the person, key furniture, entrance, eyeline endpoint and camera; preserve separate performer and equipment routes. After layout, walk from the entrance and from the actual camera, then verify in the delivery frame. A floor plan alone cannot declare the space finished.

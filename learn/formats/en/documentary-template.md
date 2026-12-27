@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-documentary-template-check-en.svg" width="1280" height="720" alt="Documentary Template: One Person, One Thing, One Change three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>One person, one concrete task, one visible change. Do not start with an era.</strong></p>
 <p>This page only covers "Documentary Template: One Person, One Thing, One Change"</p>
 

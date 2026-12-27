@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-brand-film-template-check-en.svg" width="1280" height="720" alt="Brand Film Template: Stance, Evidence, Landing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>Stance, evidence, landing. The stance must be arguable and the evidence concrete.</strong></p>
 <p>This page only covers "Brand Film Template: Stance, Evidence, Landing"; use the matching page when the problem belongs elsewhere</p>
 

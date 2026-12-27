@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-platform-reject-check-en.svg" width="1280" height="720" alt="The Platform Rejected It three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 Freeze the evidence, classify the issue, then change the file. Technical issues concern encoding, ratio, duration and file integrity; copyright concerns licence scope, asset provenance and third-party rights; community rules require the current terms for the account region and content type; content issues need a specific frame, caption, sound passage or claim. Create traceable new versions and keep every new receipt. This improves verifiability, not the promise of approval.
 
 ## When to use it

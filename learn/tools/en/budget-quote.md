@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately.</strong></p>
 
 ## Steps to run
@@ -71,7 +70,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: Four stop-shoot lines are written
+Use the page's object for one clean pass first: Four stop-shoot lines are written
 
 Check the figures: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as contingency, and specify 2 rounds of rough cut plus 1 round of fine cut and 1 round of subtitles.
 

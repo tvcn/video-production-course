@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/3d-pipeline.svg
 diagram_alt: "A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery."
-diagram_caption: 'Read this The 3D Pipeline: Blockout to Render diagram from start to finish: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.'
+diagram_caption: 'Diagram at a glance — The 3D Pipeline: Blockout to Render: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,7 +43,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="3d-pipeline-core">
  <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery.">
- <figcaption>Read this The 3D Pipeline: Blockout to Render diagram from start to finish: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.</figcaption>
+ <figcaption>Diagram at a glance — The 3D Pipeline: Blockout to Render: Copy the shot into a new version directory and keep the original read-only; after that, Record application, patch, renderer, operating system, frame rate, frame range, resolution, colour management and output preset.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 The task is to move one 3D shot from a timing and composition draft to reproducible final output while leaving the next artist the current version, dependencies and unresolved issues. Lock software, shot specifications and output conditions first. Then pass five gates: blockout, layout, assets and rigging, animation, and lighting and render. Each gate accepts an explicit handoff, not a general sense that the shot looks close.
 
 Judge timing and composition before assets and motion, then lighting and image quality. A failure returns to the earliest affected gate, changes one variable and retests the affected range. Delivery is not an isolated movie file: it combines the shot file or cache, dependency list, render record, fix record and acceptance result.

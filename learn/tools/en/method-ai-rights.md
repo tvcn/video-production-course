@@ -49,8 +49,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-ai-rights-check-en.svg" width="1280" height="720" alt="AI Asset and Commercial-Rights Checks three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 Separate "can be generated" from "can be used as agreed". Check who owns the inputs, whether likeness and voice permissions cover generation, save generation and training terms, confirm the account plan and commercial scope, then verify distribution regions, platforms and disclosure. Pause delivery when evidence is missing. This page is a work checklist, not legal advice, and it does not guarantee a correct interpretation of any terms.
 
 ## When to use it

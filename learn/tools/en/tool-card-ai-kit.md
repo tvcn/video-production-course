@@ -43,8 +43,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-tool-card-ai-kit-check-en.svg" width="1280" height="720" alt="AI Workflow Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible.</strong></p>
 
 ## Steps to run
@@ -92,6 +91,6 @@ content_type: practical-guide
 <ul><li>The same character across three angles keeps face, hair, wardrobe and light direction.</li><li>A continuous five-second move shows no warping, flicker or limb fusion.</li><li>Output files, model version, prompts and rights sources are all findable in the project record.</li><li>Script and references exist before the first generation.</li><li>Generation, upscale, and comp each carry a rollback version.</li><li>The delivered version has an AI label and a traceable version chain.</li></ul>
 
 <!-- SOURCES_START -->
-Experience note: "AI Workflow Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “AI Workflow Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

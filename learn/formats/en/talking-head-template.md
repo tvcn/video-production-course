@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-talking-head-template-check-en.svg" width="1280" height="720" alt="Talking Head Template: One Claim, Three Proofs, One Action three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What this format needs
 <p><strong>One claim, three proofs, one action; every proof must be visible on camera.</strong></p>
 <p>This page only covers "Talking Head Template: One Claim, Three Proofs, One Action"</p>
 

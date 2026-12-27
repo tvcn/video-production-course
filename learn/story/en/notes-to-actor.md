@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-notes-to-actor-check-en.svg" width="1280" height="720" alt="Notes to Actors: One Executable Sentence three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The scene answer
 <p><strong>One executable sentence is enough for an actor; three suggestions add up to none.</strong></p>
 <p>For "Notes to Actors: One Executable Sentence", check three directions first</p>
 
@@ -72,7 +71,7 @@ Do not give three notes at once; the actor can execute one
 
 ## Worked example
 
-Reproduce once with this page's object: Write the next take as one change: walk half a beat slower
+Make one pass using the same object the page works with: Write the next take as one change: walk half a beat slower
 
 Check the figures: give 1 note for the next take, walk half a beat slower, run 30 seconds, and spend 5 minutes reviewing only that change.
 

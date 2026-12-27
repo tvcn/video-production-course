@@ -19,7 +19,7 @@ stage: shoot
 format: guide
 diagram: /images/diagrams/en/cr-shoot-two-person-interview-2cam-en.svg
 diagram_alt: "Four-step check diagram for Two-person interview with two cameras: staging without crossing the line"
-diagram_caption: 'Read this Two-person interview with two cameras: staging without crossing the line diagram from start to finish: Set seats: angle the two chairs about 30 degrees toward each other and slightly to camera, not parallel facing the lens, avoiding permanent profiles; after that, Place cameras: main camera front-centre for an over-shoulder pair, second 30-45 degrees to its right for speaker close-ups.'
+diagram_caption: 'Two-person interview with two cameras: staging without crossing the line, shown as a working diagram: Set seats: angle the two chairs about 30 degrees toward each other and slightly to camera, not parallel facing the lens, avoiding permanent profiles; after that, Place cameras: main camera front-centre for an over-shoulder pair, second 30-45 degrees to its right for speaker close-ups.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="shoot-two-person-interview-2cam-core">
  <img src="/images/diagrams/en/cr-shoot-two-person-interview-2cam-en.svg" width="1280" height="720" alt="Four-step check diagram for Two-person interview with two cameras: staging without crossing the line">
- <figcaption>Read this Two-person interview with two cameras: staging without crossing the line diagram from start to finish: Set seats: angle the two chairs about 30 degrees toward each other and slightly to camera, not parallel facing the lens, avoiding permanent profiles; after that, Place cameras: main camera front-centre for an over-shoulder pair, second 30-45 degrees to its right for speaker close-ups.</figcaption>
+ <figcaption>Two-person interview with two cameras: staging without crossing the line, shown as a working diagram: Set seats: angle the two chairs about 30 degrees toward each other and slightly to camera, not parallel facing the lens, avoiding permanent profiles; after that, Place cameras: main camera front-centre for an over-shoulder pair, second 30-45 degrees to its right for speaker close-ups.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-shoot-two-person-interview-2cam-deep-check">
  <img src="/images/diagrams/en/shoot-shoot-two-person-interview-2cam-check-en.svg" width="1280" height="720" alt="Two-person interview with two cameras: staging without cross three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>Two cameras cover a two-person interview: one for the relationship, one for the speaker, seats angled about 30 degrees and both cameras on the same side of the line.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Two-person interview with two cameras: staging without crossing the line” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30-degree seats, two lavs plus one shotgun, two cameras on one side. Rec
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Two-person interview with two cameras: staging without crossing the line" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Two-person interview with two cameras: staging without crossing the line” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

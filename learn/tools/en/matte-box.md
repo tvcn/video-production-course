@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>block first, insert filters second. Test for leaks by shooting black velvet in backlight and looking for any bright edge that does not belong in the frame. Test for vignetting at the widest focal length with the filter rotated a full turn, looking for clipped corners. The rig is ready only when both tests pass on their own — if one fails, fix that one first, rather than hiding it with a darker grade or a different filter.</strong></p>
 <p>with one piece of black velvet and one filter rotation, check separately whether the box leaks and whether the filter stage clips the corners, then decide if this rig is ready for the shoot.</p>
 
@@ -109,6 +108,6 @@ The template carries a condition sheet, logs for both tests, failure attribution
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Matte Box: Filters and Stray Light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Matte Box: Filters and Stray Light” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

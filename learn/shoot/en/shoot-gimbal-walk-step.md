@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-gimbal-walk-step-check-en.svg" width="1280" height="720" alt="Gimbal walking: three footwork habits and two hand controls three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Steady gimbal walking relies on three points: toe-first steps with soft knees, a 20% shorter stride and a half-beat pause every three steps, with two hands at different heights controlling tilt and pan.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Gimbal walking: three footwork habits and two hand controls for steady shots” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: ten-second shot, stride shortened 20%, pause half a beat every three ste
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Gimbal walking: three footwork habits and two hand controls for steady shots" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Gimbal walking: three footwork habits and two hand controls for steady shots” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

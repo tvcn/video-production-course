@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>shutter from 1/50 to 1/100 removes one stop of light and ISO 100 to 200 adds one stop back; brightness holds, at the cost of slightly more noise.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: baseline 1/50, ISO 100, aperture fixed. Recalc: shutter 1/50 to 1/100 is
 
 ## Failure and fix
 
-The failures below cover the most common ways Exposure swaps goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Exposure swaps goes wrong; each symptom for “Exposure swaps: doubling ISO equals one stop of shutter” names its cause and the check that proves the fix.
 - Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO.
 - Symptom: Noise too heavy; Cause: ISO raised 2 stops; Fix: Add one lamp or drop shutter 1 stop instead.
 - Symptom: Histogram unreliable; Cause: Auto exposure active; Fix: Switch to manual exposure and relock before comparing.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Exposure swaps goes wrong; each sy
 <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a>
 
 <!-- SOURCES_START -->
-Experience note: "Exposure swaps: doubling ISO equals one stop of shutter" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Exposure swaps: doubling ISO equals one stop of shutter” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

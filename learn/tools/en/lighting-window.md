@@ -17,7 +17,7 @@ canonical_path: /en/article/lighting-window/
 status: published
 diagram: /images/diagrams/en/lighting-window.svg
 diagram_alt: 'Structure diagram for Window Light Fill: Reflector Placement.'
-diagram_caption: 'Read this Window Light Fill: Reflector Placement diagram from start to finish: Place the reflector on the shadow side, one meter from the face; after that, Angle it at 45 degrees.'
+diagram_caption: 'Diagram at a glance — Window Light Fill: Reflector Placement: Place the reflector on the shadow side, one meter from the face; after that, Angle it at 45 degrees.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,15 +36,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="lighting-window-core">
  <img src="/images/diagrams/en/lighting-window.svg" alt="Structure diagram for Window Light Fill: Reflector Placement.">
- <figcaption>Read this Window Light Fill: Reflector Placement diagram from start to finish: Place the reflector on the shadow side, one meter from the face; after that, Angle it at 45 degrees.</figcaption>
+ <figcaption>Diagram at a glance — Window Light Fill: Reflector Placement: Place the reflector on the shadow side, one meter from the face; after that, Angle it at 45 degrees.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-lighting-window-deep-check">
  <img src="/images/diagrams/en/tools-lighting-window-check-en.svg" width="1280" height="720" alt="Window Light Fill: Reflector Placement three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Place the reflector on the shadow side, not by the window; it fills shadow, not adds light.</strong></p>
 
 ## Window light changes with time and direction
@@ -82,6 +81,6 @@ content_type: practical-guide
 | Check 3 | Before-and-after shows more shadow detail. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Window Light Fill: Reflector Placement" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Window Light Fill: Reflector Placement” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

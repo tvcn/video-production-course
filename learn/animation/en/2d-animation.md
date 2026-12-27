@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 The task is to make an action that another person can understand without sound, while leaving a reusable record of poses, frame numbers and layers. Start with five key poses: beginning, anticipation, turn, follow-through and end. Add breakdowns to control acceleration and deceleration, then add inbetweens only after the keys work. A loop is not a copied section of animation; its last frame must return to the first with continuous velocity, balance and deformation.
 
 Use two gates in order. First, decide whether the key poses explain the action without sound. Only a pass earns breakdowns and inbetweens. If the action is unclear, change the keys instead of hiding the problem with more drawings. Deliver the action test, frame chart, loop-seam check and fix record together.

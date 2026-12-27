@@ -17,7 +17,7 @@ canonical_path: /en/article/timecode/
 status: published
 diagram: /images/diagrams/en/timecode.svg
 diagram_alt: 'Structure diagram for Timecode: Sync Without Guessing.'
-diagram_caption: 'Read this Timecode: Sync Without Guessing diagram from start to finish: Choose one master camera and jam the others before the first take; log the jam time; after that, Film a clap or hand clap with timecode on every camera as a backup alignment point if timecode fails.'
+diagram_caption: 'One-page diagram: Timecode: Sync Without Guessing — Choose one master camera and jam the others before the first take; log the jam time; after that, Film a clap or hand clap with timecode on every camera as a backup alignment point if timecode fails.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,7 +37,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="timecode-core">
  <img src="/images/diagrams/en/timecode.svg" alt="Structure diagram for Timecode: Sync Without Guessing.">
- <figcaption>Read this Timecode: Sync Without Guessing diagram from start to finish: Choose one master camera and jam the others before the first take; log the jam time; after that, Film a clap or hand clap with timecode on every camera as a backup alignment point if timecode fails.</figcaption>
+ <figcaption>One-page diagram: Timecode: Sync Without Guessing — Choose one master camera and jam the others before the first take; log the jam time; after that, Film a clap or hand clap with timecode on every camera as a backup alignment point if timecode fails.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>timecode is not "set once." Jam before the first take, film a clap on every camera as backup, and compare head and tail timecode before wrap; battery changes and sleep can drift. Put all cameras on one timeline, pick a random action, and a frame offset of one frame or less is the pass mark; beyond that, align by clap, not by forcing timecode.</strong></p>
 <p>with one jam before the shoot, one mid-shoot re-check, and one comparison at wrap, measure how much this multicamera rig drifts over a day, then decide whether post can sync straight on timecode.</p>
 

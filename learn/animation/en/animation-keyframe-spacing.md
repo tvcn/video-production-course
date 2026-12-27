@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-keyframe-spacing-check-en.svg" width="1280" height="720" alt="Keyframe spacing: three spacings that change the speed of on three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The key animation decision
 <p><strong>Three keyframe spacings: even equals linear, tight in the middle eases in and out, open in the middle accelerates; draw eight frames of one action three times to compare.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Keyframe spacing: three spacings that change the speed of one action”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one action, eight drawings, first and last fixed, six in-betweens. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Keyframe spacing: three spacings that change the speed of one action" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Keyframe spacing: three spacings that change the speed of one action” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

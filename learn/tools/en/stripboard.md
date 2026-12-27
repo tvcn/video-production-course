@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/stripboard.svg
 diagram_alt: "Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals."
-diagram_caption: 'Read this Stripboard: group scenes and define daily completion diagram from start to finish: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.'
+diagram_caption: 'How Stripboard: group scenes and define daily completion works, step by step: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="stripboard-core">
  <img src="/images/diagrams/en/stripboard.svg" width="1280" height="720" alt="Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals.">
- <figcaption>Read this Stripboard: group scenes and define daily completion diagram from start to finish: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.</figcaption>
+ <figcaption>How Stripboard: group scenes and define daily completion works, step by step: **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time; after that, **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-stripboard-deep-check">
  <img src="/images/diagrams/en/tools-stripboard-check-en.svg" width="1280" height="720" alt="Stripboard: group scenes and define daily completion three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 The task is to convert narrative order into shootable order. The answer: make one strip per scene with location, day/night, cast, pages, equipment and estimated shot time, then group around location, availability, light and transition constraints. Every day needs an opening, a must-get ending and observable completion signals so an overrun has a defined cut, not a collective wait.
 
 This page suits writers, producers, directors and camera/lighting leads. It assumes a stable scene breakdown and basic shot list. Complex action, children, effects and hazardous work require more detailed professional scheduling.

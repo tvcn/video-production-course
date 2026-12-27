@@ -17,7 +17,7 @@ canonical_path: /en/article/title-design/
 status: published
 diagram: /images/diagrams/en/title-design.svg
 diagram_alt: 'Structure diagram for Title Design: Readable Before Cool.'
-diagram_caption: 'Read this Title Design: Readable Before Cool diagram from start to finish: Keep two or three characters per line and measure the longest line at phone width; after that, Start with white type on black; add font, texture, and motion only after it reads.'
+diagram_caption: 'How Title Design: Readable Before Cool works, step by step: Keep two or three characters per line and measure the longest line at phone width; after that, Start with white type on black; add font, texture, and motion only after it reads.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="title-design-core">
  <img src="/images/diagrams/en/title-design.svg" alt="Structure diagram for Title Design: Readable Before Cool.">
- <figcaption>Read this Title Design: Readable Before Cool diagram from start to finish: Keep two or three characters per line and measure the longest line at phone width; after that, Start with white type on black; add font, texture, and motion only after it reads.</figcaption>
+ <figcaption>How Title Design: Readable Before Cool works, step by step: Keep two or three characters per line and measure the longest line at phone width; after that, Start with white type on black; add font, texture, and motion only after it reads.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-title-design-deep-check">
  <img src="/images/diagrams/en/post-title-design-check-en.svg" width="1280" height="720" alt="Title Design: Readable Before Cool three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Title design must be readable before it is cool; if the name is missed, the style is wasted.</strong></p>
 
 ## A title explains first, then attracts

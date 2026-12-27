@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>rewrite subtext in three steps, name what the character really wants, choose one action that contradicts the line and leave one visible reaction; change one line per step instead of all at once.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3 subtext lines, one action each, one read-aloud. Recalc: 3 lines x one 
 
 ## Failure and fix
 
-The failures below are the ones that most often break Turning subtext into action; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Turning subtext into action; each failure names what went wrong in “Turning subtext into action: 3 rewrite steps” and how to prove it is fixed.
 - Symptom: Action is abstract; Cause: It says he is conflicted; Fix: Replace with a visible action such as repeatedly touching a pocket.
 - Symptom: Subtext becomes explanation; Cause: The character states the feeling; Fix: Turn the line into an action or pause.
 - Symptom: Too many actions; Cause: Three lines accumulate 8 actions; Fix: Keep one main action per line.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Turning subtext into actio
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Turning subtext into action: 3 rewrite steps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Turning subtext into action: 3 rewrite steps” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

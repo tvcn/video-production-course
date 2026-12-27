@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-multicam-sync-sample-check-en.svg" width="1280" height="720" alt="Multicam sync: three steps to align four clips with one clap three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Three multicam sync steps: unify frame rate and sample rate, align audio at the clap frame and spot-check 30 seconds for error within one frame across four feeds.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Multicam sync: three steps to align four clips with one clap” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: four cameras, 25fps, 48kHz, 20-minute event. Recalc: at 25fps one frame 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Multicam sync: three steps to align four clips with one clap" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Multicam sync: three steps to align four clips with one clap” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

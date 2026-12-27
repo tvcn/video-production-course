@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-podcast-video-clip-check-en.svg" width="1280" height="720" alt="Podcast video clips: cutting a 90-second highlight from thre three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A 90-second podcast clip serves one claim with four usable passages, 90 seconds total and at most nine camera cuts.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Podcast video clips: cutting a 90-second highlight from three cameras”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60-minute source, 90-second clip, four passages totaling 78 seconds, a 6
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Podcast video clips: cutting a 90-second highlight from three cameras" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Podcast video clips: cutting a 90-second highlight from three cameras” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

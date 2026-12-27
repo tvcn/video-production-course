@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-wedding-ceremony-3cam-check-en.svg" width="1280" height="720" alt="Wedding ceremony three-camera plan: covering ten minutes wit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Three wedding cameras: A holds the front throughout, B covers side close-ups of rings and vows, C roams for reactions, all in position two minutes before three key moments.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Wedding ceremony three-camera plan: covering ten minutes without missing key moments” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: ten-minute ceremony, 600 seconds, three cameras, three key moments. Reca
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Wedding ceremony three-camera plan: covering ten minutes without missing key moments" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Wedding ceremony three-camera plan: covering ten minutes without missing key moments” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

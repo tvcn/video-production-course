@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.</strong></p>
 
 ## Fine cut trims edges, not structure

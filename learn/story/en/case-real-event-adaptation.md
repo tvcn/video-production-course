@@ -90,7 +90,7 @@ Set-up: a 15-minute adaptation of a neighbourhood power outage, budget 21000 CNY
 
 <figure data-media-id="story-case-real-event-adaptation-deep-check">
  <img src="/images/diagrams/en/case-real-event-adaptation-check.svg" width="1280" height="720" alt="Adapting a Real Event into a 15-Minute Short Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect and truthful character action, and step 3 reaches whether each scene&#x27;s goal can be restated at all 4 scenes pass the table read; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect and truthful character action, and step 3 reaches whether each scene&#x27;s goal can be restated at all 4 scenes pass the table read; for “Adapting a Real Event into a 15-Minute Short Film Review”, treat any mismatch at those checkpoints as a stop-and-redo signal.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="story-case-real-event-adaptation-core">

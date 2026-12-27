@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-shoot-day-contingency-check-en.svg" width="1280" height="720" alt="Shoot-day contingencies: hours reserved for rain, gear failu three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you begin
 <p><strong>Shoot-day buffers cover a two-hour weather move, one backup body and 45 minutes of cutaways if talent is late, with three emergency contacts on the call sheet.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Shoot-day contingencies: hours reserved for rain, gear failure and late talent”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: eight-hour shoot day, two-hour buffer, 45-minute late threshold. Recalc:
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Shoot-day contingencies: hours reserved for rain, gear failure and late talent" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Shoot-day contingencies: hours reserved for rain, gear failure and late talent” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

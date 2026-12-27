@@ -16,7 +16,7 @@ canonical_path: /en/article/buy-gimbal-first/
 status: published
 diagram: /images/diagrams/en/buy-gimbal-first.svg
 diagram_alt: 'Check map for Your First Gimbal: Payload, Balance, and Follow: conditions, pass lines and records.'
-diagram_caption: 'Read this Your First Gimbal: Payload, Balance, and Follow diagram from start to finish: Weigh the rig; after that, Balance each axis.'
+diagram_caption: 'Visual walkthrough of Your First Gimbal: Payload, Balance, and Follow: Weigh the rig; after that, Balance each axis.'
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -41,13 +41,12 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="buy-gimbal-first-core">
  <img src="/images/diagrams/en/buy-gimbal-first.svg" width="1280" height="720" alt="Check map for Your First Gimbal: Payload, Balance, and Follow: conditions, pass lines and records.">
- <figcaption>Read this Your First Gimbal: Payload, Balance, and Follow diagram from start to finish: Weigh the rig; after that, Balance each axis.</figcaption>
+ <figcaption>Visual walkthrough of Your First Gimbal: Payload, Balance, and Follow: Weigh the rig; after that, Balance each axis.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A gimbal is not magic for walking. Payload headroom, three-axis balance, follow feel, battery, and axis locks decide whether you can finish a shot. For Your First Gimbal, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>A gimbal is not magic for walking. Payload headroom, three-axis balance, follow feel, battery, and axis locks decide whether you can finish a shot. For Your First Gimbal, confirm the real rig and conditions first, then tick every item in the check table; for “Your First Gimbal: Payload, Balance, and Follow”, skip the purchase when any item fails, however good the price or paper spec looks.</strong></p>
 <p>use one reproducible check to turn Your First Gimbal: Payload, Balance, and Follow from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -85,8 +84,8 @@ Review setup for Your First Gimbal: Windows 11 workstation + iPhone 13, Chrome 1
 - [ ] Lock and push
 - [ ] Fast turn follow
 - [ ] 30-min battery/heat
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total cost of ownership checked for “Your First Gimbal: Payload, Balance, and Follow”: cards, batteries, adapters, stands, software and repair.
+- [ ] The “Your First Gimbal: Payload, Balance, and Follow” trial used your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-gimbal-first-deep-check">
  <img src="/images/diagrams/en/tools-buy-gimbal-first-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

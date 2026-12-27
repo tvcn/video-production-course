@@ -90,7 +90,7 @@ Set-up: a 28-character Chinese dialogue subtitle, budget 0 CNY, 1 schedule slots
 
 <figure data-media-id="tools-subtitle-reading-calculator-deep-check">
  <img src="/images/diagrams/en/subtitle-reading-calculator-check.svg" width="1280" height="720" alt="Subtitle Reading Speed and Dwell Time Calculator three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with reading speed, complete meaning and alignment with cuts, and step 3 reaches characters per second and dwell time per subtitle at CPS at or below 6.5 and dwell at least 1.2 seconds; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with reading speed, complete meaning and alignment with cuts, and step 3 reaches characters per second and dwell time per subtitle at CPS at or below 6.5 and dwell at least 1.2 seconds; while checking “Subtitle Reading Speed and Dwell Time Calculator”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-subtitle-reading-calculator-core">

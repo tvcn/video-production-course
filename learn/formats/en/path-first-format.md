@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What this format needs
 <p><strong>each format has one test: can you state one idea, show one product clearly or attend one event? Once chosen, split 60 seconds into five or six shots and never switch format midway.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60 seconds, 7 days, 1 format, 2 takes per shot. Recalc: 7 days = 1 choos
 
 ## Failure and fix
 
-The failures below are the ones that most often break 7-day path to choose a format and shoot your first film; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break 7-day path to choose a format and shoot your first film; each failure below ties “7-day path to choose a format and shoot your first film” to a named cause and a concrete check.
 - Symptom: Format scores tie; Cause: None of the three tests has specifics; Fix: Write one verifiable fact per test and rescore.
 - Symptom: Shot numbers are a mess; Cause: Numbers were skipped on set; Fix: Renumber 1-6 before wrapping and label backups.
 - Symptom: Subtitles have typos; Cause: No proofreading; Fix: Read once before export and check against picture.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break 7-day path to choose a for
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "7-day path to choose a format and shoot your first film" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “7-day path to choose a format and shoot your first film” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

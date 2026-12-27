@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>Storage is not "bigger is better." It is "the shoot does not stop, the offload does not lose data, and the project is findable later." Calculate a real shoot day before buying. For Buying Project Storage, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The working answer
+<p><strong>Storage is not "bigger is better." It is "the shoot does not stop, the offload does not lose data, and the project is findable later." Calculate a real shoot day before buying. For Buying Project Storage, confirm the real rig and conditions first, then tick every item in the check table; with “Buying Project Storage: Speed, Capacity, and Backup”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying Project Storage: Speed, Capacity, and Backup from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: sustained write stays at 2 times the project bitrate for 30 m
 - [ ] Time a 100GB copy
 - [ ] Confirm interface and power
 - [ ] Check warranty/data recovery
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total “Buying Project Storage: Speed, Capacity, and Backup” spend checked beyond the sticker price: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying Project Storage: Speed, Capacity, and Backup” was tested with your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-storage-deep-check">
  <img src="/images/diagrams/en/tools-buy-storage-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

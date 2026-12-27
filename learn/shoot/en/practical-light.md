@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>A lamp in frame must actually turn on, off, or flicker, but it motivates light rather than lighting the face.</strong></p>
 
 ## Practicals must be believable and controllable

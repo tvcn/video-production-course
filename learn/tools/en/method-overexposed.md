@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-overexposed-check-en.svg" width="1280" height="720" alt="The Highlights Are Gone three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Stop down, add ND, kill unnecessary practicals; clipped pixels do not come back.</strong></p>
 <p>For "The Highlights Are Gone", check three directions first.</p>
 
@@ -80,7 +79,7 @@ Do not expect post to recover highlights; pure white has no detail
 
 ## Worked example
 
-Reproduce once with this page's object: Use ND or close the iris until highlights sit inside the waveform" is not the main problem, start with "Turn off unneeded bulbs or windows in frame to reduce the ratio"
+Do a single test run on this page's example subject: Use ND or close the iris until highlights sit inside the waveform" is not the main problem, start with "Turn off unneeded bulbs or windows in frame to reduce the ratio"
 
 Check the figures: use ND or stop down to bring highlights back into scope, shoot 30 seconds at each of 4 stops; pick 1 stop only when highlights fall below 75% and skin stays clean.
 

@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>One problem, one skill. Three tricks in one tutorial means none is learned.</strong></p>
 
 ## Show the result before the steps

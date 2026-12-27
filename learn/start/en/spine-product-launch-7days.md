@@ -90,7 +90,7 @@ Set-up: a seven-day content pack for one product launch, budget 32000 CNY, 7 sch
 
 <figure data-media-id="main-spine-product-launch-7days-deep-check">
  <img src="/images/diagrams/en/spine-product-launch-7days-check.svg" width="1280" height="720" alt="Project Spine: Seven-Day Product Launch Content Pack three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with true product appearance, core feature demo and multi-platform framing, and step 3 reaches consistency of aspect ratios and claims across channels at all 5 channel specs pass; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with true product appearance, core feature demo and multi-platform framing, and step 3 reaches consistency of aspect ratios and claims across channels at all 5 channel specs pass; for “Project Spine: Seven-Day Product Launch Content Pack”, treat any mismatch at those checkpoints as a stop-and-redo signal.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-spine-product-launch-7days-core">

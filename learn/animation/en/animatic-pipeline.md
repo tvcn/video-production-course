@@ -17,7 +17,7 @@ canonical_path: /en/article/animatic-pipeline/
 status: published
 diagram: /images/diagrams/en/animatic-pipeline.svg
 diagram_alt: 'Structure diagram for Animatic Pipeline: Voice, Timing, Board.'
-diagram_caption: 'Read this Animatic Pipeline: Voice, Timing, Board diagram from start to finish: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.'
+diagram_caption: 'Animatic Pipeline: Voice, Timing, Board, shown as a working diagram: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="animatic-pipeline-core">
  <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
- <figcaption>Read this Animatic Pipeline: Voice, Timing, Board diagram from start to finish: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.</figcaption>
+ <figcaption>Animatic Pipeline: Voice, Timing, Board, shown as a working diagram: Record voice and time it at real speaking speed; after that, Write seconds per shot and keep total within 110 percent of target.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation brief
 <p><strong>Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.</strong></p>
 
 ## Timing before detail

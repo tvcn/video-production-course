@@ -16,7 +16,7 @@ canonical_path: /article/stop-motion-set/
 status: published
 diagram: /images/diagrams/zh/stop-motion-set.svg
 diagram_alt: 定格布景：尺度与透视线的结构示意图。
-diagram_caption: 看“先量人偶身高”和“按镜头透视算布景尺寸”两处，核对本页“定格布景先定人偶比例，再按镜头透视做大小”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先量人偶身高”和“按镜头透视算布景尺寸”两处；在“定格布景：尺度与透视线”的回放里分别核对这两处，出现偏差就按对应步骤修正后重测。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="stop-motion-set-core">
   <img src="/images/diagrams/zh/stop-motion-set.svg" alt="定格布景：尺度与透视线的结构示意图。">
-  <figcaption>看“先量人偶身高”和“按镜头透视算布景尺寸”两处，核对本页“定格布景先定人偶比例，再按镜头透视做大小”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先量人偶身高”和“按镜头透视算布景尺寸”两处；在“定格布景：尺度与透视线”的回放里分别核对这两处，出现偏差就按对应步骤修正后重测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-stop-motion-set-deep-check">

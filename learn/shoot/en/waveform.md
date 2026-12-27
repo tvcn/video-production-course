@@ -17,7 +17,7 @@ canonical_path: /en/article/waveform/
 status: published
 diagram: /images/diagrams/en/waveform.svg
 diagram_alt: 'Structure diagram for Waveform: Exposure You Can Measure.'
-diagram_caption: 'Read this Waveform: Exposure You Can Measure diagram from start to finish: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.'
+diagram_caption: 'Visual walkthrough of Waveform: Exposure You Can Measure: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="waveform-core">
  <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
- <figcaption>Read this Waveform: Exposure You Can Measure diagram from start to finish: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.</figcaption>
+ <figcaption>Visual walkthrough of Waveform: Exposure You Can Measure: Place the face at 55-65 IRE on the waveform; after that, Bring the sky or window below 95 IRE.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="exposure-core">
@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.</strong></p>
 
 ## Read the distribution, not one peak

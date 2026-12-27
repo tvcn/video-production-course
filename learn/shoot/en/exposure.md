@@ -49,8 +49,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/shoot-exposure-check-en.svg" width="1280" height="720" alt="The Exposure Triangle: Protect the Highlights First three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>lock frame rate and shutter first, then meter the subject and most important highlight with an incident or reflected reading. Use ND to remove excess light when you need shallow depth, use fill when you need shadow detail, and adjust ISO/EI last. Read zebras and waveform in the context of the recording curve and monitoring LUT, never from screen brightness alone.</strong></p>
 <p>obtain footage at the required frame rate, depth of field and viewing chain, with acceptable motion, protected important highlights, usable shadow noise and a matchable baseline for the next take.</p>
 

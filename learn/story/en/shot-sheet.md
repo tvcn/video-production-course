@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.</strong></p>
 <p>The sheet can change, but every change goes to camera, sound and script supervisor</p>
 

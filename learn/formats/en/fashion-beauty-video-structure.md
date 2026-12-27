@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to hand over
 <p><strong>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

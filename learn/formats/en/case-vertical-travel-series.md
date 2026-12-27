@@ -90,7 +90,7 @@ Set-up: a 12-episode vertical city-walk series, budget 24000 CNY, 6 schedule slo
 
 <figure data-media-id="formats-case-vertical-travel-series-deep-check">
  <img src="/images/diagrams/en/case-vertical-travel-series-check.svg" width="1280" height="720" alt="Vertical City Walk Series: 12-Episode Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with one clear location and one retellable fact per episode, and step 3 reaches episodes with a completed 3-second hook at all 12 episodes; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with one clear location and one retellable fact per episode, and step 3 reaches episodes with a completed 3-second hook at all 12 episodes; if “Vertical City Walk Series: 12-Episode Review” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="formats-case-vertical-travel-series-core">

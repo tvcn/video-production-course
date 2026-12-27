@@ -17,7 +17,7 @@ status: published
 diagram: /images/diagrams/en/product-ad-template.svg
 diagram_alt: 'Structure diagram for Product Ad Template: Three Seconds of Problem,
  Ten.'
-diagram_caption: 'Read this Product Ad Template: Three Seconds of Problem, Ten of Proof diagram from start to finish: 0–3 seconds: the problem appears; after that, 3–13 seconds: three pieces of evidence, each visible.'
+diagram_caption: 'One-page diagram: Product Ad Template: Three Seconds of Problem, Ten of Proof — 0–3 seconds: the problem appears; after that, 3–13 seconds: three pieces of evidence, each visible.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,15 +37,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="product-ad-template-core">
  <img src="/images/diagrams/en/product-ad-template.svg" alt="Structure diagram for Product Ad Template: Three Seconds of Problem, Ten.">
- <figcaption>Read this Product Ad Template: Three Seconds of Problem, Ten of Proof diagram from start to finish: 0–3 seconds: the problem appears; after that, 3–13 seconds: three pieces of evidence, each visible.</figcaption>
+ <figcaption>One-page diagram: Product Ad Template: Three Seconds of Problem, Ten of Proof — 0–3 seconds: the problem appears; after that, 3–13 seconds: three pieces of evidence, each visible.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-product-ad-template-deep-check">
  <img src="/images/diagrams/en/formats-product-ad-template-check-en.svg" width="1280" height="720" alt="Product Ad Template: Three Seconds of Problem, Ten of Proof three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>Three seconds of problem, ten of proof, five of action.</strong></p>
 <p>This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"</p>
 

@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>choose by project, not reputation. If several people edit at once, check whose shared projects and version control actually work; if your camera format is unusual, check who handles it natively and generates proxies cleanly; if delivery needs subtitles and multiple masters, verify export before the deadline. Of the four, go by the one your project lacks most, not by tutorial count or popularity.</strong></p>
 <p>cut one minute of the same footage in each candidate, compare proxies, collaboration, subtitles and export, then decide by the project's weakest requirement.</p>
 
@@ -104,6 +103,6 @@ The template carries a four-item comparison, the one-minute test log, the projec
 - Team habits and project scale change the weighting; accept against whether delivery stays on schedule and avoids rework.
 
 <!-- SOURCES_START -->
-Experience note: "Choosing an NLE: Start With the Project" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Choosing an NLE: Start With the Project” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

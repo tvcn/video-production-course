@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-short-film-economy-check-en.svg" width="1280" height="720" alt="Short-Film Economy: Cut What You Cannot Shoot three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Cut what you cannot shoot, then make what remains more specific.</strong></p>
 
 ## Short-film savings come from fewer variables

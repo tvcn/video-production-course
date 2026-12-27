@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/location-scout.svg
 diagram_alt: "Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop."
-diagram_caption: 'Read this Location scouting: turn six conditions into evidence diagram from start to finish: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.'
+diagram_caption: 'Location scouting: turn six conditions into evidence, shown as a working diagram: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="location-scout-core">
  <img src="/images/diagrams/en/location-scout.svg" width="1280" height="720" alt="Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop.">
- <figcaption>Read this Location scouting: turn six conditions into evidence diagram from start to finish: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.</figcaption>
+ <figcaption>Location scouting: turn six conditions into evidence, shown as a working diagram: **Freeze the inputs**: list hours, people, equipment, simultaneous electrical load, noisy actions and largest case size; after that, **Map the permission chain**: record the owner or manager, key holder, on-site lead and any required building or neighbour approval.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-location-scout-deep-check">
  <img src="/images/diagrams/en/tools-location-scout-check-en.svg" width="1280" height="720" alt="Location scouting: turn six conditions into evidence three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 The task is to turn "this location looks shootable" into "six conditions have evidence and failures have actions." The answer: permission, power, noise, access, weather and fallback each need a confirmation source, test, owner and completion signal. If a critical item lacks evidence, fix it or move before rolling; do not leave the decision to the shoot day.
 
 This page suits producers, directors, camera, sound and location leads. It assumes a basic shot list and crew size. It does not replace local permitting, electrical, safety or legal advice.

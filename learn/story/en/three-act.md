@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-three-act-check-en.svg" width="1280" height="720" alt="Three Acts: Put the Character Against a Wall three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 Three-act structure is not "the first quarter, the middle half and the last quarter." It is three sets of functions: act one moves the character from an existing state into a goal; act two raises the same obstacle and forces a different method; act three makes accumulated causality demand an unavoidable choice and consequence. Check each act through function, turn and causality, never minutes alone. If act three is solved by a new character, rule or revelation, the earlier acts usually failed to make the choice necessary.
 
 ## When to use it
@@ -93,7 +92,7 @@ Set-up: original fictional short *Four in the Afternoon*: repair-shop owner Shen
 
 Act one completes departure, act two completes pressure and method change, and act three completes a costly choice. If durability appears only at the end, the act-one trigger is missing. If the retired teacher arrives with free materials, act three relies on a rescue; establish his resources and terms earlier.
 
-Worked example: a 120 pages screenplay at 1 page per minute is 120 minutes; Act 1 takes 30 pages, Act 2 60 pages and Act 3 30 pages.
+Numbers check: a 120 pages screenplay at 1 page per minute is 120 minutes; Act 1 takes 30 pages, Act 2 60 pages and Act 3 30 pages.
 
 ## When to choose which
 

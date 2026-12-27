@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 Shooting alone starts by separating the performer from the operator in time: lock the frame, set focus and start sound, then enter the picture and complete one continuous action. Do not act, press record and pull focus at once. A locked camera, preset focus, separate sound and immediate playback reduce simultaneous demands more reliably than an unattended second camera.
 
 Give each shot one job, then cover the action with a wide, medium, close-up or insert as needed. A shot passes when focus, exposure, sound and the action boundaries survive playback, not merely when something was recorded. Resolve a failed element on location rather than planning to fix it after wrap.

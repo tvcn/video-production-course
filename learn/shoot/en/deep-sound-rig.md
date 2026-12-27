@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>set the input with "every take starts with 3 claps visible and audible", check the action with "timecode or slate notes are complete enough for post to match audio by scene", and judge hand-off with "after sync, playback stays in lip-sync from head to tail". If any one fails, repair that link; do not hide it inside the longer chain.</strong></p>
 <p>sync picture and sound with claps and timecode, and hand off a record that lets someone complete the sync from the same point.</p>
 

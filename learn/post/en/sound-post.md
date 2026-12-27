@@ -47,8 +47,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-sound-post-check-en.svg" width="1280" height="720" alt="Sound Post: Final Mix, Masters and the Receiving Chain three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 Sound post begins with a locked premix; it does not reopen the dialogue/ambience/music layer order. Confirm the delivery brief, routing, channels and reference playback path before bus processing and mastering. Measure whole-program integrated loudness and true peak against the target method—never infer them from clip peaks or phone listening. After the master passes, measure the actual delivery encode and trace the receiving chain through file, decoding, device and playback path.
 
 ## When to use it

@@ -17,7 +17,7 @@ canonical_path: /en/article/interval-shooting/
 status: published
 diagram: /images/diagrams/en/interval-shooting.svg
 diagram_alt: 'Three-step structure diagram for time-lapse: set the interval, lock exposure.'
-diagram_caption: 'Read this Time-lapse: Set the Interval, Lock Exposure diagram from start to finish: Set the playback (project) frame rate, for example 25fps; after that, Set the interval, for example 2 seconds; with a 2-hour shoot of 7200 seconds that is 7200 / 2 = 3600 frames.'
+diagram_caption: 'Time-lapse: Set the Interval, Lock Exposure, shown as a working diagram: Set the playback (project) frame rate, for example 25fps; after that, Set the interval, for example 2 seconds; with a 2-hour shoot of 7200 seconds that is 7200 / 2 = 3600 frames.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="interval-shooting-core">
  <img src="/images/diagrams/en/interval-shooting.svg" alt="Three-step structure diagram for time-lapse: set the interval, lock exposure.">
- <figcaption>Read this Time-lapse: Set the Interval, Lock Exposure diagram from start to finish: Set the playback (project) frame rate, for example 25fps; after that, Set the interval, for example 2 seconds; with a 2-hour shoot of 7200 seconds that is 7200 / 2 = 3600 frames.</figcaption>
+ <figcaption>Time-lapse: Set the Interval, Lock Exposure, shown as a working diagram: Set the playback (project) frame rate, for example 25fps; after that, Set the interval, for example 2 seconds; with a 2-hour shoot of 7200 seconds that is 7200 / 2 = 3600 frames.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-interval-shooting-deep-check">

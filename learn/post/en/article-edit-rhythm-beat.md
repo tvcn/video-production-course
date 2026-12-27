@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>60 seconds is ten 6-second units; each unit can split into two 3-second shots; ten main cuts and at most twenty short cuts keep the film from jumping every second.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60 seconds, ten 6-second units, at most twenty short cuts. Recalc: 60 / 
 
 ## Failure and fix
 
-The failures below cover the most common ways Editing rhythm goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Editing rhythm goes wrong; every “Editing rhythm: placing cuts on 3-second and 6-second breathing points” symptom below comes with a cause and a proof check.
 - Symptom: Axis flips between shots; Cause: Subjects face opposite directions; Fix: Add one neutral shot or move the cut.
 - Symptom: Rhythm feels flat; Cause: Every unit runs 6 seconds; Fix: Split four units into paired 3-second shots.
 - Symptom: Sync sound gets chopped; Cause: Picture and sound cut together; Fix: Carry a sound bridge 10 frames across the cut.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Editing rhythm goes wrong; each sy
 <a href="../case-doc-roughcut/">Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut</a> · <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a>
 
 <!-- SOURCES_START -->
-Experience note: "Editing rhythm: placing cuts on 3-second and 6-second breathing points" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Editing rhythm: placing cuts on 3-second and 6-second breathing points” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

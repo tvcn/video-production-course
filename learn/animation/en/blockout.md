@@ -17,7 +17,7 @@ canonical_path: /en/article/blockout/
 status: published
 diagram: /images/diagrams/en/blockout.svg
 diagram_alt: 'Structure diagram for Blockout: Proportions and Camera First.'
-diagram_caption: 'Read this Blockout: Proportions and Camera First diagram from start to finish: Use box figures to set head, chest, and pelvis proportions; after that, Lock the camera and a ten-second duration.'
+diagram_caption: 'Visual walkthrough of Blockout: Proportions and Camera First: Use box figures to set head, chest, and pelvis proportions; after that, Lock the camera and a ten-second duration.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="blockout-core">
  <img src="/images/diagrams/en/blockout.svg" alt="Structure diagram for Blockout: Proportions and Camera First.">
- <figcaption>Read this Blockout: Proportions and Camera First diagram from start to finish: Use box figures to set head, chest, and pelvis proportions; after that, Lock the camera and a ten-second duration.</figcaption>
+ <figcaption>Visual walkthrough of Blockout: Proportions and Camera First: Use box figures to set head, chest, and pelvis proportions; after that, Lock the camera and a ten-second duration.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="3d-pipeline-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The key animation decision
 <p><strong>Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone.</strong></p>
 
 ## Lock scale, camera and timing first

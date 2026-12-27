@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 **Task:** turn a two-person scene into a version an actor can play, an editor can locate and an audience can follow without explanatory briefing.
 
 **Answer:** every line should cost the other person something or force a choice. Write both wants, the obstacle and the turn before polishing sentences. Move audience-only backstory into objects and actions. In the read, judge a line by what the listener does, how long they wait and what they say next. A clever sentence cannot replace a turn, and silence cannot repair missing causality.

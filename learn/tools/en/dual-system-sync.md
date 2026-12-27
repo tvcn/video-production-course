@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-dual-system-sync-check-en.svg" width="1280" height="720" alt="Dual-System Sync: Clap and Timecode three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Clap first, then timecode; when both match, post does not have to listen to every take.</strong></p>
 
 ## Three causes
@@ -78,7 +77,7 @@ Do not clap only once; if it misses, there is no second reference
 
 ## Worked example
 
-Reproduce once with this page's object: Clap three times while the recorder runs.
+Do a single test run on this page's example subject: Clap three times while the recorder runs.
 
 Check the figures: clap 3 times with the recorder also running, align within a 30-second window, and accept sync only when all 3 claps land within 1 frame in 30 seconds.
 

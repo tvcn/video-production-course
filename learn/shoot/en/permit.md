@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-permit-check-en.svg" width="1280" height="720" alt="Permits: Parks, Transit, Shops three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>A permit is not paper; it decides whether you can stand a light, block a walkway, or frame a sign.</strong></p>
 
 ## Ask whose ground, road and air first

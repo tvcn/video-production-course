@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/documentary.svg
 diagram_alt: "Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location."
-diagram_caption: 'Read this Documentary Short: Capture a Change diagram from start to finish: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.'
+diagram_caption: 'How Documentary Short: Capture a Change works, step by step: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -52,13 +52,13 @@ Follow these six stages to take "Documentary Short: Capture a Change" from idea 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can be generated and label generated shots.
+AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/deliver/export/) — decide what can be generated and label generated shots.
 
 ## Diagram
 
 <figure class="article-diagram" data-media-id="documentary-core">
  <img src="/images/diagrams/en/documentary.svg" width="1280" height="720" alt="Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location.">
- <figcaption>Read this Documentary Short: Capture a Change diagram from start to finish: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.</figcaption>
+ <figcaption>How Documentary Short: Capture a Change works, step by step: Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it; after that, Confirm consent and boundaries.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="documentary-ethics-core">

@@ -90,7 +90,7 @@ Set-up: a three-day social content pack for a single restaurant, budget 7200 CNY
 
 <figure data-media-id="main-spine-restaurant-social-3days-deep-check">
  <img src="/images/diagrams/en/spine-restaurant-social-3days-check.svg" width="1280" height="720" alt="Project Spine: Three-Day Restaurant Social Content Pack three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with true dish colour, cooking actions and location clarity, and step 3 reaches dish and location clarity within 3 seconds at all 4 videos pass; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with true dish colour, cooking actions and location clarity, and step 3 reaches dish and location clarity within 3 seconds at all 4 videos pass; during the “Project Spine: Three-Day Restaurant Social Content Pack” review, stop and redo a step whenever the evidence drifts from the stated result.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-spine-restaurant-social-3days-core">

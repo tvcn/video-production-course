@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The first-step answer
 Producing makes scope, money, time, people, permission and risk constrain one another in the same record. Define deliverables, exclusions, revision count and stop conditions first; work backward from delivery through preparation, shooting, post and confirmation; then assign budget and people. Do not shoot when the stop line fails. If a stop condition is reached during production, pause, reduce scope or add approved resources instead of saying we will sort it out later.
 
 A plan works when someone outside the project can answer three questions: what must be finished today, what is cut first if time or money runs out, and who decides and notifies others when a risk occurs.

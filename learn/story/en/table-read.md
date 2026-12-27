@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.</strong></p>
 
 ## A table read logs three kinds of problem

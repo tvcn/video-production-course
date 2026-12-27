@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once.</strong></p>
 
 ## Workflow first: six stages, not six apps
@@ -97,7 +96,7 @@ A subscription buys a tool, not judgment. Cut points, colour management, sound l
 
 ## Worked example
 
-Reproduce once with this page's object: Media: camera card → two backups → checksum.
+Make one pass using the same object the page works with: Media: camera card → two backups → checksum.
 
 Check the figures: move media from card to backup, run an export test of 5 minutes, verify 3 files by checksum, and switch tools if the step takes over 50% of the day.
 

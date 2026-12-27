@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real episode: turn one 60-minute podcast into eight vertical clips — practising segment selection, separate audio, safe framing and caption checks. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## What to do first
 A vertical clip is not a horizontal video cropped tall. Mark eight complete “question–turn–payoff” passages in the transcript first, reframe for 9:16, record clean separate audio and proofread every caption. Better to publish seven than distort one.
 
 ## Exercise setup and limits
 
-Worked example (simulated scenario): one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions. “Teaching exercise: video podcast and vertical clips” uses classroom assumptions for time, cost, shots and crew so you can practise decisions; they are not real project data or success rates.
 
 ## Steps
 

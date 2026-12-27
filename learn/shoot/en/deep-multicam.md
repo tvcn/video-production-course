@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to capture
 <p><strong>set the input with "the map shows what A, B and C each cover with no duplicate size", check the action with "all three angles align frame-accurately on the timeline", and judge hand-off with "each angle offers different information, so cuts have a reason". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>cover one conversation with three cameras A, B and C, and hand off a record that lets someone identify each camera from the map and align all three frame-accurately.</p>
 

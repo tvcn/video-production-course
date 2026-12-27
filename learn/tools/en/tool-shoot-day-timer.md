@@ -19,7 +19,7 @@ stage: producing
 format: checklist
 diagram: /images/diagrams/en/cr-tool-shoot-day-timer-en.svg
 diagram_alt: "Four-step check diagram for Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours"
-diagram_caption: 'Read this Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours diagram from start to finish: Convert 8 hours into 16 half-hour blocks and mark one block for a meal and one for a move; after that, Give each of six scenes 2 blocks, placing harder scenes within the first 8 blocks.'
+diagram_caption: 'Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours, shown as a working diagram: Convert 8 hours into 16 half-hour blocks and mark one block for a meal and one for a move; after that, Give each of six scenes 2 blocks, placing harder scenes within the first 8 blocks.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="tool-shoot-day-timer-core">
  <img src="/images/diagrams/en/cr-tool-shoot-day-timer-en.svg" width="1280" height="720" alt="Four-step check diagram for Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours">
- <figcaption>Read this Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours diagram from start to finish: Convert 8 hours into 16 half-hour blocks and mark one block for a meal and one for a move; after that, Give each of six scenes 2 blocks, placing harder scenes within the first 8 blocks.</figcaption>
+ <figcaption>Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours, shown as a working diagram: Convert 8 hours into 16 half-hour blocks and mark one block for a meal and one for a move; after that, Give each of six scenes 2 blocks, placing harder scenes within the first 8 blocks.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>8 hours = 16 half-hour blocks; six scenes take 2 blocks each for 12, moves take 1, meal 1 and buffer 2, totaling 16 without squeezing lunch into shooting.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 8 hours, six scenes, one 30-minute block. Recalc: 8 x 60 / 30 = 16 block
 
 ## Failure and fix
 
-The failures below are the ones that most often break Shoot-day time-block tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Shoot-day time-block tool; each failure below ties “Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours” to a named cause and a concrete check.
 - Symptom: Blocks and reality diverge; Cause: Call sheet lacks block numbers; Fix: Send both clock times and block numbers to everyone.
 - Symptom: Scene 1 starts unprepared; Cause: No settling block at start; Fix: Use the first block for camera and audio tests.
 - Symptom: Exterior misses daylight; Cause: Exteriors scheduled late; Fix: Move exteriors into the first 4 blocks and check sunset.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Shoot-day time-block tool;
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

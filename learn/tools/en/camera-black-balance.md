@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>Black balance as the camera requires; do not bake noise into the look. Clean shadows give post room.</strong></p>
 
 ## Black balance in full dark, same settings
@@ -74,6 +73,6 @@ content_type: practical-guide
 | Check 3 | Shadow noise drops visibly instead of being kept as style. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Camera Black Balance: Do Not Bake Noise" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Camera Black Balance: Do Not Bake Noise” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

@@ -17,7 +17,7 @@ canonical_path: /en/article/anamorphic/
 status: published
 diagram: /images/diagrams/en/anamorphic.svg
 diagram_alt: 'Structure diagram for Anamorphic: Wide Screen, Not a Crop.'
-diagram_caption: 'Read this Anamorphic: Wide Screen, Not a Crop diagram from start to finish: Confirm the squeeze ratio (1. 33x/1; after that, Shoot night neon and look for oval bokeh and a horizontal blue line — the look you want, or proof it is only a widescreen crop.'
+diagram_caption: 'Visual walkthrough of Anamorphic: Wide Screen, Not a Crop: Confirm the squeeze ratio (1. 33x/1; after that, Shoot night neon and look for oval bokeh and a horizontal blue line — the look you want, or proof it is only a widescreen crop.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,12 +37,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="anamorphic-core">
  <img src="/images/diagrams/en/anamorphic.svg" alt="Structure diagram for Anamorphic: Wide Screen, Not a Crop.">
- <figcaption>Read this Anamorphic: Wide Screen, Not a Crop diagram from start to finish: Confirm the squeeze ratio (1. 33x/1; after that, Shoot night neon and look for oval bokeh and a horizontal blue line — the look you want, or proof it is only a widescreen crop.</figcaption>
+ <figcaption>Visual walkthrough of Anamorphic: Wide Screen, Not a Crop: Confirm the squeeze ratio (1. 33x/1; after that, Shoot night neon and look for oval bokeh and a horizontal blue line — the look you want, or proof it is only a widescreen crop.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>anamorphic is not a top-and-bottom crop; it squeezes horizontally and restores it, giving oval bokeh and specific distortion. First confirm the squeeze ratio matches the sensor and the post desqueeze (a mismatch changes face shape), then see whether oval bokeh and blue horizontal flare are the look you want, then check horizontal stretch and edge distortion on a face. The rig is right only when all three hold.</strong></p>
 <p>with one night-neon shot and one face sample, confirm separately that this rig genuinely squeezes horizontally and that desqueezed faces are acceptably distorted, then decide if it is worth using on this shoot.</p>
 

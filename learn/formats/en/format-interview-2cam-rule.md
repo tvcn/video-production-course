@@ -19,7 +19,7 @@ stage: format
 format: dialogue
 diagram: /images/diagrams/en/cr-format-interview-2cam-rule-en.svg
 diagram_alt: "Four-step check diagram for Two-camera interviews without crossing the line: two angles and one eyeline rule"
-diagram_caption: 'Read this Two-camera interviews without crossing the line: two angles and one eyeline rule diagram from start to finish: Draw the eyeline: have the interviewee look at the interviewer and draw one straight line along that gaze; neither camera crosses it; after that, Place cameras: put the main camera 30 degrees off the line for a medium close-up and the second on the same side at 60 degrees for a side close-up.'
+diagram_caption: 'Diagram at a glance — Two-camera interviews without crossing the line: two angles and one eyeline rule: Draw the eyeline: have the interviewee look at the interviewer and draw one straight line along that gaze; neither camera crosses it; after that, Place cameras: put the main camera 30 degrees off the line for a medium close-up and the second on the same side at 60 degrees for a side close-up.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="format-interview-2cam-rule-core">
  <img src="/images/diagrams/en/cr-format-interview-2cam-rule-en.svg" width="1280" height="720" alt="Four-step check diagram for Two-camera interviews without crossing the line: two angles and one eyeline rule">
- <figcaption>Read this Two-camera interviews without crossing the line: two angles and one eyeline rule diagram from start to finish: Draw the eyeline: have the interviewee look at the interviewer and draw one straight line along that gaze; neither camera crosses it; after that, Place cameras: put the main camera 30 degrees off the line for a medium close-up and the second on the same side at 60 degrees for a side close-up.</figcaption>
+ <figcaption>Diagram at a glance — Two-camera interviews without crossing the line: two angles and one eyeline rule: Draw the eyeline: have the interviewee look at the interviewer and draw one straight line along that gaze; neither camera crosses it; after that, Place cameras: put the main camera 30 degrees off the line for a medium close-up and the second on the same side at 60 degrees for a side close-up.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-format-interview-2cam-rule-deep-check">
  <img src="/images/diagrams/en/formats-format-interview-2cam-rule-check-en.svg" width="1280" height="720" alt="Two-camera interviews without crossing the line: two angles three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to hand over
 <p><strong>The rule for a two-camera interview: keep both cameras on the same side of the interviewee's eyeline, main 30 degrees off-axis and second at 60, cutting only at turns in the answer.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Two-camera interviews without crossing the line: two angles and one eyeline rule”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: main camera 30 degrees off the eyeline, second at 60 degrees on the same
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Two-camera interviews without crossing the line: two angles and one eyeline rule" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Two-camera interviews without crossing the line: two angles and one eyeline rule” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

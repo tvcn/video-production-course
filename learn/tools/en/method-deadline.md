@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>Cut shots and locations, not sound or backup; post can be lean, media cannot.</strong></p>
 
 <p><strong>Schedule backward from delivery, not forward from the shoot</strong></p>

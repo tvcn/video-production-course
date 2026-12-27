@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-phone-only-check-en.svg" width="1280" height="720" alt="You Only Have a Phone three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 Treat the phone as a recording system to monitor, not a promise of picture quality. Estimate free space and power, then test the target format for file size and temperature. Secure the phone, verify focus and stabilization, and listen to dialogue through headphones. Before delivery, make two copies on independent locations and review at the target size and player. A specification sheet cannot replace this field test.
 
 ## When to use it

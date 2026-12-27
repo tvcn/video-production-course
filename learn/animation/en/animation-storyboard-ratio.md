@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-storyboard-ratio-check-en.svg" width="1280" height="720" alt="Storyboard frames and safe areas: composing 16:9 footage tha three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The motion fix
 <p><strong>Dual-format boards: keep subject, action and captions inside the central 50% width and away from the top and bottom 10% of the 16:9 frame, then recompose for 9:16.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Storyboard frames and safe areas: composing 16:9 footage that survives 9:16 crop”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 16:9 frame 1,920 by 1,080, 9:16 crop 607 by 1,080, width 1,080 x 9 / 16 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Storyboard frames and safe areas: composing 16:9 footage that survives 9:16 crop" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Storyboard frames and safe areas: composing 16:9 footage that survives 9:16 crop” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

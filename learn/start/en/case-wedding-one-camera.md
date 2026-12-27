@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real client case: plan a 4-minute community wedding film with one camera, three hours and twelve shots — practising shot priority, back-up audio and backlight focus. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The first-step answer
 One camera does not mean filming a little of everything. Compress twelve shots into three protected beats — entrance, vows and first dance. Secure clean vow audio and reliable focus first; reaction shots and details are expendable.
 
 ## Exercise setup and limits
 
-Worked example: This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example: This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements. Treat every number in “Teaching exercise: community wedding short documentary (one camera)” as a classroom assumption for practising decision order, not a real measurement, client result or success rate.
 
 ## Steps
 

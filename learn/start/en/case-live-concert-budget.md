@@ -90,7 +90,7 @@ Set-up: a 450-guest livehouse concert, budget 48000 CNY, 2 schedule slots, 18 sh
 
 <figure data-media-id="main-case-live-concert-budget-deep-check">
  <img src="/images/diagrams/en/case-live-concert-budget-check.svg" width="1280" height="720" alt="Livehouse Concert Budget Review: 450 Guests, Three Cameras three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with sync between the main stage wide shot and the singer close-up, and step 3 reaches audio-video sync offset at within 2 frames; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with sync between the main stage wide shot and the singer close-up, and step 3 reaches audio-video sync offset at within 2 frames; if “Livehouse Concert Budget Review: 450 Guests, Three Cameras” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-live-concert-budget-core">

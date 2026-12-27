@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>A six-minute wedding film with two cameras, twelve hours, and low light: cover three ritual beats before emotion or slow motion.</strong></p>
 
 ## How to read this review

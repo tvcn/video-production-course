@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>NAS shares media, but naming, permissions and trash rules come first — otherwise sharing means overwriting. NAS solves sharing and versions, not backup: fire, accidental deletion and ransomware will take every copy on it. Add at least one offline drive and one offsite copy, and restore a version from a snapshot before calling it a backup.</strong></p>
 <p>create user groups and read-only permissions, enable the recycle bin and snapshots, have two people write the same file to test conflict, then unplug the NAS to confirm an offline copy.</p>
 
@@ -110,6 +109,6 @@ The template has a permission sheet, conflict and restore logs, failure attribut
 > Intent split: this page covers the practical details of "NAS: Shared Storage, Shared Rules"; start with <a href="https://learn.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "NAS: Shared Storage, Shared Rules" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “NAS: Shared Storage, Shared Rules” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

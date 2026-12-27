@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>split 90 seconds into open, three scores, one defensive play and close, six 15-second parts; pick one main angle and one reverse angle per part, logging 12 timecodes before cutting.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 90 seconds, 6 parts, 15 seconds each, 12 timecodes. Recalc: 6 x 15 = 90 
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; the “Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight” failure table ties every symptom to a cause and a check.
 - Symptom: Shaky picture; Cause: Handheld telephoto without support; Fix: Use the tripod angle or apply one stabilization pass.
 - Symptom: Score caption reversed; Cause: Home and away order swapped; Fix: Recheck the scoreboard before export.
 - Symptom: Music buries crowd sound; Cause: Music track too dense; Fix: Drop music 6 dB and keep the crowd.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a> · <a href="../template-live-run-sheet/">Live run sheet template: 12 segments across 60 minutes</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

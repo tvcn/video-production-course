@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-budget-contingency-check-en.svg" width="1280" height="720" alt="Budget Contingency: Trigger, Approval and Forecast to Finish three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 Contingency is not "another 10% on the total"; it is **authorized capacity outside the approved baseline for identified uncertain risks**. Ask whether weather, location, people or equipment already have a dedicated line. Use that line first and evaluate contingency only for the uncovered portion. No trigger, evidence or approver means no draw.
 
 At daily wrap, update actual cost, committed amounts due, remaining-work estimate ETC and forecast contingency draw R, then calculate **EAC=actual+ETC+R**. In the teaching case, total authorization is 99000 and EAC is 88500, leaving 10500 total headroom; unspent contingency cannot be consumed early. Trigger, approval, balance and forecast-to-finish form the loop that determines whether to add budget, change scope or reduce risk.

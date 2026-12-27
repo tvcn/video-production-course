@@ -90,7 +90,7 @@ Set-up: two hours of 4K source with quarter-size proxies, budget 0 CNY, 1 schedu
 
 <figure data-media-id="tools-proxy-media-calculator-deep-check">
  <img src="/images/diagrams/en/proxy-media-calculator-check.svg" width="1280" height="720" alt="Proxy Media Size and Storage Calculator: Four Footprints Before Editing three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with number of source backups and proxy usability, and step 3 reaches free-drive headroom as a share of total need at at least 20 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with number of source backups and proxy usability, and step 3 reaches free-drive headroom as a share of total need at at least 20 percent; if “Proxy Media Size and Storage Calculator: Four Footprints Before Editing” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-proxy-media-calculator-core">

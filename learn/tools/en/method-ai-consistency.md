@@ -49,8 +49,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-ai-consistency-check-en.svg" width="1280" height="720" alt="AI Character and Shot Consistency three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 AI consistency is not "describe the person at greater length". Build one reusable baseline and compare every new shot with it. Lock at least character, scene, prop, lighting and camera references; keep a generation record for each shot and change one variable at a time. Check identity and wardrobe close up, space and props wide, and path and speed in moving shots. When a layer fails, return to that layer rather than hiding drift with a promise to match it in post.
 
 ## When to use it

@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-asset-handoff-check-en.svg" width="1280" height="720" alt="Asset Handoff: Names, Versions, Cache three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.</strong></p>
 
 <p><strong>Names, versions and paths must open on their own</strong></p>

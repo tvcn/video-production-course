@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-lav-visibility-check-check-en.svg" width="1280" height="720" alt="Lav mic concealment: three collar types and the rub test three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Mount a lav differently on shirts, sweaters and T-shirts, then record 30 seconds of turning and walking with rustle at least 6dB below speech.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Lav mic concealment: three collar types and the rub test”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30 seconds, three moves, target rustle peaks at least 6dB below speech p
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Lav mic concealment: three collar types and the rub test" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Lav mic concealment: three collar types and the rub test” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>measure integrated loudness against the platform target, not by ear; keep true peak at or below -1 dB with no sustained red; dialogue stays clear and music and ambience do not flatten the dynamics.</strong></p>
 <p>connect dialogue, loudness measurement and Foley in one session, and deliver a sheet with the platform target, true peak and dialogue intelligibility.</p>
 

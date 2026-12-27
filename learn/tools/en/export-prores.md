@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-export-prores-check-en.svg" width="1280" height="720" alt="ProRes Export: Archive and Delivery three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>ProRes is for archive and regrading, not direct upload everywhere; big files, but editable.</strong></p>
 
 ## Three causes
@@ -74,7 +73,7 @@ Do not treat ProRes as a platform delivery format; it gets compressed back to H.
 
 ## Worked example
 
-Reproduce once with this page's object: Archive in ProRes 422 HQ.
+Use the page's object for one clean pass first: Archive in ProRes 422 HQ.
 
 Check the figures: archive in ProRes 422 HQ, deliver 422, export a separate H.264 for the platform, reserve 2 times the space, and verify 60 seconds of footage over 10 minutes.
 

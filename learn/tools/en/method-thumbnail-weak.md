@@ -43,8 +43,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-thumbnail-weak-check-en.svg" width="1280" height="720" alt="The Thumbnail Gets No Clicks three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Weak thumbnails usually lack an action; show a face doing something.</strong></p>
 
 ## Steps to run

@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-ai-toolchain/
 status: published
 diagram: /images/diagrams/en/deep-ai-toolchain.svg
 diagram_alt: 'Decision map for AI toolchain: generation, voice, render: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this AI toolchain: generation, voice, render diagram from start to finish: Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots; after that, Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.'
+diagram_caption: 'Visual walkthrough of AI toolchain: generation, voice, render: Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots; after that, Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -44,12 +44,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="publish-checklist-core">
  <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Comparison diagram of AI toolchain: generation, voice, render and Twelve Checks Before Publishing: Do Not Lose the Last Hour.">
- <figcaption>Read this AI toolchain: generation, voice, render diagram from start to finish: Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots; after that, Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.</figcaption>
+ <figcaption>Visual walkthrough of AI toolchain: generation, voice, render: Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots; after that, Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>set the input with the same prompt keeping the character consistent across three shots, run one minimal action with camera motion and duration responding to specific controls, and judge hand-off with failure cases saved and the boundary known. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>take one thirty-second line across three ten-second shots, from generation through voice to render, and leave a record another person can repeat.</p>
 

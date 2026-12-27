@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“短剧剧本：30 秒一个钩子”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>前 3 秒没有冲突</td><td>开场是环境/旁白，观众划走</td><td>第一句就给目标+障碍</td></tr><tr><td>钩子太晚</td><td>第一个反转在 40 秒后，前 30 秒没有变化</td><td>把反转提到 10 秒内</td></tr><tr><td>结尾没有悬念</td><td>每集结束在答案，下一集没有理由点开</td><td>结尾留一个未解决的问题</td></tr></tbody></table></div>
+<p>针对“短剧剧本：30 秒一个钩子”，先按三个方向排查；围绕“短剧剧本：30 秒一个钩子”做对照试验：单变量修改，录 30 秒并排比较，再判断变化来源。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>前 3 秒没有冲突</td><td>开场是环境/旁白，观众划走</td><td>第一句就给目标+障碍</td></tr><tr><td>钩子太晚</td><td>第一个反转在 40 秒后，前 30 秒没有变化</td><td>把反转提到 10 秒内</td></tr><tr><td>结尾没有悬念</td><td>每集结束在答案，下一集没有理由点开</td><td>结尾留一个未解决的问题</td></tr></tbody></table></div>
 
 ## 修法
 

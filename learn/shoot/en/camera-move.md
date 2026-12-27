@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/camera-move.svg
 diagram_alt: "Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop."
-diagram_caption: 'Read this Camera Movement: Ask Why Before How diagram from start to finish: Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.'
+diagram_caption: 'One-page diagram: Camera Movement: Ask Why Before How — Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -38,15 +38,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="camera-move-core">
  <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop.">
- <figcaption>Read this Camera Movement: Ask Why Before How diagram from start to finish: Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.</figcaption>
+ <figcaption>One-page diagram: Camera Movement: Ask Why Before How — Write the task in two columns: what the audience knows at the start and what they know or feel at the end; after that, Choose one primary move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-camera-move-deep-check">
  <img src="/images/diagrams/en/shoot-camera-move-check-en.svg" width="1280" height="720" alt="Camera Movement: Ask Why Before How three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 **Task:** make every camera move produce an identifiable change in information or emotion, with start and end frames that can be edited.
 
 **Answer:** write what the audience knows at the start and what they know or feel by the end. Choose one primary move: follow, reveal or pressure. Budget launch, travel and stop separately, then hold the final composition long enough to read. Shoot a locked-off comparison under the same action. If you cannot name the change, or the locked-off version is clearer, do not move.

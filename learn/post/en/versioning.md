@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>Name versions by date, platform, duration, and change reason. Never 'final final.'</strong></p>
 
 <p><strong>Version numbers only go up, with a change note</strong></p>

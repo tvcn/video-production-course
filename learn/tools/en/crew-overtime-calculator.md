@@ -16,7 +16,7 @@ canonical_path: /en/article/crew-overtime-calculator/
 status: published
 diagram: /images/diagrams/en/crew-overtime-calculator.svg
 diagram_alt: 'Decision map for Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier: task, constraint and gap between overtime cost and capped budget acceptance line'
-diagram_caption: 'Read this Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier diagram from start to finish: State the task, price extended and late-night overtime before the budget meeting and delivery boundary: a role-by-role overtime cost sheet and; after that, List the plan against 0 CNY, 2 schedule slots and 8 shots, marking overtime cap and rest for key roles.'
+diagram_caption: 'How Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier works, step by step: State the task, price extended and late-night overtime before the budget meeting and delivery boundary: a role-by-role overtime cost sheet and; after that, List the plan against 0 CNY, 2 schedule slots and 8 shots, marking overtime cap and rest for key roles.'
 difficulty: intermediate
 stage: field-note
 format: handbook
@@ -90,7 +90,7 @@ Set-up: overtime cost for 12 crew with three extra hours, budget 0 CNY, 2 schedu
 
 <figure data-media-id="tools-crew-overtime-calculator-deep-check">
  <img src="/images/diagrams/en/crew-overtime-calculator-check.svg" width="1280" height="720" alt="Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with overtime cap and rest for key roles, and step 3 reaches gap between overtime cost and capped budget at within 10 percent of budget; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with overtime cap and rest for key roles, and step 3 reaches gap between overtime cost and capped budget at within 10 percent of budget; if “Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-crew-overtime-calculator-core">

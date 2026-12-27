@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 <p><strong>use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.</strong></p>
 <p>connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.</p>
 

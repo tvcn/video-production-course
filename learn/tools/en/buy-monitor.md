@@ -16,7 +16,7 @@ canonical_path: /en/article/buy-monitor/
 status: published
 diagram: /images/diagrams/en/buy-monitor.svg
 diagram_alt: 'Check map for Buying a Monitor: Brightness, Gamut, and Latency: conditions, pass lines and records.'
-diagram_caption: 'Read this Buying a Monitor: Brightness, Gamut, and Latency diagram from start to finish: Bring camera and Log footage; after that, View at a window at 1000 nits.'
+diagram_caption: 'Diagram at a glance — Buying a Monitor: Brightness, Gamut, and Latency: Bring camera and Log footage; after that, View at a window at 1000 nits.'
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -40,13 +40,12 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="buy-monitor-core">
  <img src="/images/diagrams/en/buy-monitor.svg" width="1280" height="720" alt="Check map for Buying a Monitor: Brightness, Gamut, and Latency: conditions, pass lines and records.">
- <figcaption>Read this Buying a Monitor: Brightness, Gamut, and Latency diagram from start to finish: Bring camera and Log footage; after that, View at a window at 1000 nits.</figcaption>
+ <figcaption>Diagram at a glance — Buying a Monitor: Brightness, Gamut, and Latency: Bring camera and Log footage; after that, View at a window at 1000 nits.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A monitor is not a bigger screen. It must be bright enough outdoors, calibratable, and low-latency for focus; if one fails, the camera screen is better. For Buying a Monitor, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The tool answer
+<p><strong>A monitor is not a bigger screen. It must be bright enough outdoors, calibratable, and low-latency for focus; if one fails, the camera screen is better. For Buying a Monitor, confirm the real rig and conditions first, then tick every item in the check table; do not order “Buying a Monitor: Brightness, Gamut, and Latency” on price or a single spec while any check is failing.</strong></p>
 <p>use one reproducible check to turn Buying a Monitor: Brightness, Gamut, and Latency from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -86,8 +85,8 @@ Quantified recheck: record brightness (1000 nits), 3D LUT loading and a Rec.709 
 - [ ] Load 3D LUT and compare
 - [ ] Moving object latency
 - [ ] Confirm SDI/power
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] “Buying a Monitor: Brightness, Gamut, and Latency” ownership cost checked: media, batteries, adapters, stands, software and repair.
+- [ ] “Buying a Monitor: Brightness, Gamut, and Latency” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-monitor-deep-check">
  <img src="/images/diagrams/en/tools-buy-monitor-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

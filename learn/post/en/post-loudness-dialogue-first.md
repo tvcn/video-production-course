@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-loudness-dialogue-first-check-en.svg" width="1280" height="720" alt="Dialogue-first mixing: making music and effects yield at -16 three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Mix order: bring dialogue to -16 LUFS with peaks under -3dBTP, then duck music 6dB under speech and keep effect peaks clear of the speech band.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Dialogue-first mixing: making music and effects yield at -16 LUFS”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: dialogue -16 LUFS, music -20 LUFS ducked 6dB, effects -18 LUFS. Recalc: 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Dialogue-first mixing: making music and effects yield at -16 LUFS" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Dialogue-first mixing: making music and effects yield at -16 LUFS” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

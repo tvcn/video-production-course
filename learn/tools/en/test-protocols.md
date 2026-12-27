@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.</strong></p>
 
 <p><strong>How to use: say "not measured" when it is not measured</strong></p>

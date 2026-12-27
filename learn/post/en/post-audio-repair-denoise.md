@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-audio-repair-denoise-check-en.svg" width="1280" height="720" alt="Do not over-denoise: three parameter ceilings that protect t three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Three repair ceilings: reduction at or under 6dB, high-frequency repair at or under 3dB and gate no higher than -45dB, applied in two gentle passes with A/B against the original.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Do not over-denoise: three parameter ceilings that protect the voice”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: target reduction 6dB, high-end repair 3dB, gate -45dB. Recalc: noise flo
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Do not over-denoise: three parameter ceilings that protect the voice" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Do not over-denoise: three parameter ceilings that protect the voice” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

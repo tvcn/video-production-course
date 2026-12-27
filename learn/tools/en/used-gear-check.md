@@ -39,8 +39,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Check shutter count, mount play, and sensor dead pixels before paying.</strong></p>
 <p>Too far below market usually has a reason.</p>
 
@@ -70,6 +69,6 @@ content_type: practical-guide
 | Check 3 | White-wall and sky frames show no dead pixels or vignetting. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Used Gear Check: Shutter, Mount, Sensor" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Used Gear Check: Shutter, Mount, Sensor” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

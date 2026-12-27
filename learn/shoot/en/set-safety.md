@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>Cables, heights, traffic: check those three before anything else on set.</strong></p>
 
 ## People before the shot

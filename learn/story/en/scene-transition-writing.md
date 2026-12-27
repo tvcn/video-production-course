@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>Carry an action, a sound, or an object across the cut instead of using a title card to explain time.</strong></p>
 
 ## Write the consequence of an action, not "then"

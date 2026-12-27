@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>32-bit float rescues clipping, not dialogue eaten by wind — mic and placement still come first. Float gives headroom, not a quality insurance: it saves an over-hot signal peak, not a missing lav, a stopped record or wind in the capsule. Levels and monitoring stay non-negotiable.</strong></p>
 <p>record a quiet line, clip it on purpose, then record a wind test — use the three to find what 32-bit float can and cannot rescue.</p>
 

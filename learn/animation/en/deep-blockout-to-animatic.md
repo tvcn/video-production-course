@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 <p><strong>the box figure must show head, chest and pelvis as 3 readable blocks; camera screenshot, focal length and a 10-second duration go into the animatic first frame; record dialogue before laying out shots and subdivide only after the low-poly silhouette matches. Any mismatch sends the work back to that stage.</strong></p>
 <p>connect box proportions, animatic timing and model silhouette in one session, and deliver a sheet with a camera screenshot and a shot-duration table.</p>
 

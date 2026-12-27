@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-lens-dirty-fix-check-en.svg" width="1280" height="720" alt="On-set lens spots: three places to check in two minutes three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>A dark spot has three possible homes: front element, filter or sensor; it sharpens when stopping down, and if swapping the filter removes it the filter was dirty.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “On-set lens spots: three places to check in two minutes”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one frame at f/2.8 and one at f/16, three check locations. Recalc: f/2.8
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "On-set lens spots: three places to check in two minutes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “On-set lens spots: three places to check in two minutes” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

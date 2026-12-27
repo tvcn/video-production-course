@@ -16,7 +16,7 @@ canonical_path: /article/stop-motion-motion-blur/
 status: published
 diagram: /images/diagrams/zh/stop-motion-motion-blur.svg
 diagram_alt: 定格运动模糊：拍两遍的结构示意图。
-diagram_caption: 看“每个姿势拍两遍”和“第二遍把可动部分挪 2 到 3 毫米”两处，核对本页“定格运动模糊靠两次曝光或后期合成，不是把帧率调低”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“每个姿势拍两遍”和“第二遍把可动部分挪 2 到 3 毫米”两处；回放时把这两处放回“定格运动模糊：拍两遍”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="stop-motion-motion-blur-core">
   <img src="/images/diagrams/zh/stop-motion-motion-blur.svg" alt="定格运动模糊：拍两遍的结构示意图。">
-  <figcaption>看“每个姿势拍两遍”和“第二遍把可动部分挪 2 到 3 毫米”两处，核对本页“定格运动模糊靠两次曝光或后期合成，不是把帧率调低”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“每个姿势拍两遍”和“第二遍把可动部分挪 2 到 3 毫米”两处；回放时把这两处放回“定格运动模糊：拍两遍”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-stop-motion-motion-blur-deep-check">

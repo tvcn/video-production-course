@@ -19,7 +19,7 @@ stage: shoot
 format: guide
 diagram: /images/diagrams/en/cr-shoot-mic-wind-three-layer-en.svg
 diagram_alt: "Four-step check diagram for Outdoor wind protection: when three layers still fail"
-diagram_caption: 'Read this Outdoor wind protection: when three layers still fail diagram from start to finish: Read the wind: use your body or a reflector between mic and wind, point the shotgun at the source but out of the gust and hide lav mics on the; after that, Stack three layers: foam then furry cover on lavs, an 80-120Hz low cut on the recorder, monitoring ten seconds after each layer for noise change.'
+diagram_caption: 'Outdoor wind protection: when three layers still fail, shown as a working diagram: Read the wind: use your body or a reflector between mic and wind, point the shotgun at the source but out of the gust and hide lav mics on the; after that, Stack three layers: foam then furry cover on lavs, an 80-120Hz low cut on the recorder, monitoring ten seconds after each layer for noise change.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="shoot-mic-wind-three-layer-core">
  <img src="/images/diagrams/en/cr-shoot-mic-wind-three-layer-en.svg" width="1280" height="720" alt="Four-step check diagram for Outdoor wind protection: when three layers still fail">
- <figcaption>Read this Outdoor wind protection: when three layers still fail diagram from start to finish: Read the wind: use your body or a reflector between mic and wind, point the shotgun at the source but out of the gust and hide lav mics on the; after that, Stack three layers: foam then furry cover on lavs, an 80-120Hz low cut on the recorder, monitoring ten seconds after each layer for noise change.</figcaption>
+ <figcaption>Outdoor wind protection: when three layers still fail, shown as a working diagram: Read the wind: use your body or a reflector between mic and wind, point the shotgun at the source but out of the gust and hide lav mics on the; after that, Stack three layers: foam then furry cover on lavs, an 80-120Hz low cut on the recorder, monitoring ten seconds after each layer for noise change.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-shoot-mic-wind-three-layer-deep-check">
  <img src="/images/diagrams/en/shoot-shoot-mic-wind-three-layer-check-en.svg" width="1280" height="720" alt="Outdoor wind protection: when three layers still fail three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 <p><strong>Three wind layers are foam, furry cover and an 80-120Hz low cut; above force-4 wind add a blimp, monitor for low rumble and stop when distorted.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Outdoor wind protection: when three layers still fail” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three wind layers, an 80-120Hz low cut and force-4 gusts. Recalc: each l
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Outdoor wind protection: when three layers still fail" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Outdoor wind protection: when three layers still fail” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

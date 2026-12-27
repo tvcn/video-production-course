@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-story-slow-check-en.svg" width="1280" height="720" alt="The Opening Is Too Slow three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Cut the first thirty seconds and start where someone is already acting; context can wait.</strong></p>
 
 <p><strong>What happens in the first eight seconds?</strong></p>
@@ -99,6 +98,6 @@ Do not narrate the backstory in voice-over or titles; the audience came to watch
 | Check 3 | Backstory is split into two or three beats inside later actions. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "The Opening Is Too Slow" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “The Opening Is Too Slow” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

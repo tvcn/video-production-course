@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

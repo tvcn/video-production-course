@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-path-live-film-check-en.svg" width="1280" height="720" alt="14-Day Live-Action Short three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic.</strong></p>
 
 ## How the path runs

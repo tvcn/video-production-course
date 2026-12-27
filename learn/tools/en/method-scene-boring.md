@@ -42,8 +42,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-scene-boring-check-en.svg" width="1280" height="720" alt="A Scene Has No Change three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>If a scene changes nothing, cut it or let someone gain or lose something.</strong></p>
 
 <p><strong>Does the scene change anything?</strong></p>
@@ -97,6 +96,6 @@ Do not keep a static scene alive with "mood."
 | Check 3 | If the state did not change, the scene is cut or merged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "A Scene Has No Change" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “A Scene Has No Change” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/product-ad.svg
 diagram_alt: "A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof."
-diagram_caption: 'Read this Product Ad: Build 15 Seconds from Problem, Proof and One Action diagram from start to finish: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.'
+diagram_caption: 'Product Ad: Build 15 Seconds from Problem, Proof and One Action, shown as a working diagram: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="product-ad-core">
  <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof.">
- <figcaption>Read this Product Ad: Build 15 Seconds from Problem, Proof and One Action diagram from start to finish: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.</figcaption>
+ <figcaption>Product Ad: Build 15 Seconds from Problem, Proof and One Action, shown as a working diagram: Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience; after that, Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="case-brand-product-composite-core">
@@ -66,10 +66,9 @@ Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proo
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
+AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
-## Start with the answer
-
+## The audience answer
 The task is a 15-second product ad: the target viewer recognises a problem in three seconds, one complete action proves one benefit, and the close keeps one action. Pair every claim with checkable evidence before writing shots. If the picture cannot prove the claim, pause or reduce its scope; do not use words such as premium, faster or steadier to cover the gap.
 
 ## When to use it

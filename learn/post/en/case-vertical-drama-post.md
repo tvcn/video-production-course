@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>2 minutes is 120 seconds or 3,000 frames at 25fps; deliver one 16:9 master and one 1080x1920 vertical version, plus subtitles, cover and clean version, five items checked one by one.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 2 minutes or 120 seconds, 25fps, five deliverables. Recalc: 120 x 25 = 3
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; every “Case breakdown: post-delivery pack for a 2-minute vertical short drama” symptom below comes with a cause and a proof check.
 - Symptom: Head is cut off in vertical; Cause: Crop center is off; Fix: Recompose so eyes sit on the upper third.
 - Symptom: Export file too large; Cause: Bitrate set to 20 Mbps; Fix: Drop to the platform 10 Mbps cap and check sharpness.
 - Symptom: Cover text too small; Cause: Type is only 40 pixels; Fix: Enlarge headline past 90 pixels before export.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../tool-sound-deliver-check/">Sound delivery check tool: 3 tracks and 3 metrics</a> · <a href="../tool-proxy-workflow-check/">Proxy workflow check tool: 5 items to keep media linked</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: post-delivery pack for a 2-minute vertical short drama" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Case breakdown: post-delivery pack for a 2-minute vertical short drama” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

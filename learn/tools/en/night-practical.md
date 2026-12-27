@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Make the lamp in frame believable, then add a small face light; a big ratio looks fake.</strong></p>
 
 ## Protect highlights, then lift the shadows

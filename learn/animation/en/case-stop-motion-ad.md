@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The key animation decision
 <p><strong>split 15 seconds into five 3-second shots at 36 frames each, 180 frames total; shoot two takes per shot, keep one hero take, and lock consistency across all five shots with a color card and lighting reference photo.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 15-second film, 5 shots, 12fps capture. Recalc: 3 seconds x 12fps = 36 f
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; each symptom for “Case breakdown: a 15-second clay stop-motion ad handoff at 24fps” names its cause and the check that proves the fix.
 - Symptom: Fingerprints appear on the clay edge; Cause: Fingers touched the surface; Fix: Re-seat with a silicone tool and reshoot the frame.
 - Symptom: Adjacent shots turn yellow; Cause: Mixed color temperatures from ceiling and fill lights; Fix: Kill the ceiling light and reshoot the color card to lock white balance.
 - Symptom: Audio is 2 frames early; Cause: Sound was cut before the frame order changed; Fix: Lock picture first, then sync action sound within 1 frame.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a> · <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: a 15-second clay stop-motion ad handoff at 24fps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Case breakdown: a 15-second clay stop-motion ad handoff at 24fps” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

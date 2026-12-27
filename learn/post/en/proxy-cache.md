@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-proxy-cache-check-en.svg" width="1280" height="720" alt="Proxy and Cache: Do Not Fill the Drive First three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Keep proxies and cache on a separate drive; a full edit drive drops frames.</strong></p>
 
 ## Proxies and cache are different things

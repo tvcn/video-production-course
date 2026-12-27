@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-camera-height-check-en.svg" width="1280" height="720" alt="The Camera-Height Record: Measure Eye Level Before Offsettin three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 Measure before adjusting. Record the vertical difference between the optical axis and the subject's eyes; a positive value means a high camera and a negative value means a low camera. For a seated shot, bring the axis to the other person's eyes. A level view is not a dull default: it is the baseline for every later offset.
 
 Apparent size also depends on distance, focal length, frame crop and posture. Do not choose a height from a slogan about high pressing down or low lifting up. Capture the level version first, change one variable and watch continuously.

@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-template-rig-checklist-check-en.svg" width="1280" height="720" alt="Rig handoff checklist: a 3-bone-chain test template three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation answer
 <p><strong>test each of three bone chains once and cover five poses: arm raise, squat, head turn, finger curl and prop grab; sign the sheet only after every test passes.</strong></p>
 
 ## Scope and limits
@@ -81,6 +80,6 @@ Set-up: one character, 3 bone chains, 5 poses. Recalc: 3 chains x 1 reopen test 
 <a href="../template-mg-storyboard/">Motion-graphics storyboard: a 3-scene, 4-layer template</a> · <a href="../history-cel-to-digital/">From cel to digital paint: 3 shifts in animation production</a>
 
 <!-- SOURCES_START -->
-Experience note: "Rig handoff checklist: a 3-bone-chain test template" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Rig handoff checklist: a 3-bone-chain test template” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

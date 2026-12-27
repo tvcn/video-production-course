@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a field monitor is about brightness, scopes and LUT first — a pretty screen does not mean correct footage. If brightness is off, you are grading the monitor not the image; without a waveform, brightness and colour both lie; a monitoring LUT is for style only, never for exposure. When they disagree, trust the waveform, not your eye.</strong></p>
 <p>calibrate the monitor until 5% and 10% black are distinct, shoot a grey card, check skin against the waveform, then decide whether this screen can drive exposure.</p>
 
@@ -108,6 +107,6 @@ The template has a condition sheet, brightness/waveform/LUT calibration log, fai
 - Ambient light and delivery standards shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
-Experience note: "Field Monitor: Brightness, Scopes, LUT" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Field Monitor: Brightness, Scopes, LUT” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

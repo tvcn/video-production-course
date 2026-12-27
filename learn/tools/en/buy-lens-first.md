@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>The lens decides half the image and holds value better than a body. Buy one focal length that covers 70% of your work, then a second; do not start with three cheap zooms. For Buy the Lens First, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>The lens decides half the image and holds value better than a body. Buy one focal length that covers 70% of your work, then a second; do not start with three cheap zooms. For Buy the Lens First, confirm the real rig and conditions first, then tick every item in the check table; when a “Buy the Lens First: Focal Length, Aperture, Breathing” check fails, price and one standout spec are not reasons to buy.</strong></p>
 <p>use one reproducible check to turn Buy the Lens First: Focal Length, Aperture, Breathing from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: log 1 day of shooting, keep ISO at or below 3200 in low light
 - [ ] Compare breathing and close focus
 - [ ] Check filters and hood
 - [ ] Check warranty/used glass
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] “Buy the Lens First: Focal Length, Aperture, Breathing” ownership cost checked: media, batteries, adapters, stands, software and repair.
+- [ ] The “Buy the Lens First: Focal Length, Aperture, Breathing” trial used your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-lens-first-deep-check">
  <img src="/images/diagrams/en/tools-buy-lens-first-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

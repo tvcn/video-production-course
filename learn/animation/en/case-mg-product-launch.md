@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The motion fix
 <p><strong>divide 30 seconds into three 10-second scenes with one core selling point each; bring in the four layers in order background, product, text and number, and verify the layer count stays at four before export.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 10 seconds x 25fps = 250 
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; the “Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch” failure table ties every symptom to a cause and a check.
 - Symptom: The number enters too late to read; Cause: It starts at 5 seconds and stays 1 second; Fix: Move it to 4 seconds and hold for 2 seconds.
 - Symptom: Product edges show jaggies; Cause: Scaled past 120% without high-quality sampling; Fix: Return to 100% scale and enable high-quality scaling.
 - Symptom: Clean version still shows a watermark; Cause: Layer was hidden, not deleted; Fix: Delete the watermark layer and export again.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a> · <a href="../case-2d-explainer-60s/">Case breakdown: 8-layer structure of a 60-second 2D explainer animation</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

@@ -16,7 +16,7 @@ canonical_path: /article/run-cycle/
 status: published
 diagram: /images/diagrams/zh/run-cycle.svg
 diagram_alt: 跑步循环：脚与重心的结构示意图。
-diagram_caption: 看“先画 4 个关键姿势：接触、下压、通过、腾空”和“脚掌从脚跟滚到脚尖”两处，核对本页“跑步循环先定重心和脚掌着地顺序，再修手臂”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先画 4 个关键姿势：接触、下压、通过、腾空”和“脚掌从脚跟滚到脚尖”两处；复测“跑步循环：脚与重心”时逐项对照这两处，别用“看起来差不多”代替结果。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="run-cycle-core">
   <img src="/images/diagrams/zh/run-cycle.svg" alt="跑步循环：脚与重心的结构示意图。">
-  <figcaption>看“先画 4 个关键姿势：接触、下压、通过、腾空”和“脚掌从脚跟滚到脚尖”两处，核对本页“跑步循环先定重心和脚掌着地顺序，再修手臂”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先画 4 个关键姿势：接触、下压、通过、腾空”和“脚掌从脚跟滚到脚尖”两处；复测“跑步循环：脚与重心”时逐项对照这两处，别用“看起来差不多”代替结果。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-run-cycle-deep-check">

@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>An ND filter does not darken a picture; it lets you stay wide open in daylight and keep your depth.</strong></p>
 <p>ND is not a substitute for stopping down.</p>
 

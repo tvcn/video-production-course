@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-call-sheet-rain-plan-check-en.svg" width="1280" height="720" alt="Rain-day call sheets: placing a real two-hour weather move i three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Two rain-ready call sheets: the main lists exterior shots and a go/no-go time, the backup moves indoor safety shots two hours earlier and changes the meeting point, sent for crew confirmation.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Rain-day call sheets: placing a real two-hour weather move in the schedule”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: eight-hour day, decision two hours before call, three indoor safety shot
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Rain-day call sheets: placing a real two-hour weather move in the schedule" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Rain-day call sheets: placing a real two-hour weather move in the schedule” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>Audiences forgive a plain image; they do not forgive unclear sound. On a limited budget, put money into a microphone and recorder before a second lens. For Buy Audio First, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## Before you fill it in
+<p><strong>Audiences forgive a plain image; they do not forgive unclear sound. On a limited budget, put money into a microphone and recorder before a second lens. For Buy Audio First, confirm the real rig and conditions first, then tick every item in the check table; do not order “Buy Audio First: Mic, Noise Floor, and Gain” on price or a single spec while any check is failing.</strong></p>
 <p>use one reproducible check to turn Buy Audio First: Mic, Noise Floor, and Gain from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -84,8 +83,8 @@ Review setup for Buy Audio First: Windows 11 workstation + iPhone 13, Chrome 131
 - [ ] Test 30° off-axis
 - [ ] Handheld walk for cable noise
 - [ ] Confirm power and runtime
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] For “Buy Audio First: Mic, Noise Floor, and Gain”, total cost checked: cards, batteries, adapters, stands, software and repair.
+- [ ] Run the “Buy Audio First: Mic, Noise Floor, and Gain” test on your own camera and footage; a spec sheet alone is not enough.
 
 <figure data-media-id="tools-buy-audio-first-deep-check">
  <img src="/images/diagrams/en/tools-buy-audio-first-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

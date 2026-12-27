@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-news-template-check-en.svg" width="1280" height="720" alt="News Template: Scene, Context, Impact three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the deliverable includes
 <p><strong>Scene, context, impact; each section answers one viewer question.</strong></p>
 <p>This page only covers "News Template: Scene, Context, Impact"; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way</p>
 

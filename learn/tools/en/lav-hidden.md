@@ -17,7 +17,7 @@ canonical_path: /en/article/lav-hidden/
 status: published
 diagram: /images/diagrams/en/lav-hidden.svg
 diagram_alt: 'Structure diagram for Lav Hiding: Collar, Hair, Tape.'
-diagram_caption: 'Read this Lav Hiding: Collar, Hair, Tape diagram from start to finish: Try the collar, then the hair; after that, Use medical tape for shock isolation.'
+diagram_caption: 'Lav Hiding: Collar, Hair, Tape, shown as a working diagram: Try the collar, then the hair; after that, Use medical tape for shock isolation.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="lav-hidden-core">
  <img src="/images/diagrams/en/lav-hidden.svg" alt="Structure diagram for Lav Hiding: Collar, Hair, Tape.">
- <figcaption>Read this Lav Hiding: Collar, Hair, Tape diagram from start to finish: Try the collar, then the hair; after that, Use medical tape for shock isolation.</figcaption>
+ <figcaption>Lav Hiding: Collar, Hair, Tape, shown as a working diagram: Try the collar, then the hair; after that, Use medical tape for shock isolation.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-lav-hidden-deep-check">
  <img src="/images/diagrams/en/tools-lav-hidden-check-en.svg" width="1280" height="720" alt="Lav Hiding: Collar, Hair, Tape three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Try collar, then hair, then medical tape; every wardrobe change needs a new hide.</strong></p>
 
 ## Hide the lav without rubbing

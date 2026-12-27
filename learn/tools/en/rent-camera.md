@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-rent-camera-check-en.svg" width="1280" height="720" alt="Renting a Camera: Insurance, Deposit, Check three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence.</strong></p>
 
 ## Rent by downtime cost, not day rate

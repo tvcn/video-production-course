@@ -53,7 +53,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“ND 计算：大光圈白天怎么曝光”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>ND 标称不准</td><td>滤镜实际档位和标注差半档，曝光不准</td><td>用快门基准实测</td></tr><tr><td>多片叠加</td><td>两片 ND 叠加产生暗角和偏色</td><td>尽量单片，必须叠加时测边缘</td></tr><tr><td>广角暗角</td><td>厚滤镜在广角上挡光</td><td>用薄框/大口径</td></tr></tbody></table></div>
+<p>针对“ND 计算：大光圈白天怎么曝光”，先按三个方向排查；练“ND 计算：大光圈白天怎么曝光”时一次只动一个变量，录 30 秒对照，看画面变化落在哪个环节。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>ND 标称不准</td><td>滤镜实际档位和标注差半档，曝光不准</td><td>用快门基准实测</td></tr><tr><td>多片叠加</td><td>两片 ND 叠加产生暗角和偏色</td><td>尽量单片，必须叠加时测边缘</td></tr><tr><td>广角暗角</td><td>厚滤镜在广角上挡光</td><td>用薄框/大口径</td></tr></tbody></table></div>
 
 ## 修法
 
@@ -61,7 +61,7 @@ content_type: practical-guide
 
 ## 适用范围与边界
 
-<p>边界说明：本页聚焦「ND 计算：大光圈白天怎么曝光」，不覆盖ND 计算器：换滤镜不靠猜、灯光色纸：CTO、CTB、ND、越轴之后，观众会突然找不到方向的专门做法。遇到后几种情况，先按对应页面的判断走，再决定要不要回到本页。</p>
+<p>边界说明：本页聚焦「ND 计算：大光圈白天怎么曝光」，不覆盖ND 计算器：换滤镜不靠猜、灯光色纸：CTO、CTB、ND、越轴之后，观众会突然找不到方向的专门做法。以下情况按对应页面处理；只有在需要复核“ND 计算：大光圈白天怎么曝光”时才回到本页。</p>
 
 ## 操作步骤
 

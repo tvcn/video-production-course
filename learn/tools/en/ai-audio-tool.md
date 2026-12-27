@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>license scope matters more than how similar the timbre sounds. However capable the tool, if the license does not cover your use, or the voice comes from an unlicensed person, it cannot enter delivery. Test quality with your own script — Chinese, English, numbers, names and an emotional line — because demos are curated; your script is the real case. Controllability (importing your recording, adjusting pauses and stress) decides whether a generated voice can enter dialogue editing.</strong></p>
 <p>have the tool read thirty seconds of your own script and listen for sibilance, phrasing and tails; then read the license down to clone scope and output ownership. Only consider features once both gates pass.</p>
 

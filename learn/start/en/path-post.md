@@ -47,8 +47,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-path-post-check-en.svg" width="1280" height="720" alt="Edit, Grade &amp; Sound three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Where to start
 The task is to turn scattered media into a film with clear structure, intelligible sound, continuous colour and an acceptable delivery file. Post-production moves through seven gates: ingest, assembly, rough cut, sound, grade, QC and delivery. Each gate solves one class of problem. Do not polish before structure is locked, finalise the mix before sound passes, or declare the master complete before QC passes.
 
 Keep one master. Platform, vertical, subtitle and review versions derive from it. Record a version and issue list at every gate. Return failures to the relevant step instead of hiding them with music, filters or louder playback.

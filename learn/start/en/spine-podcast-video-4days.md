@@ -90,7 +90,7 @@ Set-up: a 45-minute interview for one video podcast episode, budget 4200 CNY, 4 
 
 <figure data-media-id="main-spine-podcast-video-4days-deep-check">
  <img src="/images/diagrams/en/spine-podcast-video-4days-check.svg" width="1280" height="720" alt="Project Spine: Four-Day Podcast Video Episode three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear dialogue, lip sync and strong vertical hook moments, and step 3 reaches lip-sync offset and hook coverage of the three cuts at sync within 1 frame and all 3 cuts present; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear dialogue, lip sync and strong vertical hook moments, and step 3 reaches lip-sync offset and hook coverage of the three cuts at sync within 1 frame and all 3 cuts present; if “Project Spine: Four-Day Podcast Video Episode” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-spine-podcast-video-4days-core">

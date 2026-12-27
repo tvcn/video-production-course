@@ -16,7 +16,7 @@ canonical_path: /en/article/event-template/
 status: published
 diagram: /images/diagrams/en/event-template.svg
 diagram_alt: 'Structure diagram for Event Template: Open, Live, Close.'
-diagram_caption: 'Read this Event Template: Open, Live, Close diagram from start to finish: Open with the result; after that, Give three highlights with ambient sound.'
+diagram_caption: 'Event Template: Open, Live, Close, shown as a working diagram: Open with the result; after that, Give three highlights with ambient sound.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,15 +36,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="event-template-core">
  <img src="/images/diagrams/en/event-template.svg" alt="Structure diagram for Event Template: Open, Live, Close.">
- <figcaption>Read this Event Template: Open, Live, Close diagram from start to finish: Open with the result; after that, Give three highlights with ambient sound.</figcaption>
+ <figcaption>Event Template: Open, Live, Close, shown as a working diagram: Open with the result; after that, Give three highlights with ambient sound.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-event-template-deep-check">
  <img src="/images/diagrams/en/formats-event-template-check-en.svg" width="1280" height="720" alt="Event Template: Open, Live, Close three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Open, live, close. The live section needs ambience, not wall-to-wall music.</strong></p>
 <p>This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way</p>
 

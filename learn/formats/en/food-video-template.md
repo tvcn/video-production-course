@@ -47,7 +47,7 @@ content_type: practical-guide
 
 ## Failure and fix
 
-The failures below cover the most common ways Food & Table Template goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Food & Table Template goes wrong; for “Food & Table Template: One Sheet to Shoot”, the symptom list pairs each problem with its cause and fix check.
 
 | Symptom | Real cause | Fix |
 |---|---|---|

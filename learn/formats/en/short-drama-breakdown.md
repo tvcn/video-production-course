@@ -52,10 +52,9 @@ Follow these six stages to take "Short Drama Breakdown: One Turn in Thirty Secon
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
+AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
 
-## Start with the answer
-
+## What this format needs
 <p><strong>An eight-beat breakdown of a thirty-second short drama: image hook, claim, setup, escalation, false answer, clue, turn, reaction.</strong></p>
 
 ## Fix Three Variables First

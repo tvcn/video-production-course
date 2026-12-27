@@ -17,7 +17,7 @@ canonical_path: /en/article/wedding-structure/
 status: published
 diagram: /images/diagrams/en/wedding-structure.svg
 diagram_alt: 'Structure diagram for Wedding Film Structure: Ceremony Before Style.'
-diagram_caption: 'Read this Wedding Film Structure: Ceremony Before Style diagram from start to finish: Use two cameras: a wide master for the flow, a close-up for hands and rings; after that, Keep vows complete without slow motion.'
+diagram_caption: 'Wedding Film Structure: Ceremony Before Style, shown as a working diagram: Use two cameras: a wide master for the flow, a close-up for hands and rings; after that, Keep vows complete without slow motion.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -44,12 +44,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="wedding-structure-core">
  <img src="/images/diagrams/en/wedding-structure.svg" alt="Structure diagram for Wedding Film Structure: Ceremony Before Style.">
- <figcaption>Read this Wedding Film Structure: Ceremony Before Style diagram from start to finish: Use two cameras: a wide master for the flow, a close-up for hands and rings; after that, Keep vows complete without slow motion.</figcaption>
+ <figcaption>Wedding Film Structure: Ceremony Before Style, shown as a working diagram: Use two cameras: a wide master for the flow, a close-up for hands and rings; after that, Keep vows complete without slow motion.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Deliverable in practice
 <p><strong>Protect ceremony and vows before slow motion and grading; style cannot save a missed ritual.</strong></p>
 
 <p><strong>Use the actions of the day, not dress still lifes</strong></p>

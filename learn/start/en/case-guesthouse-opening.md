@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real opening commission: two aspect ratios, three rooms and ten shots to deliver a landscape film and vertical social cut in one visit. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## What to do first
 Worked example: Shoot landscape for space and vertical for detail: record 4K 16:9 with a protected 9:16 centre zone, while a phone captures vertical close-ups of windows, linen and breakfast across three rooms. Ten shots should follow the guest route, not pile up decor.
 
 ## Exercise setup and limits
 
-Simulated scenario: the day before opening a small guesthouse with three rooms, a lounge and a courtyard. Two people, one 4K camera and one phone. Deliver a 60-second landscape film and a 30-second vertical teaser; prices and occupancy are assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Simulated scenario: the day before opening a small guesthouse with three rooms, a lounge and a courtyard. Two people, one 4K camera and one phone. Deliver a 60-second landscape film and a 30-second vertical teaser; prices and occupancy are assumptions. The figures in “Teaching exercise: guesthouse opening, landscape and vertical at once” are simulated classroom inputs for practising decisions, not measured project results, client outcomes or success rates.
 
 ## Steps
 

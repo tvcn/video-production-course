@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-false-color-check-en.svg" width="1280" height="720" alt="False Color: Find the Clip at a Glance three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 <p><strong>False color turns brightness into bands, so clipped skin or a dead sky is obvious at a glance.</strong></p>
 
 ## Calibrate the monitor first

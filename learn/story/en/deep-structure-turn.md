@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>the goal line reads identically before and after the midpoint; each column holds 3 filmable actions; viewers name the new method without dialogue. The ending stops on the 1st action or silence after the choice, with no summary line.</strong></p>
 <p>connect the midpoint turn, the ending and screenplay format in one session, and deliver a sheet with the unchanged goal line, 3 actions per column and a format check.</p>
 

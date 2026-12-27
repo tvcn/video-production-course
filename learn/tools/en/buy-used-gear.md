@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>Used is not "cheap"; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away. For Buying Used Gear, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The working answer
+<p><strong>Used is not "cheap"; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away. For Buying Used Gear, confirm the real rig and conditions first, then tick every item in the check table; with “Buying Used Gear: Shutter, Sensor, and Service”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying Used Gear: Shutter, Sensor, and Service from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: shutter use stays under 50% of rated life, price sits under 7
 - [ ] Test each port/slot
 - [ ] Check shutter/serial
 - [ ] Write return/warranty terms
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total “Buying Used Gear: Shutter, Sensor, and Service” spend checked beyond the sticker price: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying Used Gear: Shutter, Sensor, and Service” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-used-gear-deep-check">
  <img src="/images/diagrams/en/tools-buy-used-gear-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

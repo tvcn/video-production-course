@@ -16,7 +16,7 @@ canonical_path: /en/article/method-transition-jarring/
 status: published
 diagram: /images/diagrams/en/method-transition-jarring.svg
 diagram_alt: Structure diagram for The Transition Is Jarring.
-diagram_caption: 'Read this The Transition Is Jarring diagram from start to finish: Leave an action unfinished at the end of one shot and pick it up in the next; after that, Bring sound in early or let it linger to connect the two spaces.'
+diagram_caption: 'How The Transition Is Jarring works, step by step: Leave an action unfinished at the end of one shot and pick it up in the next; after that, Bring sound in early or let it linger to connect the two spaces.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,15 +37,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="method-transition-jarring-core">
  <img src="/images/diagrams/en/method-transition-jarring.svg" alt="Structure diagram for The Transition Is Jarring.">
- <figcaption>Read this The Transition Is Jarring diagram from start to finish: Leave an action unfinished at the end of one shot and pick it up in the next; after that, Bring sound in early or let it linger to connect the two spaces.</figcaption>
+ <figcaption>How The Transition Is Jarring works, step by step: Leave an action unfinished at the end of one shot and pick it up in the next; after that, Bring sound in early or let it linger to connect the two spaces.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-transition-jarring-deep-check">
  <img src="/images/diagrams/en/main-method-transition-jarring-check-en.svg" width="1280" height="720" alt="The Transition Is Jarring three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Find an action, sound, or shape match; white flashes and pushes work once.</strong></p>
 <p>For "The Transition Is Jarring", check three directions first.</p>
 

@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 The task is a 30-second two-person vertical scene: a concrete want in second one, a blocker by second three, a tightening information gap, then one action that changes control between the characters. Write who knows what and when the other person learns it before writing dialogue. If control does not change after the turn, repair the action rather than adding a second reversal.
 
 ## When to use it

@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>set the input with "skin sits slightly above middle gray, shadows are not crushed, highlights are unclipped", check the action with "a color chart was shot for every setup and post can apply one transform", and judge hand-off with "you can state the exposure intent instead of fixing it later". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>set Log exposure with a grey card and waveform, and hand off a record that post can restore with one transform and a new editor can read as intent.</p>
 

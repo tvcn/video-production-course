@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-directing-nonactors-check-en.svg" width="1280" height="720" alt="Directing Non-Actors: Give Them a Task, Not a Performance three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rewrite answer
 Directing a non-actor is not training them to act. It is giving them one concrete action task inside clear, reversible consent and safety boundaries so the action carries the scene. Explain purpose, distribution, risk and stopping first; then block, rehearse and film with low pressure. Use only consented footage that preserves the person's meaning in the edit. If the task needs running, chasing, fighting, driving, heights, flame or reenacted trauma, replace it or bring in qualified specialists; this article does not teach high-risk action.
 
 ## When to use it

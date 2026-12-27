@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-no-script-check-en.svg" width="1280" height="720" alt="You Cannot Write a Script three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>If you cannot write a script, board eight shots with one action each; action will force the lines.</strong></p>
 
 ## Write three lines, not ten pages
@@ -99,6 +98,6 @@ Do not start with pages of dialogue; lines without action play like a reading on
 | Check 3 | Read in order, cause and effect are clear and repeats are gone. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "You Cannot Write a Script" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “You Cannot Write a Script” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

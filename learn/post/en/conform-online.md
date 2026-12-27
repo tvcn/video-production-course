@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Conform is not opening the edit in another app. It verifies every cut returns to the original media, every clip has enough handles, and every version traces to one master.</strong></p>
 
 ## Steps to run
@@ -77,7 +76,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: EDL/XML timecode, frame rate, and reel match
+Use the page's object for one clean pass first: EDL/XML timecode, frame rate, and reel match
 
 Check the figures: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item by item, pull back 2 sample clips, and pass only at 0 mismatches; any 1 mismatch goes back for retrieval.
 

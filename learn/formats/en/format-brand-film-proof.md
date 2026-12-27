@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-brand-film-proof-check-en.svg" width="1280" height="720" alt="Brand film proof chain: three visible layers of evidence beh three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A 60-second brand film makes one claim backed by three proof layers, 30 seconds of use, 20 seconds of comparable detail and 10 seconds of checkable result, with zero adjectives.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Brand film proof chain: three visible layers of evidence behind one claim” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60 seconds, one claim, three proof layers at 30/20/10 seconds. Recalc: 3
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Brand film proof chain: three visible layers of evidence behind one claim" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Brand film proof chain: three visible layers of evidence behind one claim” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

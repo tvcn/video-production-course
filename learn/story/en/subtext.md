@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-subtext-check-en.svg" width="1280" height="720" alt="Subtext: The Thing Under the Line three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Subtext is saying A while needing B; the director's job is to let the audience see the B.</strong></p>
 <p>For "Subtext: The Thing Under the Line", check three directions first</p>
 
@@ -74,9 +73,9 @@ Do not let the line speak the subtext; once said, it is no longer subtext
 
 ## Worked example
 
-Reproduce once with this page's object: Give each line a hidden action: she says "whatever" and closes the menu
+When you try it once on the page's own subject: Give each line a hidden action: she says "whatever" and closes the menu
 
-Worked example: a 2 pages scene of 120 words per page has 240 words; cut 30% of dialogue and keep 3 pauses of 2 seconds.
+One worked case: a 2 pages scene of 120 words per page has 240 words; cut 30% of dialogue and keep 3 pauses of 2 seconds.
 
 ## Reusable output
 

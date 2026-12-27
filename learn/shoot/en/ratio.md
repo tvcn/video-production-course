@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/shoot-ratio-check-en.svg" width="1280" height="720" alt="Lighting Ratio: Measure the Relationship Before You Shoot three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## On-set answer
 First write a testable purpose, such as "the key-side and shadow-side cheeks differ by a factor of two in reflected luminance, and the eye whites do not clip." Without that sentence, adjusting lights only chases a momentary look.
 
 Follow this order: lock position and exposure → name the measurement type → measure key and fill separately at the same point → calculate the linear ratio and stop difference → change one variable → review in the delivery frame. A 2:1 key-to-fill ratio is a useful starting point, but window light, backlight, wardrobe and background alter the result. A ratio is not a button for "gentle" or "suspenseful."

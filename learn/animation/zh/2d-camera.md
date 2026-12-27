@@ -16,7 +16,7 @@ canonical_path: /article/2d-camera/
 status: published
 diagram: /images/diagrams/zh/2d-camera.svg
 diagram_alt: 二维运镜：pan 与 multiplane的结构示意图。
-diagram_caption: 看“把背景分远山、中景、近树三层”和“pan 时速度按 1 比 2 比 4”两处，核对本页“二维运镜不是把整张图平移”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“把背景分远山、中景、近树三层”和“pan 时速度按 1 比 2 比 4”两处；回放时把这两处放回“二维运镜：pan 与 multiplane”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="2d-camera-core">
   <img src="/images/diagrams/zh/2d-camera.svg" alt="二维运镜：pan 与 multiplane的结构示意图。">
-  <figcaption>看“把背景分远山、中景、近树三层”和“pan 时速度按 1 比 2 比 4”两处，核对本页“二维运镜不是把整张图平移”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“把背景分远山、中景、近树三层”和“pan 时速度按 1 比 2 比 4”两处；回放时把这两处放回“二维运镜：pan 与 multiplane”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-2d-camera-deep-check">

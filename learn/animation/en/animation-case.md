@@ -17,7 +17,7 @@ canonical_path: /en/article/animation-case/
 status: published
 diagram: /images/diagrams/en/animation-case.svg
 diagram_alt: 'Structure diagram for Animation Case: From Board to Final.'
-diagram_caption: 'Read this Animation Case: From Board to Final diagram from start to finish: Compare three board panels, animatic timing, layout camera, keyframes, light, comp; after that, Log one decision and one rework per stage.'
+diagram_caption: 'Diagram at a glance — Animation Case: From Board to Final: Compare three board panels, animatic timing, layout camera, keyframes, light, comp; after that, Log one decision and one rework per stage.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,12 +41,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="animation-case-core">
  <img src="/images/diagrams/en/animation-case.svg" alt="Structure diagram for Animation Case: From Board to Final.">
- <figcaption>Read this Animation Case: From Board to Final diagram from start to finish: Compare three board panels, animatic timing, layout camera, keyframes, light, comp; after that, Log one decision and one rework per stage.</figcaption>
+ <figcaption>Diagram at a glance — Animation Case: From Board to Final: Compare three board panels, animatic timing, layout camera, keyframes, light, comp; after that, Log one decision and one rework per stage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to animate in this pass
 <p><strong>Review the case through board, animatic, layout, animation, lighting, and comp, not just the final.</strong></p>
 
 ## Read constraints before style in a case study
@@ -63,9 +62,9 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: Compare three board panels, animatic timing, layout camera, keyframes, light, comp
+When you try it once on the page's own subject: Compare three board panels, animatic timing, layout camera, keyframes, light, comp
 
-Worked example: a 180 second animation at 24 fps runs 4320 frames; across 5 shots, the average shot is 864 frames (36 seconds).
+One worked case: a 180 second animation at 24 fps runs 4320 frames; across 5 shots, the average shot is 864 frames (36 seconds).
 
 ## Reusable output
 

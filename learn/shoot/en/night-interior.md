@@ -17,7 +17,7 @@ canonical_path: /en/article/night-interior/
 status: published
 diagram: /images/diagrams/en/night-interior.svg
 diagram_alt: 'Structure diagram for Night Interior: One Practical Can Carry a Room.'
-diagram_caption: 'Read this Night Interior: One Practical Can Carry a Room diagram from start to finish: Switch off every off-camera source and leave 1 visible table lamp on; after that, Use 1 dark curtain to hold back light from the window.'
+diagram_caption: 'One-page diagram: Night Interior: One Practical Can Carry a Room — Switch off every off-camera source and leave 1 visible table lamp on; after that, Use 1 dark curtain to hold back light from the window.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="night-interior-core">
  <img src="/images/diagrams/en/night-interior.svg" alt="Structure diagram for Night Interior: One Practical Can Carry a Room.">
- <figcaption>Read this Night Interior: One Practical Can Carry a Room diagram from start to finish: Switch off every off-camera source and leave 1 visible table lamp on; after that, Use 1 dark curtain to hold back light from the window.</figcaption>
+ <figcaption>One-page diagram: Night Interior: One Practical Can Carry a Room — Switch off every off-camera source and leave 1 visible table lamp on; after that, Use 1 dark curtain to hold back light from the window.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-low-light-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>Find a practical light the room can believe, then add one small face light. Do not flatten the whole room.</strong></p>
 
 ## Interior night needs one believable source

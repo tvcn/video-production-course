@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-aspect-calculator-check-en.svg" width="1280" height="720" alt="Aspect Ratio Calculator: Maximum Crop Is Not Safe Compositio three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 The task is to turn an aspect ratio into explicit retained pixels, then decide whether that version can be delivered. The default teaching source is **3840×2160 (16:9)** and the target is **9:16**. Because the source is wider, the maximum crop keeps **1215×2160**, only about **31.64%** of the original pixels, removing about 1312.5 pixels from each side when centred.
 
 1215×2160 is a geometric maximum, not safe composition. The subject may stand on a removed side, action may leave the frame and subtitles may sit under platform controls. Check delivery pixels first, then determine crop position, subject and action margin, and subtitle safe area separately in the target preview.

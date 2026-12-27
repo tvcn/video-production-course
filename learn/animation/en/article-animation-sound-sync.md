@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>record final dialogue and mark each line's start frame, place effects on the contact frame, and keep music 6 dB lower as a bed; at 24fps one frame is about 42 milliseconds and drift stays within one frame.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 15 seconds, 24fps, 3 tracks, 1 line per cue. Recalc: 15 seconds x 24fps 
 
 ## Failure and fix
 
-The failures below cover the most common ways Animation lip-sync and sound sync goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Animation lip-sync and sound sync goes wrong; for “Animation lip-sync and sound sync: keeping 24fps drift within 1 frame”, the symptom list pairs each problem with its cause and fix check.
 - Symptom: Dialogue drops a syllable; Cause: Plosive hit the mic; Fix: Record that line 15 centimeters from the mouth.
 - Symptom: Mouth motion looks mechanical; Cause: Only one open-close keyframe; Fix: Add one transition keyframe and re-align.
 - Symptom: Effects feel floaty; Cause: Project frame rate is 30fps; Fix: Set both project and effects back to 24fps.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Animation lip-sync and sound sync 
 <a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a> · <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a>
 
 <!-- SOURCES_START -->
-Experience note: "Animation lip-sync and sound sync: keeping 24fps drift within 1 frame" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Animation lip-sync and sound sync: keeping 24fps drift within 1 frame” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

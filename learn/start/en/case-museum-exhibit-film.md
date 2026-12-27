@@ -90,7 +90,7 @@ Set-up: 24 objects in a county museum's permanent exhibition, budget 26000 CNY, 
 
 <figure data-media-id="main-case-museum-exhibit-film-deep-check">
  <img src="/images/diagrams/en/case-museum-exhibit-film-check.svg" width="1280" height="720" alt="County Museum Permanent Exhibition Guide: Five-Minute Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with accurate artefact colour and faithful visitor circulation, and step 3 reaches match between artefact colour and labels at at least 95 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with accurate artefact colour and faithful visitor circulation, and step 3 reaches match between artefact colour and labels at at least 95 percent; while checking “County Museum Permanent Exhibition Guide: Five-Minute Film Review”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-museum-exhibit-film-core">

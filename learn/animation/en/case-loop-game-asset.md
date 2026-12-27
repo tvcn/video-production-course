@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 <p><strong>play 8 frames at 3 frames per second for a 2.67-second loop, check position with an onion-skin of first and last frames, and deliver one 1024x128 sprite sheet plus 64 and 128 pixel sizes.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3fps i
 
 ## Failure and fix
 
-The failures below are the ones that most often break Case breakdown; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Case breakdown; every row pairs a “Case breakdown: delivering an 8-frame looping game prop at 24fps” symptom with its cause and a pass/fail check.
 - Symptom: Loop pauses for 2 frames; Cause: The last frame was held longer; Fix: Restore the last frame to 1/3 second and re-export.
 - Symptom: Prop rotates the wrong way; Cause: Keyframe order is reversed; Fix: Reverse the 8 frames and recheck the center.
 - Symptom: Sprite sheet is missing 1 frame; Cause: Frame 1 merged with transparent padding; Fix: Re-export and confirm all 8 columns are non-empty.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Case breakdown; each one n
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: delivering an 8-frame looping game prop at 24fps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Case breakdown: delivering an 8-frame looping game prop at 24fps” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

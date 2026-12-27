@@ -27,7 +27,7 @@ review_due: '2027-05-29'
 sources:
 - S41
 - S22
-test_context: 复核环境（剧组管理）：Windows 11 工作站 + iPhone 13，Chrome 131；按公开规格与短时样片核对，不做实验室仪器测量。
+test_context: 复核环境（剧组管理）：Windows 11 工作站 + iPhone 13，Chrome 131；“剧组管理：通告、签到、收工与责任”按公开规格和短时样片核对即可，不把它当作实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-22
 depth: deep

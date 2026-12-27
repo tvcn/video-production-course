@@ -17,7 +17,7 @@ canonical_path: /en/article/handheld-brace/
 status: published
 diagram: /images/diagrams/en/handheld-brace.svg
 diagram_alt: 'Structure diagram for Handheld Brace: Three Contact Points.'
-diagram_caption: 'Read this Handheld Brace: Three Contact Points diagram from start to finish: Press the chest against the camera back and tuck the elbow to the ribs; after that, Support the lens with the left hand as the third point.'
+diagram_caption: 'Diagram at a glance — Handheld Brace: Three Contact Points: Press the chest against the camera back and tuck the elbow to the ribs; after that, Support the lens with the left hand as the third point.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,15 +36,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="handheld-brace-core">
  <img src="/images/diagrams/en/handheld-brace.svg" alt="Structure diagram for Handheld Brace: Three Contact Points.">
- <figcaption>Read this Handheld Brace: Three Contact Points diagram from start to finish: Press the chest against the camera back and tuck the elbow to the ribs; after that, Support the lens with the left hand as the third point.</figcaption>
+ <figcaption>Diagram at a glance — Handheld Brace: Three Contact Points: Press the chest against the camera back and tuck the elbow to the ribs; after that, Support the lens with the left hand as the third point.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-handheld-brace-deep-check">
  <img src="/images/diagrams/en/tools-handheld-brace-check-en.svg" width="1280" height="720" alt="Handheld Brace: Three Contact Points three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Find three contact points: chest, shoulder, elbow; three points stabilize the frame.</strong></p>
 
 ## Lock the elbows before discussing breath
@@ -83,6 +82,6 @@ content_type: practical-guide
 | Check 3 | Arms are not extended and the center of gravity stays close. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Handheld Brace: Three Contact Points" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Handheld Brace: Three Contact Points” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

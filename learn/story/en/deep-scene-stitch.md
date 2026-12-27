@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>2 adjacent scenes share at least 1 action, object or sound; the time jump reads without a title card; an insert runs 1 to 2 seconds and replaces 1 line. With the card removed, viewers still say how much time passed or where they are.</strong></p>
 <p>connect action-based cutting, insert shots and board review in one session, and deliver a sheet with a common-action list, an insert-information table and 3 review changes.</p>
 

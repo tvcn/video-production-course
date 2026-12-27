@@ -17,7 +17,7 @@ canonical_path: /en/article/project-structure/
 status: published
 diagram: /images/diagrams/en/project-structure.svg
 diagram_alt: 'Structure diagram for Project Structure: Folders Beat Software.'
-diagram_caption: 'Read this Project Structure: Folders Beat Software diagram from start to finish: Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs; after that, Sort media by 2 dates and 3 scenes and name files date_scene_shot_version.'
+diagram_caption: 'Diagram at a glance — Project Structure: Folders Beat Software: Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs; after that, Sort media by 2 dates and 3 scenes and name files date_scene_shot_version.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="project-structure-core">
  <img src="/images/diagrams/en/project-structure.svg" alt="Structure diagram for Project Structure: Folders Beat Software.">
- <figcaption>Read this Project Structure: Folders Beat Software diagram from start to finish: Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs; after that, Sort media by 2 dates and 3 scenes and name files date_scene_shot_version.</figcaption>
+ <figcaption>Diagram at a glance — Project Structure: Folders Beat Software: Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs; after that, Sort media by 2 dates and 3 scenes and name files date_scene_shot_version.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-asset-management-core">
@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>Set folders and naming before software; if the app changes, the media still makes sense.</strong></p>
 
 ## Three folders before any naming debate

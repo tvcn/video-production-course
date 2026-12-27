@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-tracking-check-en.svg" width="1280" height="720" alt="Tracking: Put the Point on Something Real three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The post fix
 <p><strong>Put tracking points on real, textured, unoccluded surfaces; a flat wall will drift.</strong></p>
 
 ## How to choose points

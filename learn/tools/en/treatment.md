@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-treatment-check-en.svg" width="1280" height="720" alt="Treatment: Make the Film Visible on Paper three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot.</strong></p>
 
 ## A one-page treatment answers three questions

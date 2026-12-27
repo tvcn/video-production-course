@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page.</strong></p>
 
 ## Steps to run

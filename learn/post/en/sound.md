@@ -50,8 +50,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-sound-check-en.svg" width="1280" height="720" alt="Sound: Dialogue First, Music Later three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 The job is not to make every second noisy. It is to let the audience understand the voice, believe the space, and then feel the emotion. Work in a fixed order: dialogue repair and intelligibility, ambience continuity, the no-music structure, music and deliberate space, then three playback checks. Music enters only after the layer below it works. If consonants become less clear when music arrives, remove or rework the music instead of stacking more processing.
 
 ## When to use it

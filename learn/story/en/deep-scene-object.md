@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-scene-object/
 status: published
 diagram: /images/diagrams/en/deep-scene-object.svg
 diagram_alt: 'Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.'
-diagram_caption: 'Read this Object Storytelling: Let a Prop Carry the Line diagram from start to finish: Cut 1 explanatory line and choose 1 cup as the centre object; after that, Give the cup a start: who brought it, where it sits, how much water is in it.'
+diagram_caption: 'One-page diagram: Object Storytelling: Let a Prop Carry the Line — Cut 1 explanatory line and choose 1 cup as the centre object; after that, Give the cup a start: who brought it, where it sits, how much water is in it.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-scene-object-core">
  <img src="/images/diagrams/en/deep-scene-object.svg" alt="Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.">
- <figcaption>Read this Object Storytelling: Let a Prop Carry the Line diagram from start to finish: Cut 1 explanatory line and choose 1 cup as the centre object; after that, Give the cup a start: who brought it, where it sits, how much water is in it.</figcaption>
+ <figcaption>One-page diagram: Object Storytelling: Let a Prop Carry the Line — Cut 1 explanatory line and choose 1 cup as the centre object; after that, Give the cup a start: who brought it, where it sits, how much water is in it.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="character-arc-core">
@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained.</strong></p>
 
 ## On location

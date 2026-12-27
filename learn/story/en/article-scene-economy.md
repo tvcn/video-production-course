@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>spread six scenes over three zones with two scenes each; differentiate time with one prop or one light change per scene and shoot by zone across two days, not in script order.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: six scenes, three zones, two days, two lighting setups. Recalc: 6 scenes
 
 ## Failure and fix
 
-The failures below are the ones that most often break Low-budget scene economy; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Low-budget scene economy; every row pairs a “Low-budget scene economy: 3 conditions for shooting 6 scenes in one space” symptom with its cause and a pass/fail check.
 - Symptom: Window light changes too much; Cause: Shooting times not logged; Fix: Shoot both window-zone scenes in the same time window.
 - Symptom: Props jump between scenes; Cause: Prop positions differ; Fix: Shoot a reference still and compare before each scene.
 - Symptom: Continuity sheets missing; Cause: No six-scene numbering; Fix: Number by scene and shot to fill gaps.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Low-budget scene economy; 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Low-budget scene economy: 3 conditions for shooting 6 scenes in one space" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Low-budget scene economy: 3 conditions for shooting 6 scenes in one space” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

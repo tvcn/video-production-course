@@ -16,7 +16,7 @@ canonical_path: /en/article/scene-sequence/
 status: published
 diagram: /images/diagrams/en/scene-sequence.svg
 diagram_alt: 'Structure diagram for A Sequence: Three Scenes, One Change.'
-diagram_caption: 'Read this A Sequence: Three Scenes, One Change diagram from start to finish: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.'
+diagram_caption: 'A Sequence: Three Scenes, One Change, shown as a working diagram: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="scene-sequence-core">
  <img src="/images/diagrams/en/scene-sequence.svg" alt="Structure diagram for A Sequence: Three Scenes, One Change.">
- <figcaption>Read this A Sequence: Three Scenes, One Change diagram from start to finish: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.</figcaption>
+ <figcaption>A Sequence: Three Scenes, One Change, shown as a working diagram: Split the sequence into 3 scenes and write 1 from-to sentence each; after that, Scene 1 states the goal: she wants the key back.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-silent-scene-core">
@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>One scene delivers one change; three scenes together move a sequence.</strong></p>
 
 ## One change per scene

@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The quick-start answer
 <p><strong>set the input with "one sentence names who wants what and what blocks them", check the action with "3 test shots cut together without voice-over", and judge hand-off with "unshootable settings are gone; what remains fits 1 location". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>compress a vague idea into a shootable sentence and hand off a record where 3 shots connect and 1 location suffices.</p>
 

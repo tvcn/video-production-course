@@ -17,7 +17,7 @@ canonical_path: /en/article/overheat-fix/
 status: published
 diagram: /images/diagrams/en/overheat-fix.svg
 diagram_alt: 'Structure diagram for Overheating Fix: Cool, Segment, Lower Bitrate.'
-diagram_caption: 'Read this Overheating Fix: Cool, Segment, Lower Bitrate diagram from start to finish: Lower resolution or bitrate and turn off in-body stabilization and long monitoring; after that, Open the battery door or add a heat sink; keep the body out of direct sun.'
+diagram_caption: 'Visual walkthrough of Overheating Fix: Cool, Segment, Lower Bitrate: Lower resolution or bitrate and turn off in-body stabilization and long monitoring; after that, Open the battery door or add a heat sink; keep the body out of direct sun.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="overheat-fix-core">
  <img src="/images/diagrams/en/overheat-fix.svg" alt="Structure diagram for Overheating Fix: Cool, Segment, Lower Bitrate.">
- <figcaption>Read this Overheating Fix: Cool, Segment, Lower Bitrate diagram from start to finish: Lower resolution or bitrate and turn off in-body stabilization and long monitoring; after that, Open the battery door or add a heat sink; keep the body out of direct sun.</figcaption>
+ <figcaption>Visual walkthrough of Overheating Fix: Cool, Segment, Lower Bitrate: Lower resolution or bitrate and turn off in-body stabilization and long monitoring; after that, Open the battery door or add a heat sink; keep the body out of direct sun.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-overheat-fix-deep-check">
  <img src="/images/diagrams/en/tools-overheat-fix-check-en.svg" width="1280" height="720" alt="Overheating Fix: Cool, Segment, Lower Bitrate three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Cool it, shoot in segments, lower bitrate; do not put a wet towel on the body.</strong></p>
 
 ## Drop specs before the camera dies

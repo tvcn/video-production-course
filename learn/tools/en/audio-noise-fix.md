@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-audio-noise-fix-check-en.svg" width="1280" height="720" alt="Audio Noise Fix: Start With the Room three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Start with the room: air conditioning, lights, outlet, cable; blame the mic last.</strong></p>
 
 ## Classify noise before choosing a tool
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | The subject is close to the mic and room tone exists. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Audio Noise Fix: Start With the Room" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Audio Noise Fix: Start With the Room” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

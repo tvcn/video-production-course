@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-hard-light/
 status: published
 diagram: /images/diagrams/en/deep-hard-light.svg
 diagram_alt: 'Decision map for Hard light on location: hard, mixed, practical: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Hard light on location: hard, mixed, practical diagram from start to finish: Put the lamp behind and to the side so the shadow falls on the background wall; after that, Shoot one frame and check whether the nose shadow joins the mouth. If it does, move the lamp back 10 cm and re-shoot; continue only when features read.'
+diagram_caption: 'Visual walkthrough of Hard light on location: hard, mixed, practical: Put the lamp behind and to the side so the shadow falls on the background wall; after that, Shoot one frame and check whether the nose shadow joins the mouth. If it does, move the lamp back 10 cm and re-shoot; continue only when features read.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -44,12 +44,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-low-light-core">
  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Hard light on location: hard, mixed, practical and Low-Light Shooting: Noise, Shutter, Practicals.">
- <figcaption>Read this Hard light on location: hard, mixed, practical diagram from start to finish: Put the lamp behind and to the side so the shadow falls on the background wall; after that, Shoot one frame and check whether the nose shadow joins the mouth. If it does, move the lamp back 10 cm and re-shoot; continue only when features read.</figcaption>
+ <figcaption>Visual walkthrough of Hard light on location: hard, mixed, practical: Put the lamp behind and to the side so the shadow falls on the background wall; after that, Shoot one frame and check whether the nose shadow joins the mouth. If it does, move the lamp back 10 cm and re-shoot; continue only when features read.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>set the input with "the shadow falls on the background or wall and becomes part of the composition", check the action with "eyes and mouth are not cut by shadow and features remain readable", and judge hand-off with "the fix moved the lamp or actor 10 cm instead of swapping in a softbox". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>fix the direction of a hard-light shadow and hand off a record that lets someone place the lamp in the same spot and land the same shadow.</p>
 

@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 A 35mm lens on a full-frame camera gives a horizontal field of view of about 54.4°. At a camera distance of 3m, it covers about 3.09m horizontally. To fit a 6m-wide doorway, the camera needs to be at least about 5.83m away. A 24mm lens covers about 4.50m at 3m, which is wider but still short of 6m.
 
 This is not a rule of thumb about whether 35mm is "wide enough." It is a checkable chain: **sensor width and focal length set the angle; angle and camera distance set the coverage width.**

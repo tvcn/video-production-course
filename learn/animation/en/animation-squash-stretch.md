@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-squash-stretch-check-en.svg" width="1280" height="720" alt="Squash and stretch: three deformation beats in a bouncing ba three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation brief
 <p><strong>Three deformation beats for a bouncing ball: stretch falling, squash to 60% height and 160% width on contact and stretch on rebound, keeping width times height constant.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Squash and stretch: three deformation beats in a bouncing ball”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: original ball 100 by 100, squash to 60% height and 160% width, fall stre
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Squash and stretch: three deformation beats in a bouncing ball" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Squash and stretch: three deformation beats in a bouncing ball” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

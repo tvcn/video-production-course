@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-animation-acting/
 status: published
 diagram: /images/diagrams/en/deep-animation-acting.svg
 diagram_alt: 'Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.'
-diagram_caption: 'Read this Animation Acting: Give the Character an Intention diagram from start to finish: Write one intention: not ''open the door'' but ''check whether someone is inside''; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.'
+diagram_caption: 'Diagram at a glance — Animation Acting: Give the Character an Intention: Write one intention: not ''open the door'' but ''check whether someone is inside''; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-animation-acting-core">
  <img src="/images/diagrams/en/deep-animation-acting.svg" alt="Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.">
- <figcaption>Read this Animation Acting: Give the Character an Intention diagram from start to finish: Write one intention: not 'open the door' but 'check whether someone is inside'; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.</figcaption>
+ <figcaption>Diagram at a glance — Animation Acting: Give the Character an Intention: Write one intention: not 'open the door' but 'check whether someone is inside'; the intention must be testable by one action; after that, Add anticipation: the body shifts back half an inch, the hand tightens, the breath stops; anticipation tells the audience an action is coming.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="2d-animation-core">
@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to animate in this pass
 <p><strong>A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.</strong></p>
 
 ## On location

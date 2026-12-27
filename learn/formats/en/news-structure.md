@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What this format needs
 <p><strong>Scene first, verification second. Background first loses the viewer.</strong></p>
 
 ## Scene, verification, impact: one question per section

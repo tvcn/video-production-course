@@ -103,6 +103,6 @@ Six handoffs fit one person wearing several hats or a small team. They do not se
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Role handoff: who gives whom what, and how it is checked" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Role handoff: who gives whom what, and how it is checked” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

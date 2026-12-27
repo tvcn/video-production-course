@@ -19,7 +19,7 @@ stage: story
 format: guide
 diagram: /images/diagrams/en/cr-story-table-read-30min-en.svg
 diagram_alt: "Four-step check diagram for Thirty-minute table read: four segments that surface script problems"
-diagram_caption: 'Read this Thirty-minute table read: four segments that surface script problems diagram from start to finish: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts; after that, Full read: read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand.'
+diagram_caption: 'How Thirty-minute table read: four segments that surface script problems works, step by step: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts; after that, Full read: read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="story-table-read-30min-core">
  <img src="/images/diagrams/en/cr-story-table-read-30min-en.svg" width="1280" height="720" alt="Four-step check diagram for Thirty-minute table read: four segments that surface script problems">
- <figcaption>Read this Thirty-minute table read: four segments that surface script problems diagram from start to finish: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts; after that, Full read: read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand.</figcaption>
+ <figcaption>How Thirty-minute table read: four segments that surface script problems works, step by step: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts; after that, Full read: read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-story-table-read-30min-deep-check">
  <img src="/images/diagrams/en/story-story-table-read-30min-check-en.svg" width="1280" height="720" alt="Thirty-minute table read: four segments that surface script three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The story fix
 <p><strong>The table read splits into four segments: five minutes assigning roles, 15 minutes reading aloud, five minutes marking stumbles and five agreeing the three top fixes.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Thirty-minute table read: four segments that surface script problems” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30 minutes, 20-page script, segments of 5/15/5/5 minutes. Recalc: 5 + 15
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Thirty-minute table read: four segments that surface script problems" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Thirty-minute table read: four segments that surface script problems” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

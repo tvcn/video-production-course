@@ -16,7 +16,7 @@ canonical_path: /en/article/cleanup/
 status: published
 diagram: /images/diagrams/en/cleanup.svg
 diagram_alt: 'Structure diagram for Cleanup: Remove the Mistake, Keep the Information.'
-diagram_caption: 'Read this Cleanup: Remove the Mistake, Keep the Information diagram from start to finish: List what must stay: faces, text, action; after that, Erase only the error object, not the background texture.'
+diagram_caption: 'How Cleanup: Remove the Mistake, Keep the Information works, step by step: List what must stay: faces, text, action; after that, Erase only the error object, not the background texture.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,12 +39,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="cleanup-core">
  <img src="/images/diagrams/en/cleanup.svg" alt="Structure diagram for Cleanup: Remove the Mistake, Keep the Information.">
- <figcaption>Read this Cleanup: Remove the Mistake, Keep the Information diagram from start to finish: List what must stay: faces, text, action; after that, Erase only the error object, not the background texture.</figcaption>
+ <figcaption>How Cleanup: Remove the Mistake, Keep the Information works, step by step: List what must stay: faces, text, action; after that, Erase only the error object, not the background texture.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Cleanup removes the mistake, not the information the audience needs.</strong></p>
 
 ## Ask what the background contains before erasing

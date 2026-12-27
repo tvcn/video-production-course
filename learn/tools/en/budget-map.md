@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>A budget is not a column of numbers. It is four buckets: what must be paid, what will be seen, what can be swapped, and what will blow up. Keep the film shootable before you make it pretty.</strong></p>
 
 ## Steps to run

@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you begin
 <p><strong>A ninety-second news feature made in a six-hour window: verify sources, shoot evidence, label archive, and leave the unknown on screen.</strong></p>
 
 ## How to read this review

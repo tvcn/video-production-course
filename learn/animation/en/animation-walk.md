@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/animation-walk.svg
 diagram_alt: "A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check."
-diagram_caption: 'Read this The Walk Cycle: The Foot Plant diagram from start to finish: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.'
+diagram_caption: 'How The Walk Cycle: The Foot Plant works, step by step: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check.">
- <figcaption>Read this The Walk Cycle: The Foot Plant diagram from start to finish: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.</figcaption>
+ <figcaption>How The Walk Cycle: The Foot Plant works, step by step: State whether this is one complete left-right gait, forward travel through space or an emotional variant; after that, Fix the ground reference.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## How this applies to the shot
 The task is to make a walk unit with clear support, vertical weight shift and a seamless loop, while leaving reusable records of poses, frame numbers, foot positions and layers. Start with contact, down, passing and up poses to establish support and balance for each step. Lock the support foot in world space, add inbetweens, then offset the arms, head and cloth.
 
 Do not begin with evenly spaced inbetweens. If the four poses cannot carry weight, more drawings only make the slide more even. A loop is not made by forcing identical first and last pictures; the final velocity, pelvis height, foot contact and layer lag must flow into the first frame.

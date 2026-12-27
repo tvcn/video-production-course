@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 The task is to tell the audience who to see first, what to read second and where the action may go next. Name one narrative subject, support it with brightness, sharpness, action or eyes, then handle eyeline and movement before checking spatial layers and the delivery frame. Thirds, centred placement and blur are tools, not substitutes for a viewing order. Next, write one subject task, capture a complete action and use the three-second test to decide whether to move the subject, move the camera or clear the background.
 
 ## When to use it

@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A "500m" wireless lav range is open line-of-sight, not a mall or concert. Test dropouts, noise, latency, and battery in your real scene before choosing. For Buying Wireless Lavs, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## Before you fill it in
+<p><strong>A "500m" wireless lav range is open line-of-sight, not a mall or concert. Test dropouts, noise, latency, and battery in your real scene before choosing. For Buying Wireless Lavs, confirm the real rig and conditions first, then tick every item in the check table; when a “Buying Wireless Lavs: Range, Dropouts, and Latency” check fails, price and one standout spec are not reasons to buy.</strong></p>
 <p>use one reproducible check to turn Buying Wireless Lavs: Range, Dropouts, and Latency from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -86,8 +85,8 @@ Check the figures: walk the full set without a dropout, survive a turn and occlu
 - [ ] Clap latency
 - [ ] Two-kit interference
 - [ ] Price batteries/backup mic
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Checked the full “Buying Wireless Lavs: Range, Dropouts, and Latency” cost: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying Wireless Lavs: Range, Dropouts, and Latency” was tested with your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-wireless-lav-deep-check">
  <img src="/images/diagrams/en/tools-buy-wireless-lav-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

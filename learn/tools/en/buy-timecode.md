@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>Timecode is not automatic for multicam, but when needed, drift and sync stability matter more than looks. Test eight-hour drift before deciding how many units. For Buying Timecode, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The tool answer
+<p><strong>Timecode is not automatic for multicam, but when needed, drift and sync stability matter more than looks. Test eight-hour drift before deciding how many units. For Buying Timecode, confirm the real rig and conditions first, then tick every item in the check table; when a “Buying Timecode: Drift, Sync, and Battery” check fails, price and one standout spec are not reasons to buy.</strong></p>
 <p>use one reproducible check to turn Buying Timecode: Drift, Sync, and Battery from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -86,8 +85,8 @@ Quantified recheck: record 8-hour drift under 1 frame, three-camera sync and at 
 - [ ] Swap battery mid-run
 - [ ] Import and read metadata
 - [ ] Price cables/mounts
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Checked the full “Buying Timecode: Drift, Sync, and Battery” cost: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying Timecode: Drift, Sync, and Battery” was tested with your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-timecode-deep-check">
  <img src="/images/diagrams/en/tools-buy-timecode-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

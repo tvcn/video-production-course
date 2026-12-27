@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</strong></p>
 
 ## On location

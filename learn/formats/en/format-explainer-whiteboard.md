@@ -19,7 +19,7 @@ stage: format
 format: talking-head
 diagram: /images/diagrams/en/cr-format-explainer-whiteboard-en.svg
 diagram_alt: "Four-step check diagram for Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds"
-diagram_caption: 'Read this Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds diagram from start to finish: Write the question: compress the topic into one why or how question in the top-left corner and never change it mid-clip; after that, Plan four strokes: stroke one draws the subject, two draws an arrow, three draws a counterexample and four draws the conclusion box.'
+diagram_caption: 'How Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds works, step by step: Write the question: compress the topic into one why or how question in the top-left corner and never change it mid-clip; after that, Plan four strokes: stroke one draws the subject, two draws an arrow, three draws a counterexample and four draws the conclusion box.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="format-explainer-whiteboard-core">
  <img src="/images/diagrams/en/cr-format-explainer-whiteboard-en.svg" width="1280" height="720" alt="Four-step check diagram for Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds">
- <figcaption>Read this Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds diagram from start to finish: Write the question: compress the topic into one why or how question in the top-left corner and never change it mid-clip; after that, Plan four strokes: stroke one draws the subject, two draws an arrow, three draws a counterexample and four draws the conclusion box.</figcaption>
+ <figcaption>How Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds works, step by step: Write the question: compress the topic into one why or how question in the top-left corner and never change it mid-clip; after that, Plan four strokes: stroke one draws the subject, two draws an arrow, three draws a counterexample and four draws the conclusion box.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-format-explainer-whiteboard-deep-check">
  <img src="/images/diagrams/en/formats-format-explainer-whiteboard-check-en.svg" width="1280" height="720" alt="Whiteboard explainers: the four-stroke order that explains o three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What this format needs
 <p><strong>A 40-second whiteboard piece answers one question, uses four strokes and three shapes, stays under 120 Chinese characters of narration and ends on one restatable cause-effect line.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 40 seconds total, four strokes at ten seconds each, narration capped at 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a practical must dim and shift colour temperature, or the lamp in frame is only a prop, not a source. A non-dimmable household bulb blows out the moment it is on and belongs to the set dressing; a dimmable LED must be tested for flicker and colour shift at low output. It should sit within half a stop of the key light's colour temperature, or the room will look like two different spaces.</strong></p>
 <p>set the bulb to 3200K, dim it to 30% with a dimmer, shoot ten seconds and play back for flicker and whether it works as a motivated source.</p>
 
@@ -107,6 +106,6 @@ The template has a dimming and colour log, flicker and rendering tests, failure 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Practical Bulb: Color Temperature and Dimming" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Practical Bulb: Color Temperature and Dimming” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>60 minutes / 12 segments = 5 minutes or 300 seconds each; every row records picture source, audio source, caption cue and owner signature, and all 12 rows must be complete before air.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60 minutes, 12 segments, 5 minutes each. Recalc: 60 x 60 = 3,600 seconds
 
 ## Failure and fix
 
-The failures below are the ones that most often break Live run sheet template; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Live run sheet template; each entry for “Live run sheet template: 12 segments across 60 minutes” names the cause and the check that proves the fix.
 - Symptom: Sheet and actual air time differ by 5 minutes; Cause: Header time not updated; Fix: Update from the countdown and notify everyone.
 - Symptom: A segment lacks a signature; Cause: Handoff missed it; Fix: Check signatures 30 seconds before each segment.
 - Symptom: Phone notifications appear on camera; Cause: Backup phone not silenced; Fix: Enable do-not-disturb and tape a reminder.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Live run sheet template; e
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Live run sheet template: 12 segments across 60 minutes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Live run sheet template: 12 segments across 60 minutes” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

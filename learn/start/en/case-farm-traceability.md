@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real company film: three sites in one day and five interview questions — turning traceability into a checkable process despite travel and weather. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## Before you begin
 Traceability films persuade through checkable nodes, not adjectives like “green” or “natural.” Five questions follow field → sorting → cold chain: who grew it, how it is logged, when it is picked, how it is sorted and how it ships; every answer pairs with a visible action or record.
 
 ## Exercise setup and limits
 
-Simulated scenario: a cooperative needs a two-minute traceability film across a field, a sorting/packing shed and a cold store, with about 90 minutes total driving in one shoot day. Certifications and test data are fictional exercise inputs and must not be presented as real claims. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Simulated scenario: a cooperative needs a two-minute traceability film across a field, a sorting/packing shed and a cold store, with about 90 minutes total driving in one shoot day. Certifications and test data are fictional exercise inputs and must not be presented as real claims. Treat every number in “Teaching exercise: farm traceability film (three sites, one day)” as a classroom assumption for practising decision order, not a real measurement, client result or success rate.
 
 ## Steps
 

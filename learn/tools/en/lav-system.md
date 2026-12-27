@@ -17,7 +17,7 @@ canonical_path: /en/article/lav-system/
 status: published
 diagram: /images/diagrams/en/lav-system.svg
 diagram_alt: 'Structure diagram for Wireless Lav: Frequency and Backup.'
-diagram_caption: 'Read this Wireless Lav: Frequency and Backup diagram from start to finish: Scan for two minutes on arrival, pick a clean frequency and log it; re-scan when you move location; after that, Hide the transmitter at the lower back with the cable inside clothing; walk two steps and confirm no exposed cable or rustle.'
+diagram_caption: 'Wireless Lav: Frequency and Backup, shown as a working diagram: Scan for two minutes on arrival, pick a clean frequency and log it; re-scan when you move location; after that, Hide the transmitter at the lower back with the cable inside clothing; walk two steps and confirm no exposed cable or rustle.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,12 +36,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="lav-system-core">
  <img src="/images/diagrams/en/lav-system.svg" alt="Structure diagram for Wireless Lav: Frequency and Backup.">
- <figcaption>Read this Wireless Lav: Frequency and Backup diagram from start to finish: Scan for two minutes on arrival, pick a clean frequency and log it; re-scan when you move location; after that, Hide the transmitter at the lower back with the cable inside clothing; walk two steps and confirm no exposed cable or rustle.</figcaption>
+ <figcaption>Wireless Lav: Frequency and Backup, shown as a working diagram: Scan for two minutes on arrival, pick a clean frequency and log it; re-scan when you move location; after that, Hide the transmitter at the lower back with the cable inside clothing; walk two steps and confirm no exposed cable or rustle.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>check frequency and interference, and record a backup track; the set gives no second chance. Rolling on the factory frequency means one interference hit ruins the whole line, and more power is not better — crowded city bands drop more often. A backup is not another box: it is a transmitter that records locally, a receiver you can monitor, and an independent track beside the main one.</strong></p>
 <p>scan for two minutes and pick a clean band, hide the transmitter, then record a backup track — do all three before rolling.</p>
 
@@ -107,6 +106,6 @@ The template has a condition sheet, a scan and placement log, failure attributio
 <figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lav-system.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
 <!-- SOURCES_START -->
-Experience note: "Wireless Lav: Frequency and Backup" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Wireless Lav: Frequency and Backup” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

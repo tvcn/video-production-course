@@ -42,8 +42,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>A nine-beat breakdown of a ninety-second brand film: world, character, want, obstacle, turn, action, resolve, line, hold.</strong></p>
 
 ## Fix Three Variables First

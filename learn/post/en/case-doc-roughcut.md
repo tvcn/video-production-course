@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>log 12 timecodes from 90 minutes, one per 7.5 minutes, then pick five segments of about 60 seconds for 300 seconds total; rough cut uses hard cuts only, leaving music and grading for fine cut.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: 90 minutes of footage, 12 timecodes, five segments near 60 seconds. Reca
 <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a> · <a href="../tool-sound-deliver-check/">Sound delivery check tool: 3 tracks and 3 metrics</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-news-video-90-check-en.svg" width="1280" height="720" alt="Ninety-second news video: four segments for one fact chain three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>Ninety seconds equals 15 of finding, 35 of scene, 25 of second source and 15 of known and unknown, with at least one source label per fact.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Ninety-second news video: four segments for one fact chain”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 90 seconds equals 15 + 35 + 25 + 15; one source per fact and one second 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Ninety-second news video: four segments for one fact chain" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Ninety-second news video: four segments for one fact chain” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

@@ -16,7 +16,7 @@ canonical_path: /en/article/vlog-template/
 status: published
 diagram: /images/diagrams/en/vlog-template.svg
 diagram_alt: 'Structure diagram for Vlog Template: Go, Meet, Change.'
-diagram_caption: 'Read this Vlog Template: Go, Meet, Change diagram from start to finish: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.'
+diagram_caption: 'Diagram at a glance — Vlog Template: Go, Meet, Change: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="vlog-template-core">
  <img src="/images/diagrams/en/vlog-template.svg" alt="Structure diagram for Vlog Template: Go, Meet, Change.">
- <figcaption>Read this Vlog Template: Go, Meet, Change diagram from start to finish: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.</figcaption>
+ <figcaption>Diagram at a glance — Vlog Template: Go, Meet, Change: Open with the reason for departure. Put the person on the move in the first 5 seconds instead of ten seconds of empty scenery or drone shots; after that, Capture the person or event encountered and let surprise in. Keep the unplanned reaction and location sound rather than burying it under narration.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-vlog-template-deep-check">
  <img src="/images/diagrams/en/formats-vlog-template-check-en.svg" width="1280" height="720" alt="Vlog Template: Go, Meet, Change three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>Go, meet, change. The change can be small, but it must happen.</strong></p>
 <p>Reason: why this place, this time? One line.</p>
 

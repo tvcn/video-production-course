@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-path-history-check-en.svg" width="1280" height="720" alt="Image History three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Where to start
 The output is four explainable comparisons, not a timeline. Each must answer which old method was used, what new capability the work offered, and what new limit appeared. Select the work before naming the technology; mark unsupported cells pending. Then carry one historical limit into a present-day decision about a phone interview or generated video.
 
 ## When to use it

@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>The closer the camera, the smaller the action; a gesture that works wide looks acted in a close-up.</strong></p>
 
 ## Framing sets the size of performance

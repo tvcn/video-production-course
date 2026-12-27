@@ -16,7 +16,7 @@ canonical_path: /article/mg-typography/
 status: published
 diagram: /images/diagrams/zh/mg-typography.svg
 diagram_alt: 字效：先读清再动的结构示意图。
-diagram_caption: 看“先做静止版，手机宽度下读清”和“再做 6 帧入场，只动位置和透明度”两处，核对本页“字效先保证静止时读得清，再决定怎么动”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先做静止版，手机宽度下读清”和“再做 6 帧入场，只动位置和透明度”两处；回放时把这两处放回“字效：先读清再动”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="mg-typography-core">
   <img src="/images/diagrams/zh/mg-typography.svg" alt="字效：先读清再动的结构示意图。">
-  <figcaption>看“先做静止版，手机宽度下读清”和“再做 6 帧入场，只动位置和透明度”两处，核对本页“字效先保证静止时读得清，再决定怎么动”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先做静止版，手机宽度下读清”和“再做 6 帧入场，只动位置和透明度”两处；回放时把这两处放回“字效：先读清再动”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-mg-typography-deep-check">

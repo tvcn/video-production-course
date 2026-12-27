@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-compositing-2d3d/
 status: published
 diagram: /images/diagrams/en/deep-compositing-2d3d.svg
 diagram_alt: 'Decision map for 2D/3D compositing: depth, edge and motion: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this 2D/3D compositing: depth, edge and motion diagram from start to finish: Split into 4 layers and hide each once, naming what disappears; after that, Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.'
+diagram_caption: 'Visual walkthrough of 2D/3D compositing: depth, edge and motion: Split into 4 layers and hide each once, naming what disappears; after that, Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -45,12 +45,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-motion-graphics-core">
  <img src="/images/diagrams/en/deep-motion-graphics.svg" width="1280" height="720" alt="Comparison diagram of 2D/3D compositing: depth, edge and motion and Motion Graphics Systems: From One Line to a Grammar.">
- <figcaption>Read this 2D/3D compositing: depth, edge and motion diagram from start to finish: Split into 4 layers and hide each once, naming what disappears; after that, Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.</figcaption>
+ <figcaption>Visual walkthrough of 2D/3D compositing: depth, edge and motion: Split into 4 layers and hide each once, naming what disappears; after that, Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The key animation decision
 <p><strong>keep background, character, foreground and light in 4 layers; put the shadow on its own layer so 1 character move needs no repaint; locate noise on a 50% low-sample image; after removing the white flash, the 2 sides of a transition must still align. Every claim must point to a file or a frame.</strong></p>
 <p>connect layered compositing, noise location and shape transitions in one session, and deliver a sheet with a 4-layer list, a sampling verdict and transition edges.</p>
 

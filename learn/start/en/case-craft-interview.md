@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real interviewee record: two cameras, 90 minutes and eight questions — keeping audio, hand craft and dignity intact in a noisy workshop. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## Before you begin
 Protect sound and hands before talking about “craftsmanship”. Camera A holds a 50mm medium shot; camera B covers hands and eyes on a 90mm. Order the eight questions from process to choice to difficulty to change — do not open with grand meaning.
 
 ## Exercise setup and limits
 
-Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise. For “Teaching exercise: craft artisan interview (two cameras)”, all durations, costs, shot counts and crew numbers are exercise assumptions — never claim them as real measurements or results.
 
 ## Steps
 

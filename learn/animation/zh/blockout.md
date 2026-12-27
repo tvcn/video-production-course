@@ -16,7 +16,7 @@ canonical_path: /article/blockout/
 status: published
 diagram: /images/diagrams/zh/blockout.svg
 diagram_alt: Blockout：先定比例和机位的结构示意图。
-diagram_caption: 看“用盒子人定比例：头、胸、骨盆三块”和“先锁机位和 10 秒时长”两处，核对本页“Blockout 先定比例、机位和时长，不建模细节”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“用盒子人定比例：头、胸、骨盆三块”和“先锁机位和 10 秒时长”两处；复测“Blockout：先定比例和机位”时逐项对照这两处，别用“看起来差不多”代替结果。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="blockout-core">
   <img src="/images/diagrams/zh/blockout.svg" alt="Blockout：先定比例和机位的结构示意图。">
-  <figcaption>看“用盒子人定比例：头、胸、骨盆三块”和“先锁机位和 10 秒时长”两处，核对本页“Blockout 先定比例、机位和时长，不建模细节”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“用盒子人定比例：头、胸、骨盆三块”和“先锁机位和 10 秒时长”两处；复测“Blockout：先定比例和机位”时逐项对照这两处，别用“看起来差不多”代替结果。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="3d-pipeline-core">
@@ -73,7 +73,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的演练，不是客户案例或实测。盒子人 3 块（头、胸、骨盆），锁 1 个机位与 10 秒时长，按 4 个剪接点排镜。
+下面用“Blockout：先定比例和机位”走一遍编辑演练：场景为 TVCN 自拟，不是客户委托，也不是实测数据。盒子人 3 块（头、胸、骨盆），锁 1 个机位与 10 秒时长，按 4 个剪接点排镜。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|

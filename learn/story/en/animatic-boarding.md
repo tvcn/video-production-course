@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>An animatic fixes shot length and cut points first; rough drawings are fine, wrong rhythm is not.</strong></p>
 
 ## Animatic sets shot length first

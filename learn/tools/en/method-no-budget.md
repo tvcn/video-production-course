@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>Cut scale, not structure; a simple film you can finish beats a better one you cannot.</strong></p>
 
 ## With no budget, change scale, not standards

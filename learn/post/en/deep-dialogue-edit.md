@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.</strong></p>
 
 ## On location

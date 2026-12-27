@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>LED specs are not just wattage. Flicker, color shift, battery runtime, and DMX/wireless control decide whether it works on a real set. For Buying LED Lights, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The practical answer
+<p><strong>LED specs are not just wattage. Flicker, color shift, battery runtime, and DMX/wireless control decide whether it works on a real set. For Buying LED Lights, confirm the real rig and conditions first, then tick every item in the check table; for “Buying LED Lights: Output, Flicker, and Power”, skip the purchase when any item fails, however good the price or paper spec looks.</strong></p>
 <p>use one reproducible check to turn Buying LED Lights: Output, Flicker, and Power from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -84,8 +83,8 @@ Review setup for Buying LED Lights: Windows 11 workstation + iPhone 13, Chrome 1
 - [ ] Full-power battery 30 min
 - [ ] Test DMX/wireless latency
 - [ ] Price modifiers
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total “Buying LED Lights: Output, Flicker, and Power” spend checked beyond the sticker price: cards, batteries, adapters, stands, software, repair.
+- [ ] The “Buying LED Lights: Output, Flicker, and Power” trial used your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-light-led-deep-check">
  <img src="/images/diagrams/en/tools-buy-light-led-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

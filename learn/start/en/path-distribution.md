@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-path-distribution-check-en.svg" width="1280" height="720" alt="Release &amp; Distribution three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you begin
 <p><strong>Release is a pipeline, not an upload: master, platform specs, title and cover, captions, SEO, launch, and a forty-eight-hour review.</strong></p>
 
 ## How the path runs

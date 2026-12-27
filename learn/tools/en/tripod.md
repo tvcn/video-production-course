@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>check payload and head before maximum height — camera, lens and accessories usually weigh more than the rating. Rate the whole rig with at least 30% headroom; raising to full height amplifies shake, so test at your working height. Springing back after a push is the test of stability.</strong></p>
 <p>mount the body, lens, monitor and batteries and weigh them, lock the head and push three times for spring, then decide whether this tripod is enough.</p>
 
@@ -106,6 +105,6 @@ The template has a weighing record, push and long-exposure tests, failure attrib
 <figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-tripod.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
 <!-- SOURCES_START -->
-Experience note: "Tripod: Load and Head" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Tripod: Load and Head” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

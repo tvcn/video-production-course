@@ -59,7 +59,6 @@ content_type: practical-guide
 <div class="calc-actions"><button type="button" data-reset>恢复默认</button></div>
 <p class="calc-formula">公式：档数 = log₂(当前分母 ÷ 目标分母)；ND 系数 = 2^档数。</p>
 <noscript><p class="calc-noscript">JavaScript 关闭时按上方公式手算；默认值 50 → 25 约需 1 档，即 ND2。</p></noscript>
-<script src="/assets/calculators.js" defer></script>
 
 ## 替代
 

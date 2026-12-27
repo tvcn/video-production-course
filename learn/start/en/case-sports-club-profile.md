@@ -90,7 +90,7 @@ Set-up: a youth football club's U12 squad, budget 16000 CNY, 4 schedule slots, 1
 
 <figure data-media-id="main-case-sports-club-profile-deep-check">
  <img src="/images/diagrams/en/case-sports-club-profile-check.svg" width="1280" height="720" alt="Youth Football Club Recruitment Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with complete training actions and safety cues, and step 3 reaches usable training-action shots at at least 16 shots; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with complete training actions and safety cues, and step 3 reaches usable training-action shots at at least 16 shots; for “Youth Football Club Recruitment Film Review”, treat any mismatch at those checkpoints as a stop-and-redo signal.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-sports-club-profile-core">

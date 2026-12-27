@@ -16,7 +16,7 @@ canonical_path: /en/article/follow-focus-practice/
 status: published
 diagram: /images/diagrams/en/follow-focus-practice.svg
 diagram_alt: 'Structure diagram for Follow Focus Practice: Mark, Watch, Breathe.'
-diagram_caption: 'Read this Follow Focus Practice: Mark, Watch, Breathe diagram from start to finish: Mark one, two, and three meters; after that, Have the assistant walk 1-2-3-2-1.'
+diagram_caption: 'One-page diagram: Follow Focus Practice: Mark, Watch, Breathe — Mark one, two, and three meters; after that, Have the assistant walk 1-2-3-2-1.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,15 +39,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="follow-focus-practice-core">
  <img src="/images/diagrams/en/follow-focus-practice.svg" alt="Structure diagram for Follow Focus Practice: Mark, Watch, Breathe.">
- <figcaption>Read this Follow Focus Practice: Mark, Watch, Breathe diagram from start to finish: Mark one, two, and three meters; after that, Have the assistant walk 1-2-3-2-1.</figcaption>
+ <figcaption>One-page diagram: Follow Focus Practice: Mark, Watch, Breathe — Mark one, two, and three meters; after that, Have the assistant walk 1-2-3-2-1.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-follow-focus-practice-deep-check">
  <img src="/images/diagrams/en/tools-follow-focus-practice-check-en.svg" width="1280" height="720" alt="Follow Focus Practice: Mark, Watch, Breathe three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Three steps: mark the barrel, watch the chest, and keep breathing steady.</strong></p>
 
 ## Practice not losing focus before making it pretty

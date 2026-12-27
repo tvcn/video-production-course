@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-crew-rate-calc-check-en.svg" width="1280" height="720" alt="Small-crew quoting: pricing three people for two shoot days three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Crew cost is each day rate times people times days; add kit, travel and tax, then divide by the target margin to reach a quote.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Small-crew quoting: pricing three people for two shoot days without losing money” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three people for two days, day rates 2,000, 1,500 and 1,500, kit and tra
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Small-crew quoting: pricing three people for two shoot days without losing money" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Small-crew quoting: pricing three people for two shoot days without losing money” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

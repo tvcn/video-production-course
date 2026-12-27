@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real beneficiary case: four interviews, two shoot days and six consent forms — practising ethical NGO storytelling without poverty spectacle. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## Before you begin
 The ethical floor is “consent can be withdrawn; dignity is not for trade.” Sign six clear consent forms before the four interviews, show concrete actions — choosing, reading, returning books — and never use misery music or invented beneficiary numbers to push donations.
 
 ## Exercise setup and limits
 
-Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs. For “Teaching exercise: NGO annual-report film (consent and ethics)”, all durations, costs, shot counts and crew numbers are exercise assumptions — never claim them as real measurements or results.
 
 ## Steps
 

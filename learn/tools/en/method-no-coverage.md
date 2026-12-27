@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>check 3 causes first - master only, no insert, no reaction; shoot a wide, medium and close of each action and add 1 reaction per exchange. Coverage is not more shots; it is an alternative at every cut point.</strong></p>
 <p>fix "no coverage" by logging 1 dialogue scene by cut points and adding wides, mediums, inserts and reactions, then deliver a sheet with the usable angles per dialogue beat.</p>
 

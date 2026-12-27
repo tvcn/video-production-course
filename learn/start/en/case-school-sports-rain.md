@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real school record: one camera, two hours and nine shots — prioritising safety, story and gear in flat rain light and a busy field. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The quick-start answer
 With one camera in rain, nine shots should form one emotional line: weather, start, race, setback or persistence, teammates, finish, hug, medal, packing up wet. Protect the camera first, stand in safe positions and never chase runners onto the track.
 
 ## Exercise setup and limits
 
-Worked example (simulated scenario): a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent. For “Teaching exercise: school sports day in rain (one camera)”, all durations, costs, shot counts and crew numbers are exercise assumptions — never claim them as real measurements or results.
 
 ## Steps
 

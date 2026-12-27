@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>SDH names speakers, ambience, and important effects; it does not just transcribe dialogue.</strong></p>
 
 ## SDH writes what is heard

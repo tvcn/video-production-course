@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Sync dual-system sound with a clap or timecode. With neither, post is guessing.</strong></p>
 
 ## Dual system records scratch and clean sound

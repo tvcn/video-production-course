@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What this format needs
 <p><strong>Give the place a reason before making it pretty; without reason, scenery is a screensaver.</strong></p>
 
 ## Give the place a reason before the scenery

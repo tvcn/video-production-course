@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>In a board review, camera finds positions, edit finds gaps, and the director chooses three panels to fix.</strong></p>
 
 ## Review the board for shootability, not drawing quality

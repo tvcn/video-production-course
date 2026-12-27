@@ -17,7 +17,7 @@ canonical_path: /en/article/dof-calculator/
 status: published
 diagram: /images/diagrams/en/dof-calculator.svg
 diagram_alt: 'Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera'
-diagram_caption: 'Read this Depth of Field Calculator: Plan Blocking Before Aperture diagram from start to finish: Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.'
+diagram_caption: 'One-page diagram: Depth of Field Calculator: Plan Blocking Before Aperture — Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="dof-calculator-core">
  <img src="/images/diagrams/en/dof-calculator.svg" width="1280" height="720" alt="Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera">
- <figcaption>Read this Depth of Field Calculator: Plan Blocking Before Aperture diagram from start to finish: Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.</figcaption>
+ <figcaption>One-page diagram: Depth of Field Calculator: Plan Blocking Before Aperture — Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance; after that, Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-dof-calculator-deep-check">
  <img src="/images/diagrams/en/tools-dof-calculator-check-en.svg" width="1280" height="720" alt="Depth of Field Calculator: Plan Blocking Before Aperture three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 The task is to turn "can the performer move through this shot?" into a distance interval you can check. With the calculator defaults as teaching assumptions—35mm, f/2.8, focus at 3m and CoC 0.03mm—the near limit is about 2.49m, the far limit about 3.76m and depth of field about 1.27m, shown by the page as roughly 1.3m.
 
 Do not spend the entire 1.27m as blocking room. First confirm whether 3m was measured from the lens front, sensor plane or another reference. Reserve practical margin at both ends; if the performer leaves the interval, change blocking or focus before automatically stopping down.

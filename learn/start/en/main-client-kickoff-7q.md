@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-client-kickoff-7q-check-en.svg" width="1280" height="720" alt="Client kickoff in seven questions: pinning the brief in 30 m three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you begin
 <p><strong>Seven kickoff questions cover audience, goal, runtime, platform, deadline, budget and decision maker, asked within 30 minutes and confirmed in a one-page memo that day.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Client kickoff in seven questions: pinning the brief in 30 minutes” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30-minute meeting, seven questions, one-page memo. Recalc: 30 / 7 is abo
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Client kickoff in seven questions: pinning the brief in 30 minutes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Client kickoff in seven questions: pinning the brief in 30 minutes” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

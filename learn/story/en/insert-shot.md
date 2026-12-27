@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>An insert can replace a line: a shaking hand, a cup rim, an open door.</strong></p>
 
 ## Inserts are the edit's breath, not random scenery

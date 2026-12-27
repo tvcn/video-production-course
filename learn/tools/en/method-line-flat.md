@@ -17,7 +17,7 @@ canonical_path: /en/article/method-line-flat/
 status: published
 diagram: /images/diagrams/en/method-line-flat.svg
 diagram_alt: Structure diagram for The Lines Sound Read.
-diagram_caption: 'Read this The Lines Sound Read diagram from start to finish: Delete lines that explain; keep only want and obstacle; after that, Give every line an action or object: look at someone, pick something up, walk somewhere.'
+diagram_caption: 'Diagram at a glance — The Lines Sound Read: Delete lines that explain; keep only want and obstacle; after that, Give every line an action or object: look at someone, pick something up, walk somewhere.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,15 +38,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="method-line-flat-core">
  <img src="/images/diagrams/en/method-line-flat.svg" alt="Structure diagram for The Lines Sound Read.">
- <figcaption>Read this The Lines Sound Read diagram from start to finish: Delete lines that explain; keep only want and obstacle; after that, Give every line an action or object: look at someone, pick something up, walk somewhere.</figcaption>
+ <figcaption>Diagram at a glance — The Lines Sound Read: Delete lines that explain; keep only want and obstacle; after that, Give every line an action or object: look at someone, pick something up, walk somewhere.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-line-flat-deep-check">
  <img src="/images/diagrams/en/main-method-line-flat-check-en.svg" width="1280" height="720" alt="The Lines Sound Read three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Cut explanation, add action, and give them a listener; more adjectives make it worse.</strong></p>
 <p>For "The Lines Sound Read", check three directions first.</p>
 

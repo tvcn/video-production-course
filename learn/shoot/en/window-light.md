@@ -51,8 +51,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 One window can be the key, but decide which side of the person it lights before raising exposure. Start by turning the subject about 30–45° away from facing the window, diffuse direct sun and add a small amount of low bounce into the shadow; then check colour, ratio and background on the target monitor. If the camera faces the window while the person sits with their back to it, a dark face and clipped exterior highlights occur together. Change the relationship between person, window and camera first. Next, sketch the three positions, capture a ten-second action and record direction, ratio, colour and background in that order.
 
 ## When to use it

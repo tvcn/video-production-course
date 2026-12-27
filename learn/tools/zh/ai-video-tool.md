@@ -87,7 +87,7 @@ content_type: practical-guide
 
 <a href="../../assets/templates/ai-video-tool-record.zh.md" download>下载AI 视频工具：先看可控性工作记录模板（Markdown）</a>
 
-模板含条件表、三镜头测试的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+模板含条件表、三镜头测试的记录、失败归因与验收栏；练“AI 视频工具：先看可控性”时，记录本上只留可观察事实；参数和风格标签仅作线索。
 
 ## 边界
 

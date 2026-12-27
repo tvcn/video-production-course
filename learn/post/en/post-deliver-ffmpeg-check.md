@@ -19,7 +19,7 @@ stage: delivery
 format: guide
 diagram: /images/diagrams/en/cr-post-deliver-ffmpeg-check-en.svg
 diagram_alt: "Four-step check diagram for Technical delivery check: four parameters that catch a broken master"
-diagram_caption: 'Read this Technical delivery check: four parameters that catch a broken master diagram from start to finish: Read the spec: get the platform or client delivery spec first, noting target resolution, frame rate, video codec, 48kHz stereo audio and MP4 container; after that, Read the file: pull actual values with a media info tool or command line instead of trusting an export preset name.'
+diagram_caption: 'Technical delivery check: four parameters that catch a broken master, shown as a working diagram: Read the spec: get the platform or client delivery spec first, noting target resolution, frame rate, video codec, 48kHz stereo audio and MP4 container; after that, Read the file: pull actual values with a media info tool or command line instead of trusting an export preset name.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="post-deliver-ffmpeg-check-core">
  <img src="/images/diagrams/en/cr-post-deliver-ffmpeg-check-en.svg" width="1280" height="720" alt="Four-step check diagram for Technical delivery check: four parameters that catch a broken master">
- <figcaption>Read this Technical delivery check: four parameters that catch a broken master diagram from start to finish: Read the spec: get the platform or client delivery spec first, noting target resolution, frame rate, video codec, 48kHz stereo audio and MP4 container; after that, Read the file: pull actual values with a media info tool or command line instead of trusting an export preset name.</figcaption>
+ <figcaption>Technical delivery check: four parameters that catch a broken master, shown as a working diagram: Read the spec: get the platform or client delivery spec first, noting target resolution, frame rate, video codec, 48kHz stereo audio and MP4 container; after that, Read the file: pull actual values with a media info tool or command line instead of trusting an export preset name.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-post-deliver-ffmpeg-check-deep-check">
  <img src="/images/diagrams/en/post-post-deliver-ffmpeg-check-check-en.svg" width="1280" height="720" alt="Technical delivery check: four parameters that catch a broke three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Four technical checks: resolution and frame rate, audio sample rate and channels, duration, and codec, bitrate and container, ticked against the delivery spec.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Technical delivery check: four parameters that catch a broken master” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: target 1,920 by 1,080, 25fps, 48kHz stereo, 60 seconds, H.264 at 12Mbps.
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Technical delivery check: four parameters that catch a broken master" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Technical delivery check: four parameters that catch a broken master” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

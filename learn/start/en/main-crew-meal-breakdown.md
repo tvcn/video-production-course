@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-crew-meal-breakdown-check-en.svg" width="1280" height="720" alt="Shoot-day meals and breaks: scheduling a ten-hour call witho three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Where to start
 <p><strong>A 6 + 1 + 3 day: a one-hour meal within six hours, a 15-minute break every three afternoon hours and two fixed times on the call sheet instead of pushing through.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: ten-hour call, 6 + 1 + 3 split, two 15-minute afternoon breaks. Recalc: 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Shoot-day meals and breaks: scheduling a ten-hour call without burning the crew” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

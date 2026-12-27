@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-2d-compositing-check-en.svg" width="1280" height="720" alt="2D Compositing: Separate Background, Character, Light three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation answer
 <p><strong>Separate background, character, and light. Flattened layers force a full redraw for one change.</strong></p>
 
 ## 2D compositing aligns line and color first

@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-path-career-check-en.svg" width="1280" height="720" alt="Career &amp; Clients three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you begin
 <p><strong>Client work is not a promise that you can do everything. It is a clear answer, in under thirty seconds, to one question: which specific problem do you solve for a specific kind of client — and can you prove it, price it, protect it, and deliver it repeatably?</strong></p>
 
 <p>This learning path treats getting hired as a production pipeline of its own. The order matters: target first, then portfolio, showreel, quote, contract, delivery, and follow-up. Skipping ahead is how capable filmmakers end up with a full hard drive and an empty calendar, or with clients who ask for “one small change” for six weeks.</p>

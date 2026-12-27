@@ -47,8 +47,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-room-tone-check-en.svg" width="1280" height="720" alt="Room Tone: Match the Recording, Hold the Cut, Shape the Tran three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 Ambience carries the space, not just the gap between lines. Record with the same space, microphone position, pattern, gain and equipment state; in post, keep a shared floor through each cut before deciding whether the transition continues, contrasts or deliberately breaks. The 30 seconds in this example are a teaching starting point, not a rule—record enough stable material for the actual use. Permission, private conversations and sensitive locations must be handled before recording; post cannot repair missing consent.
 
 ## When to use it

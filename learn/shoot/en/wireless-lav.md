@@ -17,7 +17,7 @@ canonical_path: /en/article/wireless-lav/
 status: published
 diagram: /images/diagrams/en/wireless-lav.svg
 diagram_alt: 'Structure diagram for Wireless Lav: Hide It, Back It Up.'
-diagram_caption: 'Read this Wireless Lav: Hide It, Back It Up diagram from start to finish: Scan frequencies before roll and pick 1 clean channel; after that, Hide the capsule 10 centimetres below the collar and tape it.'
+diagram_caption: 'Visual walkthrough of Wireless Lav: Hide It, Back It Up: Scan frequencies before roll and pick 1 clean channel; after that, Hide the capsule 10 centimetres below the collar and tape it.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="wireless-lav-core">
  <img src="/images/diagrams/en/wireless-lav.svg" alt="Structure diagram for Wireless Lav: Hide It, Back It Up.">
- <figcaption>Read this Wireless Lav: Hide It, Back It Up diagram from start to finish: Scan frequencies before roll and pick 1 clean channel; after that, Hide the capsule 10 centimetres below the collar and tape it.</figcaption>
+ <figcaption>Visual walkthrough of Wireless Lav: Hide It, Back It Up: Scan frequencies before roll and pick 1 clean channel; after that, Hide the capsule 10 centimetres below the collar and tape it.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="buy-wireless-lav-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Hide the lav, secure it, and record a backup track before worrying about brand.</strong></p>
 
 ## Scan frequencies before discussing range

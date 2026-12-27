@@ -42,8 +42,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>An eight-beat breakdown of a three-minute documentary: action, person, want, obstacle, attempt, cost, change, after.</strong></p>
 
 ## Fix Three Variables First

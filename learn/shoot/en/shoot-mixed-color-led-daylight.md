@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-mixed-color-led-daylight-check-en.svg" width="1280" height="720" alt="Mixed light: three fixes when a daylight LED will not match three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 <p><strong>Three mixed-light fixes: cut to two sources, tune colour temperature to one value or pick the closest test setting, then lock white balance on a grey card and check skin.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Mixed light: three fixes when a daylight LED will not match window light”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 5,600K window, an LED rated 5,600K but measuring plus 10 green, two sour
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Mixed light: three fixes when a daylight LED will not match window light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Mixed light: three fixes when a daylight LED will not match window light” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

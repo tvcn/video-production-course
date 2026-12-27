@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-continuity-break-check-en.svg" width="1280" height="720" alt="Continuity Broke three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 A continuity break is not a vague feeling that something looks wrong. It is one state changing without a reason between adjacent shots. Establish their shared story time, then compare action, props, wardrobe, eyeline and sound separately. In the fictional example below, only half a second separates shots 03 and 04, yet the cup changes hands, a cuff drops and the eyeline moves. Restore the shared time first, reshoot the clearest conflict next, then test the actual cut.
 
 If a state can be recovered on set, recover it before reaching for an insert, a different cut point or revised off-screen sound. Sound is continuity too: a car door closing in one shot followed by unchanged indoor quiet in the next exposes a break even when the picture matches.

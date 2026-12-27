@@ -16,7 +16,7 @@ canonical_path: /en/article/buy-lens-zoom/
 status: published
 diagram: /images/diagrams/en/buy-lens-zoom.svg
 diagram_alt: 'Check map for Buying a Zoom: Parfocal, Breathing, and Servo: conditions, pass lines and records.'
-diagram_caption: 'Read this Buying a Zoom: Parfocal, Breathing, and Servo diagram from start to finish: List three main scene types; after that, Focus long, zoom wide.'
+diagram_caption: 'Visual walkthrough of Buying a Zoom: Parfocal, Breathing, and Servo: List three main scene types; after that, Focus long, zoom wide.'
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -41,13 +41,12 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="buy-lens-zoom-core">
  <img src="/images/diagrams/en/buy-lens-zoom.svg" width="1280" height="720" alt="Check map for Buying a Zoom: Parfocal, Breathing, and Servo: conditions, pass lines and records.">
- <figcaption>Read this Buying a Zoom: Parfocal, Breathing, and Servo diagram from start to finish: List three main scene types; after that, Focus long, zoom wide.</figcaption>
+ <figcaption>Visual walkthrough of Buying a Zoom: Parfocal, Breathing, and Servo: List three main scene types; after that, Focus long, zoom wide.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A zoom buys "no lens change," not "anything." Confirm it holds focus through the zoom, breathing is controlled, and the servo is quiet; otherwise you bought a prime that can change focal length. For Buying a Zoom, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The working answer
+<p><strong>A zoom buys "no lens change," not "anything." Confirm it holds focus through the zoom, breathing is controlled, and the servo is quiet; otherwise you bought a prime that can change focal length. For Buying a Zoom, confirm the real rig and conditions first, then tick every item in the check table; with “Buying a Zoom: Parfocal, Breathing, and Servo”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying a Zoom: Parfocal, Breathing, and Servo from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: run a 1m breathing test, hold the lens handheld for 5 minutes
 - [ ] Close push/pull for breathing
 - [ ] Record servo noise
 - [ ] Weigh and hold five minutes
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total cost of ownership checked for “Buying a Zoom: Parfocal, Breathing, and Servo”: cards, batteries, adapters, stands, software and repair.
+- [ ] For “Buying a Zoom: Parfocal, Breathing, and Servo”, the check used real camera files and footage rather than a spec sheet.
 
 <figure data-media-id="tools-buy-lens-zoom-deep-check">
  <img src="/images/diagrams/en/tools-buy-lens-zoom-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

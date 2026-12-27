@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>1 listener cannot leave and shows a visible reaction; the speaker does 1 thing that interrupts their own line; removing the listener visibly weakens the monologue. Relationships live in blocking and tasks, not only in dialogue.</strong></p>
 <p>connect subtext, monologue and group blocking in one session, and deliver a sheet with listener position, reaction action and a character-task table.</p>
 

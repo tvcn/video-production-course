@@ -16,7 +16,7 @@ canonical_path: /en/article/case-documentary-episode/
 status: published
 diagram: /images/diagrams/en/case-documentary-episode.svg
 diagram_alt: 'Decision map for 45-Minute Documentary Episode Review: task, constraint and gap between rough-cut length and target duration acceptance line'
-diagram_caption: 'Read this 45-Minute Documentary Episode Review diagram from start to finish: State the task, use one complete night shift to show three workers'' rhythms and delivery boundary: a 45-minute episode and one footage consent ledger; after that, List the plan against 120000 CNY, 18 schedule slots and 40 shots, marking real moments in relationships and process changes.'
+diagram_caption: '45-Minute Documentary Episode Review, shown as a working diagram: State the task, use one complete night shift to show three workers'' rhythms and delivery boundary: a 45-minute episode and one footage consent ledger; after that, List the plan against 120000 CNY, 18 schedule slots and 40 shots, marking real moments in relationships and process changes.'
 difficulty: advanced
 stage: field-note
 format: case-study
@@ -90,7 +90,7 @@ Set-up: a 45-minute documentary episode inside a night-shift bakery, budget 1200
 
 <figure data-media-id="formats-case-documentary-episode-deep-check">
  <img src="/images/diagrams/en/case-documentary-episode-check.svg" width="1280" height="720" alt="45-Minute Documentary Episode Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real moments in relationships and process changes, and step 3 reaches gap between rough-cut length and target duration at within 3 minutes; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real moments in relationships and process changes, and step 3 reaches gap between rough-cut length and target duration at within 3 minutes; compare “45-Minute Documentary Episode Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="formats-case-documentary-episode-core">

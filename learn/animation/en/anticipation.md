@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-anticipation-check-en.svg" width="1280" height="720" alt="Anticipation: Show the Next Move three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## How this applies to the shot
 <p><strong>Anticipation tells the audience what is coming; without it, action feels pasted in.</strong></p>
 
 ## Go opposite before going forward

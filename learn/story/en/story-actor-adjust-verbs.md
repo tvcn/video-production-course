@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-actor-adjust-verbs-check-en.svg" width="1280" height="720" alt="Adjusting actors with verbs: three notes better than be more three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Three note families: spatial verbs like closer or back, timing verbs like pause or interrupt and intensity verbs like lower or open up, one filmable action per note.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Adjusting actors with verbs: three notes better than be more natural”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: two comparison takes per note, 30 seconds each, up to three adjustment r
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Adjusting actors with verbs: three notes better than be more natural" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Adjusting actors with verbs: three notes better than be more natural” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

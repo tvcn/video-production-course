@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-phone-filming-4rules-check-en.svg" width="1280" height="720" alt="Four phone-filming rules: delivering with one phone and a sm three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>Four phone rules: keep orientation fixed, lock exposure and white balance, record with an external mic and two-second pre-roll, with auto beautification and auto zoom off.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Four phone-filming rules: delivering with one phone and a small crew”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one phone, one external lav, two-second pre-roll per take. Recalc: 30 ta
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Four phone-filming rules: delivering with one phone and a small crew" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Four phone-filming rules: delivering with one phone and a small crew” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

@@ -16,7 +16,7 @@ canonical_path: /en/article/loudness-delivery-calculator/
 status: published
 diagram: /images/diagrams/en/loudness-delivery-calculator.svg
 diagram_alt: 'Decision map for Platform Loudness and True-Peak Calculator: task, constraint and integrated loudness and true-peak offset acceptance line'
-diagram_caption: 'Read this Platform Loudness and True-Peak Calculator diagram from start to finish: State the task, bring programme loudness to the platform target while keeping at least 1 dB true-peak headroom and delivery boundary: a platform; after that, List the plan against 0 CNY, 1 schedule slots and 8 shots, marking meeting integrated loudness and staying below true-peak ceiling.'
+diagram_caption: 'Diagram at a glance — Platform Loudness and True-Peak Calculator: State the task, bring programme loudness to the platform target while keeping at least 1 dB true-peak headroom and delivery boundary: a platform; after that, List the plan against 0 CNY, 1 schedule slots and 8 shots, marking meeting integrated loudness and staying below true-peak ceiling.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -90,7 +90,7 @@ Set-up: a 60-second cut measuring -11.2 LUFS and -0.3 dBTP, budget 0 CNY, 1 sche
 
 <figure data-media-id="tools-loudness-delivery-calculator-deep-check">
  <img src="/images/diagrams/en/loudness-delivery-calculator-check.svg" width="1280" height="720" alt="Platform Loudness and True-Peak Calculator three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with meeting integrated loudness and staying below true-peak ceiling, and step 3 reaches integrated loudness and true-peak offset at target within 1 LUFS and peak at or below -1 dBTP; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with meeting integrated loudness and staying below true-peak ceiling, and step 3 reaches integrated loudness and true-peak offset at target within 1 LUFS and peak at or below -1 dBTP; during the “Platform Loudness and True-Peak Calculator” review, stop and redo a step whenever the evidence drifts from the stated result.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-loudness-delivery-calculator-core">

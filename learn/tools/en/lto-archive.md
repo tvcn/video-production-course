@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>LTO suits long-term cold archive, not same-day editing. First time how long a 1 TB restore to disk takes — beyond the project cycle it cannot be a working disk; only once restore time is acceptable do you calculate cost per TB and storage conditions (generation compatibility, catalogue and checksums, two off-site copies). Reverse the order and the "tape is cheap" argument will mislead you.</strong></p>
 <p>with one 1 TB restore timing and one cost-per-TB calculation, check LTO's retrieval speed and long-term cost separately, then decide whether it belongs in cold storage or as a working disk.</p>
 

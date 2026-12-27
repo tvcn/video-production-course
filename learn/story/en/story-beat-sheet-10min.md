@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-beat-sheet-10min-check-en.svg" width="1280" height="720" alt="Ten-minute short film beat sheet: how many seconds each of e three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Ten minutes equals 600 seconds across eight beats: opening 60, setup 90, trigger 60, first attempt 90, midpoint 60, low point 90, climax 90 and ending 60 seconds.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Ten-minute short film beat sheet: how many seconds each of eight beats takes”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 600 seconds across eight beats at 60/90/60/90/60/90/90/60. Recalc: 60 + 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Ten-minute short film beat sheet: how many seconds each of eight beats takes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Ten-minute short film beat sheet: how many seconds each of eight beats takes” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

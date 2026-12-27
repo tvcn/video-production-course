@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-no-light-check-en.svg" width="1280" height="720" alt="You Have No Lights three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 Without lights, let the window set the face direction before adding bounce, negative fill or a phone. Turning the subject from facing the window to facing across it usually preserves more shape than switching on every ceiling light. Forty-five degrees is a starting point, not a rule. Photograph the same person by the window, one metre away and with their back to it; choose the frame with shadow detail and a clear direction on the face.
 
 Change one variable at a time: position, bounce, background and only then phone light. If mixed practical light cannot be corrected, the subject has no usable detail or fill destroys the shape, do not force a lit talking head. Change to a silhouette, environment or hand detail instead.

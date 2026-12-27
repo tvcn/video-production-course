@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the deliverable includes
 <p><strong>Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

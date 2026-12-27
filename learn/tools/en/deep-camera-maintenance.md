@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.</strong></p>
 
 ## On location

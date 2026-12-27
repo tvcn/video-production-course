@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-music-over-check-en.svg" width="1280" height="720" alt="Music Covers the Dialogue three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Drop music six dB, then ask whether the scene needs it at all.</strong></p>
 <p>For "Music Covers the Dialogue", check three directions first.</p>
 

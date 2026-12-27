@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>3 scenes x 10 seconds = 30 seconds, 250 frames per scene at 25fps; log background, product, text and number for every scene, and do not start production with a missing entry second.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 3 x 10 seconds = 30 secon
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Motion-graphics storyboard: a 3-scene, 4-layer template" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Motion-graphics storyboard: a 3-scene, 4-layer template” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-interview-template-check-en.svg" width="1280" height="720" alt="Interview Template: Person, Question, Scene three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Person, question, scene. Shoot where they act before sitting them down.</strong></p>
 <p>This page only covers "Interview Template: Person, Question, Scene"; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking "How Did You Feel": Ask for an Action</p>
 

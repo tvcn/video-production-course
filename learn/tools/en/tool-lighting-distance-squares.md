@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-lighting-distance-squares-check-en.svg" width="1280" height="720" alt="Lighting inverse square: what happens to brightness when a l three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Inverse square: brightness falls with the square of distance, so doubling distance gives one-quarter light, two stops darker, while halving distance gives four times and a softer look.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Lighting inverse square: what happens to brightness when a lamp moves twice as far” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: baseline one meter at f/4, lamp moved to two meters. Recalc: brightness 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Lighting inverse square: what happens to brightness when a lamp moves twice as far" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Lighting inverse square: what happens to brightness when a lamp moves twice as far” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

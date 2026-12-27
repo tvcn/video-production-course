@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-2d-camera-check-en.svg" width="1280" height="720" alt="2D Camera: Pan and Multiplane three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The motion fix
 <p><strong>A 2D camera is not one big pan; multiple layers at different speeds create space.</strong></p>
 
 <p><strong>A 2D camera is a stage, not a 3D scene</strong></p>

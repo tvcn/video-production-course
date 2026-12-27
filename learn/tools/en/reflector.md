@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>place the white side at about 45 degrees on the shadow side and shoot; if it is not enough, switch to silver; use gold only when warmth is explicitly wanted, never by default. Black is not fill — it removes light, used when a face has been flattened and one side needs to go darker. Do not skip the order: going straight to gold warms the skin and makes it hard to pull back to neutral in post.</strong></p>
 <p>use a fixed lighting order to judge whether this reflector can fill the shadow side naturally, with a comparison shot behind every surface change.</p>
 
@@ -104,6 +103,6 @@ The template carries the surface order, a comparison shot for each change, mount
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Reflector: Five Surfaces, One Job" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Reflector: Five Surfaces, One Job” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

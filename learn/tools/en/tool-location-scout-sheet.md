@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>each of six checks gets up to 5 minutes for 30 total; each states one checkable value or time, and any no must be resolved before passing the location.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one location, six checks, 30 minutes. Recalc: 6 x 5 minutes = 30 minutes
 
 ## Failure and fix
 
-The failures below are the ones that most often break Location scout tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Location scout tool; each entry for “Location scout tool: 6 checks in 30 minutes per location” names the cause and the check that proves the fix.
 - Symptom: Phone noise readings vary; Cause: Only sampled 1 second; Fix: Average 30 seconds before logging.
 - Symptom: Access route photo missing; Cause: Only interiors shot; Fix: Add one photo from street corner to door.
 - Symptom: No verdict; Cause: Six checks filled without a call; Fix: End with one go or no-go line and condition.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Location scout tool; each 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Location scout tool: 6 checks in 30 minutes per location" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Location scout tool: 6 checks in 30 minutes per location” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

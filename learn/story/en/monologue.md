@@ -17,7 +17,7 @@ canonical_path: /en/article/monologue/
 status: published
 diagram: /images/diagrams/en/monologue.svg
 diagram_alt: 'Structure diagram for Monologue: Give It a Listener and a Block.'
-diagram_caption: 'Read this Monologue: Give It a Listener and a Block diagram from start to finish: Place a listener: someone packing, a child with their back turned; after that, Give the speaker an action that interrupts the speech.'
+diagram_caption: 'Visual walkthrough of Monologue: Give It a Listener and a Block: Place a listener: someone packing, a child with their back turned; after that, Give the speaker an action that interrupts the speech.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,15 +36,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="monologue-core">
  <img src="/images/diagrams/en/monologue.svg" alt="Structure diagram for Monologue: Give It a Listener and a Block.">
- <figcaption>Read this Monologue: Give It a Listener and a Block diagram from start to finish: Place a listener: someone packing, a child with their back turned; after that, Give the speaker an action that interrupts the speech.</figcaption>
+ <figcaption>Visual walkthrough of Monologue: Give It a Listener and a Block: Place a listener: someone packing, a child with their back turned; after that, Give the speaker an action that interrupts the speech.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-monologue-deep-check">
  <img src="/images/diagrams/en/story-monologue-check-en.svg" width="1280" height="720" alt="Monologue: Give It a Listener and a Block three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>A monologue needs a listener who cannot easily leave and does not quite want to hear it.</strong></p>
 
 ## A monologue needs a listener and an action
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | Remove the listener and the monologue weakens, proving the relationship matters. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Monologue: Give It a Listener and a Block" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Monologue: Give It a Listener and a Block” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

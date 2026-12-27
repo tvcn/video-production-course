@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-focus-distance-calc-check-en.svg" width="1280" height="720" alt="Focus distance and depth of field: how deep 85mm at f/2 is a three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Depth of field grows as aperture closes and distance increases; 85mm at f/2 and three meters gives about 0.15 meters total, and stopping to f/4 roughly doubles it.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Focus distance and depth of field: how deep 85mm at f/2 is at three meters” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: f = 85mm, N = 2, d = 3,000mm, c = 0.03mm. Recalc: 2 x 2 x 0.03 x 3,000 s
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Focus distance and depth of field: how deep 85mm at f/2 is at three meters" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Focus distance and depth of field: how deep 85mm at f/2 is at three meters” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

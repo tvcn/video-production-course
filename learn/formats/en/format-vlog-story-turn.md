@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-vlog-story-turn-check-en.svg" width="1280" height="720" alt="Vlog turn design: one real change inside three minutes of da three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format answer
 <p><strong>A three-minute vlog uses a 20-second expectation, 70 seconds of preparation, one turn, 60 seconds of action after the change and a 30-second answer to the opening on one timeline.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Vlog turn design: one real change inside three minutes of daily life”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 180 seconds total: 20-second open, 70-second prep, 60-second action and 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Vlog turn design: one real change inside three minutes of daily life" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Vlog turn design: one real change inside three minutes of daily life” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

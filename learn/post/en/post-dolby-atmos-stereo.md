@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-dolby-atmos-stereo-check-en.svg" width="1280" height="720" alt="Immersive mix to stereo: three steps so 5.1 does not collaps three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Immersive mix to stereo: three steps so 5.1 does not collapse”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: dialogue peak -6dBFS, music -12dBFS, surrounds -15dBFS. Recalc: dialogue
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Immersive mix to stereo: three steps so 5.1 does not collapse" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Immersive mix to stereo: three steps so 5.1 does not collapse” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.</strong></p>
 
 ## On location

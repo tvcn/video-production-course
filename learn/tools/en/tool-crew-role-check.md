@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>four people take three duties each for 12 items covering directing, camera, sound, continuity, lighting, gear, props, meals, safety, backup, handoff and wrap; every duty has owner, backup and handoff time.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: four people, 12 duties, three each. Recalc: 4 x 3 = 12 duties; one owner
 
 ## Failure and fix
 
-The failures below are the ones that most often break Small-crew role check tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Small-crew role check tool; each failure below ties “Small-crew role check tool: 4 people, 3 duties each for one day” to a named cause and a concrete check.
 - Symptom: Signature cell blank; Cause: Someone absent before call; Fix: Close signatures before roll and reassign open duties.
 - Symptom: Both assume the other did it; Cause: Owner and backup unclear; Fix: State owner executes, backup steps in only if owner is unavailable.
 - Symptom: Handoff time missed; Cause: Only says morning; Fix: Use a clock time such as 10:30 with a reminder.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Small-crew role check tool
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Small-crew role check tool: 4 people, 3 duties each for one day" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Small-crew role check tool: 4 people, 3 duties each for one day” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

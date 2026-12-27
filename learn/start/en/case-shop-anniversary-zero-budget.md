@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a paid commission: one phone, one afternoon and six close-ups for a 30-second vertical anniversary film — practising natural light, phone mounting and one clear message. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## Before you begin
 Thirty seconds should say one thing: this shop still bakes on site every day. Build all six close-ups around hands, dough, oven, out of the oven, sliced crumb and the owner’s face — skip banners and empty filler. Stay on the phone’s 1× main lens; do not rely on digital zoom.
 
 ## Exercise setup and limits
 
-Worked example: Simulated brief: a neighbourhood bakery open for five years, one owner available on the anniversary, shoot window 14:00–17:00. Kit is limited to one phone, a mini tripod, a sheet of white paper as a reflector and a lens cloth; budget zero. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example: Simulated brief: a neighbourhood bakery open for five years, one owner available on the anniversary, shoot window 14:00–17:00. Kit is limited to one phone, a mini tripod, a sheet of white paper as a reflector and a lens cloth; budget zero. Treat every number in “Teaching exercise: neighbourhood shop anniversary film (phone, zero budget)” as a classroom assumption for practising decision order, not a real measurement, client result or success rate.
 
 ## Steps
 

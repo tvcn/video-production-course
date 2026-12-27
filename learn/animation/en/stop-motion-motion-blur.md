@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-stop-motion-motion-blur-check-en.svg" width="1280" height="720" alt="Stop-Motion Motion Blur: Shoot It Twice three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.</strong></p>
 
 ## Stop-motion blur is decided per frame

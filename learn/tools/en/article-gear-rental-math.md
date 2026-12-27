@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>rent when a 3-day rental is under 10% of the price; keep renting below 20 use days a year; consider buying only past 20 days a year with annual maintenance under 5% of price.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: camera price CNY 20,000, 3-day rental 1,200, 12 use days a year, annual 
 
 ## Failure and fix
 
-The failures below cover the most common ways Gear rental math goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Gear rental math goes wrong; each row explains a “Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot” symptom, its cause, and how to verify the fix.
 - Symptom: Rental quote omits insurance; Cause: Only body rental compared; Fix: Add insurance and damage deductible to the 3-day total.
 - Symptom: Annual days overestimated; Cause: Planned shoots counted as actual; Fix: Recount from the past 12 months of records.
 - Symptom: Upkeep underestimated; Cause: Cleaning counted, repairs ignored; Fix: Reserve for two repairs over 3 years before comparing.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Gear rental math goes wrong; each 
 <a href="../tool-budget-trim/">Budget trim tool: which 3 lines to cut first when trimming 10%</a> · <a href="../tool-location-scout-sheet/">Location scout tool: 6 checks in 30 minutes per location</a>
 
 <!-- SOURCES_START -->
-Experience note: "Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-vertical-cliffhanger-check-en.svg" width="1280" height="720" alt="Vertical drama beat sheet: three hooks that must land in eve three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What this format needs
 <p><strong>Each 90-second episode uses three hooks at 0-5, 40-45 and 85-90 seconds, opens on a question, flips one fact midway and stops on an unfinished action, advancing exactly one new fact.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Vertical drama beat sheet: three hooks that must land in every 90-second episode”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 90-second episode, three hooks of five seconds each, dialogue capped at 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Vertical drama beat sheet: three hooks that must land in every 90-second episode" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Vertical drama beat sheet: three hooks that must land in every 90-second episode” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-storage-time-calc-check-en.svg" width="1280" height="720" alt="Card recording time: how long 128GB lasts at 200Mbps three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Card runtime is usable capacity divided by bitrate: Mbps divided by 8 gives MB/s, so 200Mbps is 25MB/s and 119GiB yields about 81.5 minutes.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Card recording time: how long 128GB lasts at 200Mbps”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one 128GB card, 200Mbps, 93% usable. Recalc: 128 x 0.93 is about 119GiB;
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Card recording time: how long 128GB lasts at 200Mbps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Card recording time: how long 128GB lasts at 200Mbps” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

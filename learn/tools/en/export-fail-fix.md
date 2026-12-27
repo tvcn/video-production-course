@@ -16,7 +16,7 @@ canonical_path: /en/article/export-fail-fix/
 status: published
 diagram: /images/diagrams/en/export-fail-fix.svg
 diagram_alt: 'Structure diagram for Export Failure Fix: Codec, Disk, Permission.'
-diagram_caption: 'Read this Export Failure Fix: Codec, Disk, Permission diagram from start to finish: Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.'
+diagram_caption: 'One-page diagram: Export Failure Fix: Codec, Disk, Permission — Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,12 +39,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="export-fail-fix-core">
  <img src="/images/diagrams/en/export-fail-fix.svg" alt="Structure diagram for Export Failure Fix: Codec, Disk, Permission.">
- <figcaption>Read this Export Failure Fix: Codec, Disk, Permission diagram from start to finish: Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</figcaption>
+ <figcaption>One-page diagram: Export Failure Fix: Codec, Disk, Permission — Read the exact error and note the time and percentage where it fails; after that, Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Check codec, disk space, and permissions; only then rebuild the project.</strong></p>
 
 ## Find the failing step before reinstalling

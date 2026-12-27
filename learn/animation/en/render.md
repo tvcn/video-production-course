@@ -17,7 +17,7 @@ canonical_path: /en/article/render/
 status: published
 diagram: /images/diagrams/en/render.svg
 diagram_alt: 'Structure diagram for Render: Samples and Noise.'
-diagram_caption: 'Read this Render: Samples and Noise diagram from start to finish: Render at 50 percent resolution and low samples to see noise distribution; after that, Adjust light samples and material samples separately.'
+diagram_caption: 'How Render: Samples and Noise works, step by step: Render at 50 percent resolution and low samples to see noise distribution; after that, Adjust light samples and material samples separately.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="render-core">
  <img src="/images/diagrams/en/render.svg" alt="Structure diagram for Render: Samples and Noise.">
- <figcaption>Read this Render: Samples and Noise diagram from start to finish: Render at 50 percent resolution and low samples to see noise distribution; after that, Adjust light samples and material samples separately.</figcaption>
+ <figcaption>How Render: Samples and Noise works, step by step: Render at 50 percent resolution and low samples to see noise distribution; after that, Adjust light samples and material samples separately.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-render-deep-check">
  <img src="/images/diagrams/en/animation-render-check-en.svg" width="1280" height="720" alt="Render: Samples and Noise three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.</strong></p>
 
 ## Lock the timeline, then the settings

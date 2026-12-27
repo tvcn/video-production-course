@@ -16,7 +16,7 @@ canonical_path: /article/weight/
 status: published
 diagram: /images/diagrams/zh/weight.svg
 diagram_alt: 重量：落地的加速度的结构示意图。
-diagram_caption: 看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，核对本页“重量不在姿势，在落地那几帧的加减速”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处；回放时把这两处放回“重量：落地的加速度”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="weight-core">
   <img src="/images/diagrams/zh/weight.svg" alt="重量：落地的加速度的结构示意图。">
-  <figcaption>看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，核对本页“重量不在姿势，在落地那几帧的加减速”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处；回放时把这两处放回“重量：落地的加速度”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
@@ -66,7 +66,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的演练，不是客户案例或实测。同 1 个角色搬空箱与满箱 2 版，落地前 2 帧加速、接触后 2 帧停、3 帧回弹，满箱比空箱多 1 帧延迟。
+演练场景（TVCN 自拟，用于练习“重量：落地的加速度”）：以下按本页步骤走一遍，不代表客户案例或实测成效。同 1 个角色搬空箱与满箱 2 版，落地前 2 帧加速、接触后 2 帧停、3 帧回弹，满箱比空箱多 1 帧延迟。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|

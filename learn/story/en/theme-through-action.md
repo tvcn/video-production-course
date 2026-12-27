@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>Do not let a character speak the theme; make them choose under pressure and reveal it.</strong></p>
 
 ## Theme lands on a repeated action

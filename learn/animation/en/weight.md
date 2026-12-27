@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Weight is not a pose; it is acceleration in the landing frames. Without it, everything floats.</strong></p>
 
 ## Weight is support and delay

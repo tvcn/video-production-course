@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to do first
 <p><strong>lock the task and constraints, record the failures in the timeline, then decide whether to reuse the method with observable criteria.</strong></p>
 <p>turn this anonymized composite review into a checklist for your own project.</p>
 

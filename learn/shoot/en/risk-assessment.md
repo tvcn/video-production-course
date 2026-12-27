@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-risk-assessment-check-en.svg" width="1280" height="720" alt="Risk Assessment: Fill One Page Before You Roll three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>One page before rolling: who can get hurt, what can fall, who is in charge, and where the nearest hospital is.</strong></p>
 
 ## Name the item that would stop the shoot

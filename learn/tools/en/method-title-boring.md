@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-title-boring-check-en.svg" width="1280" height="720" alt="The Title Says Nothing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Write who meets what result; more adjectives, fewer clicks.</strong></p>
 <p>For "The Title Says Nothing", check three directions first.</p>
 

@@ -41,8 +41,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>softness comes from the emitting area and the distance between that area and the subject. For softer light, bring the box closer or, if space permits, use a bigger one. Do not reach for a pricier, brighter lamp first — wattage sets brightness, not the hardness of the shadow edge. Verify each change on its own: closer should soften the shadow edge; bigger should enlarge the eye light.</strong></p>
 <p>with one lamp and one box, shoot at 0.8 and 1.5 meters to see whether moving closer softens light more effectively than swapping the lamp; then check whether a larger box fits.</p>
 

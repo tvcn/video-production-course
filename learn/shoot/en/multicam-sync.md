@@ -17,7 +17,7 @@ canonical_path: /en/article/multicam-sync/
 status: published
 diagram: /images/diagrams/en/multicam-sync.svg
 diagram_alt: 'Structure diagram for Multicam Sync: Timecode and a Camera Map.'
-diagram_caption: 'Read this Multicam Sync: Timecode and a Camera Map diagram from start to finish: Draw a top-down map and label what size A, B, and C shoot; after that, Sync by timecode or clap and confirm all three angles align.'
+diagram_caption: 'Visual walkthrough of Multicam Sync: Timecode and a Camera Map: Draw a top-down map and label what size A, B, and C shoot; after that, Sync by timecode or clap and confirm all three angles align.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="multicam-sync-core">
  <img src="/images/diagrams/en/multicam-sync.svg" alt="Structure diagram for Multicam Sync: Timecode and a Camera Map.">
- <figcaption>Read this Multicam Sync: Timecode and a Camera Map diagram from start to finish: Draw a top-down map and label what size A, B, and C shoot; after that, Sync by timecode or clap and confirm all three angles align.</figcaption>
+ <figcaption>Visual walkthrough of Multicam Sync: Timecode and a Camera Map: Draw a top-down map and label what size A, B, and C shoot; after that, Sync by timecode or clap and confirm all three angles align.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-multicam-sync-deep-check">
  <img src="/images/diagrams/en/shoot-multicam-sync-check-en.svg" width="1280" height="720" alt="Multicam Sync: Timecode and a Camera Map three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>Draw the camera map, then sync timecode. The edit must know which camera stood where.</strong></p>
 
 ## Unify the time base before multicam

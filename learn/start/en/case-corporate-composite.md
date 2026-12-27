@@ -49,8 +49,7 @@ content_type: practical-guide
 
 <p class="media-disclosure" data-case-media-note="1">Case note: this is an anonymous composite review, not one client, factory or delivered film. There are no location photographs. The specific budget, line-stoppage duration, revision count and outcome stated on the former page were not verifiable and are not retained here.</p>
 
-## Start with the answer
-
+## The quick-start answer
 A corporate film rarely loses its value at the camera. It loses the reason one department should follow another. Choose a traceable product, batch or order, then let R&D, production, quality and after-sales each perform one real action on that same object. Every action must produce an observable change: a sample, a confirmed setting, a release, an installation or a handoff.
 
 The case conclusion is to organise the film around the order's evidence chain, not departmental rank. If two shots cannot connect through the same object, handoff or result, rewrite, reframe or gather evidence. Do not use a generic claim about strength or service to cover the gap.

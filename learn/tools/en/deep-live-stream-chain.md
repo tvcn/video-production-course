@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>set the input with latency and dropouts logged across the set, run one minimal action with director and focus monitoring on two separate links, and judge hand-off with each dropout spot having a response such as antennas or a channel change. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>join wireless video, monitoring and timecode into a link that works on set, and leave a record another person can rebuild.</p>
 

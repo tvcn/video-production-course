@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Where to start
 <p><strong>A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up.</strong></p>
 
 ## On location

@@ -90,7 +90,7 @@ Set-up: batch records and cupping workflow in a coffee roastery, budget 20000 CN
 
 <figure data-media-id="main-case-coffee-roastery-b2b-deep-check">
  <img src="/images/diagrams/en/case-coffee-roastery-b2b-check.svg" width="1280" height="720" alt="Coffee Roastery B2B Lead Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with batch traceability and cupping actions, and step 3 reaches verifiable quality-control facts at at least 6 per film; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with batch traceability and cupping actions, and step 3 reaches verifiable quality-control facts at at least 6 per film; while checking “Coffee Roastery B2B Lead Film Review”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-coffee-roastery-b2b-core">

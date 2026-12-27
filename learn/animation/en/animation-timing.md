@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/animation-timing.svg
 diagram_alt: "The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds."
-diagram_caption: 'Read this Timing in Animation: The Weight Lives Between Two Keys diagram from start to finish: Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.'
+diagram_caption: 'One-page diagram: Timing in Animation: The Weight Lives Between Two Keys — Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,7 +43,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds.">
- <figcaption>Read this Timing in Animation: The Weight Lives Between Two Keys diagram from start to finish: Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.</figcaption>
+ <figcaption>One-page diagram: Timing in Animation: The Weight Lives Between Two Keys — Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once; after that, Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Animation pass: what to watch
 The task is to translate heavy, light, pushed and self-propelled into inspectable frame numbers, pose spacing and contact holds. State the weight and force hypothesis first, then place key poses. Spacing between poses determines local velocity; software curves only supplement poses that already exist. Muted playback and contact frames must prove the final sense of weight.
 
 Do not choose a default easing curve first. Ask who applies force, in which direction, what is hit and whether anything rebounds after the force stops. Different answers require different keys and holds. Change one timing variable per A/B test while keeping picture and sound conditions constant.

@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Deliverable in practice
 <p><strong>A nine-beat breakdown of a sixty-second product ad: problem, failed fix, product, demo, proof, objection, second proof, result, action.</strong></p>
 
 ## Fix Three Variables First

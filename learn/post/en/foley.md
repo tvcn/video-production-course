@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.</strong></p>
 
 ## Sync to action before getting creative

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-brand-film-music-mix-check-en.svg" width="1280" height="720" alt="Brand film music selection: aligning 30 seconds of shots to three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>For 30-second brand music, BPM sets the beat count, 120BPM gives about 60, two per second, with product and logo hits aligned in the last four beats.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Brand film music selection: aligning 30 seconds of shots to the beat” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30-second film, 120BPM music. Recalc: 120 x 30 / 60 = 60 beats; each bea
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Brand film music selection: aligning 30 seconds of shots to the beat" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Brand film music selection: aligning 30 seconds of shots to the beat” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

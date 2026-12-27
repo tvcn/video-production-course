@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-ensemble-scene-check-en.svg" width="1280" height="720" alt="Ensemble Scene: Give Everyone a Task three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>In an ensemble scene everyone has a task; only then does the space feel real instead of a row of waiting actors.</strong></p>
 
 ## Ensemble scenes start with who watches whom

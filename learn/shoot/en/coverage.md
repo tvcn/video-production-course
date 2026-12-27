@@ -54,8 +54,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>Coverage is not more takes; it gives the edit different information: wide, close, insert, reverse.</strong></p>
 
 ## Coverage gives the edit choices

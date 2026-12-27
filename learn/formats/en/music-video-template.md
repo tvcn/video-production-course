@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-music-video-template-check-en.svg" width="1280" height="720" alt="Music Video Template: Verse, Chorus, Memory three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format answer
 <p><strong>Verse, chorus, memory. The memory can be one action or one image.</strong></p>
 <p>This page only covers "Music Video Template: Verse, Chorus, Memory"; use the matching page when the problem belongs elsewhere</p>
 

@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-budget-overrun-check-en.svg" width="1280" height="720" alt="The Budget Is Over three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Stop nonessential gear first; overruns usually come from scope, not unit price.</strong></p>
 
 ## Find which bucket is over

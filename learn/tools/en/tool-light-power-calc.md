@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-light-power-calc-check-en.svg" width="1280" height="720" alt="Light power and circuits: whether one 10A outlet carries thr three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Total power 900W at 220V draws about 4.1A, 41% of a 10A circuit; even with a 20% margin it fits, but cord gauge and shared load must be checked separately.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Light power and circuits: whether one 10A outlet carries three 300W lamps”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three 300W lamps on 220V sharing one 10A outlet. Recalc: 3 x 300 = 900W;
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Light power and circuits: whether one 10A outlet carries three 300W lamps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Light power and circuits: whether one 10A outlet carries three 300W lamps” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

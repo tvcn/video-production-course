@@ -16,7 +16,7 @@ canonical_path: /en/article/shoot-day-cost-calculator/
 status: published
 diagram: /images/diagrams/en/shoot-day-cost-calculator.svg
 diagram_alt: 'Decision map for Shoot-Day Cost Calculator: Six Verifiable Line Items: task, constraint and gap between quote and six-line sum acceptance line'
-diagram_caption: 'Read this Shoot-Day Cost Calculator: Six Verifiable Line Items diagram from start to finish: State the task, break the quote into six checkable costs and reserve 15 percent contingency and delivery boundary: one printable shoot-day cost sheet; after that, List the plan against 0 CNY, 1 schedule slots and 6 shots, marking transparent overtime labour and gear rental lines.'
+diagram_caption: 'One-page diagram: Shoot-Day Cost Calculator: Six Verifiable Line Items — State the task, break the quote into six checkable costs and reserve 15 percent contingency and delivery boundary: one printable shoot-day cost sheet; after that, List the plan against 0 CNY, 1 schedule slots and 6 shots, marking transparent overtime labour and gear rental lines.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -90,7 +90,7 @@ Set-up: a single-day quote for six crew over 12 hours, budget 0 CNY, 1 schedule 
 
 <figure data-media-id="tools-shoot-day-cost-calculator-deep-check">
  <img src="/images/diagrams/en/shoot-day-cost-calculator-check.svg" width="1280" height="720" alt="Shoot-Day Cost Calculator: Six Verifiable Line Items three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with transparent overtime labour and gear rental lines, and step 3 reaches gap between quote and six-line sum at 0 CNY or less; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with transparent overtime labour and gear rental lines, and step 3 reaches gap between quote and six-line sum at 0 CNY or less; compare “Shoot-Day Cost Calculator: Six Verifiable Line Items” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-shoot-day-cost-calculator-core">

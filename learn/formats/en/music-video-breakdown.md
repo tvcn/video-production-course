@@ -55,10 +55,9 @@ Follow these six stages to take "Music Video Breakdown: Map Song Structure to Im
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
+AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A nine-beat breakdown of a three-and-a-half-minute music video: intro motif, verse, pre-chorus, chorus, verse two, bridge, final chorus, outro, hold.</strong></p>
 
 ## Fix Three Variables First

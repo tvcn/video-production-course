@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>180 seconds split into 30 seconds of talking head open, 120 seconds of documentary evidence, 20 seconds of talking-head explanation and 10 seconds of action close; use only two transitions and one caption style throughout.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3 minutes or 180 seconds, four parts 30/120/20/10, 2 transitions. Recalc
 
 ## Failure and fix
 
-The failures below cover the most common ways Hybrid format boundaries goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Hybrid format boundaries goes wrong; each symptom for “Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent” names its cause and the check that proves the fix.
 - Symptom: Narrator sounds like reading; Cause: One sentence runs past 40 characters; Fix: Rewrite under 25 characters with one pause.
 - Symptom: Documentary audio level jumps; Cause: Ambient and interview sound not matched; Fix: Align both near -16 LUFS.
 - Symptom: Ending has no action; Cause: It only repeats the claim; Fix: Add a 10-second concrete action.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Hybrid format boundaries goes wron
 <a href="../case-live-podcast-video/">Case breakdown: a 3-camera setup for a 60-minute live podcast video</a> · <a href="../case-tutorial-series/">Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</a>
 
 <!-- SOURCES_START -->
-Experience note: "Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

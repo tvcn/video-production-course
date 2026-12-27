@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>Script format is not for a literary prize; it helps camera, sound, and edit find information at a glance.</strong></p>
 
 ## A script is a working document

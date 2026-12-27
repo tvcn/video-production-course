@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>One master everywhere is the most expensive shortcut. Keep one master, derive platform versions by frame, runtime, captions, loudness, and cover; every version traces back.</strong></p>
 
 ## Steps to run
@@ -78,7 +77,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: One master; every platform version traces back
+Before scaling, run the page's own subject once: One master; every platform version traces back
 
 Check the figures: derive 2 platform versions from 1 master, play all 3 caption types, keep landscape captions inside 90% safe area, and show what is for sale in the first 3 seconds.
 

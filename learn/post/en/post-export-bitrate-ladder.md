@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-export-bitrate-ladder-check-en.svg" width="1280" height="720" alt="Export bitrate ladder: keeping three versions of one film sh three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Export ladder: one master plus three platform versions, bitrate set at 80% of platform ceiling, and vertical reframed deliberately instead of center-cropped.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Export bitrate ladder: keeping three versions of one film sharp”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 1080p ceiling 15Mbps, 720p ceiling 8Mbps, 60-second 50Mbps master. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Export bitrate ladder: keeping three versions of one film sharp" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Export bitrate ladder: keeping three versions of one film sharp” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

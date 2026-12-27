@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-armature-check-en.svg" width="1280" height="720" alt="Armature: It Must Stand Before It Acts three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The key animation decision
 <p><strong>A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames.</strong></p>
 
 ## The armature must stand before it performs

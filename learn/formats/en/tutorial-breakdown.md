@@ -55,8 +55,7 @@ Follow these six stages to take "Tutorial Breakdown: Teach in Five Minutes" from
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A ten-beat breakdown of a five-minute tutorial: result, materials, three steps, check, failure, recap, next, action.</strong></p>
 
 ## Fix Three Variables First

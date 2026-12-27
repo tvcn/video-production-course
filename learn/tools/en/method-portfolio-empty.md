@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>Make three 30-second proof films: a person, an object, a story.</strong></p>
 
 ## With no portfolio, make three small signed deliverables

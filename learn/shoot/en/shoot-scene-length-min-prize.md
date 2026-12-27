@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-scene-length-min-prize-check-en.svg" width="1280" height="720" alt="Set protection: how many seconds each shot needs to be edita three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 <p><strong>Protection timing: at least eight seconds for a regular shot, three seconds each side of an action and two complete takes per interview answer, plus one second of pre-roll.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Set protection: how many seconds each shot needs to be editable”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: eight seconds for regular shots, three seconds each side of action, one 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Set protection: how many seconds each shot needs to be editable" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Set protection: how many seconds each shot needs to be editable” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

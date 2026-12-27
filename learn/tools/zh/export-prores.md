@@ -53,7 +53,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“ProRes 导出：归档与交付”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>用错 profile</td><td>把 ProRes 422 LT 当母版，调色一拉就断</td><td>归档用 422 HQ 或 4444</td></tr><tr><td>色彩空间不对</td><td>Log/Rec.709 标签错，进后期偏色</td><td>按项目色彩流程选</td></tr><tr><td>存储不够</td><td>ProRes 文件大，写到一半失败</td><td>预留 2 倍空间并校验</td></tr></tbody></table></div>
+<p>针对“ProRes 导出：归档与交付”，先按三个方向排查；每轮只改“ProRes 导出：归档与交付”的一个参数，录 30 秒对照素材，把变化归到具体环节。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>用错 profile</td><td>把 ProRes 422 LT 当母版，调色一拉就断</td><td>归档用 422 HQ 或 4444</td></tr><tr><td>色彩空间不对</td><td>Log/Rec.709 标签错，进后期偏色</td><td>按项目色彩流程选</td></tr><tr><td>存储不够</td><td>ProRes 文件大，写到一半失败</td><td>预留 2 倍空间并校验</td></tr></tbody></table></div>
 
 ## 修法
 

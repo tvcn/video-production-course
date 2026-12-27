@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-anticipation-3f-check-en.svg" width="1280" height="720" alt="Anticipation: three frames of counter-motion that give an ac three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation answer
 <p><strong>Three anticipation rules: move opposite to the coming action, hold two to four frames and use about 10-20% of the main action's range so the audience reads what comes next.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Anticipation: three frames of counter-motion that give an action weight”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 20-centimeter upward jump, three-frame anticipation, 10-20% range. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Anticipation: three frames of counter-motion that give an action weight" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Anticipation: three frames of counter-motion that give an action weight” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

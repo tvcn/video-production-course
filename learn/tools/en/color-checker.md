@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-color-checker-check-en.svg" width="1280" height="720" alt="Color Checker: Shoot It Before the Scene three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Shoot the chart under scene light before the take; after the first setup, the light has changed.</strong></p>
 
 <p><strong>Shoot a color chart every time the light changes</strong></p>
@@ -81,6 +80,6 @@ content_type: practical-guide
 | Check 3 | Post matching uses the chart, not memory. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Color Checker: Shoot It Before the Scene" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Color Checker: Shoot It Before the Scene” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

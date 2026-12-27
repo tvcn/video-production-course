@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>The midpoint is not a plot twist; it is the character changing methods to pursue the same want.</strong></p>
 
 ## Change the method, not the goal

@@ -19,7 +19,7 @@ stage: script
 format: guide
 diagram: /images/diagrams/en/cr-story-opening-5pages-en.svg
 diagram_alt: "Four-step check diagram for The first five pages of a short: making the audience know whom to follow in 90 seconds"
-diagram_caption: 'Read this The first five pages of a short: making the audience know whom to follow in 90 seconds diagram from start to finish: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography; after that, Pages two and three raise the obstacle: put a specific person, object or deadline in the way so the problem is clear within two pages.'
+diagram_caption: 'The first five pages of a short: making the audience know whom to follow in 90 seconds, shown as a working diagram: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography; after that, Pages two and three raise the obstacle: put a specific person, object or deadline in the way so the problem is clear within two pages.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="story-opening-5pages-core">
  <img src="/images/diagrams/en/cr-story-opening-5pages-en.svg" width="1280" height="720" alt="Four-step check diagram for The first five pages of a short: making the audience know whom to follow in 90 seconds">
- <figcaption>Read this The first five pages of a short: making the audience know whom to follow in 90 seconds diagram from start to finish: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography; after that, Pages two and three raise the obstacle: put a specific person, object or deadline in the way so the problem is clear within two pages.</figcaption>
+ <figcaption>The first five pages of a short: making the audience know whom to follow in 90 seconds, shown as a working diagram: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography; after that, Pages two and three raise the obstacle: put a specific person, object or deadline in the way so the problem is clear within two pages.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-story-opening-5pages-deep-check">
  <img src="/images/diagrams/en/story-story-opening-5pages-check-en.svg" width="1280" height="720" alt="The first five pages of a short: making the audience know wh three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The story fix
 <p><strong>Five opening pages: one page of action establishes the character, two pages of obstacle and two pages of choice, each page with a visible change and no long backstory voice-over.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “The first five pages of a short: making the audience know whom to follow in 90 seconds” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: five opening pages, one minute each. Recalc: five pages about 300 second
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "The first five pages of a short: making the audience know whom to follow in 90 seconds" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “The first five pages of a short: making the audience know whom to follow in 90 seconds” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

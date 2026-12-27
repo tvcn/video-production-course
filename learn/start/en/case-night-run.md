@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real race record: one camera, a 5km route and four safety checkpoints — practising low-light shooting, crew safety and a 90-second event recap. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The quick-start answer
 With one camera, do not chase runners across the city. Hold four positions: start, 2.5km turnaround, finish sprint and medal/photo zone. Safety first — never stand in traffic, film while cycling or enter closed zones. Use a fast lens and high ISO, protecting faces and reflective strips.
 
 ## Exercise setup and limits
 
-Worked example (simulated scenario): a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions. For “Teaching exercise: city night run (5km, one camera)”, all durations, costs, shot counts and crew numbers are exercise assumptions — never claim them as real measurements or results.
 
 ## Steps
 

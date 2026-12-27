@@ -17,7 +17,7 @@ canonical_path: /en/article/handheld/
 status: published
 diagram: /images/diagrams/en/handheld.svg
 diagram_alt: 'Structure diagram for Handheld: Let Breathing Into the Frame.'
-diagram_caption: 'Read this Handheld: Let Breathing Into the Frame diagram from start to finish: Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes; after that, Walk three steps in ten seconds and let the body carry the camera, not the arms.'
+diagram_caption: 'Diagram at a glance — Handheld: Let Breathing Into the Frame: Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes; after that, Walk three steps in ten seconds and let the body carry the camera, not the arms.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="handheld-core">
  <img src="/images/diagrams/en/handheld.svg" alt="Structure diagram for Handheld: Let Breathing Into the Frame.">
- <figcaption>Read this Handheld: Let Breathing Into the Frame diagram from start to finish: Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes; after that, Walk three steps in ten seconds and let the body carry the camera, not the arms.</figcaption>
+ <figcaption>Diagram at a glance — Handheld: Let Breathing Into the Frame: Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes; after that, Walk three steps in ten seconds and let the body carry the camera, not the arms.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-handheld-deep-check">
  <img src="/images/diagrams/en/shoot-handheld-check-en.svg" width="1280" height="720" alt="Handheld: Let Breathing Into the Frame three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Handheld is not random shake; it turns the operator's breath into rhythm. Steady the feet first.</strong></p>
 
 ## When not to handhold

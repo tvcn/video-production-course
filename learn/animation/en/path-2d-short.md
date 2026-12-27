@@ -19,7 +19,7 @@ stage: animation
 format: learning-path
 diagram: /images/diagrams/en/cr-path-2d-short-en.svg
 diagram_alt: "Four-step check diagram for 7-day 2D short film learning path"
-diagram_caption: 'Read this 7-day 2D short film learning path diagram from start to finish: compress the story into one line naming who wants what and what blocks them in 15 seconds; deliver a one-page synopsis; after that, board 12 shots of 1.25 seconds each, noting motion and subtitle placement; deliver the shot sheet.'
+diagram_caption: 'How 7-day 2D short film learning path works, step by step: compress the story into one line naming who wants what and what blocks them in 15 seconds; deliver a one-page synopsis; after that, board 12 shots of 1.25 seconds each, noting motion and subtitle placement; deliver the shot sheet.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="path-2d-short-core">
  <img src="/images/diagrams/en/cr-path-2d-short-en.svg" width="1280" height="720" alt="Four-step check diagram for 7-day 2D short film learning path">
- <figcaption>Read this 7-day 2D short film learning path diagram from start to finish: compress the story into one line naming who wants what and what blocks them in 15 seconds; deliver a one-page synopsis; after that, board 12 shots of 1.25 seconds each, noting motion and subtitle placement; deliver the shot sheet.</figcaption>
+ <figcaption>How 7-day 2D short film learning path works, step by step: compress the story into one line naming who wants what and what blocks them in 15 seconds; deliver a one-page synopsis; after that, board 12 shots of 1.25 seconds each, noting motion and subtitle placement; deliver the shot sheet.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The motion fix
 <p><strong>divide 7 days into 2 for story, 2 for boards, 2 for animation and 1 for composite and delivery; the film is 15 seconds, 12 shots at 24fps, with v1/v2 filenames per stage.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 15 seconds, 12 shots, 24fps, 7 days. Recalc: 15 seconds x 24fps = 360 fr
 
 ## Failure and fix
 
-The failures below are the ones that most often break 7-day 2D short film learning path; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break 7-day 2D short film learning path; every row pairs a “7-day 2D short film learning path” symptom with its cause and a pass/fail check.
 - Symptom: Board sequence is hard to follow; Cause: 12 shots lack numbers and direction; Fix: Add shot number, in/out points and motion arrows.
 - Symptom: Animatic speed varies; Cause: Shots use inconsistent frame counts; Fix: Set every shot to 30 frames and rebuild the timeline.
 - Symptom: Subtitles cover the character; Cause: Subtitles are center-locked; Fix: Move to the lower safe area with 8% margin.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break 7-day 2D short film learni
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "7-day 2D short film learning path" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “7-day 2D short film learning path” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

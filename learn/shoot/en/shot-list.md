@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>A shot list says what comes first, how long it takes, and what happens if it fails. A wish list says everything at once.</strong></p>
 
 ## Steps to run

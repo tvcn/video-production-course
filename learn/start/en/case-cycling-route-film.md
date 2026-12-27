@@ -90,7 +90,7 @@ Set-up: a 28-kilometre riverside cycling route, budget 15000 CNY, 3 schedule slo
 
 <figure data-media-id="main-case-cycling-route-film-deep-check">
  <img src="/images/diagrams/en/case-cycling-route-film-check.svg" width="1280" height="720" alt="City Cycling Route Brand Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with first-person riding view and route landmarks, and step 3 reaches share of shots with controllable wind noise at at least 80 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with first-person riding view and route landmarks, and step 3 reaches share of shots with controllable wind noise at at least 80 percent; if “City Cycling Route Brand Film Review” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-cycling-route-film-core">

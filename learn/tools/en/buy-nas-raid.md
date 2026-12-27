@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>NAS is not "plug in and safe." RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first. For Buying NAS/RAID, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The tool answer
+<p><strong>NAS is not "plug in and safe." RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first. For Buying NAS/RAID, confirm the real rig and conditions first, then tick every item in the check table; if an item fails the “Buying NAS/RAID: Throughput, Rebuild, and Noise” checks, do not let price or one headline spec change your mind.</strong></p>
 <p>use one reproducible check to turn Buying NAS/RAID: Throughput, Rebuild, and Noise from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -85,8 +84,8 @@ Review setup for Buying NAS/RAID: Windows 11 workstation + iPhone 13, Chrome 131
 - [ ] Pull drive for rebuild
 - [ ] Listen at 1m
 - [ ] Cut power for UPS
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] “Buying NAS/RAID: Throughput, Rebuild, and Noise” ownership cost checked: media, batteries, adapters, stands, software and repair.
+- [ ] Run the “Buying NAS/RAID: Throughput, Rebuild, and Noise” test on your own camera and footage; a spec sheet alone is not enough.
 
 <figure data-media-id="tools-buy-nas-raid-deep-check">
  <img src="/images/diagrams/en/tools-buy-nas-raid-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

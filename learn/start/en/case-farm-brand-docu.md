@@ -90,7 +90,7 @@ Set-up: a cooperative rice field and sorting shed, budget 18000 CNY, 5 schedule 
 
 <figure data-media-id="main-case-farm-brand-docu-deep-check">
  <img src="/images/diagrams/en/case-farm-brand-docu-check.svg" width="1280" height="720" alt="Farm Cooperative Brand Film: Five-Day Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real work gestures and sorting details, and step 3 reaches share of usable documentary shots at at least 75 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real work gestures and sorting details, and step 3 reaches share of usable documentary shots at at least 75 percent; if “Farm Cooperative Brand Film: Five-Day Review” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-farm-brand-docu-core">

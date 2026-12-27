@@ -47,7 +47,7 @@ content_type: practical-guide
 
 ## Failure and fix
 
-The failures below cover the most common ways Real Estate & Space Template goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Real Estate & Space Template goes wrong; each symptom for “Real Estate & Space Template: One Sheet to Shoot” names its cause and the check that proves the fix.
 
 | Symptom | Real cause | Fix |
 |---|---|---|

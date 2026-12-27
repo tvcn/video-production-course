@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 First decide which result you need: on-set exposure and composition, an HDR master, delivery QC, or all three. **Monitoring** answers "can I judge this on set," **delivery** answers "does the file meet the recipient's requirements," **metadata** answers "are signal identity and tags correct," **calibration** answers "is the current display state documented," and **budget** answers "can we sustain the whole workflow." One "1000nit" claim proves none of the others.
 
 The teaching case uses PQ, D65 and a 1000nit target peak for an HDR master. Every value is an assumption, not a universal platform requirement. If you only need ordinary monitoring, rent or use a calibrated reference display first. Signing a master or delivery requires target-mode calibration, instrument evidence, metadata QC and a controlled environment. This article recommends no specific product.

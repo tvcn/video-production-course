@@ -16,7 +16,7 @@ canonical_path: /en/article/event-structure/
 status: published
 diagram: /images/diagrams/en/event-structure.svg
 diagram_alt: 'Structure diagram for Event Film Structure: Result First, Process Second.'
-diagram_caption: 'Read this Event Film Structure: Result First, Process Second diagram from start to finish: Open with 1 busy moment in 3 seconds and put time, place and attendance in a subtitle; after that, Pick 1 highlight each from people, action and space, 5-8 seconds each.'
+diagram_caption: 'How Event Film Structure: Result First, Process Second works, step by step: Open with 1 busy moment in 3 seconds and put time, place and attendance in a subtitle; after that, Pick 1 highlight each from people, action and space, 5-8 seconds each.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -43,12 +43,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="event-structure-core">
  <img src="/images/diagrams/en/event-structure.svg" alt="Structure diagram for Event Film Structure: Result First, Process Second.">
- <figcaption>Read this Event Film Structure: Result First, Process Second diagram from start to finish: Open with 1 busy moment in 3 seconds and put time, place and attendance in a subtitle; after that, Pick 1 highlight each from people, action and space, 5-8 seconds each.</figcaption>
+ <figcaption>How Event Film Structure: Result First, Process Second works, step by step: Open with 1 busy moment in 3 seconds and put time, place and attendance in a subtitle; after that, Pick 1 highlight each from people, action and space, 5-8 seconds each.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format fix
 <p><strong>give 1 measurable result in the first 10 seconds; take 1 highlight each from people, action and space at 5-8 seconds each; put 1 piece of information on each closing frame. The cut is done when someone who missed the event answers 3 questions after 1 muted pass.</strong></p>
 <p>cut a 90-second event recap into one result, 3 highlights and one next step, and deliver a sheet with the opening result, 3 highlight lengths and the closing information.</p>
 

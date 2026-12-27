@@ -94,6 +94,6 @@ Check the figures: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Shoot, generate or mix: pass this gate first" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Shoot, generate or mix: pass this gate first” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

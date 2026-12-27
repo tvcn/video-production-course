@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-loop-seam-fix-check-en.svg" width="1280" height="720" alt="Loop seams: three fixes that hide the first and last frame three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Three seamless-loop fixes: identical first and end poses, matching velocity tangents at both ends and particles or textures returning to start after a whole number of cycles.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Loop seams: three fixes that hide the first and last frame”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 48-frame loop, 24fps, particles at two waves per second. Recalc: 48 / 24
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Loop seams: three fixes that hide the first and last frame" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Loop seams: three fixes that hide the first and last frame” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

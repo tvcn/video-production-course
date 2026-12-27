@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 A successful backup is not a copy operation that reached 100%. By the end of the shoot day, keep three independently readable copies: a work drive, an offline drive and an off-site drive or cloud copy. Compare checksums, or at least file counts and total sizes, then restore a file from backup and play it. Format the card only after both checks pass.
 
 Names should carry at least date, project, scene, camera and card. Keep originals, proxies, project files and exports in separate folders. Footage that cannot be found or opened is not in a backed-up state.

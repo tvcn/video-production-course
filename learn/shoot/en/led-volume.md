@@ -17,7 +17,7 @@ canonical_path: /en/article/led-volume/
 status: published
 diagram: /images/diagrams/en/led-volume.svg
 diagram_alt: 'Structure diagram for LED Volume: Track First, Light Second.'
-diagram_caption: 'Read this LED Volume: Track First, Light Second diagram from start to finish: Shoot a pan and a push-in to check background tracking and latency; after that, Match the on-set light direction to the background source before brightness.'
+diagram_caption: 'One-page diagram: LED Volume: Track First, Light Second — Shoot a pan and a push-in to check background tracking and latency; after that, Match the on-set light direction to the background source before brightness.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="led-volume-core">
  <img src="/images/diagrams/en/led-volume.svg" alt="Structure diagram for LED Volume: Track First, Light Second.">
- <figcaption>Read this LED Volume: Track First, Light Second diagram from start to finish: Shoot a pan and a push-in to check background tracking and latency; after that, Match the on-set light direction to the background source before brightness.</figcaption>
+ <figcaption>One-page diagram: LED Volume: Track First, Light Second — Shoot a pan and a push-in to check background tracking and latency; after that, Match the on-set light direction to the background source before brightness.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-led-volume-deep-check">
  <img src="/images/diagrams/en/shoot-led-volume-check-en.svg" width="1280" height="720" alt="LED Volume: Track First, Light Second three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 <p><strong>In LED volume work, lock tracking before lighting. If tracking drifts, no background will stick.</strong></p>
 
 ## Boot order and tracking

@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Deliverable in practice
 <p><strong>write the one-table conditions in 1 line someone else can retell; keep ingredient states continuous with no stand-in cuts; write failures in 3 lines of condition, action and result with 1 timecode. Changing 1 variable must leave the other page reproducible.</strong></p>
 <p>connect the tabletop template, its shot points and a breakdown in one session, and deliver a sheet with a 30-second action order, a sound list and failure timecodes.</p>
 

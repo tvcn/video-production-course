@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>set the input with "10-second three-step takes at 24mm and 50mm stay within 2 percent vertical drift", check the action with "the head stays near the upper third and drifts less than 2 percent of frame height", and judge hand-off with "breathing lands every 3-4 seconds with no unmotivated stop or sudden speed-up". If any one fails, repair that point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>lock focus length, cadence and shot size on one walking take, and hand off a record that lets someone reproduce the same rhythm under the same conditions.</p>
 

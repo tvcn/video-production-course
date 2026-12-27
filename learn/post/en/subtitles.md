@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-subtitles-check-en.svg" width="1280" height="720" alt="Subtitles: Help Them Read, Not Just Transcribe three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The post fix
 Subtitles are a semantic layer for reading, not a verbatim transcript. Lock the master, target language, playback destination and counting rules before compressing, breaking, timing and placing text. Names, numbers, negations and speaker changes must survive. When a cue cannot be read, remove filler, split at a complete thought or use a natural pause before extending its duration. Do not force it in by shrinking type.
 
 ## When to use it

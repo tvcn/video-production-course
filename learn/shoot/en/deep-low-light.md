@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.</strong></p>
 
 ## On location

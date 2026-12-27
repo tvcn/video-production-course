@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-short-drama-template-check-en.svg" width="1280" height="720" alt="Short Drama Template: A Hook Every Thirty Seconds three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format answer
 <p><strong>A hook every thirty seconds: new information, new obstacle, new cost.</strong></p>
 <p>This page only covers "Short Drama Template: A Hook Every Thirty Seconds"</p>
 

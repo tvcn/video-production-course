@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/shoot-shot-size-check-en.svg" width="1280" height="720" alt="Shot-Size Record: Match Information, Frame Crop and Viewing  three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 Shot size is not simply camera distance or another name for focal length. It is the amount of information the viewer receives in one cut: first write what must be seen and what may be ignored, then decide how much frame the person occupies and where the edges fall.
 
 Run a crop test from one composition: check subject-height occupancy, whether hands enter frame, whether environmental reference remains, and whether subtitles or platform crops damage information. Finally, review at the intended screen size and viewing distance. A close-up on a phone may not reveal the eyes, while a wide on a large screen may make the person too small.

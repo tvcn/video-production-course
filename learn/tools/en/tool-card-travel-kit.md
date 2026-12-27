@@ -17,7 +17,7 @@ canonical_path: /en/article/tool-card-travel-kit/
 status: published
 diagram: /images/diagrams/en/tool-card-travel-kit.svg
 diagram_alt: 'Decision map for Travel Kit: minimum, working and insured tiers, then same-condition acceptance.'
-diagram_caption: 'Read this Travel Kit diagram from start to finish: Write Light as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Full yet.'
+diagram_caption: 'Travel Kit, shown as a working diagram: Write Light as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Full yet.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,15 +39,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="tool-card-travel-kit-core">
  <img src="/images/diagrams/en/tool-card-travel-kit.svg" width="1280" height="720" alt="Decision map for Travel Kit: minimum, working and insured tiers, then same-condition acceptance.">
- <figcaption>Read this Travel Kit diagram from start to finish: Write Light as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Full yet.</figcaption>
+ <figcaption>Travel Kit, shown as a working diagram: Write Light as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Full yet.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-tool-card-travel-kit-deep-check">
  <img src="/images/diagrams/en/main-tool-card-travel-kit-check-en.svg" width="1280" height="720" alt="Travel Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>light means one lens, one card and one battery for the whole walk; the full tier adds mic and light only to project spec; the leave-behind list removes kit you will not use before you carry it all day.</strong></p>
 <p>in one 20-minute check, turn Travel Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -90,6 +89,6 @@ content_type: practical-guide
 <a href="../../../assets/templates/tool-card-travel-kit-record.en.md" download>Download the Travel Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Experience note: "Travel Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Travel Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“H.264 导出：码率与兼容”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>码率不够</td><td>运动和大面积细节出现块，平台二次压缩更糟</td><td>用 2 秒高运动片段试 12/20/35Mbps</td></tr><tr><td>参数不兼容</td><td>色彩、帧率、像素长宽比和平台要求不一致</td><td>用 MediaInfo 对照交付规格</td></tr><tr><td>音频不合规</td><td>采样率/声道/码率不对，平台回放无声或爆音</td><td>导出后单独检查音频轨</td></tr></tbody></table></div>
+<p>针对“H.264 导出：码率与兼容”，先按三个方向排查；“H.264 导出：码率与兼容”的复测方法是单变量：改一处、录 30 秒、对比，确认变化跟着哪一步走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>码率不够</td><td>运动和大面积细节出现块，平台二次压缩更糟</td><td>用 2 秒高运动片段试 12/20/35Mbps</td></tr><tr><td>参数不兼容</td><td>色彩、帧率、像素长宽比和平台要求不一致</td><td>用 MediaInfo 对照交付规格</td></tr><tr><td>音频不合规</td><td>采样率/声道/码率不对，平台回放无声或爆音</td><td>导出后单独检查音频轨</td></tr></tbody></table></div>
 
 ## 修法
 

@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A cinema camera's price is not the body: cards, batteries, monitoring, rig, handles, cables, grading, and learning all count. Confirm the project needs RAW, timecode, SDI, and dual card, or a high-end video body is better value. For Buying a Cinema Camera, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>A cinema camera's price is not the body: cards, batteries, monitoring, rig, handles, cables, grading, and learning all count. Confirm the project needs RAW, timecode, SDI, and dual card, or a high-end video body is better value. For Buying a Cinema Camera, confirm the real rig and conditions first, then tick every item in the check table; do not order “Buying a Cinema Camera: Can Shoot Is Not Can Deliver” on price or a single spec while any check is failing.</strong></p>
 <p>use one reproducible check to turn Buying a Cinema Camera: "Can Shoot" Is Not "Can Deliver" from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: recover 2 stops in the window highlights, carry the kit for 1
 - [ ] Confirm card price and sustained write
 - [ ] Confirm monitor, power, cable interfaces
 - [ ] Check service and backup body
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] For “Buying a Cinema Camera: Can Shoot Is Not Can Deliver”, total cost checked: cards, batteries, adapters, stands, software and repair.
+- [ ] “Buying a Cinema Camera: Can Shoot Is Not Can Deliver” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-camera-cine-deep-check">
  <img src="/images/diagrams/en/tools-buy-camera-cine-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

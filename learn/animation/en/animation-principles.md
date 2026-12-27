@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 <p><strong>The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.</strong></p>
 
 ## Use two or three principles at a time

@@ -22,7 +22,7 @@ authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/character-arc.svg
 diagram_alt: "Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open."
-diagram_caption: 'Read this Character Arc: Not Better, Different Choices diagram from start to finish: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.'
+diagram_caption: 'Diagram at a glance — Character Arc: Not Better, Different Choices: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="character-arc-core">
  <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open.">
- <figcaption>Read this Character Arc: Not Better, Different Choices diagram from start to finish: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.</figcaption>
+ <figcaption>Diagram at a glance — Character Arc: Not Better, Different Choices: Find the default reaction; after that, Write the old benefit. State what the habit once protected, such as face, control or short-term safety; without a benefit, change feels false.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-character-arc-deep-check">
  <img src="/images/diagrams/en/story-character-arc-check-en.svg" width="1280" height="720" alt="Character Arc: Not Better, Different Choices three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 A character arc is not "turning good" or swapping a personality label. It is the same pressure returning, a different observable choice being made, and the new cost being accepted. Use three scenes of the same type to establish a start, a failure and an end: let the old habit lead first, let the new choice fail because some of that habit remains, then let the character surrender an old benefit and accept a loss. Only when opening and closing actions, relationship positions and actual states all change is the arc visible.
 
 ## When to use it
@@ -93,7 +92,7 @@ Set-up: from the original fictional short *Twelve Minutes Past Midnight*: watchm
 
 The state change is not "confidence becomes bravery." His hands move from covering the part to showing the crack; the bench moves from sole use to shared use; the record moves from blank to public explanation. If the final scene only has him say "I trust you," neither action nor cost changes. If the failed attempt comes entirely from a power cut, the old habit did not shape growth.
 
-Worked example: a 90 minute film gives 30 minutes to Act 1, 45 minutes to Act 2 and 15 minutes to Act 3; mark 3 turns at 25%, 50% and 75%.
+One worked case: a 90 minute film gives 30 minutes to Act 1, 45 minutes to Act 2 and 15 minutes to Act 3; mark 3 turns at 25%, 50% and 75%.
 
 ## When to choose which
 

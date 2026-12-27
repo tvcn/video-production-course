@@ -17,7 +17,7 @@ canonical_path: /en/article/hard-light/
 status: published
 diagram: /images/diagrams/en/hard-light.svg
 diagram_alt: 'Structure diagram for Hard Light: The Shadow Is the Shape.'
-diagram_caption: 'Read this Hard Light: The Shadow Is the Shape diagram from start to finish: Place the hard source to the side so the shadow falls on the wall or background; after that, Watch whether the shadow cuts across an eye or the mouth.'
+diagram_caption: 'Diagram at a glance — Hard Light: The Shadow Is the Shape: Place the hard source to the side so the shadow falls on the wall or background; after that, Watch whether the shadow cuts across an eye or the mouth.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,12 +40,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="hard-light-core">
  <img src="/images/diagrams/en/hard-light.svg" alt="Structure diagram for Hard Light: The Shadow Is the Shape.">
- <figcaption>Read this Hard Light: The Shadow Is the Shape diagram from start to finish: Place the hard source to the side so the shadow falls on the wall or background; after that, Watch whether the shadow cuts across an eye or the mouth.</figcaption>
+ <figcaption>Diagram at a glance — Hard Light: The Shadow Is the Shape: Place the hard source to the side so the shadow falls on the wall or background; after that, Watch whether the shadow cuts across an eye or the mouth.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Hard light is not ugly; shadows shape the space. The problem is usually that the shadow lands in the wrong place.</strong></p>
 
 ## Hard light is read at the shadow edge

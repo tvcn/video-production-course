@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“暗部很脏”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>欠曝 + 高 ISO</td><td>暗部被拉亮后满是噪点，颜色发灰</td><td>把 ISO 降一档，补一盏面光</td></tr><tr><td>Log 没还原</td><td>画面灰平，黑位不够黑</td><td>套正确色彩变换再看</td></tr><tr><td>压缩太重</td><td>暗部出现色块和涂抹</td><td>换高码率或 ProRes 中间片</td></tr></tbody></table></div>
+<p>针对“暗部很脏”，先按三个方向排查；要验证“暗部很脏”，一次只改一个变量；30 秒对比录像会告诉你变化来自哪里。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>欠曝 + 高 ISO</td><td>暗部被拉亮后满是噪点，颜色发灰</td><td>把 ISO 降一档，补一盏面光</td></tr><tr><td>Log 没还原</td><td>画面灰平，黑位不够黑</td><td>套正确色彩变换再看</td></tr><tr><td>压缩太重</td><td>暗部出现色块和涂抹</td><td>换高码率或 ProRes 中间片</td></tr></tbody></table></div>
 
 ## 修法
 

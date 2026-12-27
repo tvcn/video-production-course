@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-conflict-check-en.svg" width="1280" height="720" alt="Conflict: Both Sides Need a Point three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The scene answer
 Conflict is not two people speaking unhappily. It is two valid goals pushed by one shared obstacle into a position where both cannot be satisfied. Before writing the scene, define each goal, the obstacle, each cost and the escalation in four boxes. Every turn must remove a workable option or create an irreversible loss. End with a choice and a visible result; tears, shouting and narration are not payment.
 
 ## When to use it
@@ -93,7 +92,7 @@ Set-up: from the original fictional short *Empty Table*: Lin He, her brother Lin
 
 The ending is not "the sister wins." She stops unlimited liability and accepts the shame of exposing the family accounts; he keeps their father's shop but must face the debt that night. If the landlord postpones until tomorrow, turn three collapses. If Lin He secretly takes all the cash, her motive changes to seizure and the first two turns need rewriting.
 
-Worked example: a 10 pages scene with 2 characters needs a new obstacle every 2 pages, so 5 obstacles before the turn.
+Numbers check: a 10 pages scene with 2 characters needs a new obstacle every 2 pages, so 5 obstacles before the turn.
 
 ## When to choose which
 

@@ -16,7 +16,7 @@ canonical_path: /article/lighting-3d/
 status: published
 diagram: /images/diagrams/zh/lighting-3d.svg
 diagram_alt: 三维灯光：三点与 HDRI的结构示意图。
-diagram_caption: 看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处，核对本页“三维灯光先用主光、补光、轮廓光定结构，再用 HDRI 补环境”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处；在“三维灯光：三点与 HDRI”的回放里分别核对这两处，出现偏差就按对应步骤修正后重测。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="lighting-3d-core">
   <img src="/images/diagrams/zh/lighting-3d.svg" alt="三维灯光：三点与 HDRI的结构示意图。">
-  <figcaption>看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处，核对本页“三维灯光先用主光、补光、轮廓光定结构，再用 HDRI 补环境”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处；在“三维灯光：三点与 HDRI”的回放里分别核对这两处，出现偏差就按对应步骤修正后重测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-lighting-3d-deep-check">

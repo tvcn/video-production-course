@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>balance all three axes before powering up. If the motors hum continuously at power-on, they are fighting an imbalance — the image will shake more and the battery will drain; power down and rebalance. Once balanced, walk ten metres in a straight line and play back for vertical bounce. Bounce is a walking problem, not a machine problem; fix the two separately.</strong></p>
 <p>use a motor-listening check at power-on and a ten-metre walk to judge whether this gimbal is balanced and whether your walk produces a steady frame.</p>
 
@@ -107,6 +106,6 @@ The template carries payload and centre-of-gravity notes, motor state before and
 > Intent split: this page covers the practical details of "Gimbal: Balance Before Power"; start with <a href="https://learn.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Gimbal: Balance Before Power" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Gimbal: Balance Before Power” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

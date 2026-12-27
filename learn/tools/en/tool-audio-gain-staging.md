@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-audio-gain-staging-check-en.svg" width="1280" height="720" alt="Gain staging for location sound: three steps to land peaks a three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Set mic pad and input gain so speech peaks reach -12dBFS and noise floor stays below -60dBFS, then lock gain so levels do not ride with the speaker.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Gain staging for location sound: three steps to land peaks at -12dBFS”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: target speech peak -12dBFS, noise floor cap -60dBFS, max peak -6dBFS. Re
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Gain staging for location sound: three steps to land peaks at -12dBFS" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Gain staging for location sound: three steps to land peaks at -12dBFS” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

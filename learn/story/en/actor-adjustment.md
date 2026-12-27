@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Give actors verbs: slower, hold the anger, do not touch her. Never 'be more natural.'</strong></p>
 
 ## Give an action, not an emotion adjective

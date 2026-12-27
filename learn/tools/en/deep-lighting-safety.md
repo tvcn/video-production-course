@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.</strong></p>
 
 ## On location

@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format fix
 <p><strong>0-5, 5-35 and 35-60 each carry 1 new fact or obstacle; the gap is set in the first 5 seconds so viewers know what a character does not; the closing question has evidence in the previous minute. Version 2 changes only the hook.</strong></p>
 <p>connect the 30-second hook, the reversal and the information gap in one session, and deliver a sheet with 3 timeline sections, the first-5-second gap and the payoff location.</p>
 

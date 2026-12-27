@@ -17,7 +17,7 @@ canonical_path: "/en/article/method-first-client/"
 status: "published"
 diagram: "/images/diagrams/en/method-first-client.svg"
 diagram_alt: "Five gates turn an idea into a project: Move on only when the current gate has inspectable evidence; Evidence at each gate protects the relationship; a stop condition pauses work."
-diagram_caption: 'Read this How to Get the First Client diagram from start to finish: **Diagnose the need**: ask who watches, what they should do, what is missing, when it launches and whether budget or date is tighter; after that, **Write one-page scope**: list scene, on-screen person, shoot duration, deliverables, specifications, exclusions and assumptions.'
+diagram_caption: 'One-page diagram: How to Get the First Client — **Diagnose the need**: ask who watches, what they should do, what is missing, when it launches and whether budget or date is tighter; after that, **Write one-page scope**: list scene, on-screen person, shoot duration, deliverables, specifications, exclusions and assumptions.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -39,7 +39,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-first-client-core">
  <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Five gates turn an idea into a project: Move on only when the current gate has inspectable evidence; Evidence at each gate protects the relationship; a stop condition pauses work.">
- <figcaption>Read this How to Get the First Client diagram from start to finish: **Diagnose the need**: ask who watches, what they should do, what is missing, when it launches and whether budget or date is tighter; after that, **Write one-page scope**: list scene, on-screen person, shoot duration, deliverables, specifications, exclusions and assumptions.</figcaption>
+ <figcaption>One-page diagram: How to Get the First Client — **Diagnose the need**: ask who watches, what they should do, what is missing, when it launches and whether budget or date is tighter; after that, **Write one-page scope**: list scene, on-screen person, shoot duration, deliverables, specifications, exclusions and assumptions.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-ai-rights-core">
@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 The task is to make the first client know what they are buying, when they pay, how often they can revise and what arrives at the end. The answer: promise one small, testable scope and keep scope, contract, payment, revisions, delivery and stop conditions together. If signing authority, the deposit or requirements are unresolved, pause; free extra work is not a substitute for alignment.
 
 This page suits an independent filmmaker taking a first commercial short. It is a working method, not legal, tax or contract advice. Both parties must confirm real amounts, dates and terms under applicable rules.

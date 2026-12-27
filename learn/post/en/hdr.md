@@ -49,8 +49,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-hdr-check-en.svg" width="1280" height="720" alt="HDR: You Need HDR on Set and in the Room three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>HDR is not a brighter SDR; capture, monitoring, and delivery must all support it.</strong></p>
 
 ## HDR protects highlights before brightness

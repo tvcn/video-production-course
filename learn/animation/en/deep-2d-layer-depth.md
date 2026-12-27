@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>set far, mid and near offsets to 1:2:4; keep background, character, foreground and light in 4 separate layers with the shadow on its own layer; write the camera screenshot and pan range into the hand-off sheet before animation starts. If one item fails, repair that layer instead of calling the whole shot "deep".</strong></p>
 <p>connect layering, pan and layout hand-off in one working session, and deliver a sheet with layer names, offset values and a camera screenshot.</p>
 

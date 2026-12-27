@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-deliver-handover-pack-check-en.svg" width="1280" height="720" alt="Delivery pack checklist: the six files a client needs beyond three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you begin
 <p><strong>A delivery pack holds six items: platform masters, SRT captions, three cover sizes, a rights list, a one-page project note and an archive index, named with date and version.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Delivery pack checklist: the six files a client needs beyond the cut” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three masters, one SRT, three covers, two text documents and one archive
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Delivery pack checklist: the six files a client needs beyond the cut" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Delivery pack checklist: the six files a client needs beyond the cut” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

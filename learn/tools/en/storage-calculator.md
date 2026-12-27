@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-storage-calculator-check-en.svg" width="1280" height="720" alt="Storage Calculator: Separate GB Before Scheduling Cards three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 The task is to turn card capacity, bitrate and reserve into an executable recording window. With the default teaching assumptions—nominal decimal 128GB, 200Mbps and a 10% reserve—one card gives an estimated **76.8 minutes**. A 70-minute plan leaves about 6.8 minutes in the model.
 
 128GB is decimal capacity, not the same thing as 128GiB on an operating-system display. A nominal 128GB is about 119.2GiB by binary conversion alone, before formatting reduces usable space further. Keep 128 in the calculator instead of converting to GiB and deducting capacity again. The original plus two backups are three independent destinations, each needing its own capacity and copy window.

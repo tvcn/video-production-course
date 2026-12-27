@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>distribute 8 shots across open, environment, three process shots, two character shots and close, roughly 30 seconds to 2 minutes each; two takes per shot gives 16 takes, with five minutes to check the list before wrapping.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one day, 8 shots, 2 takes each. Recalc: 8 x 2 = 16 takes max; at an aver
 
 ## Failure and fix
 
-The failures below are the ones that most often break Vlog shot list template; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Vlog shot list template; each failure below ties “Vlog shot list template: 8 shots for a one-day shoot” to a named cause and a concrete check.
 - Symptom: Phone storage fills up; Cause: Space not cleared before shooting; Fix: Clear twice the planned 30 minutes of space.
 - Symptom: Audio is unclear; Cause: Built-in mic too far; Fix: Step within 1 meter or add a lav mic.
 - Symptom: Horizon tilts; Cause: Handheld with no reference; Fix: Turn on gridlines and brace on a wall or rail.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Vlog shot list template; e
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Vlog shot list template: 8 shots for a one-day shoot" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Vlog shot list template: 8 shots for a one-day shoot” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

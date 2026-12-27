@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-subtitle-bad-check-en.svg" width="1280" height="720" alt="The Subtitles Are Hard to Read three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 Put captions and speech on the same timeline before editing wording or position. Establish a reference with a clear speech onset, sequence rate, start timecode and export start. Break lines at meaningful phrases, keep names, numbers and negations intact, proofread automatic captions, avoid mouths, hands and interface overlays, and disable old tracks before reimport. A correct preview is not a correct delivery file.
 
 ## When to use it

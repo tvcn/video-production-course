@@ -16,7 +16,7 @@ canonical_path: /article/armature/
 status: published
 diagram: /images/diagrams/zh/armature.svg
 diagram_alt: 人偶骨架：能站住才能演的结构示意图。
-diagram_caption: 看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，核对本页“定格人偶先能站住、能走、能重复，再谈表演”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处；把这两处放进“人偶骨架：能站住才能演”的验收表，确认同时成立再勾选通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="armature-core">
   <img src="/images/diagrams/zh/armature.svg" alt="人偶骨架：能站住才能演的结构示意图。">
-  <figcaption>看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，核对本页“定格人偶先能站住、能走、能重复，再谈表演”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处；把这两处放进“人偶骨架：能站住才能演”的验收表，确认同时成立再勾选通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-armature-deep-check">

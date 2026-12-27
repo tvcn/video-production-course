@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 The task is not to export a timeline; it is to give a named recipient the agreed version on the intended device. Confirm specifications separately for platforms, clients, events and archives, then lock one master that will not change. Platform versions, vertical versions and subtitle files derive from that master. Pause export when a required specification is missing, and do not close delivery until the actual files pass inspection and playback and the recipient confirms receipt.
 
 A successful export only means the encoder finished. It does not prove the resolution, frame rate, sound, subtitles, colour or file pairing are correct. Final acceptance applies to the file the recipient opens, not the preview window.

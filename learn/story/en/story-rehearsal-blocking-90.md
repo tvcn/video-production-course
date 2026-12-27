@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-rehearsal-blocking-90-check-en.svg" width="1280" height="720" alt="Ninety-minute rehearsal: splitting read, block and lock three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Three rehearsal blocks: 20 minutes reading for meaning, 40 minutes blocking movement and 30 minutes running through; solve one kind of problem per block instead of pre-directing emotion.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Ninety-minute rehearsal: splitting read, block and lock” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 90 minutes equals 20 plus 40 plus 30. Recalc: reading is 20 / 90, about 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Ninety-minute rehearsal: splitting read, block and lock" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Ninety-minute rehearsal: splitting read, block and lock” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

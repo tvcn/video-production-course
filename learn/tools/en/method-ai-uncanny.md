@@ -49,8 +49,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-ai-uncanny-check-en.svg" width="1280" height="720" alt="Diagnosing Unnatural AI Shots three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 Do not give an AI image an "uncanny-valley score". Write a timecode plus a visible or audible symptom: the face changes, a finger count changes, a foot slides, a word ending is cut, or a pause misses the action. Check face, hands, movement, voice and rhythm separately, then distinguish a local defect, a continuous-motion problem and a sound-edit problem before choosing regeneration, manual repair or a different shot.
 
 ## When to use it

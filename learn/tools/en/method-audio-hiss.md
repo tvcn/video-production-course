@@ -16,7 +16,7 @@ canonical_path: /en/article/method-audio-hiss/
 status: published
 diagram: /images/diagrams/en/method-audio-hiss.svg
 diagram_alt: Structure diagram for The Audio Has Hiss.
-diagram_caption: 'Read this The Audio Has Hiss diagram from start to finish: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source; after that, Change outlets and cables; put gain on the recorder, not the microphone.'
+diagram_caption: 'Visual walkthrough of The Audio Has Hiss: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source; after that, Change outlets and cables; put gain on the recorder, not the microphone.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,15 +37,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="method-audio-hiss-core">
  <img src="/images/diagrams/en/method-audio-hiss.svg" alt="Structure diagram for The Audio Has Hiss.">
- <figcaption>Read this The Audio Has Hiss diagram from start to finish: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source; after that, Change outlets and cables; put gain on the recorder, not the microphone.</figcaption>
+ <figcaption>Visual walkthrough of The Audio Has Hiss: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source; after that, Change outlets and cables; put gain on the recorder, not the microphone.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-audio-hiss-deep-check">
  <img src="/images/diagrams/en/main-method-audio-hiss-check-en.svg" width="1280" height="720" alt="The Audio Has Hiss three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Check room, air conditioning, cables, and gain; replace the mic last.</strong></p>
 <p>For "The Audio Has Hiss", check three directions first.</p>
 
@@ -79,7 +78,7 @@ Do not buy a new mic first; the noise may be the room
 
 ## Worked example
 
-Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables
+Do a single test run on this page's example subject: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables
 
 Check the figures: switch off air conditioning, fridge and lights, record 30 seconds of silence to locate the hiss, then record 60 seconds to confirm the noise floor stays flat; keep 1 clean room-tone file separately.
 

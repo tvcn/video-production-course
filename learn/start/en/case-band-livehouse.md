@@ -41,13 +41,12 @@ source_kind: sourced
   <figcaption>A teaching exercise, not a real gig record: three cameras, a 45-minute set and two audio recorders — balancing loud sound, low light, stage wides and close-ups. Original TVCN teaching diagram, CC BY-SA 4.0.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The quick-start answer
 Multicam is not about owning more angles but assigning each a distinct job: a locked centre wide for safety, stage-left telephoto for the singer, and a roaming handheld for crowd and band interaction. Use the desk feed as the audio base and a room recorder only for live texture.
 
 ## Exercise setup and limits
 
-Worked example (simulated scenario): a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions. Every duration, cost, shot count and crew number is a classroom assumption for practising decision order — not a real project measurement, client result or success rate.
+Worked example (simulated scenario): a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions. For “Teaching exercise: indie band livehouse multicam”, all durations, costs, shot counts and crew numbers are exercise assumptions — never claim them as real measurements or results.
 
 ## Steps
 

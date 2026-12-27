@@ -90,7 +90,7 @@ Set-up: location permits and road closure for a two-day exterior shoot, budget 0
 
 <figure data-media-id="tools-location-permit-calculator-deep-check">
  <img src="/images/diagrams/en/location-permit-calculator-check.svg" width="1280" height="720" alt="Location Permit and Road Closure Cost Calculator three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with lawful permits, fire lanes and active insurance, and step 3 reaches cash cost excluding refundable deposits at within 80 percent of budget; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with lawful permits, fire lanes and active insurance, and step 3 reaches cash cost excluding refundable deposits at within 80 percent of budget; compare “Location Permit and Road Closure Cost Calculator” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="tools-location-permit-calculator-core">

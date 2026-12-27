@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-layout-check-en.svg" width="1280" height="720" alt="Layout: Camera and Asset Handoff three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.</strong></p>
 
 ## Layout starts with camera and ground

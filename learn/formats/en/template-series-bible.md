@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format fix
 <p><strong>five episodes share one 3-second open, one character set and one caption style; each runs 3 minutes or 180 seconds and delivers master, cover and subtitles, 3 items per episode and 15 for the season.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 5 episodes, 180 seconds each, 3 deliverables each. Recalc: 5 x 180 = 900
 
 ## Failure and fix
 
-The failures below are the ones that most often break Series bible template; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Series bible template; each failure below ties “Series bible template: shared rules and delivery sheet for 5 episodes” to a named cause and a concrete check.
 - Symptom: Open durations differ; Cause: Template was edited by hand; Fix: Lock the open project and re-export.
 - Symptom: Subtitles missing from delivery; Cause: Only master and cover exported; Fix: Export subtitles and tick the delivery sheet.
 - Symptom: Bible versions multiply; Cause: Five separate copies saved; Fix: Keep one master file with a version number.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Series bible template; eac
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Series bible template: shared rules and delivery sheet for 5 episodes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Series bible template: shared rules and delivery sheet for 5 episodes” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

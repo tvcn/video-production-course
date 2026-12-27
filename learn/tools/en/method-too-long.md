@@ -16,7 +16,7 @@ canonical_path: /en/article/method-too-long/
 status: published
 diagram: /images/diagrams/en/method-too-long.svg
 diagram_alt: Structure diagram for The Film Is Too Long.
-diagram_caption: 'Read this The Film Is Too Long diagram from start to finish: Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.'
+diagram_caption: 'One-page diagram: The Film Is Too Long — Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="method-too-long-core">
  <img src="/images/diagrams/en/method-too-long.svg" alt="Structure diagram for The Film Is Too Long.">
- <figcaption>Read this The Film Is Too Long diagram from start to finish: Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.</figcaption>
+ <figcaption>One-page diagram: The Film Is Too Long — Label what new information each scene provides; cut the scenes that provide none; after that, Merge characters and locations that do the same job.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Find repetition: if one idea appears twice, cut the weaker instance.</strong></p>
 
 <p><strong>Is the story long or the edit long?</strong></p>

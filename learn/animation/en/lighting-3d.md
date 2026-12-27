@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-lighting-3d-check-en.svg" width="1280" height="720" alt="3D Lighting: Three Points and HDRI three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Use key, fill, and rim to build structure, then HDRI for environment. Reverse the order and space flattens.</strong></p>
 
 ## 3D lighting starts with key direction, then materials

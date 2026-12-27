@@ -20,7 +20,7 @@ canonical_path: /en/article/gimbal-balance/
 status: published
 diagram: /images/diagrams/en/gimbal-balance.svg
 diagram_alt: 'Structure diagram for Gimbal Balance: Five Minutes Before Power.'
-diagram_caption: 'Read this Gimbal Balance: Five Minutes Before Power diagram from start to finish: Lock pan and adjust tilt; after that, Lock tilt and adjust roll.'
+diagram_caption: 'One-page diagram: Gimbal Balance: Five Minutes Before Power — Lock pan and adjust tilt; after that, Lock tilt and adjust roll.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,7 +42,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="gimbal-balance-core">
  <img src="/images/diagrams/en/gimbal-balance.svg" alt="Structure diagram for Gimbal Balance: Five Minutes Before Power.">
- <figcaption>Read this Gimbal Balance: Five Minutes Before Power diagram from start to finish: Lock pan and adjust tilt; after that, Lock tilt and adjust roll.</figcaption>
+ <figcaption>One-page diagram: Gimbal Balance: Five Minutes Before Power — Lock pan and adjust tilt; after that, Lock tilt and adjust roll.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
@@ -51,8 +51,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Balance each axis with the others locked; five minutes before power saves half an hour on set.</strong></p>
 
 ## Power off, balance, then mount the lens

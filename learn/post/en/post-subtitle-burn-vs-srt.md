@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-subtitle-burn-vs-srt-check-en.svg" width="1280" height="720" alt="Burned-in or sidecar subtitles: choosing across three platfo three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Three subtitle routes: burn-in for short video, sidecar SRT for owned sites and a standalone master for broadcast, all exported from one timecoded source rather than edited three times.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Burned-in or sidecar subtitles: choosing across three platform specs” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60-second video, vertical lines of 14 characters, cues lasting 1.2-4 sec
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Burned-in or sidecar subtitles: choosing across three platform specs" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Burned-in or sidecar subtitles: choosing across three platform specs” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

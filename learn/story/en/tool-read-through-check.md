@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>split 90 minutes into 60 for reading and 30 for discussion; pause every 10 pages to collect notes; restrict notes to three categories with at least one each, and give every note an owner within 24 hours.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 30 pages, 90 minutes, three blocks, three note categories. Recalc: each 
 
 ## Failure and fix
 
-The failures below are the ones that most often break Table-read check tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Table-read check tool; each failure names what went wrong in “Table-read check tool: 90 minutes and 3 categories of notes” and how to prove it is fixed.
 - Symptom: Page numbers mismatch; Cause: Print and digital drafts differ; Fix: Unify page numbers and reprint.
 - Symptom: Discussion turns into debate; Cause: No moderator; Fix: Name a moderator to cap each round at 3 notes.
 - Symptom: Owner says writer; Cause: No specific name; Fix: Replace with one real name and one due date.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Table-read check tool; eac
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Table-read check tool: 90 minutes and 3 categories of notes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Table-read check tool: 90 minutes and 3 categories of notes” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

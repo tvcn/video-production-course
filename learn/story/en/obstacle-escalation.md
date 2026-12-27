@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-obstacle-escalation-check-en.svg" width="1280" height="720" alt="Escalation: Same Wall, Higher Cost three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Hit the same obstacle three times and raise the cost each time; only then does the character look cornered.</strong></p>
 
 ## Escalate the cost, not the bad luck
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | After the third, the character must choose and cannot go back unchanged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Escalation: Same Wall, Higher Cost" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Escalation: Same Wall, Higher Cost” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

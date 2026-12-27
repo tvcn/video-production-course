@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-archive-lto-verify-check-en.svg" width="1280" height="720" alt="Cold archive verification: whether LTO or a hard drive still three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Three cold-backup steps: checksum at archive, one sample read yearly and a full check at year three; one bad block means migrating the whole volume, not patching files.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Cold archive verification: whether LTO or a hard drive still reads after three years”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 2TB archive, one sample yearly and a full check in year three. Recalc: t
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Cold archive verification: whether LTO or a hard drive still reads after three years" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Cold archive verification: whether LTO or a hard drive still reads after three years” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

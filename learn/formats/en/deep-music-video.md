@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>the verse shows where the person is; the chorus gesture appears at least twice and can be mimed; the bridge changes space or relationship rather than volume. The 3 sections still read with vocals off.</strong></p>
 <p>connect verse, chorus and bridge in one session, and deliver a sheet with 3 section timecodes, a repeated gesture count and the bridge space change.</p>
 

@@ -16,7 +16,7 @@ canonical_path: /en/article/case-community-theatre/
 status: published
 diagram: /images/diagrams/en/case-community-theatre.svg
 diagram_alt: 'Decision map for Community Theatre Season Trailer Review: task, constraint and usable low-light shots acceptance line'
-diagram_caption: 'Read this Community Theatre Season Trailer Review diagram from start to finish: State the task, let residents tell three productions apart in 90 seconds and delivery boundary: a 90-second season trailer and three play cutdowns; after that, List the plan against 12000 CNY, 3 schedule slots and 12 shots, marking performers'' expressions and stage blocking.'
+diagram_caption: 'Community Theatre Season Trailer Review, shown as a working diagram: State the task, let residents tell three productions apart in 90 seconds and delivery boundary: a 90-second season trailer and three play cutdowns; after that, List the plan against 12000 CNY, 3 schedule slots and 12 shots, marking performers'' expressions and stage blocking.'
 difficulty: beginner
 stage: field-note
 format: case-study
@@ -91,7 +91,7 @@ Set-up: a community theatre autumn season, budget 12000 CNY, 3 schedule slots, 1
 
 <figure data-media-id="main-case-community-theatre-deep-check">
  <img src="/images/diagrams/en/case-community-theatre-check.svg" width="1280" height="720" alt="Community Theatre Season Trailer Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with performers&#x27; expressions and stage blocking, and step 3 reaches usable low-light shots at at least 12 shots; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with performers&#x27; expressions and stage blocking, and step 3 reaches usable low-light shots at at least 12 shots; while checking “Community Theatre Season Trailer Review”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-community-theatre-core">

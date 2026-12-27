@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.</strong></p>
 
 ## Three copies, two media, one off-site, same day

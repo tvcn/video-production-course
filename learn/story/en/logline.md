@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Compress a vague idea into a shootable sentence: a specific person, a specific want, and a specific obstacle.</strong></p>
 
 ## Why this sentence comes first

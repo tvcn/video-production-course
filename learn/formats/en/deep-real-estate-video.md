@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.</strong></p>
 
 ## On location

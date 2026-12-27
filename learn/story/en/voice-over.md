@@ -46,8 +46,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/story-voice-over-check-en.svg" width="1280" height="720" alt="Voice-Over: Do Not Summarize What the Picture Already Says three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rewrite answer
 **Task:** decide whether each voice-over line must be spoken, then make clear who speaks, what they know and why they speak now.
 
 **Answer:** watch the picture silently and mark what it already provides. Do not narrate visible action, relationship or outcome. Retain two functions: a necessary fact the picture cannot reliably supply, or a judgment tied to a particular character. Identify the speaker, knowledge limit and time position for every line, then time the read, record versions and review against picture. If the scene still works without a line, delete it first.

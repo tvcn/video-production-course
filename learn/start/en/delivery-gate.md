@@ -97,6 +97,6 @@ This six-file package helps one person or a small team hand off a single master.
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Delivery factory: one master, six files" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Delivery factory: one master, six files” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

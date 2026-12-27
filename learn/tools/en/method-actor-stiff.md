@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-actor-stiff-check-en.svg" width="1280" height="720" alt="The Actor Is Stiff three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>a stiff actor is not "unable to act"; they have nothing they must accomplish. Replace an emotion instruction with an executable action — look for someone, open a door, hand over a cup, hide an object — then give the action an obstacle. Walk through it twice before rolling and find the natural rhythm before shooting.</strong></p>
 <p>when an actor stands still and only moves their mouth, take the lines away and give them a concrete action to complete, then reconnect the lines. Check whether the body is doing the work with 2 walk-throughs and 1 wide take.</p>
 

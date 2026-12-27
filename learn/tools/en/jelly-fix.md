@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Rolling shutter comes from slow readout and fast motion; change body or shutter before blaming the lens.</strong></p>
 
 ## Read the direction of motion for rolling shutter

@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.</strong></p>
 
 ## Dialogue first, platform target, true-peak headroom

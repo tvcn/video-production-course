@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-pacing-flat-check-en.svg" width="1280" height="720" alt="The Pacing Is Flat three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Vary shot length; three same-length shots in a row lose attention.</strong></p>
 <p>For "The Pacing Is Flat", check three directions first.</p>
 

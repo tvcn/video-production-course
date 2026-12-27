@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>Do not white-balance mixed light into one color; keep the cool window and warm bulb for depth.</strong></p>
 
 ## Choose one dominant temperature in mixed light

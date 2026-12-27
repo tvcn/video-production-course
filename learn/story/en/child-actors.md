@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-child-actors-check-en.svg" width="1280" height="720" alt="Directing Children: Give a Task, Not a Line Reading three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The story fix
 <p><strong>With children, give a task, not an instruction: hand me the cup beats 'look sad.'</strong></p>
 
 ## Protect rest and guardianship before performance

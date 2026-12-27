@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Price days, gear, post, and revisions; low quotes repel good clients.</strong></p>
 
 ## Low quotes usually miss three costs

@@ -65,8 +65,7 @@ Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiabl
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-## Start with the answer
-
+## What this format needs
 The task is a 60-second talking head with one core claim, at least one visible proof and one clear action. Write the claim card first, then allocate time from the speaker's real read-through; a universal word count is not a speaking rate. If the piece runs long, cut the second example, repeated explanation and brand introduction. If meaning is unclear, repair the sentence and proof order rather than making subtitles carry the argument.
 
 ## When to use it

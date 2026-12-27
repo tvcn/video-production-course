@@ -42,8 +42,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>a COB needs a modifier before it suits a face. Shadow softness follows the emitting area and the distance to the subject, not the stated wattage — a bare lamp or a box too small or too far gives hard shadows. If the starting setup is still hard, add diffusion or bring the lamp closer. For a quiet interview, listen to the fan first. When a large box will not fit in a small room, use a panel or reflector, never a bare lamp pointed at a face.</strong></p>
 <p>start from a 90 cm softbox at one meter from the face and 50% power, judge softness by the shadow edge, then decide whether to add diffusion, move closer or switch fixtures.</p>
 

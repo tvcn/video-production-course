@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## How delivery works here
 <p><strong>Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-sync-drift-calc-check-en.svg" width="1280" height="720" alt="Sync drift math: how many frames 24fps and 23.976fps drift a three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>The 24 versus 23.976 frame-rate gap is 0.1%, one frame per 1,000; ten minutes at 24fps is 14,400 frames, drifting about 14.4 frames or 0.6 seconds.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Sync drift math: how many frames 24fps and 23.976fps drift apart”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 24fps camera footage in a 23.976 sequence for ten minutes. Recalc: 600 x
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Sync drift math: how many frames 24fps and 23.976fps drift apart" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Sync drift math: how many frames 24fps and 23.976fps drift apart” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

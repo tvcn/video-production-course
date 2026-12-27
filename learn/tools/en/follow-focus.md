@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>mark one, 1.5 and two metres on the floor, have an assistant walk the marks, and pull focus ten times — at least eight within five centimetres of error is the pass. If you cannot, check gear ratio and mount clearance before practising harder. Autofocus hands focus to the background in darkness and during fast blocking; those are exactly the conditions to switch to manual.</strong></p>
 <p>with three floor marks and ten pulls, judge whether this follow focus can move focus steadily to the target one-handed, and identify the conditions where autofocus fails.</p>
 
@@ -105,6 +104,6 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Follow Focus: One Hand Can Follow" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Follow Focus: One Hand Can Follow” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

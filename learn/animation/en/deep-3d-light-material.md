@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>turn HDRI off so the key light alone shapes the form; compare roughness 0.2 and 0.8 on 2 spheres; keep HDRI at 20% to 30% and locate noise on a 50% low-sample image. If a step shows no difference, stop and fix that step.</strong></p>
 <p>connect three-point lighting, material and render sampling in one session, and deliver a sheet with light intensity, HDRI share and roughness values.</p>
 

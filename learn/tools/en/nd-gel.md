@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>know CTO, CTB and ND — warm, cool and dim; the wrong gel changes the whole set. Do not sort gels by eye; in the dark CTO and ND both look orange, so use the label. For precise dimming use lens ND; gels belong to colour temperature and atmosphere.</strong></p>
 <p>label every gel with name and strength, shoot one frame with CTO on the window and CTB on the lamp, compare colour before and after ND, then decide whether the gel stays on.</p>
 
@@ -107,6 +106,6 @@ The template has a gel inventory, colour and brightness samples, failure attribu
 - Lamp type and environment shift gel behaviour; acceptance is always on the target set's white balance and skin playback.
 
 <!-- SOURCES_START -->
-Experience note: "Lighting Gel: CTO, CTB, ND" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Lighting Gel: CTO, CTB, ND” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

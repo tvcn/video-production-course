@@ -16,7 +16,7 @@ canonical_path: /article/asset-handoff/
 status: published
 diagram: /images/diagrams/zh/asset-handoff.svg
 diagram_alt: 资产交接：命名、版本、缓存的结构示意图。
-diagram_caption: 看“命名写项目_资产_版本”和“交接到共享盘，附依赖清单和缓存路径”两处，核对本页“资产交接写清命名、版本、缓存和依赖”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“命名写项目_资产_版本”和“交接到共享盘，附依赖清单和缓存路径”两处；回放时把这两处放回“资产交接：命名、版本、缓存”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="asset-handoff-core">
   <img src="/images/diagrams/zh/asset-handoff.svg" alt="资产交接：命名、版本、缓存的结构示意图。">
-  <figcaption>看“命名写项目_资产_版本”和“交接到共享盘，附依赖清单和缓存路径”两处，核对本页“资产交接写清命名、版本、缓存和依赖”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“命名写项目_资产_版本”和“交接到共享盘，附依赖清单和缓存路径”两处；回放时把这两处放回“资产交接：命名、版本、缓存”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-asset-handoff-deep-check">

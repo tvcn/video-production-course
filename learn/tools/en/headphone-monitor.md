@@ -42,8 +42,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones "improve away" the noise and sibilance; judging dialogue through them is grading with your eyes shut.</strong></p>
 <p>use a 30-second room-tone self-check to verify the headphones across three criteria — closed, sealed and unflattering — in order, and note that they cannot replace a meter.</p>
 

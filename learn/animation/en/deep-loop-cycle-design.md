@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>first and last frames are the same pose with matching position and shape; the middle holds 8 to 12 frames at even spacing; 10 loops produce no jump or stick at the seam. Lock the contact foot before adjusting weight, and add only 1 principle per pass.</strong></p>
 <p>connect first/last frames, foot contacts and animation principles in one session, and deliver a sheet with first/last frame screenshots, frame count and a contact-frame table.</p>
 

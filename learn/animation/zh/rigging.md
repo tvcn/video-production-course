@@ -16,7 +16,7 @@ canonical_path: /article/rigging/
 status: published
 diagram: /images/diagrams/zh/rigging.svg
 diagram_alt: 绑定：让关节能转的结构示意图。
-diagram_caption: 看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处；回放时把这两处放回“绑定：让关节能转”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="rigging-core">
   <img src="/images/diagrams/zh/rigging.svg" alt="绑定：让关节能转的结构示意图。">
-  <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处；回放时把这两处放回“绑定：让关节能转”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-rig-handoff-core">
@@ -69,7 +69,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的演练，不是客户案例或实测。肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。
+下面用“绑定：让关节能转”走一遍编辑演练：场景为 TVCN 自拟，不是客户委托，也不是实测数据。肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|

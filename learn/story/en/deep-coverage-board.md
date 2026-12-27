@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>every shot carries shot number, size, action and seconds; no shot runs past 8 seconds without action; every camera position is reachable on the floor. Hand-off is complete when a third person reads back what is shot first and what follows.</strong></p>
 <p>connect the shot list, scene board and dynamic board in one session, and deliver a sheet with 4 complete columns, reachable camera positions and a third person who can retell the order.</p>
 

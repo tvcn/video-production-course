@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A fluid head is not "it pans." The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable. For Buying a Fluid Head, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## Before you fill it in
+<p><strong>A fluid head is not "it pans." The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable. For Buying a Fluid Head, confirm the real rig and conditions first, then tick every item in the check table; do not order “Buying a Fluid Head: Drag, Counterbalance, and Return” on price or a single spec while any check is failing.</strong></p>
 <p>use one reproducible check to turn Buying a Fluid Head: Drag, Counterbalance, and Return from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: release the head and check it settles within 3 seconds, confi
 - [ ] Slow/fast pan drag
 - [ ] Tilt to limits
 - [ ] Confirm tripod interface
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Checked the full “Buying a Fluid Head: Drag, Counterbalance, and Return” cost: cards, batteries, adapters, stands, software, repair.
+- [ ] The “Buying a Fluid Head: Drag, Counterbalance, and Return” trial used your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-tripod-fluid-deep-check">
  <img src="/images/diagrams/en/tools-buy-tripod-fluid-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

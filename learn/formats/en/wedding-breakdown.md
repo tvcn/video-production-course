@@ -55,8 +55,7 @@ Follow these six stages to take "Wedding Breakdown: Six Minutes Without a Checkl
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-## Start with the answer
-
+## The format fix
 <p><strong>An eleven-beat breakdown of a six-minute wedding film: prep, arrival, ceremony, vows, rings, family, reception, dance, quiet, portraits, exit.</strong></p>
 
 ## Fix Three Variables First

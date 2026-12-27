@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-vlog-food-shotlist-check-en.svg" width="1280" height="720" alt="Food vlog shot list: eight must-shoot shots for one dish three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>Eight food shots: ingredient wide, prep close-up, pan action, sound close-up, heat change, top-down plating, tasting and scene closer, four to six seconds each, about 40 seconds.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Food vlog shot list: eight must-shoot shots for one dish”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: eight shots, four to six seconds each, about 40 seconds. Recalc: 8 x 4 =
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Food vlog shot list: eight must-shoot shots for one dish" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Food vlog shot list: eight must-shoot shots for one dish” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

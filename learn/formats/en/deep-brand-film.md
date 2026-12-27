@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>set the input with "the claim can be opposed and 1 counterexample exists", check the action with "evidence is specific to 1 person and 1 action", and judge hand-off with "the ending lands on 1 action, not a slogan". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join claim, evidence and landing into a loop that can be opposed and checked, and hand off a record that holds up across 90 seconds.</p>
 

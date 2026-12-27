@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-log-footage-check-en.svg" width="1280" height="720" alt="Log Footage: Shoot for the Grade three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Log is not 'flat looks pro'; it preserves highlights and shadows for post, if exposure and color are handled.</strong></p>
 
 ## Log protects highlights, then midtones

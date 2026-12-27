@@ -17,7 +17,7 @@ canonical_path: /en/article/mastering/
 status: published
 diagram: /images/diagrams/en/mastering.svg
 diagram_alt: 'Structure diagram for Mastering: One File to Rule the Delivery.'
-diagram_caption: 'Read this Mastering: One File to Rule the Delivery diagram from start to finish: Make the master in the highest-quality ProRes or DNxHR and name it master; after that, Derive platform, vertical, and subtitle versions from it; never edit backward.'
+diagram_caption: 'Mastering: One File to Rule the Delivery, shown as a working diagram: Make the master in the highest-quality ProRes or DNxHR and name it master; after that, Derive platform, vertical, and subtitle versions from it; never edit backward.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="mastering-core">
  <img src="/images/diagrams/en/mastering.svg" alt="Structure diagram for Mastering: One File to Rule the Delivery.">
- <figcaption>Read this Mastering: One File to Rule the Delivery diagram from start to finish: Make the master in the highest-quality ProRes or DNxHR and name it master; after that, Derive platform, vertical, and subtitle versions from it; never edit backward.</figcaption>
+ <figcaption>Mastering: One File to Rule the Delivery, shown as a working diagram: Make the master in the highest-quality ProRes or DNxHR and name it master; after that, Derive platform, vertical, and subtitle versions from it; never edit backward.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-mastering-deep-check">
  <img src="/images/diagrams/en/post-mastering-check-en.svg" width="1280" height="720" alt="Mastering: One File to Rule the Delivery three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>The master is the single trusted source; platform, vertical, and subtitled versions derive from it.</strong></p>
 
 ## Master once; platform cuts derive from it

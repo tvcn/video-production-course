@@ -16,7 +16,7 @@ canonical_path: /en/article/case-dialogue-cleanup/
 status: published
 diagram: /images/diagrams/en/case-dialogue-cleanup.svg
 diagram_alt: 'Decision map for Documentary Interview Dialogue Cleanup and Subtitle Delivery Review: task, constraint and subtitle timing offset acceptance line'
-diagram_caption: 'Read this Documentary Interview Dialogue Cleanup and Subtitle Delivery Review diagram from start to finish: State the task, make dialogue clear and subtitles synced while keeping the subject''s real tone and delivery boundary: a 12-minute cut with SRT and; after that, List the plan against 14000 CNY, 3 schedule slots and 10 shots, marking dialogue intelligibility and subtitle timing accuracy.'
+diagram_caption: 'Documentary Interview Dialogue Cleanup and Subtitle Delivery Review, shown as a working diagram: State the task, make dialogue clear and subtitles synced while keeping the subject''s real tone and delivery boundary: a 12-minute cut with SRT and; after that, List the plan against 14000 CNY, 3 schedule slots and 10 shots, marking dialogue intelligibility and subtitle timing accuracy.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -90,7 +90,7 @@ Set-up: post cleanup for a two-hour two-camera documentary interview, budget 140
 
 <figure data-media-id="post-case-dialogue-cleanup-deep-check">
  <img src="/images/diagrams/en/case-dialogue-cleanup-check.svg" width="1280" height="720" alt="Documentary Interview Dialogue Cleanup and Subtitle Delivery Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with dialogue intelligibility and subtitle timing accuracy, and step 3 reaches subtitle timing offset at within 80 milliseconds; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with dialogue intelligibility and subtitle timing accuracy, and step 3 reaches subtitle timing offset at within 80 milliseconds; compare “Documentary Interview Dialogue Cleanup and Subtitle Delivery Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="post-case-dialogue-cleanup-core">

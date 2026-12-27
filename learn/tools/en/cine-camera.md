@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a cinema camera is about sensor format, mount ecosystem and recording format first — the badge and body do not decide whether it shoots your project. The order is "prove it records continuously, does not overheat into an unusable mount, and gives usable footage — then ask whether it is a cinema camera." Fail any one item and stop there; do not cover it with "higher class" or a demo reel.</strong></p>
 <p>record five minutes without stopping on your own lens and card, feel the mount once, then play back for rolling shutter and shadow noise. Only discuss rental price after all three pass.</p>
 
@@ -111,6 +110,6 @@ The template has a condition sheet, a log for the three tests, failure attributi
 > Intent split: this page covers the practical details of "Cine Camera: Sensor, Mount, Codec"; start with <a href="https://learn.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Cine Camera: Sensor, Mount, Codec" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Cine Camera: Sensor, Mount, Codec” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

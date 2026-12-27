@@ -19,7 +19,7 @@ stage: gear
 format: guide
 diagram: /images/diagrams/en/cr-tool-audio-cable-xlr-en.svg
 diagram_alt: "Four-step check diagram for Audio cables: choosing XLR versus 3.5mm over distance"
-diagram_caption: 'Read this Audio cables: choosing XLR versus 3.5mm over distance diagram from start to finish: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3. 5mm or 6; after that, Check connectors: confirm whether the camera or recorder 3.5mm is TRS or TRRS, whether it supplies mic power and whether XLR is three-pin.'
+diagram_caption: 'Visual walkthrough of Audio cables: choosing XLR versus 3.5mm over distance: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3. 5mm or 6; after that, Check connectors: confirm whether the camera or recorder 3.5mm is TRS or TRRS, whether it supplies mic power and whether XLR is three-pin.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="tool-audio-cable-xlr-core">
  <img src="/images/diagrams/en/cr-tool-audio-cable-xlr-en.svg" width="1280" height="720" alt="Four-step check diagram for Audio cables: choosing XLR versus 3.5mm over distance">
- <figcaption>Read this Audio cables: choosing XLR versus 3.5mm over distance diagram from start to finish: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3. 5mm or 6; after that, Check connectors: confirm whether the camera or recorder 3.5mm is TRS or TRRS, whether it supplies mic power and whether XLR is three-pin.</figcaption>
+ <figcaption>Visual walkthrough of Audio cables: choosing XLR versus 3.5mm over distance: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3. 5mm or 6; after that, Check connectors: confirm whether the camera or recorder 3.5mm is TRS or TRRS, whether it supplies mic power and whether XLR is three-pin.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-tool-audio-cable-xlr-deep-check">
  <img src="/images/diagrams/en/tools-tool-audio-cable-xlr-check-en.svg" width="1280" height="720" alt="Audio cables: choosing XLR versus 3.5mm over distance three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Balanced XLR resists interference beyond ten meters, while unbalanced 3.5mm should stay under three meters; use a short adapter into a long XLR and carry one spare.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Audio cables: choosing XLR versus 3.5mm over distance” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: mic to recorder eight meters, one XLR and a 0.3-meter 3.5mm adapter. Rec
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Audio cables: choosing XLR versus 3.5mm over distance" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Audio cables: choosing XLR versus 3.5mm over distance” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

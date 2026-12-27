@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>Offload, verify, name, and back up on set; organizing later doubles the time.</strong></p>
 <p>The media station is not an edit bay.</p>
 

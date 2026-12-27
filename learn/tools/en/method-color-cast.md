@@ -49,8 +49,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-color-cast-check-en.svg" width="1280" height="720" alt="Colour Cast and Adjacent-Shot Matching three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 Investigate white balance, light sources and the monitoring chain before reaching for a LUT. Use a gray card at capture to establish a neutral reference, and switch off or unify conflicting sources. In post, confirm that Log, gamut and LUT are not mismatched, then compare skin, white level, black level and light direction with adjacent shots. A LUT is for a defined monitoring or creative transform; it cannot repair bad white balance or mixed light.
 
 ## When to use it

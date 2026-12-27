@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to animate in this pass
 <p><strong>6 shots x 2.5 seconds = 15 seconds, 60 frames per shot at 24fps; fill start and end frames, visual change, voice line and result for every shot, and hold animation if any cell is blank.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.5 se
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Animatic sheet: a 6-shot rhythm check template" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Animatic sheet: a 6-shot rhythm check template” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

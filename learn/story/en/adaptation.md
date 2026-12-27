@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-adaptation-check-en.svg" width="1280" height="720" alt="Adaptation: From Real Event to Shootable Scene three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Adaptation is not retelling an event; it is finding a conflict that can be shot within two hours.</strong></p>
 
 <p><strong>Adaptation changes the medium, not reads the novel aloud</strong></p>

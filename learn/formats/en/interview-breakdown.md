@@ -52,8 +52,7 @@ Follow these six stages to take "Interview Breakdown: Make a Person Land in Thre
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-## Start with the answer
-
+## What this format needs
 <p><strong>A nine-beat breakdown of a three-minute interview: answer hook, person at work, question one, evidence, question two, turn, context, close, hold.</strong></p>
 
 ## Fix Three Variables First

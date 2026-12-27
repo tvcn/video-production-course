@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>Write the objective in one sentence and test every revision against it.</strong></p>
 
 ## Turn revisions into options, not infinity

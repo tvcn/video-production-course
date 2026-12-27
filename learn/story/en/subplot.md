@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-subplot-check-en.svg" width="1280" height="720" alt="Subplot: Only the One That Presses the Main Line three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>A subplot is not extra noise; it must squeeze the main line at one specific point.</strong></p>
 
 <p><strong>A subplot must change one choice in the main line</strong></p>

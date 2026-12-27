@@ -22,7 +22,7 @@ authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/stop-motion.svg
 diagram_alt: "Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production."
-diagram_caption: 'Read this Stop Motion: One Frame at a Time diagram from start to finish: Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.'
+diagram_caption: 'One-page diagram: Stop Motion: One Frame at a Time — Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -44,7 +44,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="stop-motion-core">
  <img src="/images/diagrams/en/stop-motion.svg" width="1280" height="720" alt="Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production.">
- <figcaption>Read this Stop Motion: One Frame at a Time diagram from start to finish: Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.</figcaption>
+ <figcaption>One-page diagram: Stop Motion: One Frame at a Time — Mark tripod position and orientation, lens focal length, focus distance and composition. Disable or verify any automatic zoom or focus change; after that, Record exposure, white balance, format and shutter-trigger method. If settings live in camera menus, save a settings photograph with the shot.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="stop-motion-set-core">
@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 The task is to capture a stable, repeatable stop-motion sequence with clear contact, while recording every exposure and change. Count total exposures first, then lock camera, lights, exposure and set. A short test must prove that those conditions survive continuous capture. There is no universal number of millimetres per frame; shot scale, frame rate and an action test determine it.
 
 Use this order: lock conditions, test stability, measure travel, shoot a test, shoot the production section, then review playback. If flicker or support drift appears, return to the relevant lock, change one variable and reshoot. Do not capture the full section first and expect a post plug-in to repair every instability.

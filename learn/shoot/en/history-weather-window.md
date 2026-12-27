@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>crew decisions move from one person to a 3-hour window plus two backups; the sheet splits each exterior day into two golden windows, 3 hours after sunrise and 3 hours before sunset.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: sunrise 6:00, sunset 18:00, two 3-hour windows. Recalc: post-sunrise win
 <a href="../literacy-lens-focal/">Focal length language: what wide, normal and telephoto each tell the viewer</a> · <a href="../article-exposure-swap/">Exposure swaps: doubling ISO equals one stop of shutter</a>
 
 <!-- SOURCES_START -->
-Experience note: "Exterior shooting and weather windows: from watching the sky to 3-hour window sheets" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Exterior shooting and weather windows: from watching the sky to 3-hour window sheets” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

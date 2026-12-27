@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-scene-objective-obstacle-check-en.svg" width="1280" height="720" alt="Scene objective and obstacle: two lines per scene that make three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The scene answer
 <p><strong>A two-line scene card: an objective as visible action and an obstacle as a concrete person, object or deadline, both shootable; dialogue works around the obstacle, never states the objective.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Scene objective and obstacle: two lines per scene that make dialogue natural” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one 90-second scene, a two-line card, one objective and one obstacle. Re
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Scene objective and obstacle: two lines per scene that make dialogue natural" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Scene objective and obstacle: two lines per scene that make dialogue natural” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

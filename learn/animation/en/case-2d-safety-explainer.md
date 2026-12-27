@@ -90,7 +90,7 @@ Set-up: a six-minute 2D factory safety training animation, budget 28000 CNY, 7 s
 
 <figure data-media-id="animation-case-2d-safety-explainer-deep-check">
  <img src="/images/diagrams/en/case-2d-safety-explainer-check.svg" width="1280" height="720" alt="Six-Minute 2D Safety Training Animation Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect for dangerous actions plus readable subtitles, and step 3 reaches match between animated checkpoints and script text at all 5 checkpoints present; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear cause and effect for dangerous actions plus readable subtitles, and step 3 reaches match between animated checkpoints and script text at all 5 checkpoints present; compare “Six-Minute 2D Safety Training Animation Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-case-2d-safety-explainer-core">

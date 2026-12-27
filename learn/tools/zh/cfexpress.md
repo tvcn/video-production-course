@@ -60,7 +60,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的复合演练，不是客户案例或实测。用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；按 2 份备份算卡数。
+下面用“CFexpress 卡：速度与发热”走一遍综合演练：条件与结果均为 TVCN 自拟，不是客户委托或实测数据。用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；按 2 份备份算卡数。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -100,7 +100,7 @@ content_type: practical-guide
 
 <a href="../../assets/templates/cfexpress-record.zh.md" download>下载CFexpress 卡：速度与发热工作记录模板（Markdown）</a>
 
-模板含条件表、三步测试的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+模板含条件表、三步测试的记录、失败归因与验收栏；把“CFexpress 卡：速度与发热”的观察写成可复核事实，别用规格数字或风格词糊弄过去。
 
 ## 边界
 

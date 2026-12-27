@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>List, test, and photograph the gear; one missing soft box costs an hour on set.</strong></p>
 
 ## Rent by lighting roles, not lamp count

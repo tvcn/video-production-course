@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-night-street-exposure-check-en.svg" width="1280" height="720" alt="Night market shooting: setting high ISO without mush when th three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>Three priorities at night without fill: hold 1/50 second shutter, open the iris, then raise ISO; choose grain over blur and brace key shots on something solid.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Night market shooting: setting high ISO without mush when there is no fill” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 25fps, 1/50 shutter, ISO from 3,200, widest iris f/1.8. Recalc: 1/50 cor
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Night market shooting: setting high ISO without mush when there is no fill" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Night market shooting: setting high ISO without mush when there is no fill” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

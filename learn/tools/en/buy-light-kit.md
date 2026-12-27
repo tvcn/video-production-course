@@ -16,7 +16,7 @@ canonical_path: /en/article/buy-light-kit/
 status: published
 diagram: /images/diagrams/en/buy-light-kit.svg
 diagram_alt: 'Check map for Buying a Light Kit: Soft Before Bright: conditions, pass lines and records.'
-diagram_caption: 'Read this Buying a Light Kit: Soft Before Bright diagram from start to finish: Softbox on face in 4K; after that, Meter ISO 800 through diffusion.'
+diagram_caption: 'Buying a Light Kit: Soft Before Bright, shown as a working diagram: Softbox on face in 4K; after that, Meter ISO 800 through diffusion.'
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -40,13 +40,12 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="buy-light-kit-core">
  <img src="/images/diagrams/en/buy-light-kit.svg" width="1280" height="720" alt="Check map for Buying a Light Kit: Soft Before Bright: conditions, pass lines and records.">
- <figcaption>Read this Buying a Light Kit: Soft Before Bright diagram from start to finish: Softbox on face in 4K; after that, Meter ISO 800 through diffusion.</figcaption>
+ <figcaption>Buying a Light Kit: Soft Before Bright, shown as a working diagram: Softbox on face in 4K; after that, Meter ISO 800 through diffusion.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>The first light kit is not the brightest; it is the easiest to control skin and shadow. Soft area, consistent color, and dimmability matter more than peak output. For Buying a Light Kit, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The tool answer
+<p><strong>The first light kit is not the brightest; it is the easiest to control skin and shadow. Soft area, consistent color, and dimmability matter more than peak output. For Buying a Light Kit, confirm the real rig and conditions first, then tick every item in the check table; with “Buying a Light Kit: Soft Before Bright”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying a Light Kit: Soft Before Bright from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -84,8 +83,8 @@ Review setup for Buying a Light Kit: Windows 11 workstation + iPhone 13, Chrome 
 - [ ] Two-light color match
 - [ ] Record fan at 1m
 - [ ] Build 2:1/4:1 ratio
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total cost of ownership checked for “Buying a Light Kit: Soft Before Bright”: cards, batteries, adapters, stands, software and repair.
+- [ ] “Buying a Light Kit: Soft Before Bright” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-light-kit-deep-check">
  <img src="/images/diagrams/en/tools-buy-light-kit-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

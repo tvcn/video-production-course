@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>split 2 minutes into four 30-second scenes; open with conflict in 3 seconds, reveal reversal evidence at 30, raise the cost at 90, and end the final 30 seconds on an unresolved question.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 2 minutes or 120 seconds, four 30-second scenes, 3 hooks. Recalc: 4 x 30
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

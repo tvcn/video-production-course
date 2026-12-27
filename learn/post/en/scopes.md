@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-scopes-check-en.svg" width="1280" height="720" alt="Scopes: Black, White, Skin three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Scopes answer three things: dead blacks, clipped whites, and skin line drift.</strong></p>
 
 <p><strong>Waveform for luma, vector for color, parade for separation</strong></p>

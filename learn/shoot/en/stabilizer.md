@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Gimbals hate tiny steps. Soft knees, heel-first, even speed.</strong></p>
 <p>Stabilization cannot fix motion blur or rolling shutter.</p>
 

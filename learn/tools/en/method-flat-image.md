@@ -46,8 +46,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-method-flat-image-check-en.svg" width="1280" height="720" alt="The Image Looks Flat three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 A flat image is not one fault. Missing wall perspective, frontal light, absent overlap between planes, a subject close to the wall, a wide camera position or a weak display can all look similar. Save a baseline, then change perspective, lighting, layering, camera distance and post separately. Match the composition each time and alter only one category.
 
 In this example, moving from front to side-front makes wall lines converge and the tabletop readable. Moving only the key light then creates nose and cup shadows. The selected setup keeps a 50 mm lens, camera 3.2 metres away and subject 1.5 metres off the wall. The conclusion is not "wide is flat and telephoto is deep"; it is that comparisons reveal which change actually adds spatial information.

@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>Sensor size changes angle, depth, and low light, not 'cinematic feel' by itself.</strong></p>
 
 <p><strong>It sets angle, depth and low light, not "image quality"</strong></p>

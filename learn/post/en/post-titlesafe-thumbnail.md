@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-titlesafe-thumbnail-check-en.svg" width="1280" height="720" alt="Short-video covers: title safe areas across three crops three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Three cover crops in order: place text inside the central 80% safe area on the largest frame, then crop 1:1 and 9:16 with text fully readable in each.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Short-video covers: title safe areas across three crops” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 1,920 by 1,080 key frame, ten-character title, 80% safe area, 120-pixel 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Short-video covers: title safe areas across three crops" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Short-video covers: title safe areas across three crops” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

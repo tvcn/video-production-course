@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“高光爆了”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>没有 ND</td><td>白天大光圈，快门已经到顶，高光只能爆</td><td>加 2–4 档 ND 再拍</td></tr><tr><td>镜面高光</td><td>灯、窗户、金属直接反进镜头</td><td>改角度或加柔光/偏振</td></tr><tr><td>Log 曝光过度</td><td>以为“宁右勿左”，结果高光没有细节</td><td>把高光压到 95% 以下</td></tr></tbody></table></div>
+<p>针对“高光爆了”，先按三个方向排查；要验证“高光爆了”，一次只改一个变量；30 秒对比录像会告诉你变化来自哪里。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>没有 ND</td><td>白天大光圈，快门已经到顶，高光只能爆</td><td>加 2–4 档 ND 再拍</td></tr><tr><td>镜面高光</td><td>灯、窗户、金属直接反进镜头</td><td>改角度或加柔光/偏振</td></tr><tr><td>Log 曝光过度</td><td>以为“宁右勿左”，结果高光没有细节</td><td>把高光压到 95% 以下</td></tr></tbody></table></div>
 
 ## 修法
 
@@ -62,7 +62,7 @@ content_type: practical-guide
 
 ## 适用范围与边界
 
-<p>边界说明：本页聚焦「高光爆了」，不覆盖节奏平、只有手机、16mm：电影从影院走到教室的专门做法。遇到后几种情况，先按对应页面的判断走，再决定要不要回到本页。</p>
+<p>边界说明：本页聚焦「高光爆了」，不覆盖节奏平、只有手机、16mm：电影从影院走到教室的专门做法。以下情况按对应页面处理；只有在需要复核“高光爆了”时才回到本页。</p>
 <ul><li>别指望后期拉回高光；纯白没有细节</li></ul>
 
 ## 操作步骤

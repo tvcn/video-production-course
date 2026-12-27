@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>The boom follows action, not lines. Lines stop; bodies keep moving.</strong></p>
 
 ## Boom operating is listening before lifting

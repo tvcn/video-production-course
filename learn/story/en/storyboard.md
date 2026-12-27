@@ -50,8 +50,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-storyboard-check-en.svg" width="1280" height="720" alt="The Shot Sheet: Turn One Line into Eight Shootable Shots three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rewrite answer
 **Task:** turn one sentence into eight shootable, orderable shots with estimated durations, using one sheet for camera, performer and edit.
 
 **Answer:** each panel has one information job. Write who, where and what happens before choosing framing, movement and duration. Eight is not a fixed recipe, but this example requires at least two spatial establishing shots, two reaction shots and one close-up. Check new information, continuity, coverage priority and total duration. Rough drawing is acceptable; an unreadable set instruction is not.

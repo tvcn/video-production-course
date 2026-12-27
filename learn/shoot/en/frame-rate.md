@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>Frame rate sets how motion feels; high speed does not slow time, it lets the eye study a moment.</strong></p>
 
 ## Set the project rate before slow motion

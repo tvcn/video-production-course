@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 The pacing task is not to maximize cuts per minute. It is to make viewers ask a question when the story needs a question and give them time to understand when understanding is required. The practical order is to map each shot to a question and answer, remove repeated information, cut on visible action, then hold the reactions that need processing time. Average shot length describes the result; it is not an acceptance standard.
 
 The 40-second to 31-second example below is fictional teaching material for deletion, reaction timing and timecode arithmetic. It is not a client case and no audience test is claimed.

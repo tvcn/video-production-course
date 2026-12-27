@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-tool-card-audio-kit-check-en.svg" width="1280" height="720" alt="Audio Starter Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>secure a lav backup for indoor dialogue before choosing a shotgun; add gain and noise-floor records for working jobs; add wind protection and a backup recorder only for windy locations or critical interviews.</strong></p>
 <p>in one 20-minute check, turn Audio Starter Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -88,6 +87,6 @@ content_type: practical-guide
 <a href="../../../assets/templates/tool-card-audio-kit-record.en.md" download>Download the Audio Starter Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Experience note: "Audio Starter Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Audio Starter Kit” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

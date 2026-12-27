@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>DIT is not card copying. It guarantees checksums, three copies, filenames that trace to the log, and proxies that match source.</strong></p>
 
 ## Steps to run

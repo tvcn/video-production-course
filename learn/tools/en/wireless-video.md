@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>who gets the wireless feed depends on measured latency and dropouts, not on advertising. Director monitoring and follow focus are different needs: focus is extremely latency-sensitive, the director wants a stable picture. Measure both, then give independent links where needed. A critical live show must have a wired backup — never make wireless the only link.</strong></p>
 <p>measure three things in order — end-to-end latency, dropouts across every position, then backup and power. Keep a checkable record at each step; if a step fails, stop there.</p>
 

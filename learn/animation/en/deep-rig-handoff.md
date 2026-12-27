@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-rig-handoff/
 status: published
 diagram: /images/diagrams/en/deep-rig-handoff.svg
 diagram_alt: 'Decision map for Rig handoff: from movable to deliverable: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Rig handoff: from movable to deliverable diagram from start to finish: Rotate shoulder, elbow and knee to their limits, capturing 1 frame each to inspect the silhouette; after that, Change weights at 1 collapsed spot and keep the bone count unchanged.'
+diagram_caption: 'One-page diagram: Rig handoff: from movable to deliverable — Rotate shoulder, elbow and knee to their limits, capturing 1 frame each to inspect the silhouette; after that, Change weights at 1 collapsed spot and keep the bone count unchanged.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -44,12 +44,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of Rig handoff: from movable to deliverable and Animation QC: from shot to asset.">
- <figcaption>Read this Rig handoff: from movable to deliverable diagram from start to finish: Rotate shoulder, elbow and knee to their limits, capturing 1 frame each to inspect the silhouette; after that, Change weights at 1 collapsed spot and keep the bone count unchanged.</figcaption>
+ <figcaption>One-page diagram: Rig handoff: from movable to deliverable — Rotate shoulder, elbow and knee to their limits, capturing 1 frame each to inspect the silhouette; after that, Change weights at 1 collapsed spot and keep the bone count unchanged.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation answer
 <p><strong>shoulder, elbow and knee rotate to their limits with no mesh collapse; fix collapse in weights rather than adding bones; 10 rotation frames show no tearing. Hand off the skeleton screenshot, weight version and 10-frame test together.</strong></p>
 <p>connect joint rigging, static stance and asset versions in one session, and deliver a sheet with extreme-pose frames for shoulder, elbow and knee, a weight version and a 10-frame test.</p>
 

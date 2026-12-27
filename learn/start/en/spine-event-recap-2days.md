@@ -16,7 +16,7 @@ canonical_path: /en/article/spine-event-recap-2days/
 status: published
 diagram: /images/diagrams/en/spine-event-recap-2days.svg
 diagram_alt: 'Decision map for Project Spine: Two-Day Summit Recap Delivery: task, constraint and delivery time and agenda-change accuracy acceptance line'
-diagram_caption: 'Read this Project Spine: Two-Day Summit Recap Delivery diagram from start to finish: State the task, deliver a two-minute recap and five speaker quote shorts within 24 hours and delivery boundary: a two-minute recap; after that, List the plan against 26000 CNY, 2 schedule slots and 16 shots, marking main-stage speakers, audience reactions and clear quote audio.'
+diagram_caption: 'Diagram at a glance — Project Spine: Two-Day Summit Recap Delivery: State the task, deliver a two-minute recap and five speaker quote shorts within 24 hours and delivery boundary: a two-minute recap; after that, List the plan against 26000 CNY, 2 schedule slots and 16 shots, marking main-stage speakers, audience reactions and clear quote audio.'
 difficulty: intermediate
 stage: project-spine
 format: playbook
@@ -90,7 +90,7 @@ Set-up: shooting a 300-guest industry summit and delivering the next morning, bu
 
 <figure data-media-id="main-spine-event-recap-2days-deep-check">
  <img src="/images/diagrams/en/spine-event-recap-2days-check.svg" width="1280" height="720" alt="Project Spine: Two-Day Summit Recap Delivery three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with main-stage speakers, audience reactions and clear quote audio, and step 3 reaches delivery time and agenda-change accuracy at 24 hours or less with zero agenda errors; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with main-stage speakers, audience reactions and clear quote audio, and step 3 reaches delivery time and agenda-change accuracy at 24 hours or less with zero agenda errors; while checking “Project Spine: Two-Day Summit Recap Delivery”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-spine-event-recap-2days-core">

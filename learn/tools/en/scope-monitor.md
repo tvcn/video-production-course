@@ -20,7 +20,7 @@ canonical_path: /en/article/scope-monitor/
 status: published
 diagram: /images/diagrams/en/scope-monitor.svg
 diagram_alt: 'A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.'
-diagram_caption: 'Read this Scope Monitor: Exposure and Color Together diagram from start to finish: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.'
+diagram_caption: 'Diagram at a glance — Scope Monitor: Exposure and Color Together: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="scope-monitor-core">
  <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.">
- <figcaption>Read this Scope Monitor: Exposure and Color Together diagram from start to finish: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.</figcaption>
+ <figcaption>Diagram at a glance — Scope Monitor: Exposure and Color Together: Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range; after that, Feed a known reference. Use bars or a gray-step pattern with defined levels.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-scope-monitor-deep-check">
  <img src="/images/diagrams/en/tools-scope-monitor-check-en.svg" width="1280" height="720" alt="Scope Monitor: Exposure and Color Together three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 The task is to answer two different questions on set: has the signal lost shadow or highlight detail, and has color shifted? Lock a known reference into the chain first. Read waveform for level and vectorscope for cast, then use the subject image to decide exposure and white balance. A gray card is a midtone reference; it must not produce both 0 and 100 at once. The skin-line target is not a universal pass mark for every light, person or grade.
 
 This page reports no physical test of a specific scope model. Model capabilities come from public manufacturer specifications. The readings in the example are teaching assumptions, not a test report.

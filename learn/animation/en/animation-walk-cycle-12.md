@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-walk-cycle-12-check-en.svg" width="1280" height="720" alt="A 12-frame walk cycle: ordering the four key poses three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Animation pass: what to watch
 <p><strong>Four walk poses fill 12 frames: contact three, down three, passing three and up three, mirrored into a 24-frame full cycle.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “A 12-frame walk cycle: ordering the four key poses”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 12-frame half cycle, 24-frame full cycle, three frames per pose. Recalc:
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "A 12-frame walk cycle: ordering the four key poses" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “A 12-frame walk cycle: ordering the four key poses” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

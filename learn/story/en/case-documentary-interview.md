@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>5 minutes combine three 90-second interview sections, two 15-second silent sequences and a 30-second open; each section answers one question with no explanatory narration, letting the subject's words carry the film.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 5 minutes or 300 seconds, three 90-second sections, two 15-second silent
 
 ## Failure and fix
 
-The failures below are the ones that most often break Case breakdown; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Case breakdown; every row pairs a “Case breakdown: a 5-minute documentary built around one interviewee” symptom with its cause and a pass/fail check.
 - Symptom: Answers are hard to hear; Cause: Clocks tick inside the shop; Fix: Stop nearby clocks or move to a quiet corner and rerecord.
 - Symptom: Subject gives stock answers; Cause: Questions are too abstract; Fix: Ask about one recent concrete event.
 - Symptom: Subtitles misspell terms; Cause: Names and tool names unchecked; Fix: Verify against a card and tool labels.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Case breakdown; each one n
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: a 5-minute documentary built around one interviewee" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: a 5-minute documentary built around one interviewee” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

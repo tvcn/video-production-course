@@ -86,7 +86,7 @@ content_type: practical-guide
 
 <a href="../../assets/templates/cloud-render-record.zh.md" download>下载云渲染：成本与传输工作记录模板（Markdown）</a>
 
-模板含条件表、三笔账的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+模板含条件表、三笔账的记录、失败归因与验收栏；验收“云渲染：成本与传输”只认可观察事实：参数表与风格标签都不能代替现场结论。
 
 ## 边界
 

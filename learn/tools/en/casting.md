@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: "/images/diagrams/en/casting.svg"
 diagram_alt: "Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below"
-diagram_caption: 'Read this Casting Handbook: Consent, Auditions, Chemistry and Alternatives diagram from start to finish: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.'
+diagram_caption: 'Casting Handbook: Consent, Auditions, Chemistry and Alternatives, shown as a working diagram: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -40,15 +40,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="casting-core">
  <img src="/images/diagrams/en/casting.svg" width="1280" height="720" alt="Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below">
- <figcaption>Read this Casting Handbook: Consent, Auditions, Chemistry and Alternatives diagram from start to finish: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.</figcaption>
+ <figcaption>Casting Handbook: Consent, Auditions, Chemistry and Alternatives, shown as a working diagram: Turn the role into 3–5 playable actions and essential abilities; list shoot days, hours, physical demands, content warnings; after that, Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-casting-deep-check">
  <img src="/images/diagrams/en/tools-casting-check-en.svg" width="1280" height="720" alt="Casting Handbook: Consent, Auditions, Chemistry and Alternat three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 Write the role's actions, voice requirements and working conditions before recruiting; do not replace observable standards with "has a past" or "is magnetic." **Consent precedes audition and recording, privacy precedes data collection, minors require guardian and local-rule checks, and written confirmation precedes joining the production.** Auditions compare role tasks, not unrelated private information, and never require dangerous actions.
 
 Proceed through solo task→paired relationship→alternatives→availability and written confirmation. In the teaching case, four adults enter solo auditions, two pairings enter callback, and a 16-year-old completes record checks without being treated as automatically cleared to work. Unresolved consent, privacy, safety or required permits mean pause or rewrite. This is a production method, **not legal advice**.

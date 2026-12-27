@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-delivery-spec-check-check-en.svg" width="1280" height="720" alt="Platform delivery specs: three common vertical rejection cau three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Three vertical checks: 1,080 by 1,920 resolution, bitrate near platform recommendation and AAC 48kHz stereo, with 10% top and bottom safe margins for interface overlays.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Platform delivery specs: three common vertical rejection causes and fixes” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 1,080 by 1,920, recommended 10Mbps, 10% top and bottom margins. Recalc: 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Platform delivery specs: three common vertical rejection causes and fixes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Platform delivery specs: three common vertical rejection causes and fixes” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

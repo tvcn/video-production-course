@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-first-idea/"
 status: "published"
 diagram: "/images/diagrams/en/method-first-idea.svg"
 diagram_alt: "First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test."
-diagram_caption: 'Read this You Only Have a Vague Idea diagram from start to finish: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace ''she'' with a name or clear identity and ''later'' with today, before sunset or before the next bell.'
+diagram_caption: 'Diagram at a glance — You Only Have a Vague Idea: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace ''she'' with a name or clear identity and ''later'' with today, before sunset or before the next bell.'
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -39,15 +39,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-first-idea-core">
  <img src="/images/diagrams/en/method-first-idea.svg" width="1280" height="720" alt="First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test.">
- <figcaption>Read this You Only Have a Vague Idea diagram from start to finish: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace 'she' with a name or clear identity and 'later' with today, before sunset or before the next bell.</figcaption>
+ <figcaption>Diagram at a glance — You Only Have a Vague Idea: **Write the notion unchanged. ** Give yourself two minutes and do not polish it; after that, **Name the person and moment. ** Replace 'she' with a name or clear identity and 'later' with today, before sunset or before the next bell.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-first-idea-deep-check">
  <img src="/images/diagrams/en/main-method-first-idea-check-en.svg" width="1280" height="720" alt="You Only Have a Vague Idea three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 A vague notion does not need to become an outline first. Write one sentence answering "who must make which visible change to what object, by when?" Then add one obstacle that actually stops that outcome and the character's first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
 
 The example turns "she wants to hold on to summer" into "Before the rains, Xu Tang must dry Grandmother's blue cloth; low rain clouds block the drying, so she moves the cloth table to the window." Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.

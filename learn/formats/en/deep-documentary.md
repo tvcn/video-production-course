@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The handover answer
 <p><strong>set the input with "the film has 1 person and 1 task in progress", check the action with "interview does not open the piece; action comes first", and judge hand-off with "1 visible change occurs, not only the subject saying so". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join one person, one task and one change into a loop with both evidence and ethical limits.</p>
 

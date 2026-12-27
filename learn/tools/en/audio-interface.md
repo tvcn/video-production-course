@@ -16,7 +16,7 @@ canonical_path: /en/article/audio-interface/
 status: published
 diagram: /images/diagrams/en/audio-interface.svg
 diagram_alt: 'Structure diagram for Audio Interface: Inputs and Gain.'
-diagram_caption: 'Read this Audio Interface: Inputs and Gain diagram from start to finish: Connect a dynamic mic, set gain to 70% and record thirty seconds of silence; after that, Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just ''fine.''.'
+diagram_caption: 'Visual walkthrough of Audio Interface: Inputs and Gain: Connect a dynamic mic, set gain to 70% and record thirty seconds of silence; after that, Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just ''fine.''.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,7 +37,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="audio-interface-core">
  <img src="/images/diagrams/en/audio-interface.svg" alt="Structure diagram for Audio Interface: Inputs and Gain.">
- <figcaption>Read this Audio Interface: Inputs and Gain diagram from start to finish: Connect a dynamic mic, set gain to 70% and record thirty seconds of silence; after that, Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just 'fine.'.</figcaption>
+ <figcaption>Visual walkthrough of Audio Interface: Inputs and Gain: Connect a dynamic mic, set gain to 70% and record thirty seconds of silence; after that, Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just 'fine.'.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="scope-monitor-core">
@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>judge an audio interface by input count, gain range and noise floor — not by "24-bit/192 kHz" on the box. Connect a dynamic mic at 70% gain and record thirty seconds of silence to hear the noise floor; then raise gain until quiet dialogue one metre away is clear and confirm the noise is still acceptable. Only when gain is sufficient and the floor is low does the interface earn its place; for a single lav straight into a camera, the interface is an extra link.</strong></p>
 <p>with one dynamic mic and one thirty-second silence recording, measure this interface's noise floor and maximum gain separately, then decide whether it can capture the quiet dialogue in this shoot.</p>
 

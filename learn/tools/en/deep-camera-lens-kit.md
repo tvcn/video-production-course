@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>set the input with a thirty-minute 4K 25p run logging temperature or warnings, run one minimal action with rolling shutter on the railing visible and described, and judge hand-off with a before-and-after angle comparison at 4K 60p. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>settle the camera-and-lens combination before the shoot, and leave a record another person can use to build the same framing.</p>
 

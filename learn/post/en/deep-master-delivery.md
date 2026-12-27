@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-master-delivery/
 status: published
 diagram: /images/diagrams/en/deep-master-delivery.svg
 diagram_alt: 'Decision map for Master delivery: master, QC, platform: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Master delivery: master, QC, platform diagram from start to finish: Name the file master plus date and version; keep only 1 in the root; after that, Mark 1 timecode each for black frames, frozen frames and audio dropouts on a calibrated monitor and headphones.'
+diagram_caption: 'One-page diagram: Master delivery: master, QC, platform — Name the file master plus date and version; keep only 1 in the root; after that, Mark 1 timecode each for black frames, frozen frames and audio dropouts on a calibrated monitor and headphones.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -45,12 +45,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-delivery-risk-core">
  <img src="/images/diagrams/en/deep-delivery-risk.svg" width="1280" height="720" alt="Comparison diagram of Master delivery: master, QC, platform and Delivery Risk: From Master to Client Sign-Off.">
- <figcaption>Read this Master delivery: master, QC, platform diagram from start to finish: Name the file master plus date and version; keep only 1 in the root; after that, Mark 1 timecode each for black frames, frozen frames and audio dropouts on a calibrated monitor and headphones.</figcaption>
+ <figcaption>One-page diagram: Master delivery: master, QC, platform — Name the file master plus date and version; keep only 1 in the root; after that, Mark 1 timecode each for black frames, frozen frames and audio dropouts on a calibrated monitor and headphones.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>the root holds 1 master file named with date and version; every platform version traces back to it and edits happen only on copies; the master opens, plays and relinks on a clean machine.</strong></p>
 <p>connect master, technical checks and platform versions in one session, and deliver a sheet with a master filename, a trace table and 3 clean-machine tests.</p>
 

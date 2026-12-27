@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>set the input with "no cable crosses a walkway untaped and every stand is sandbagged", check the action with "high stands have a spotter and everyone near the road wears hi-vis", and judge hand-off with "any crew member can name the nearest hospital, assembly point and on-set contact". If any one fails, stop and fix that point; do not hide it behind a fast shoot.</strong></p>
 <p>walk through set safety before rolling and hand off a record that lets any crew member state the emergency information from memory.</p>
 

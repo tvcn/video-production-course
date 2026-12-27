@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>choose by pipeline, not feature list. The core of 2D is layers, camera and compositing; of 3D, rigging, rendering and asset handoff; of stop motion, frame import, onion skin and alignment — each owns a different stage, and no app does all. With a fluent team and a small project, switching costs more than it returns; get naming, versions and handoff working in the current pipeline first.</strong></p>
 <p>take the same five-second action through 2D, 3D and stop motion, see which reaches a watchable result fastest, then choose by pipeline bottleneck rather than feature count.</p>
 

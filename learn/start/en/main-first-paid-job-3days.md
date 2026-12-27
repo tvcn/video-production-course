@@ -19,7 +19,7 @@ stage: workflow
 format: playbook
 diagram: /images/diagrams/en/cr-main-first-paid-job-3days-en.svg
 diagram_alt: "Four-step check diagram for First paid commercial job: scheduling three days solo with one camera"
-diagram_caption: 'Read this First paid commercial job: scheduling three days solo with one camera diagram from start to finish: Day one morning: do a two-hour recce, take three environment photos, confirm power, noise and shooting windows; after that, Day two shoot: work through a six-shot safety list, at least two takes each, three shots before lunch and three after, recording to a backup card.'
+diagram_caption: 'First paid commercial job: scheduling three days solo with one camera, shown as a working diagram: Day one morning: do a two-hour recce, take three environment photos, confirm power, noise and shooting windows; after that, Day two shoot: work through a six-shot safety list, at least two takes each, three shots before lunch and three after, recording to a backup card.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="main-first-paid-job-3days-core">
  <img src="/images/diagrams/en/cr-main-first-paid-job-3days-en.svg" width="1280" height="720" alt="Four-step check diagram for First paid commercial job: scheduling three days solo with one camera">
- <figcaption>Read this First paid commercial job: scheduling three days solo with one camera diagram from start to finish: Day one morning: do a two-hour recce, take three environment photos, confirm power, noise and shooting windows; after that, Day two shoot: work through a six-shot safety list, at least two takes each, three shots before lunch and three after, recording to a backup card.</figcaption>
+ <figcaption>First paid commercial job: scheduling three days solo with one camera, shown as a working diagram: Day one morning: do a two-hour recce, take three environment photos, confirm power, noise and shooting windows; after that, Day two shoot: work through a six-shot safety list, at least two takes each, three shots before lunch and three after, recording to a backup card.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-main-first-paid-job-3days-deep-check">
  <img src="/images/diagrams/en/main-main-first-paid-job-3days-check-en.svg" width="1280" height="720" alt="First paid commercial job: scheduling three days solo with o three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>A solo three-day job: day one recce and script lock, day two six safety shots, day three rough cut and approval, capped at ten hours a day.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “First paid commercial job: scheduling three days solo with one camera” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three days at ten hours, six safety shots, two takes each. Recalc: 30 to
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "First paid commercial job: scheduling three days solo with one camera" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “First paid commercial job: scheduling three days solo with one camera” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

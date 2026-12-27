@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-lens-distance-check-en.svg" width="1280" height="720" alt="Focal Length: Decide How Close the Audience Stands three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The shooting fix
 **Task:** hold a usable subject size and complete action while deciding how close the audience stands and whether the background should expand or flatten.
 
 **Answer:** perspective depends mainly on camera-to-subject distance and the subject's own depth. Focal length primarily finishes the frame from the chosen position. Choose distance through blocking, then use a lens or zoom to restore subject size. To change where the audience appears to stand, changing focal length alone is insufficient: move the camera and reframe.

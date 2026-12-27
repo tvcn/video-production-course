@@ -19,7 +19,7 @@ stage: animate
 format: 3d
 diagram: /images/diagrams/en/cr-animation-3d-blockout-cam-en.svg
 diagram_alt: "Four-step check diagram for 3D blockout: lock one camera focal length before placing props"
-diagram_caption: 'Read this 3D blockout: lock one camera focal length before placing props diagram from start to finish: Lock camera: choose one focal length such as 35mm, camera height 1.5 meters and zero tilt, then render one empty scene reference; after that, Place characters: set character height share for the shot, 50% for medium, 80% for wide, using simple blocks rather than detailed models.'
+diagram_caption: 'How 3D blockout: lock one camera focal length before placing props works, step by step: Lock camera: choose one focal length such as 35mm, camera height 1.5 meters and zero tilt, then render one empty scene reference; after that, Place characters: set character height share for the shot, 50% for medium, 80% for wide, using simple blocks rather than detailed models.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="animation-3d-blockout-cam-core">
  <img src="/images/diagrams/en/cr-animation-3d-blockout-cam-en.svg" width="1280" height="720" alt="Four-step check diagram for 3D blockout: lock one camera focal length before placing props">
- <figcaption>Read this 3D blockout: lock one camera focal length before placing props diagram from start to finish: Lock camera: choose one focal length such as 35mm, camera height 1.5 meters and zero tilt, then render one empty scene reference; after that, Place characters: set character height share for the shot, 50% for medium, 80% for wide, using simple blocks rather than detailed models.</figcaption>
+ <figcaption>How 3D blockout: lock one camera focal length before placing props works, step by step: Lock camera: choose one focal length such as 35mm, camera height 1.5 meters and zero tilt, then render one empty scene reference; after that, Place characters: set character height share for the shot, 50% for medium, 80% for wide, using simple blocks rather than detailed models.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-animation-3d-blockout-cam-deep-check">
  <img src="/images/diagrams/en/animation-animation-3d-blockout-cam-check-en.svg" width="1280" height="720" alt="3D blockout: lock one camera focal length before placing pro three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>3D layout order: set camera focal length and height, place characters to hit frame share, add props and scene limits, then check motion paths on a top view.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “3D blockout: lock one camera focal length before placing props” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 35mm focal length, 1.5-meter camera height, character fills 50% of frame
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "3D blockout: lock one camera focal length before placing props" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “3D blockout: lock one camera focal length before placing props” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

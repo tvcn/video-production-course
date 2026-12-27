@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A card's peak read speed is irrelevant; sustained write decides whether frames drop. Match the camera's minimum sustained write, buy one step above, and rotate at least two cards. For Buying Camera Cards, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The practical answer
+<p><strong>A card's peak read speed is irrelevant; sustained write decides whether frames drop. Match the camera's minimum sustained write, buy one step above, and rotate at least two cards. For Buying Camera Cards, confirm the real rig and conditions first, then tick every item in the check table; with “Buying Camera Cards: VPG, Sustained Write, and Heat”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying Camera Cards: VPG, Sustained Write, and Heat from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: capacity covers 1 to 2 hours for one camera and 30 minutes of
 - [ ] 30-min heat check
 - [ ] Time 100GB offload
 - [ ] Confirm reader and warranty
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] For “Buying Camera Cards: VPG, Sustained Write, and Heat”, total cost checked: cards, batteries, adapters, stands, software and repair.
+- [ ] “Buying Camera Cards: VPG, Sustained Write, and Heat” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-storage-cards-deep-check">
  <img src="/images/diagrams/en/tools-buy-storage-cards-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

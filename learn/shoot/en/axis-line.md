@@ -22,7 +22,7 @@ authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/axis-line.svg
 diagram_alt: "Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot"
-diagram_caption: 'Read this The Axis Record: Lock Left and Right Before Crossing diagram from start to finish: Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.'
+diagram_caption: 'One-page diagram: The Axis Record: Lock Left and Right Before Crossing — Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -41,15 +41,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="axis-line-core">
  <img src="/images/diagrams/en/axis-line.svg" width="1280" height="720" alt="Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot">
- <figcaption>Read this The Axis Record: Lock Left and Right Before Crossing diagram from start to finish: Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.</figcaption>
+ <figcaption>One-page diagram: The Axis Record: Lock Left and Right Before Crossing — Set the positions of A and B with removable marks and draw the line between them; after that, Shoot a master wide and write down A on frame left, B on frame right, and who looks at whom. Use that image as the reference instead of memory.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="shoot-axis-line-deep-check">
  <img src="/images/diagrams/en/shoot-axis-line-check-en.svg" width="1280" height="720" alt="The Axis Record: Lock Left and Right Before Crossing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The camera-day answer
 Record the line between two people and the screen direction of the master before planning reverses and close-ups. Moving the camera to the other side is not automatically wrong; cutting to that side without showing a relationship change is the problem. A visible subject move, a camera crossing continuously or a genuinely neutral insert can provide the bridge.
 
 Redraw the axis whenever blocking changes. Accept the sequence by playing it continuously and checking left-right placement, eyelines and spatial readability, not by remembering that it probably worked on set.

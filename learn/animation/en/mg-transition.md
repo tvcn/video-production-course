@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-mg-transition-check-en.svg" width="1280" height="720" alt="Motion Graphics Transition: Shape to Shape three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The motion fix
 <p><strong>A graphic transition morphs one shape into another, not a white flash or random push.</strong></p>
 
 <p><strong>A transition must carry information, not hide a cut</strong></p>

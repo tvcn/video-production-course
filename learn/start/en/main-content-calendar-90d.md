@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-content-calendar-90d-check-en.svg" width="1280" height="720" alt="Ninety-day content calendar: keeping a small team publishing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>Ninety days is 13 weeks at two videos, about 26; inventory runs four plus two plus two, with at least two weeks of stock remaining after each publish.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Ninety-day content calendar: keeping a small team publishing without gaps”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 90 days, 13 weeks, two a week, four at month start, two mid-month, two i
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Ninety-day content calendar: keeping a small team publishing without gaps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Ninety-day content calendar: keeping a small team publishing without gaps” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

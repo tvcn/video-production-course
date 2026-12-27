@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-proxy-crash-recovery-check-en.svg" width="1280" height="720" alt="Edit crash recovery: autosave, proxies and backup as three l three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Three recovery layers: autosave every ten minutes keeping 20 versions, proxies separate from the project drive and daily incremental backups to an independent drive, proven by one forced-shutdown restore drill.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Edit crash recovery: autosave, proxies and backup as three layers” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: eight-hour edit, autosave every ten minutes, 20 versions kept. Recalc: m
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Edit crash recovery: autosave, proxies and backup as three layers" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Edit crash recovery: autosave, proxies and backup as three layers” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

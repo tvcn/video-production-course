@@ -44,7 +44,7 @@ content_type: practical-guide
 
 ## 制作路线
 
-按下面 6 个阶段走完，就能把「实验影像拉片：规则、重复、打破」从想法做成可交付文件。按六个阶段推进「实验影像拉片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+按下面 6 个阶段走完，就能把「实验影像拉片：规则、重复、打破」从想法做成可交付文件。按六个阶段推进「实验影像拉片」：每个阶段点开必读页，做完把产物存成表格里列出的文件；“实验影像拉片：规则、重复、打破”的最后一道门：字幕、授权、AI 披露、平台规格和母版回执全过才交付。
 
 | 阶段 | 必读页 | 本阶段交出 |
 |---|---|---|
@@ -55,7 +55,7 @@ content_type: practical-guide
 | 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://learn.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
 | 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://learn.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
 
-AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判断是否可生成，生成镜头逐镜标注。
+AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/music-video/)——判断是否可生成，生成镜头逐镜标注。
 
 ## 先看结论
 

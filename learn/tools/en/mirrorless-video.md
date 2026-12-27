@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>check overheating, rolling shutter and crop first — the name and "cinematic look" do not decide whether it can shoot your project. A three-minute test cannot reveal overheating; it often appears around minute twenty. Rolling shutter and crop are each their own gate; fail any one and stop there, do not cover it with post or talk.</strong></p>
 <p>record 30 minutes of 4K 25p for overheating, pan a railing for rolling shutter, switch to 4K 60p for crop — judge each separately.</p>
 
@@ -110,6 +109,6 @@ The template has a condition sheet, a log for the three tests, failure attributi
 > Intent split: this page covers the practical details of "Mirrorless for Video: Heat, Rolling Shutter, Crop"; start with <a href="https://learn.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Mirrorless for Video: Heat, Rolling Shutter, Crop" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Mirrorless for Video: Heat, Rolling Shutter, Crop” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

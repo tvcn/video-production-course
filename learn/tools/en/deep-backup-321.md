@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-backup-321/
 status: published
 diagram: /images/diagrams/en/deep-backup-321.svg
 diagram_alt: 'Decision map for 3-2-1 backup: from card to off-site: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this 3-2-1 backup: from card to off-site diagram from start to finish: Count the files on the card as N and play back one sample; do not format the card until N is written down; after that, Make three copies the same day: one working disk, one second disk, one offsite or cloud copy; count files on each.'
+diagram_caption: 'How 3-2-1 backup: from card to off-site works, step by step: Count the files on the card as N and play back one sample; do not format the card until N is written down; after that, Make three copies the same day: one working disk, one second disk, one offsite or cloud copy; count files on each.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -46,12 +46,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="storage-core">
  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="Comparison diagram of 3-2-1 backup: from card to off-site and Media Management: Back Up Today, Name for Finding.">
- <figcaption>Read this 3-2-1 backup: from card to off-site diagram from start to finish: Count the files on the card as N and play back one sample; do not format the card until N is written down; after that, Make three copies the same day: one working disk, one second disk, one offsite or cloud copy; count files on each.</figcaption>
+ <figcaption>How 3-2-1 backup: from card to off-site works, step by step: Count the files on the card as N and play back one sample; do not format the card until N is written down; after that, Make three copies the same day: one working disk, one second disk, one offsite or cloud copy; count files on each.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>set the input with three copies completed the same day and matching file counts, run one minimal action with two media types and one copy offsite or in the cloud, and judge hand-off with the card formatted only after all three are confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>turn one day's card into three copies you can find and count before wrap, and leave a record another person can follow.</p>
 

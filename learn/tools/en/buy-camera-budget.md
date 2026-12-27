@@ -16,7 +16,7 @@ canonical_path: /en/article/buy-camera-budget/
 status: published
 diagram: /images/diagrams/en/buy-camera-budget.svg
 diagram_alt: 'Check map for Buying a Camera: Budget Before Body: conditions, pass lines and records.'
-diagram_caption: 'Read this Buying a Camera: Budget Before Body diagram from start to finish: Rent one day in your usual scene; after that, Test adapters and AF with your lenses.'
+diagram_caption: 'Visual walkthrough of Buying a Camera: Budget Before Body: Rent one day in your usual scene; after that, Test adapters and AF with your lenses.'
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -41,13 +41,12 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="buy-camera-budget-core">
  <img src="/images/diagrams/en/buy-camera-budget.svg" width="1280" height="720" alt="Check map for Buying a Camera: Budget Before Body: conditions, pass lines and records.">
- <figcaption>Read this Buying a Camera: Budget Before Body diagram from start to finish: Rent one day in your usual scene; after that, Test adapters and AF with your lenses.</figcaption>
+ <figcaption>Visual walkthrough of Buying a Camera: Budget Before Body: Rent one day in your usual scene; after that, Test adapters and AF with your lenses.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>On a limited budget, the body is not first. Find whether you lack low light, autofocus, 10-bit, or audio. The wrong body forces every accessory to change with it. For Buying a Camera, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>On a limited budget, the body is not first. Find whether you lack low light, autofocus, 10-bit, or audio. The wrong body forces every accessory to change with it. For Buying a Camera, confirm the real rig and conditions first, then tick every item in the check table; if an item fails the “Buying a Camera: Budget Before Body” checks, do not let price or one headline spec change your mind.</strong></p>
 <p>use one reproducible check to turn Buying a Camera: Budget Before Body from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: shoot 2 seconds of pan, run 30 minutes at 4K 30p without a he
 - [ ] Confirm HDMI, monitoring, and power
 - [ ] Price cards, batteries, cage, monitor
 - [ ] Check warranty and repair turnaround
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total “Buying a Camera: Budget Before Body” spend checked beyond the sticker price: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying a Camera: Budget Before Body” was tested with your own camera and footage, not a spec sheet alone.
 
 <figure data-media-id="tools-buy-camera-budget-deep-check">
  <img src="/images/diagrams/en/tools-buy-camera-budget-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

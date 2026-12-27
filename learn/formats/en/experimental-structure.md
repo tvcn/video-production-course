@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>Set rules first: locked camera, repeated action, one color. Clear rules make stronger effects.</strong></p>
 
 <p><strong>Experimental can be strange, but it needs a traceable rule</strong></p>

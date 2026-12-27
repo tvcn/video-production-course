@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-cutting-points-check-en.svg" width="1280" height="720" alt="Cut Points: Hand Off Information, Action, Eye Line and Sound three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 A cut works first because the incoming shot tells the viewer something the outgoing shot did not—not because a hand happens to be halfway through a move. Write down that new information, then test action, eye line and sound as possible handoffs. One clear carrier is enough; the others only need to avoid conflict. If none carries the cut, keep it or change the footage rather than hiding the problem with a transition or music.
 
 ## When to use it

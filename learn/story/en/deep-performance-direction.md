@@ -17,7 +17,7 @@ canonical_path: /en/article/deep-performance-direction/
 status: published
 diagram: /images/diagrams/en/deep-performance-direction.svg
 diagram_alt: 'Performance direction decision flow: objective and obstacle lead to silent blocking, one note, matched playback and keep or revert.'
-diagram_caption: 'Read this Performance direction: rehearsal, notes, scale diagram from start to finish: Write one sentence for each character''s objective, the obstacle and the turn; after that, Follow rehearsal: block first, lines later for two silent passes. In the first, mark only start, end, eyelines and props.'
+diagram_caption: 'Diagram at a glance — Performance direction: rehearsal, notes, scale: Write one sentence for each character''s objective, the obstacle and the turn; after that, Follow rehearsal: block first, lines later for two silent passes. In the first, mark only start, end, eyelines and props.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -40,7 +40,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-performance-direction-core">
  <img src="/images/diagrams/en/deep-performance-direction.svg" width="1280" height="720" alt="Decision flow from objective and obstacle through silent blocking, one note and matched playback.">
- <figcaption>Read this Performance direction: rehearsal, notes, scale diagram from start to finish: Write one sentence for each character's objective, the obstacle and the turn; after that, Follow rehearsal: block first, lines later for two silent passes. In the first, mark only start, end, eyelines and props.</figcaption>
+ <figcaption>Diagram at a glance — Performance direction: rehearsal, notes, scale: Write one sentence for each character's objective, the obstacle and the turn; after that, Follow rehearsal: block first, lines later for two silent passes. In the first, mark only start, end, eyelines and props.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="rehearsal-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>block once without lines, then give one note at a time in the form objective plus verb plus target plus stop point. Use the wide shot for relationship and movement, and the close-up for eyes, breath and hands. If matched playback still shows no difference, do not add adjectives; change the action or reject the note.</strong></p>
 <p>help two actors complete a clear objective conflict in a roughly 45-second scene and leave camera and edit with two candidates that differ by one variable.</p>
 

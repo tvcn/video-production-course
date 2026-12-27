@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-client-career/
 status: published
 diagram: /images/diagrams/en/deep-client-career.svg
 diagram_alt: 'Decision map for Client career: career, first client, quote: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Client career: career, first client, quote diagram from start to finish: Write the client profile as 3 tickable boxes — industry, budget band, cadence — each with 1 date; after that, Cut 1 portfolio of 30 seconds; ask 1 stranger what you do after watching, and re-cut if they cannot say.'
+diagram_caption: 'Visual walkthrough of Client career: career, first client, quote: Write the client profile as 3 tickable boxes — industry, budget band, cadence — each with 1 date; after that, Cut 1 portfolio of 30 seconds; ask 1 stranger what you do after watching, and re-cut if they cannot say.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -46,12 +46,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="method-first-client-core">
  <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Comparison diagram of Client career: career, first client, quote and How to Get the First Client.">
- <figcaption>Read this Client career: career, first client, quote diagram from start to finish: Write the client profile as 3 tickable boxes — industry, budget band, cadence — each with 1 date; after that, Cut 1 portfolio of 30 seconds; ask 1 stranger what you do after watching, and re-cut if they cannot say.</figcaption>
+ <figcaption>Visual walkthrough of Client career: career, first client, quote: Write the client profile as 3 tickable boxes — industry, budget band, cadence — each with 1 date; after that, Cut 1 portfolio of 30 seconds; ask 1 stranger what you do after watching, and re-cut if they cannot say.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The first-step answer
 <p><strong>set the input with "the client profile names industry, budget range and cadence", check the action with "the portfolio reads in 30 seconds", and judge hand-off with "the showreel uses only your shots and does not inflate roles". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join client profile, first-client quote and portfolio into a loop that can be ticked item by item.</p>
 

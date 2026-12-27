@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>each of 3 scenes has 1 "from X to Y" sentence; each ending changes 1 condition of the next scene; the same wall tightens only by higher cost or less time. Remove any scene and the passage breaks rather than merely losing colour.</strong></p>
 <p>connect 3-scene change, scene stakes and obstacle escalation in one session, and deliver a sheet with change sentences, stakes and condition changes.</p>
 

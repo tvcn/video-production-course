@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-slider-shot-check-en.svg" width="1280" height="720" alt="Slider Shot: Head, Body, Tail three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>A slider shot needs a head, body, and tail: hold the start, move evenly, hold the end.</strong></p>
 
 <p><strong>A slider is a relationship shot, not a flourish</strong></p>
@@ -81,6 +80,6 @@ content_type: practical-guide
 | Check 3 | Movement comes from the slider, not a forced wrist. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Slider Shot: Head, Body, Tail" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Slider Shot: Head, Body, Tail” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>What a character wants matters less than what losing it costs.</strong></p>
 
 ## Make the want concrete and the loss visible

@@ -17,7 +17,7 @@ canonical_path: /en/article/directing-debut/
 status: published
 diagram: /images/diagrams/en/directing-debut.svg
 diagram_alt: 'Structure diagram for Directing Debut: Protect Performance Before Coverage.'
-diagram_caption: 'Read this Directing Debut: Protect Performance Before Coverage diagram from start to finish: Schedule only one scene on day one; after that, Shoot a wide and two close-ups so a full performance exists.'
+diagram_caption: 'One-page diagram: Directing Debut: Protect Performance Before Coverage — Schedule only one scene on day one; after that, Shoot a wide and two close-ups so a full performance exists.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,12 +40,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="directing-debut-core">
  <img src="/images/diagrams/en/directing-debut.svg" alt="Structure diagram for Directing Debut: Protect Performance Before Coverage.">
- <figcaption>Read this Directing Debut: Protect Performance Before Coverage diagram from start to finish: Schedule only one scene on day one; after that, Shoot a wide and two close-ups so a full performance exists.</figcaption>
+ <figcaption>One-page diagram: Directing Debut: Protect Performance Before Coverage — Schedule only one scene on day one; after that, Shoot a wide and two close-ups so a full performance exists.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>On a first directing job, protect the performance and the scene before chasing more coverage.</strong></p>
 
 <p><strong>Your first feature should be the one you can finish</strong></p>

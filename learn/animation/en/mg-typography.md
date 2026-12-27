@@ -51,8 +51,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-mg-typography-check-en.svg" width="1280" height="720" alt="Motion Typography: Read, Then Move three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Type must read at rest before it moves; reading while moving cuts comprehension in half.</strong></p>
 
 ## Type animation is readable before beautiful

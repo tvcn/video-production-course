@@ -17,7 +17,7 @@ canonical_path: /en/article/export-h264/
 status: published
 diagram: /images/diagrams/en/export-h264.svg
 diagram_alt: 'Structure diagram for H.264 Export: Bitrate and Compatibility.'
-diagram_caption: 'Read this H.264 Export: Bitrate and Compatibility diagram from start to finish: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps; after that, Use two-pass encoding.'
+diagram_caption: 'One-page diagram: H.264 Export: Bitrate and Compatibility — 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps; after that, Use two-pass encoding.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,12 +41,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="export-h264-core">
  <img src="/images/diagrams/en/export-h264.svg" alt="Structure diagram for H.264 Export: Bitrate and Compatibility.">
- <figcaption>Read this H.264 Export: Bitrate and Compatibility diagram from start to finish: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps; after that, Use two-pass encoding.</figcaption>
+ <figcaption>One-page diagram: H.264 Export: Bitrate and Compatibility — 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps; after that, Use two-pass encoding.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.</strong></p>
 
 ## Three causes
@@ -69,7 +68,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps
+Before scaling, run the page's own subject once: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps
 
 Check the figures: encode 1080p at 10 to 16 Mbps, export a sample of 20 seconds and a check of 30 seconds; bulk-export only when a clip of 60 seconds stays in range and plays without artifacts.
 

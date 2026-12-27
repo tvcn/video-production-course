@@ -32,7 +32,7 @@ verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
 ---
-<p>针对“底噪很大”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p>
+<p>针对“底噪很大”，先按三个方向排查；“底噪很大”的复测方法是单变量：改一处、录 30 秒、对比，确认变化跟着哪一步走。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="method-audio-hiss-core">

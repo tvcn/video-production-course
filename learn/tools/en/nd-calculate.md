@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-nd-calculate-check-en.svg" width="1280" height="720" alt="ND Calculation: Wide Open in Daylight three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Set shutter and aperture, then calculate stops; guessing the filter leaves you dark nine times out of ten.</strong></p>
 <p>For "ND Calculation: Wide Open in Daylight", check three directions first</p>
 
@@ -75,7 +74,7 @@ Do not swap ND by look; wrong stops put the face two stops under
 
 ## Worked example
 
-Reproduce once with this page's object: Set 1/50 and f/2.8.
+Do a single test run on this page's example subject: Set 1/50 and f/2.8.
 
 Check the figures: lock 1/50 at f/2.8, measure each ND with 5 minutes of testing, record 30 seconds per filter, and spend 10 minutes logging the needed and measured stops.
 

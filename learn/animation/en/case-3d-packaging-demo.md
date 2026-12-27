@@ -16,7 +16,7 @@ canonical_path: /en/article/case-3d-packaging-demo/
 status: published
 diagram: /images/diagrams/en/case-3d-packaging-demo.svg
 diagram_alt: 'Decision map for 3D Packaging Structure Teardown Demo Review: task, constraint and match between model dimensions and drawings acceptance line'
-diagram_caption: 'Read this 3D Packaging Structure Teardown Demo Review diagram from start to finish: State the task, show buyers fold order, load points and assembly tolerances and delivery boundary: a 90-second 3D teardown and four exploded views; after that, List the plan against 36000 CNY, 8 schedule slots and 20 shots, marking accurate fold sequence and dimensions.'
+diagram_caption: 'Diagram at a glance — 3D Packaging Structure Teardown Demo Review: State the task, show buyers fold order, load points and assembly tolerances and delivery boundary: a 90-second 3D teardown and four exploded views; after that, List the plan against 36000 CNY, 8 schedule slots and 20 shots, marking accurate fold sequence and dimensions.'
 difficulty: advanced
 stage: field-note
 format: case-study
@@ -90,7 +90,7 @@ Set-up: seven structural parts of a folding packaging box, budget 36000 CNY, 8 s
 
 <figure data-media-id="animation-case-3d-packaging-demo-deep-check">
  <img src="/images/diagrams/en/case-3d-packaging-demo-check.svg" width="1280" height="720" alt="3D Packaging Structure Teardown Demo Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with accurate fold sequence and dimensions, and step 3 reaches match between model dimensions and drawings at 100 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with accurate fold sequence and dimensions, and step 3 reaches match between model dimensions and drawings at 100 percent; while checking “3D Packaging Structure Teardown Demo Review”, note any drift from those checkpoints and redo that step before moving on.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="animation-case-3d-packaging-demo-core">

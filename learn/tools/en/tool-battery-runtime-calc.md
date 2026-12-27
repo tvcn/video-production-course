@@ -19,7 +19,7 @@ stage: gear
 format: guide
 diagram: /images/diagrams/en/cr-tool-battery-runtime-calc-en.svg
 diagram_alt: "Four-step check diagram for Battery runtime math: how many hours four 50Wh packs really power"
-diagram_caption: 'Read this Battery runtime math: how many hours four 50Wh packs really power diagram from start to finish: List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current; after that, Calculate usable energy: multiply each pack''s rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.'
+diagram_caption: 'How Battery runtime math: how many hours four 50Wh packs really power works, step by step: List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current; after that, Calculate usable energy: multiply each pack''s rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="tool-battery-runtime-calc-core">
  <img src="/images/diagrams/en/cr-tool-battery-runtime-calc-en.svg" width="1280" height="720" alt="Four-step check diagram for Battery runtime math: how many hours four 50Wh packs really power">
- <figcaption>Read this Battery runtime math: how many hours four 50Wh packs really power diagram from start to finish: List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current; after that, Calculate usable energy: multiply each pack's rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.</figcaption>
+ <figcaption>How Battery runtime math: how many hours four 50Wh packs really power works, step by step: List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current; after that, Calculate usable energy: multiply each pack's rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-tool-battery-runtime-calc-deep-check">
  <img src="/images/diagrams/en/tools-tool-battery-runtime-calc-check-en.svg" width="1280" height="720" alt="Battery runtime math: how many hours four 50Wh packs really three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Runtime equals usable energy divided by total load: four 50Wh packs at 80% usable give 160Wh, 160 / 28W is about 5.7 hours, and cold weather applies a 0.8 factor.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Battery runtime math: how many hours four 50Wh packs really power” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: four 50Wh packs, 80% usable, camera 15W plus monitor 8W plus wireless re
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Battery runtime math: how many hours four 50Wh packs really power" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Battery runtime math: how many hours four 50Wh packs really power” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

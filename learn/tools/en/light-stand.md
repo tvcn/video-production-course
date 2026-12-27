@@ -17,7 +17,7 @@ canonical_path: /en/article/light-stand/
 status: published
 diagram: /images/diagrams/en/light-stand.svg
 diagram_alt: 'Structure diagram for Light Stand: Sandbag Everything.'
-diagram_caption: 'Read this Light Stand: Sandbag Everything diagram from start to finish: Hang two sandbags at the base tripod of each stand, total at least twice the fixture; counterweight the far side when a boom extends; after that, Tie cables along the stand and leave a trip loop; never cross a walkway.'
+diagram_caption: 'Diagram at a glance — Light Stand: Sandbag Everything: Hang two sandbags at the base tripod of each stand, total at least twice the fixture; counterweight the far side when a boom extends; after that, Tie cables along the stand and leave a trip loop; never cross a walkway.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,7 +36,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="light-stand-core">
  <img src="/images/diagrams/en/light-stand.svg" alt="Structure diagram for Light Stand: Sandbag Everything.">
- <figcaption>Read this Light Stand: Sandbag Everything diagram from start to finish: Hang two sandbags at the base tripod of each stand, total at least twice the fixture; counterweight the far side when a boom extends; after that, Tie cables along the stand and leave a trip loop; never cross a walkway.</figcaption>
+ <figcaption>Diagram at a glance — Light Stand: Sandbag Everything: Hang two sandbags at the base tripod of each stand, total at least twice the fixture; counterweight the far side when a boom extends; after that, Tie cables along the stand and leave a trip loop; never cross a walkway.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-lighting-safety-core">
@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>sandbag the stand before raising the light — an unweighted stand costs more than the lamp when it falls. Total bag weight should be at least twice the fixture, hung at the base tripod rather than the end of the boom. Raising the light before finding sandbags means nobody can hold it at full height. Springing back is the test of stability; continuing to fall means lower it or add weight.</strong></p>
 <p>hang two sandbags on every stand, push gently at full height, and power on only if it springs back; if it keeps falling, lower it or add weight.</p>
 
@@ -110,6 +109,6 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 > Intent split: this page covers the practical details of "Light Stand: Sandbag Everything"; start with <a href="https://learn.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Light Stand: Sandbag Everything" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Light Stand: Sandbag Everything” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

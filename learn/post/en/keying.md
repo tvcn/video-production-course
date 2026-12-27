@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-keying-check-en.svg" width="1280" height="720" alt="Keying: Edge First, Color Second three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Keying checks edges before color. If the edge is mush, grading cannot save it.</strong></p>
 
 ## Keying node order

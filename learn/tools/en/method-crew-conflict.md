@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-crew-conflict-check-en.svg" width="1280" height="720" alt="The Crew Is Fighting three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Stop for ten minutes and write who is waiting on whom; do not assign blame in public.</strong></p>
 
 ## Name the conflict type

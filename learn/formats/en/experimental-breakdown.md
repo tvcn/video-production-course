@@ -55,10 +55,9 @@ Follow these six stages to take "Experimental Breakdown: Rule, Repetition, Break
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
+AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
-## Start with the answer
-
+## The audience answer
 <p><strong>An eight-beat breakdown of a four-minute experimental film: pre-rule, rule, three repetitions, break, consequence, stop.</strong></p>
 
 ## Fix Three Variables First

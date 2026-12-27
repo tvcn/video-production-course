@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>the point of nodes is "one job each, independently verifiable." Balance first, style later; local adjustments come after global. Put LUTs and looks last — applying a LUT before fixing the balance locks the cast in. When something breaks, toggle nodes to locate it rather than stacking more. If the source white balance, exposure or lighting is broken, go back to the footage or redo the primary; do not rescue it with nodes.</strong></p>
 <p>build a reviewable grade with five nodes (exposure, white balance, contrast, look, output), toggle each to verify its role, then decide whether the problem is in the nodes or in the footage.</p>
 

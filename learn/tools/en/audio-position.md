@@ -51,8 +51,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 The task is to keep speech intelligible and stable on the target playback device when the actor turns, raises a hand or sits down. Put the primary mic close to the mouth, on axis and clear of clothing friction, then play back the real movement before rolling. Do not use noise reduction as the first repair. A camera-top mic can capture space and reference sound, but it is rarely the only source for critical interior dialogue. Important dialogue needs an independent recording path, and every scene needs usable room tone.
 
 For a point source in a free field, doubling distance reduces direct sound pressure by about 6 dB; halving distance raises it by about 6 dB. This describes direct sound only. It does not promise the same change in room sound, clothing noise, wind or wireless noise.

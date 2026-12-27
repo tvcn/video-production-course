@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.</strong></p>
 
 ## Rehearse blocking, not the whole performance

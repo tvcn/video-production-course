@@ -87,7 +87,7 @@ content_type: practical-guide
 
 <a href="../../assets/templates/zoom-lens-record.zh.md" download>下载变焦镜头：方便与画质工作记录模板（Markdown）</a>
 
-模板含条件表、试拍步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+模板含条件表、试拍步骤记录、失败归因与验收栏；记录“变焦镜头：方便与画质”时只写看得到、测得着的事实，不用参数或风格词替代判断。
 
 ## 边界
 

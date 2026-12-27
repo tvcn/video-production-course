@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>set the input with quiet dialogue peaking near -12 dB and an audible noise floor, run one minimal action with deliberate clipping recovered to intelligibility in 32-bit, and judge hand-off with a wind test proving float cannot rescue wind-eaten dialogue. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>join a recorder, a shotgun mic and a wireless lav into a location sound chain another person can rebuild.</p>
 

@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>black and white points align within a scene with no cut jump; per-camera input transforms put skin tones in 1 region; the style LUT sits on its own node and the image still passes technical checks with it off. Stop at the step that fails.</strong></p>
 <p>connect input transforms, primary correction and a style LUT in one session, and deliver a sheet with node names, working space and a reference shot.</p>
 

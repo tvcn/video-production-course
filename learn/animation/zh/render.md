@@ -16,7 +16,7 @@ canonical_path: /article/render/
 status: published
 diagram: /images/diagrams/zh/render.svg
 diagram_alt: 渲染：采样与噪点的结构示意图。
-diagram_caption: 看“先 50% 分辨率、低采样看噪点分布”和“把灯光采样和材质采样分开调”两处，核对本页“渲染先看采样和噪点，再看分辨率”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先 50% 分辨率、低采样看噪点分布”和“把灯光采样和材质采样分开调”两处；把这两处放进“渲染：采样与噪点”的验收表，确认同时成立再勾选通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="render-core">
   <img src="/images/diagrams/zh/render.svg" alt="渲染：采样与噪点的结构示意图。">
-  <figcaption>看“先 50% 分辨率、低采样看噪点分布”和“把灯光采样和材质采样分开调”两处，核对本页“渲染先看采样和噪点，再看分辨率”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先 50% 分辨率、低采样看噪点分布”和“把灯光采样和材质采样分开调”两处；把这两处放进“渲染：采样与噪点”的验收表，确认同时成立再勾选通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-render-deep-check">

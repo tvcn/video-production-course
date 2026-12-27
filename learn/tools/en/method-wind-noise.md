@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-wind-noise-check-en.svg" width="1280" height="720" alt="Wind Noise Outside three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 Block wind before it reaches the capsule, then shorten the practical pickup distance and remove clothing rub. A sheltered position must also preserve framing, lighting and safe access; a windbreak should not enter the shot or block a path. Compare positions with the same sentence and gain, listen on headphones and replay after each key line. If key words are masked, clipped or buried in rub, record a pickup. Post may make a light treatment, but cannot promise to restore unusable audio.
 
 ## When to use it

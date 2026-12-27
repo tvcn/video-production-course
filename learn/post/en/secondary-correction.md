@@ -17,7 +17,7 @@ canonical_path: /en/article/secondary-correction/
 status: published
 diagram: /images/diagrams/en/secondary-correction.svg
 diagram_alt: 'Structure diagram for Secondary Correction: Change One Area.'
-diagram_caption: 'Read this Secondary Correction: Change One Area diagram from start to finish: Choose one region: face or sky; after that, Feather the qualifier 10 to 20 pixels and keep the change under five percent.'
+diagram_caption: 'One-page diagram: Secondary Correction: Change One Area — Choose one region: face or sky; after that, Feather the qualifier 10 to 20 pixels and keep the change under five percent.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="secondary-correction-core">
  <img src="/images/diagrams/en/secondary-correction.svg" alt="Structure diagram for Secondary Correction: Change One Area.">
- <figcaption>Read this Secondary Correction: Change One Area diagram from start to finish: Choose one region: face or sky; after that, Feather the qualifier 10 to 20 pixels and keep the change under five percent.</figcaption>
+ <figcaption>One-page diagram: Secondary Correction: Change One Area — Choose one region: face or sky; after that, Feather the qualifier 10 to 20 pixels and keep the change under five percent.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-secondary-correction-deep-check">
  <img src="/images/diagrams/en/post-secondary-correction-check-en.svg" width="1280" height="720" alt="Secondary Correction: Change One Area three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The post fix
 <p><strong>Secondary correction changes one area: skin, sky, wardrobe. More areas, more fake.</strong></p>
 
 ## Secondary only changes the selected area

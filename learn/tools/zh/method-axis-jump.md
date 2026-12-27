@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“越轴了”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>机位跨轴</td><td>两个机位在人物连线的两侧</td><td>画一条轴线，所有机位留在同一侧</td></tr><tr><td>运动方向相反</td><td>人物从左出画，下一个镜头从右进画</td><td>保持同一方向，或加一个中性镜头</td></tr><tr><td>没有 master</td><td>观众不知道谁和谁在同一空间</td><td>先拍一条全景建立关系</td></tr></tbody></table></div>
+<p>针对“越轴了”，先按三个方向排查；要验证“越轴了”，一次只改一个变量；30 秒对比录像会告诉你变化来自哪里。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>机位跨轴</td><td>两个机位在人物连线的两侧</td><td>画一条轴线，所有机位留在同一侧</td></tr><tr><td>运动方向相反</td><td>人物从左出画，下一个镜头从右进画</td><td>保持同一方向，或加一个中性镜头</td></tr><tr><td>没有 master</td><td>观众不知道谁和谁在同一空间</td><td>先拍一条全景建立关系</td></tr></tbody></table></div>
 
 ## 修法
 

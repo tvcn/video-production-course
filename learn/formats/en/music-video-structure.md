@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>Follow the song: verses give space, chorus gives a memory image, bridge gives the turn.</strong></p>
 
 <p><strong>Cut action to the beat, not cuts to the beat</strong></p>

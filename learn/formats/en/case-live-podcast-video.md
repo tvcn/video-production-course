@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the deliverable includes
 <p><strong>assign three cameras as one wide and one close-up per host, record two mic channels separately with one backup, and cut at least once every 15 seconds, about 240 cuts over 60 minutes.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60 minutes, 3 cameras, 2 mics, one cut every 15 seconds. Recalc: 60 minu
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; each symptom for “Case breakdown: a 3-camera setup for a 60-minute live podcast video” names its cause and the check that proves the fix.
 - Symptom: Audio and picture drift; Cause: Recorder and camera frame rates differ; Fix: Set both to 25fps and align with a clap.
 - Symptom: Stream stutters; Cause: Push bitrate is too high; Fix: Lower to 6 Mbps for upstream speed and retest.
 - Symptom: Host leaves frame; Cause: Too little headroom in the close-up; Fix: Pull the camera back 20 centimeters.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../case-tutorial-series/">Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</a> · <a href="../case-sports-highlight/">Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: a 3-camera setup for a 60-minute live podcast video" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Case breakdown: a 3-camera setup for a 60-minute live podcast video” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

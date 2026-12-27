@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>a fluid head lives or dies by its drag — starts and stops must be smooth; flying at a touch means the drag is backed too far out. First size payload by the full rig and set counterbalance so letting go holds or returns slowly, then adjust pan and tilt drag separately. A 3-5-3 start-pan-stop with no sudden jerk on playback counts as set; log the drag settings so a new position can reproduce them.</strong></p>
 <p>mount the full rig, set drag and counterbalance, then do a three-second start, five-second pan and three-second stop to judge whether this head pans smoothly without a jerk at the ends.</p>
 
@@ -106,6 +105,6 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 > Intent split: this page covers the practical details of "Fluid Head: Pan and Tilt Need Drag"; start with <a href="https://learn.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Fluid Head: Pan and Tilt Need Drag" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Fluid Head: Pan and Tilt Need Drag” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

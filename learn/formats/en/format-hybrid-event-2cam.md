@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-hybrid-event-2cam-check-en.svg" width="1280" height="720" alt="Hybrid event live plus recap: splitting two cameras and 30 m three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>A dual-delivery event uses one two-camera footprint: a fixed live mix on one main signal and a 90-second recap built from five key moments, with matching timecode throughout.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30-minute live, 1,800 seconds, 90-second recap, five moments of 12-24 se
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

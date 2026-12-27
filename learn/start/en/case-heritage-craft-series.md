@@ -91,7 +91,7 @@ Set-up: three core processes in an intangible-heritage bamboo workshop, budget 3
 
 <figure data-media-id="main-case-heritage-craft-series-deep-check">
  <img src="/images/diagrams/en/case-heritage-craft-series-check.svg" width="1280" height="720" alt="Intangible-Heritage Bamboo Weaving: Three-Part Micro-Documentary Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with hand movement and natural tool sound, and step 3 reaches process shot coverage at at least 8 shots per each of 3 processes; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with hand movement and natural tool sound, and step 3 reaches process shot coverage at at least 8 shots per each of 3 processes; compare “Intangible-Heritage Bamboo Weaving: Three-Part Micro-Documentary Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-heritage-craft-series-core">

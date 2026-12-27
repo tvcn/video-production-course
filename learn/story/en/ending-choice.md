@@ -17,7 +17,7 @@ canonical_path: /en/article/ending-choice/
 status: published
 diagram: /images/diagrams/en/ending-choice.svg
 diagram_alt: 'Structure diagram for Ending: Stop After the Choice.'
-diagram_caption: 'Read this Ending: Stop After the Choice diagram from start to finish: Make the last shot the action after the choice: put the keys down; after that, Keep 1 reaction shot lasting 3 seconds.'
+diagram_caption: 'Ending: Stop After the Choice, shown as a working diagram: Make the last shot the action after the choice: put the keys down; after that, Keep 1 reaction shot lasting 3 seconds.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="ending-choice-core">
  <img src="/images/diagrams/en/ending-choice.svg" alt="Structure diagram for Ending: Stop After the Choice.">
- <figcaption>Read this Ending: Stop After the Choice diagram from start to finish: Make the last shot the action after the choice: put the keys down; after that, Keep 1 reaction shot lasting 3 seconds.</figcaption>
+ <figcaption>Ending: Stop After the Choice, shown as a working diagram: Make the last shot the action after the choice: put the keys down; after that, Keep 1 reaction shot lasting 3 seconds.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="voice-over-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>End after the choice. The sentence the audience supplies is stronger than a closing explanation.</strong></p>
 
 ## Stop after the choice

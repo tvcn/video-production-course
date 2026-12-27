@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-asset-management/
 status: published
 diagram: /images/diagrams/en/deep-asset-management.svg
 diagram_alt: 'Decision map for Asset management: structure, proxies, versions: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Asset management: structure, proxies, versions diagram from start to finish: Create 4 root folders and put 1 sample file in each; after that, Move desktop media into the media folder and check 20% free space on the system drive.'
+diagram_caption: 'One-page diagram: Asset management: structure, proxies, versions — Create 4 root folders and put 1 sample file in each; after that, Move desktop media into the media folder and check 20% free space on the system drive.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -45,12 +45,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="deep-remote-review-core">
  <img src="/images/diagrams/en/deep-remote-review.svg" width="1280" height="720" alt="Comparison diagram of Asset management: structure, proxies, versions and Remote Review: Versions, Notes, Turnaround.">
- <figcaption>Read this Asset management: structure, proxies, versions diagram from start to finish: Create 4 root folders and put 1 sample file in each; after that, Move desktop media into the media folder and check 20% free space on the system drive.</figcaption>
+ <figcaption>One-page diagram: Asset management: structure, proxies, versions — Create 4 root folders and put 1 sample file in each; after that, Move desktop media into the media folder and check 20% free space on the system drive.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>media, project, exports and docs sit in 4 root folders; filenames carry date, scene and camera so they sort; the original media is found by path on another machine. Proxies and cache live on a second drive with at least 20% free on the system drive.</strong></p>
 <p>connect project structure, proxy cache and version naming in one session, and deliver a sheet with 4 root folders, a naming rule and relative paths.</p>
 

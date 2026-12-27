@@ -17,7 +17,7 @@ canonical_path: /en/article/rewrite-pass/
 status: published
 diagram: /images/diagrams/en/rewrite-pass.svg
 diagram_alt: 'Structure diagram for Rewrite: Delete the Explanation, Add the Action.'
-diagram_caption: 'Read this Rewrite: Delete the Explanation, Add the Action diagram from start to finish: Search for ''because,'' ''so,'' and ''feels''; delete every hit; after that, Replace the deleted information with an action or object.'
+diagram_caption: 'Rewrite: Delete the Explanation, Add the Action, shown as a working diagram: Search for ''because,'' ''so,'' and ''feels''; delete every hit; after that, Replace the deleted information with an action or object.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,15 +41,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="rewrite-pass-core">
  <img src="/images/diagrams/en/rewrite-pass.svg" alt="Structure diagram for Rewrite: Delete the Explanation, Add the Action.">
- <figcaption>Read this Rewrite: Delete the Explanation, Add the Action diagram from start to finish: Search for 'because,' 'so,' and 'feels'; delete every hit; after that, Replace the deleted information with an action or object.</figcaption>
+ <figcaption>Rewrite: Delete the Explanation, Add the Action, shown as a working diagram: Search for 'because,' 'so,' and 'feels'; delete every hit; after that, Replace the deleted information with an action or object.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="story-rewrite-pass-deep-check">
  <img src="/images/diagrams/en/story-rewrite-pass-check-en.svg" width="1280" height="720" alt="Rewrite: Delete the Explanation, Add the Action three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>In a rewrite, delete the explanation and add a visible action; often they are the same fix.</strong></p>
 <p>For "Rewrite: Delete the Explanation, Add the Action", check three directions first</p>
 
@@ -75,9 +74,9 @@ Do not patch holes with explanation; more explanation means fewer actions
 
 ## Worked example
 
-Reproduce once with this page's object: Search for "because," "so," and "feels"; delete every hit.
+Make one pass using the same object the page works with: Search for "because," "so," and "feels"; delete every hit.
 
-Worked example: a 4 minute draft cut to 3 minutes removes 25% of runtime; a 90 pages script trimmed by 2 pages across 10 scenes saves 20 minutes.
+Numbers check: a 4 minute draft cut to 3 minutes removes 25% of runtime; a 90 pages script trimmed by 2 pages across 10 scenes saves 20 minutes.
 
 ## Reusable output
 

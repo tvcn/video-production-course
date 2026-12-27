@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-mg-infographic-check-en.svg" width="1280" height="720" alt="Infographic Animation: One Line, One Claim three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation brief
 <p><strong>One line carries one claim. More lines mean less memory.</strong></p>
 
 ## Draw the relationship before decoration

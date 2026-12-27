@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/shoot-slate-continuity-check-en.svg" width="1280" height="720" alt="Slate and Continuity: Make Every Take Traceable for the Edit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The set answer
 The slate gives a clip a unique name; continuity gives that name a verifiable state. The minimum chain is "scene → shoot day → shot → setup → take → file/card → match status → preferred action range → change destination."
 
 After every take, do more than write "OK": compare action before and after the cut, wardrobe and props, name what it can match, identify the best passage and state what changed. Write changes back to camera, art, wardrobe, makeup and editorial. A correct slate tomorrow cannot recover yesterday's unrecorded cup or cuff.

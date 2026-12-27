@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>dialogue gets its own track, with one each for effects and music; dialogue peaks under -3 dBFS, total loudness near the platform target of -14 LUFS, and any unintended silence over one second must be fixed.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3 minutes or 180 seconds, 3 tracks, 3 devices. Recalc: 180 seconds x 2 l
 
 ## Failure and fix
 
-The failures below are the ones that most often break Sound delivery check tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Sound delivery check tool; every row pairs a “Sound delivery check tool: 3 tracks and 3 metrics” symptom with its cause and a pass/fail check.
 - Symptom: Dialogue sibilance harsh; Cause: Highs too bright; Fix: Add light de-essing and relisten.
 - Symptom: Music loop clicks; Cause: Cut point has no fades; Fix: Add 10-millisecond fades at the loop.
 - Symptom: Left and right unbalanced; Cause: Effects panned hard left; Fix: Center effects and check image.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Sound delivery check tool;
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Sound delivery check tool: 3 tracks and 3 metrics" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Sound delivery check tool: 3 tracks and 3 metrics” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

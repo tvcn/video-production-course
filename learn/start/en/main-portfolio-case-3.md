@@ -19,7 +19,7 @@ stage: workflow
 format: guide
 diagram: /images/diagrams/en/cr-main-portfolio-case-3-en.svg
 diagram_alt: "Four-step check diagram for A three-project portfolio: four numbers for every project"
-diagram_caption: 'Read this A three-project portfolio: four numbers for every project diagram from start to finish: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen; after that, Write four numbers: runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables.'
+diagram_caption: 'How A three-project portfolio: four numbers for every project works, step by step: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen; after that, Write four numbers: runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="main-portfolio-case-3-core">
  <img src="/images/diagrams/en/cr-main-portfolio-case-3-en.svg" width="1280" height="720" alt="Four-step check diagram for A three-project portfolio: four numbers for every project">
- <figcaption>Read this A three-project portfolio: four numbers for every project diagram from start to finish: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen; after that, Write four numbers: runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables.</figcaption>
+ <figcaption>How A three-project portfolio: four numbers for every project works, step by step: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen; after that, Write four numbers: runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-main-portfolio-case-3-deep-check">
  <img src="/images/diagrams/en/main-main-portfolio-case-3-check-en.svg" width="1280" height="720" alt="A three-project portfolio: four numbers for every project three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to do first
 <p><strong>Three projects times four numbers: runtime, schedule, crew size and outcome, each stating which part you owned.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “A three-project portfolio: four numbers for every project”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three projects, four numbers each, one ownership note each. Recalc: 3 x 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "A three-project portfolio: four numbers for every project" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “A three-project portfolio: four numbers for every project” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

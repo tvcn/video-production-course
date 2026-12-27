@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-edit-rhythm/
 status: published
 diagram: /images/diagrams/en/deep-edit-rhythm.svg
 diagram_alt: 'Decision map for Edit rhythm: fine cut, parallel, music: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this Edit rhythm: fine cut, parallel, music diagram from start to finish: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.'
+diagram_caption: 'Edit rhythm: fine cut, parallel, music, shown as a working diagram: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -45,12 +45,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="edit-pacing-core">
  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Edit rhythm: fine cut, parallel, music and Pacing Is Not Speed; It Is When They Want the Next Line.">
- <figcaption>Read this Edit rhythm: fine cut, parallel, music diagram from start to finish: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.</figcaption>
+ <figcaption>Edit rhythm: fine cut, parallel, music, shown as a working diagram: List and fix 3 rough cuts per scene, then try 1 hard-cut version; after that, Give 2 lines 1 shared countdown and cross once only.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>remove at least 3 named rough cuts per scene so the joins stop biting; give 2 lines 1 shared countdown so a cross-cut carries pressure; leave 1 quiet beat before music enters and fewer viewers reach for their phones.</strong></p>
 <p>connect fine cut, parallel editing and music editing in one session, and deliver a sheet with 3 named rough edits per scene, a shared countdown and phone-check positions.</p>
 

@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The scene answer
 <p><strong>Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change.</strong></p>
 
 ## On location

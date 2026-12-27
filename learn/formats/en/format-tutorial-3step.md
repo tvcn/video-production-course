@@ -19,7 +19,7 @@ stage: format
 format: guide
 diagram: /images/diagrams/en/cr-format-tutorial-3step-en.svg
 diagram_alt: "Four-step check diagram for Three-step tutorial video: turning know-how into a viewer can follow and finish"
-diagram_caption: 'Read this Three-step tutorial video: turning know-how into a viewer can follow and finish diagram from start to finish: Show the result: the first shot shows the finished object and every material with quantity and size; after that, Isolate the hard part: demonstrate only the single most error-prone step with a close-up and one hand action.'
+diagram_caption: 'Three-step tutorial video: turning know-how into a viewer can follow and finish, shown as a working diagram: Show the result: the first shot shows the finished object and every material with quantity and size; after that, Isolate the hard part: demonstrate only the single most error-prone step with a close-up and one hand action.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="format-tutorial-3step-core">
  <img src="/images/diagrams/en/cr-format-tutorial-3step-en.svg" width="1280" height="720" alt="Four-step check diagram for Three-step tutorial video: turning know-how into a viewer can follow and finish">
- <figcaption>Read this Three-step tutorial video: turning know-how into a viewer can follow and finish diagram from start to finish: Show the result: the first shot shows the finished object and every material with quantity and size; after that, Isolate the hard part: demonstrate only the single most error-prone step with a close-up and one hand action.</figcaption>
+ <figcaption>Three-step tutorial video: turning know-how into a viewer can follow and finish, shown as a working diagram: Show the result: the first shot shows the finished object and every material with quantity and size; after that, Isolate the hard part: demonstrate only the single most error-prone step with a close-up and one hand action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-format-tutorial-3step-deep-check">
  <img src="/images/diagrams/en/formats-format-tutorial-3step-check-en.svg" width="1280" height="720" alt="Three-step tutorial video: turning know-how into a viewer ca three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format fix
 <p><strong>A tutorial must let a viewer finish the task: three steps cover result and materials, close-up of one hard part, and a replay of the result with one common error, all in 180 seconds.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Three-step tutorial video: turning know-how into a viewer can follow and finish”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 180 seconds total: 15 seconds of materials, 20 seconds of lead-in, 105 s
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Three-step tutorial video: turning know-how into a viewer can follow and finish" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Three-step tutorial video: turning know-how into a viewer can follow and finish” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

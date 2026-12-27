@@ -19,7 +19,7 @@ stage: edit
 format: checklist
 diagram: /images/diagrams/en/cr-tool-proxy-workflow-check-en.svg
 diagram_alt: "Four-step check diagram for Proxy workflow check tool: 5 items to keep media linked"
-diagram_caption: 'Read this Proxy workflow check tool: 5 items to keep media linked diagram from start to finish: After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate; after that, Check proxy filenames match originals, preserving original characters and reel names before the extension.'
+diagram_caption: 'Proxy workflow check tool: 5 items to keep media linked, shown as a working diagram: After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate; after that, Check proxy filenames match originals, preserving original characters and reel names before the extension.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="tool-proxy-workflow-check-core">
  <img src="/images/diagrams/en/cr-tool-proxy-workflow-check-en.svg" width="1280" height="720" alt="Four-step check diagram for Proxy workflow check tool: 5 items to keep media linked">
- <figcaption>Read this Proxy workflow check tool: 5 items to keep media linked diagram from start to finish: After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate; after that, Check proxy filenames match originals, preserving original characters and reel names before the extension.</figcaption>
+ <figcaption>Proxy workflow check tool: 5 items to keep media linked, shown as a working diagram: After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate; after that, Check proxy filenames match originals, preserving original characters and reel names before the extension.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The post fix
 <p><strong>proxies reduce resolution and bitrate only; filename, frame rate, timecode, color space and folder structure stay unchanged, and one relink test runs before real editing.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 100 GB of 4K originals, proxies at about one quarter, five checks. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Proxy workflow check tool: 5 items to keep media linked" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Proxy workflow check tool: 5 items to keep media linked” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The story fix
 <p><strong>split 5 days as 1/1/2/1; keep the scene at two pages and about 400 characters of dialogue, end on one observable change, and touch only one layer per day to avoid churn.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 days 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "5-day path to rewriting one scene" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “5-day path to rewriting one scene” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

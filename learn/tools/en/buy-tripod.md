@@ -45,9 +45,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A tripod's payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind. For Buying a Tripod, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## The working answer
+<p><strong>A tripod's payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind. For Buying a Tripod, confirm the real rig and conditions first, then tick every item in the check table; with “Buying a Tripod: Payload, Torsion, and Height”, one failed check outweighs a low price or a flashy specification.</strong></p>
 <p>use one reproducible check to turn Buying a Tripod: Payload, Torsion, and Height from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -87,8 +86,8 @@ Check the figures: carry 2 times the real load, hold a long-lens exposure for 2 
 - [ ] Long lens 2-sec exposure
 - [ ] 30-sec time-lapse drift
 - [ ] Check locks and feet
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] For “Buying a Tripod: Payload, Torsion, and Height”, total cost checked: cards, batteries, adapters, stands, software and repair.
+- [ ] Run the “Buying a Tripod: Payload, Torsion, and Height” test on your own camera and footage; a spec sheet alone is not enough.
 
 <figure data-media-id="tools-buy-tripod-deep-check">
  <img src="/images/diagrams/en/tools-buy-tripod-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

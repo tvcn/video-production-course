@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>split 60 seconds into four 15-second sections, each explaining one action; fix the stack at eight layers background, character, prop, arrow, subtitle, title, number and mask, with subtitles editable on their own.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60 seconds, 4 sections, 24fps, 8 layers max. Recalc: 4 sections x 15 sec
 
 ## Failure and fix
 
-The failures below are the ones that most often break Case breakdown; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Case breakdown; each entry for “Case breakdown: 8-layer structure of a 60-second 2D explainer animation” names the cause and the check that proves the fix.
 - Symptom: Arrow points at the wrong prop; Cause: Keyframes are off by 3 frames; Fix: Shift the arrow in-point 3 frames later and recheck.
 - Symptom: Subtitle covers a hand; Cause: Placed outside the lower safe area; Fix: Move it up 40 pixels and check on phone width.
 - Symptom: Export exceeds 80 MB; Cause: Bitrate set to 16 Mbps; Fix: Re-export at 8 Mbps and check text sharpness.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Case breakdown; each one n
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 8-layer structure of a 60-second 2D explainer animation" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Case breakdown: 8-layer structure of a 60-second 2D explainer animation” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

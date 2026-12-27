@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>judge an AI video tool by controllability — can it lock character, camera and duration. A demo shows success, not character drift or re-roll cost. Only when you can reproduce the same character across three shots, specify size/angle/motion, and get a usable length does the tool belong in delivery. Save the failure cases too; they define the tool's boundary.</strong></p>
 <p>with one prompt and one fixed set of parameters, generate three consecutive shots and check separately whether the character holds, the camera obeys and the duration is usable — pay only if all three pass.</p>
 

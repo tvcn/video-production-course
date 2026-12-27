@@ -43,8 +43,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>An eight-beat breakdown of a sixty-second talking head: claim, reason, example one, example two, counter, proof, application, question.</strong></p>
 
 ## Fix Three Variables First

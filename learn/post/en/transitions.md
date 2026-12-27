@@ -45,8 +45,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-transitions-check-en.svg" width="1280" height="720" alt="Transitions: Mark Time, Do Not Hide It three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 A transition explains a change in time, place or character relationship; it is not decoration for an edit point. Build every candidate as a hard cut first. Add a treatment only when the hard cut creates a clear misunderstanding: use a dissolve for elapsed time, a sound bridge when a new space must be heard early, and a fade when a whole section begins or ends. If picture lacks spatial information, repair picture instead of hiding the missing coverage with an effect.
 
 ## When to use it

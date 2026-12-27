@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-interview-light/
 status: published
 diagram: /images/diagrams/en/deep-interview-light.svg
 diagram_alt: 'Check direction, ratio, fill and background. If the face and background are equally bright and there is no catchlight, the subject becomes a passport photo.'
-diagram_caption: 'Read this Interview Lighting: Window, Single Lamp, Mixed Light diagram from start to finish: Set the key at 30-45 degrees side-front and turn the subject slightly toward the light; after that, Shoot 10 seconds with window light only and measure face against background.'
+diagram_caption: 'Diagram at a glance — Interview Lighting: Window, Single Lamp, Mixed Light: Set the key at 30-45 degrees side-front and turn the subject slightly toward the light; after that, Shoot 10 seconds with window light only and measure face against background.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-interview-light-core">
  <img src="/images/diagrams/en/deep-interview-light.svg" alt="Check direction, ratio, fill and background. If the face and background are equally bright and there is no catchlight, the subject becomes a passport photo.">
- <figcaption>Read this Interview Lighting: Window, Single Lamp, Mixed Light diagram from start to finish: Set the key at 30-45 degrees side-front and turn the subject slightly toward the light; after that, Shoot 10 seconds with window light only and measure face against background.</figcaption>
+ <figcaption>Diagram at a glance — Interview Lighting: Window, Single Lamp, Mixed Light: Set the key at 30-45 degrees side-front and turn the subject slightly toward the light; after that, Shoot 10 seconds with window light only and measure face against background.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="exposure-core">
@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Interview lighting is not about brightening a face. It makes the subject willing to talk and gives the edit reactions; set direction first, then ratio, then add lamps.</strong></p>
 
 ## On location

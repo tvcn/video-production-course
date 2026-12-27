@@ -17,7 +17,7 @@ canonical_path: /en/article/modeling/
 status: published
 diagram: /images/diagrams/en/modeling.svg
 diagram_alt: 'Structure diagram for Modeling: Silhouette Before Polygons.'
-diagram_caption: 'Read this Modeling: Silhouette Before Polygons diagram from start to finish: Render the model black and check the silhouette; after that, Subdivide only after the outline identifies the character.'
+diagram_caption: 'How Modeling: Silhouette Before Polygons works, step by step: Render the model black and check the silhouette; after that, Subdivide only after the outline identifies the character.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,15 +40,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="modeling-core">
  <img src="/images/diagrams/en/modeling.svg" alt="Structure diagram for Modeling: Silhouette Before Polygons.">
- <figcaption>Read this Modeling: Silhouette Before Polygons diagram from start to finish: Render the model black and check the silhouette; after that, Subdivide only after the outline identifies the character.</figcaption>
+ <figcaption>How Modeling: Silhouette Before Polygons works, step by step: Render the model black and check the silhouette; after that, Subdivide only after the outline identifies the character.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-modeling-deep-check">
  <img src="/images/diagrams/en/animation-modeling-check-en.svg" width="1280" height="720" alt="Modeling: Silhouette Before Polygons three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Read the silhouette before polygon count. A wrong outline stays wrong at any density.</strong></p>
 
 ## Modeling protects silhouette and thickness

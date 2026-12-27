@@ -45,8 +45,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-vfx-composite-check-en.svg" width="1280" height="720" alt="The Compositing Acceptance Card: Light Before Edges three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 Do not touch the edge as soon as the foreground is in place. Accept the shot in this order: exposure and colour transforms, key direction, hardness, contact shadow, then moving edges. The failed step tells you which layer to repair. A foreground one stop brighter needs a light or grade decision, not a matte decision; missing contact under a shoe is a spatial problem, not a matte problem.
 
 Cut a short test containing a turn, an occlusion and a moving highlight. Watch it at the delivery frame rate and the scale at which it will be viewed. Only then build the full shot, so one mistake is not copied across every frame.

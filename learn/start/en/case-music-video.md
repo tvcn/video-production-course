@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Where to start
 <p><strong>lock the task and constraints, record the failures in the timeline, then decide whether to reuse the method with observable criteria.</strong></p>
 <p>turn this anonymized composite review into a checklist for your own project.</p>
 
@@ -63,7 +62,7 @@ Set-up: a TVCN anonymized composite teaching review, not a client case or a meas
 
 Check the figures: this MV ran in 5 passes with 3 variables locked, compared at 11:00 and 13:00 on the timeline; reuse footage only when a third person restates the task and 1 failure traces to 1 variable.
 
-Worked example: a 3 minutes music video at 24 fps is 4320 frames; with 4 setups across 12 hours, each setup gets 3 hours.
+A quick timing check: a 3 minutes music video at 24 fps is 4320 frames; with 4 setups across 12 hours, each setup gets 3 hours.
 
 ## Reusable output
 

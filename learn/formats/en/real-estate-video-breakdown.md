@@ -57,8 +57,7 @@ Follow these six stages to take "Real Estate & Space Breakdown: Six Beats in Pra
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://learn.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://learn.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-## Start with the answer
-
+## The format answer
 <p><strong>Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.</strong></p>
 
 ## Sample note: not a real client

@@ -17,7 +17,7 @@ canonical_path: /en/article/zoom-lens/
 status: published
 diagram: /images/diagrams/en/zoom-lens.svg
 diagram_alt: 'Structure diagram for Zoom Lens: Convenience Has a Cost.'
-diagram_caption: 'Read this Zoom Lens: Convenience Has a Cost diagram from start to finish: Take the camera to a shop or location and shoot a backlit window wide open, with the frame edge running through the window; after that, Shoot straight lines on a railing or door frame; look for bowing at the image edges (distortion).'
+diagram_caption: 'Zoom Lens: Convenience Has a Cost, shown as a working diagram: Take the camera to a shop or location and shoot a backlit window wide open, with the frame edge running through the window; after that, Shoot straight lines on a railing or door frame; look for bowing at the image edges (distortion).'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,7 +36,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="zoom-lens-core">
  <img src="/images/diagrams/en/zoom-lens.svg" alt="Structure diagram for Zoom Lens: Convenience Has a Cost.">
- <figcaption>Read this Zoom Lens: Convenience Has a Cost diagram from start to finish: Take the camera to a shop or location and shoot a backlit window wide open, with the frame edge running through the window; after that, Shoot straight lines on a railing or door frame; look for bowing at the image edges (distortion).</figcaption>
+ <figcaption>Zoom Lens: Convenience Has a Cost, shown as a working diagram: Take the camera to a shop or location and shoot a backlit window wide open, with the frame edge running through the window; after that, Shoot straight lines on a railing or door frame; look for bowing at the image edges (distortion).</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="lens-distance-core">
@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>whether a zoom is worth it depends on what you lack today. When speed of framing and not missing the shot matter, the zoom's convenience offsets its cost. When shallow depth, low-light image quality or minimum weight matter, a prime is better. Do not judge by center sharpness — edges and backlight expose a zoom fastest, and focus breathing is more damaging in video than in stills.</strong></p>
 <p>take the camera and the zoom you are comparing, shoot a backlit window and a railing wide open, check edges, distortion, breathing and weight one by one, then name the exact step the zoom saves.</p>
 
@@ -100,6 +99,6 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 > Intent split: this page covers the practical details of "Zoom Lens: Convenience Has a Cost"; start with <a href="https://learn.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Zoom Lens: Convenience Has a Cost" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Zoom Lens: Convenience Has a Cost” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

@@ -19,7 +19,7 @@ stage: animate
 format: animation
 diagram: /images/diagrams/en/cr-animation-lip-sync-vowels-en.svg
 diagram_alt: "Four-step check diagram for Lip sync: how eight mouth shapes cover 90% of dialogue"
-diagram_caption: 'Read this Lip sync: how eight mouth shapes cover 90% of dialogue diagram from start to finish: Break into phonemes: mark ten seconds of dialogue by vowel and consonant, group into eight shapes and mark pauses and stress; after that, Draw eight base shapes: each changes only three mouth parts, opening size, lip roundness and visible teeth.'
+diagram_caption: 'One-page diagram: Lip sync: how eight mouth shapes cover 90% of dialogue — Break into phonemes: mark ten seconds of dialogue by vowel and consonant, group into eight shapes and mark pauses and stress; after that, Draw eight base shapes: each changes only three mouth parts, opening size, lip roundness and visible teeth.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="animation-lip-sync-vowels-core">
  <img src="/images/diagrams/en/cr-animation-lip-sync-vowels-en.svg" width="1280" height="720" alt="Four-step check diagram for Lip sync: how eight mouth shapes cover 90% of dialogue">
- <figcaption>Read this Lip sync: how eight mouth shapes cover 90% of dialogue diagram from start to finish: Break into phonemes: mark ten seconds of dialogue by vowel and consonant, group into eight shapes and mark pauses and stress; after that, Draw eight base shapes: each changes only three mouth parts, opening size, lip roundness and visible teeth.</figcaption>
+ <figcaption>One-page diagram: Lip sync: how eight mouth shapes cover 90% of dialogue — Break into phonemes: mark ten seconds of dialogue by vowel and consonant, group into eight shapes and mark pauses and stress; after that, Draw eight base shapes: each changes only three mouth parts, opening size, lip roundness and visible teeth.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-animation-lip-sync-vowels-deep-check">
  <img src="/images/diagrams/en/animation-animation-lip-sync-vowels-check-en.svg" width="1280" height="720" alt="Lip sync: how eight mouth shapes cover 90% of dialogue three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Eight mouth shapes, A, E, I, O, U, M, F and closed, group phonemes into eight classes and lead the sound by two to three frames.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Lip sync: how eight mouth shapes cover 90% of dialogue” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: ten seconds of dialogue, about 50 phonemes, eight shapes. Recalc: 50 / 1
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Lip sync: how eight mouth shapes cover 90% of dialogue" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Lip sync: how eight mouth shapes cover 90% of dialogue” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

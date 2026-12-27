@@ -90,7 +90,7 @@ Set-up: six training labs and nine students at a vocational college, budget 2200
 
 <figure data-media-id="main-case-campus-recruit-deep-check">
  <img src="/images/diagrams/en/case-campus-recruit-check.svg" width="1280" height="720" alt="Vocational College Admissions Film Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with authentic student operation and equipment detail, and step 3 reaches share of authentic classroom footage at at least 70 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with authentic student operation and equipment detail, and step 3 reaches share of authentic classroom footage at at least 70 percent; compare “Vocational College Admissions Film Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-campus-recruit-core">

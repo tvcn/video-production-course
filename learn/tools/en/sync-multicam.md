@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-sync-multicam-check-en.svg" width="1280" height="720" alt="Multicam Sync: Timecode and Clap three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Sync timecode first, clap as backup; with both, the edit can cut confidently.</strong></p>
 
 ## Give multicam one shared event

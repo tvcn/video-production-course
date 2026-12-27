@@ -90,7 +90,7 @@ Set-up: a public policy document for small businesses, budget 9000 CNY, 2 schedu
 
 <figure data-media-id="formats-case-news-explainer-90s-deep-check">
  <img src="/images/diagrams/en/case-news-explainer-90s-check.svg" width="1280" height="720" alt="90-Second Policy Explainer Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with key numbers, eligibility and application order, and step 3 reaches figures checked against source text at 100 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with key numbers, eligibility and application order, and step 3 reaches figures checked against source text at 100 percent; for “90-Second Policy Explainer Review”, treat any mismatch at those checkpoints as a stop-and-redo signal.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="formats-case-news-explainer-90s-core">

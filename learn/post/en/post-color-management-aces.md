@@ -19,7 +19,7 @@ stage: post
 format: guide
 diagram: /images/diagrams/en/cr-post-color-management-aces-en.svg
 diagram_alt: "Four-step check diagram for Multicam colour management: bringing three cameras into one timeline"
-diagram_caption: 'Read this Multicam colour management: bringing three cameras into one timeline diagram from start to finish: Identify inputs: log each camera''s colour mode, gamut, gamma and frame rate; after that, Build one timeline: choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot.'
+diagram_caption: 'Multicam colour management: bringing three cameras into one timeline, shown as a working diagram: Identify inputs: log each camera''s colour mode, gamut, gamma and frame rate; after that, Build one timeline: choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="post-color-management-aces-core">
  <img src="/images/diagrams/en/cr-post-color-management-aces-en.svg" width="1280" height="720" alt="Four-step check diagram for Multicam colour management: bringing three cameras into one timeline">
- <figcaption>Read this Multicam colour management: bringing three cameras into one timeline diagram from start to finish: Identify inputs: log each camera's colour mode, gamut, gamma and frame rate; after that, Build one timeline: choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot.</figcaption>
+ <figcaption>Multicam colour management: bringing three cameras into one timeline, shown as a working diagram: Identify inputs: log each camera's colour mode, gamut, gamma and frame rate; after that, Build one timeline: choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-post-color-management-aces-deep-check">
  <img src="/images/diagrams/en/post-post-color-management-aces-check-en.svg" width="1280" height="720" alt="Multicam colour management: bringing three cameras into one three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Four steps unify multicam colour: identify each input colour space, map all into one timeline space, align white balance and exposure with a chart and fine-tune skin clip by clip.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Multicam colour management: bringing three cameras into one timeline” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three cameras, one colour chart, five seconds per camera. Recalc: 3 x 5 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Multicam colour management: bringing three cameras into one timeline" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Multicam colour management: bringing three cameras into one timeline” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

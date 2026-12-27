@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>keep each beat under 70 characters and all six under about 420; every beat needs one action and one response, and the last beat must let a reader state what changed.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one two-page scene, six beats, under 70 characters each. Recalc: 6 x 70 
 
 ## Failure and fix
 
-The failures below are the ones that most often break Scene beat breakdown sheet; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Scene beat breakdown sheet; each failure names what went wrong in “Scene beat breakdown sheet: 6 beats and a change check” and how to prove it is fixed.
 - Symptom: Beat order jumps; Cause: Beat 3 jumps to the result; Fix: Add one transition action and renumber.
 - Symptom: Motivation is vague; Cause: No one's want is written; Fix: Add one line of lead goal to the header.
 - Symptom: Ending change is abstract; Cause: It says the character understands; Fix: Replace with a visible action such as handing over a key.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Scene beat breakdown sheet
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Scene beat breakdown sheet: 6 beats and a change check" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Scene beat breakdown sheet: 6 beats and a change check” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-live-encoding-check-en.svg" width="1280" height="720" alt="Live Encoding: Bitrate, Uplink, Backup three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>Calculate uplink before bitrate, and always keep a local recording as backup.</strong></p>
 
 ## Live starts with staying up, then looking good

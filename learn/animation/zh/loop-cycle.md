@@ -16,7 +16,7 @@ canonical_path: /article/loop-cycle/
 status: published
 diagram: /images/diagrams/zh/loop-cycle.svg
 diagram_alt: 循环动作：首尾怎么接的结构示意图。
-diagram_caption: 看“首尾各画同一帧”和“中间 8 到 12 帧”两处，核对本页“循环动作首尾帧必须对得上，否则每转一圈就抖一下”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“首尾各画同一帧”和“中间 8 到 12 帧”两处；检查“循环动作：首尾怎么接”时以这两处为必查项，结论写清通过还是回到对应步骤。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="loop-cycle-core">
   <img src="/images/diagrams/zh/loop-cycle.svg" alt="循环动作：首尾怎么接的结构示意图。">
-  <figcaption>看“首尾各画同一帧”和“中间 8 到 12 帧”两处，核对本页“循环动作首尾帧必须对得上，否则每转一圈就抖一下”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“首尾各画同一帧”和“中间 8 到 12 帧”两处；检查“循环动作：首尾怎么接”时以这两处为必查项，结论写清通过还是回到对应步骤。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-loop-cycle-deep-check">

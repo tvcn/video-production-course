@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-comedy-writing-check-en.svg" width="1280" height="720" alt="Comedy: Build the Expectation, Then Break It three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Comedy lets the audience predict the next beat, then removes one crucial condition.</strong></p>
 <p>For "Comedy: Build the Expectation, Then Break It", check three directions first</p>
 
@@ -75,9 +74,9 @@ Do not explain the joke; when the character laughs, the audience stops
 
 ## Worked example
 
-Reproduce once with this page's object: Write the three steps the audience expects.
+Before scaling, run the page's own subject once: Write the three steps the audience expects.
 
-Worked example: a 30 second comedy bit needs 2 setups and 3 beats; test it at 15 seconds before adding a second joke.
+Sample calculation: a 30 second comedy bit needs 2 setups and 3 beats; test it at 15 seconds before adding a second joke.
 
 ## Reusable output
 

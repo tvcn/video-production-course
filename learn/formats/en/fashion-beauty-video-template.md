@@ -47,7 +47,7 @@ content_type: practical-guide
 
 ## Failure and fix
 
-The failures below cover the most common ways Fashion & Beauty Template goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Fashion & Beauty Template goes wrong; each row explains a “Fashion & Beauty Template: One Sheet to Shoot” symptom, its cause, and how to verify the fix.
 
 | Symptom | Real cause | Fix |
 |---|---|---|

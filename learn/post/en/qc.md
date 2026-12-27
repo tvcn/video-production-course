@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-qc-check-en.svg" width="1280" height="720" alt="QC: Black Frames, Frozen Frames, Dead Audio three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>QC follows a list: black frames, freezes, audio drops, subtitle overflow, channel swaps.</strong></p>
 
 ## Pass order

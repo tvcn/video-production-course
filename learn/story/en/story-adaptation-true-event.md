@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-adaptation-true-event-check-en.svg" width="1280" height="720" alt="Adapting a true event: cutting a 3,000-word report into one three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The story fix
 <p><strong>Three adaptation rules: focus on one moment, keep two real people and label invented material; the scene shows a decision instead of reciting the report.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Adapting a true event: cutting a 3,000-word report into one scene”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: a 3,000-word report into one 120-second scene with two people and one de
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Adapting a true event: cutting a 3,000-word report into one scene" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Adapting a true event: cutting a 3,000-word report into one scene” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

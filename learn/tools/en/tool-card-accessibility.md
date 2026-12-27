@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-tool-card-accessibility-check-en.svg" width="1280" height="720" alt="Accessibility Check Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>pass captions, contrast and flashing checks first; add audio description and item-by-item ticks for the platform; bring in real-user testing only for high-risk or external delivery and record every failure.</strong></p>
 <p>in one 20-minute check, turn Accessibility Check Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -96,6 +95,6 @@ content_type: practical-guide
 <aside class="regional-note"><p><strong>For US, UK and EU readers</strong></p><p>Mainland-China examples remain on this page about Accessibility Check Kit because they are part of the method; adapt them to the market you work in. Read platform names as reference points, not the only options: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are given as-is without conversion. Before signing or invoicing anything connected with Accessibility Check Kit, check local contract, tax, insurance and consent rules with advisers in that jurisdiction.</p></aside>
 
 <!-- SOURCES_START -->
-Experience note: "Accessibility Check Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Accessibility Check Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

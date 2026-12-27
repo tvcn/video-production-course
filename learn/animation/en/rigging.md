@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The motion fix
 <p><strong>Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</strong></p>
 
 ## The joint turns, the weights do not tear

@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“标题没信息”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>只有抽象名词</td><td>“成长”“选择”“告别”没有对象，观众不知道会发生什么</td><td>把名词换成一个人和一个动作</td></tr><tr><td>没有冲突</td><td>标题说完结论，正文没有悬念</td><td>补一个具体的障碍或代价</td></tr><tr><td>关键词堆砌</td><td>标题像搜索框，读者读完不知道片子讲谁</td><td>删掉两个关键词，留下一个具体动作</td></tr></tbody></table></div>
+<p>针对“标题没信息”，先按三个方向排查；“标题没信息”的复测方法是单变量：改一处、录 30 秒、对比，确认变化跟着哪一步走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>只有抽象名词</td><td>“成长”“选择”“告别”没有对象，观众不知道会发生什么</td><td>把名词换成一个人和一个动作</td></tr><tr><td>没有冲突</td><td>标题说完结论，正文没有悬念</td><td>补一个具体的障碍或代价</td></tr><tr><td>关键词堆砌</td><td>标题像搜索框，读者读完不知道片子讲谁</td><td>删掉两个关键词，留下一个具体动作</td></tr></tbody></table></div>
 
 ## 修法
 

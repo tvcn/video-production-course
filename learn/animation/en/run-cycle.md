@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-run-cycle-check-en.svg" width="1280" height="720" alt="Run Cycle: Feet and Center of Gravity three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The motion fix
 <p><strong>Set the center of gravity and footfall order before arms; wrong feet make the whole body float.</strong></p>
 
 ## Run cycles start at the contact frame

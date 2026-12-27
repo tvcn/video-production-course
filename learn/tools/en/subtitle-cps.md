@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-subtitle-cps-check-en.svg" width="1280" height="720" alt="Subtitle CPS: A Project Workline Is Not a Platform Rule three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 The task is to calculate density, then pass two separate checks: project readability and delivery compliance. The default teaching subtitle has 24 counted characters including punctuation over 2 seconds, so **CPS = 24 ÷ 2 = 12**. If the project workline is assumed to be 12 CPS, this cue sits exactly on the line. The calculator places it in its generic 9–15 "appropriate" band, which does not prove acceptance by any platform.
 
 Check regional or platform specifications from the recipient's current written requirements, including region, language, counting method, time base and version. A project workline may be stricter than a specification but cannot replace it; staying below a stated maximum also does not guarantee that viewers can read the cue.

@@ -51,8 +51,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-animation-lip-sync-check-en.svg" width="1280" height="720" alt="Lip Sync: Close on Consonants, Open on Vowels three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to animate in this pass
 The task is to turn one locked voice track into a performant, reviewable mouth-timing chart while eyes, head and body follow the language rather than acting as a per-letter metronome. Confirm the audio version and language, then map the voice into closed, open, round and wide mouth groups. Align closed consonants such as m, b and p with closure and release first, connect vowels next, and add late expression last.
 
 Closure timing, stress and reaction usually tell the audience that the character is speaking more clearly than lip detail. Do not cut a new shape for every letter or treat four mouth groups as a universal language standard. The final record must include audio version, transcript, closure frames, mouth changes and expression offsets.

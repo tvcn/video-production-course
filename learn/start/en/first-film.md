@@ -21,7 +21,7 @@ authors: ["TVCN Editorial"]
 reviewers: [editor]
 diagram: /images/diagrams/en/first-film.svg
 diagram_alt: "Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices"
-diagram_caption: 'Read this Your First Film in 7 Days diagram from start to finish: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.'
+diagram_caption: 'Your First Film in 7 Days, shown as a working diagram: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: experience
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="first-film-core">
  <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices">
- <figcaption>Read this Your First Film in 7 Days diagram from start to finish: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.</figcaption>
+ <figcaption>Your First Film in 7 Days, shown as a working diagram: **Day 1: Lock the story. ** Write ten lines in the form who + wants what + blocked by what, each with a visible action; after that, **Day 2: Make eight panels. ** Draw eight panels and enter framing, action, essential dialogue and seconds for each.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you begin
 The task is to deliver one 60–90 second, 1080p film in seven days, not to collect the most footage. Lock one story on day 1, fill eight panels on day 2, shoot only that sheet on days 3–5, rough-cut on day 6, and handle subtitles, export and review on day 7. When a gate fails, return to its step; do not hide a gap with narration, music or new equipment.
 
 ## Before you start

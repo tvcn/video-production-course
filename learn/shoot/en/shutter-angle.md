@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>Shutter angle controls motion blur. 180 degrees is a default, not a rule.</strong></p>
 
 ## 180 degrees is a start, not a law

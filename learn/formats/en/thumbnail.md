@@ -22,7 +22,7 @@ authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/thumbnail.svg
 diagram_alt: "Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications."
-diagram_caption: 'Read this Does the Cover Still Read at 200 Pixels? diagram from start to finish: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.'
+diagram_caption: 'Does the Cover Still Read at 200 Pixels?, shown as a working diagram: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -42,7 +42,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="thumbnail-core">
  <img src="/images/diagrams/en/thumbnail.svg" width="1280" height="720" alt="Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications.">
- <figcaption>Read this Does the Cover Still Read at 200 Pixels? diagram from start to finish: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.</figcaption>
+ <figcaption>Does the Cover Still Read at 200 Pixels?, shown as a working diagram: Write subject and promise. State who or what is doing what and what the film will show; after that, Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-thumbnail-weak-core">

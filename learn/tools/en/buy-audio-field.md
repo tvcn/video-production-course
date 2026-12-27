@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A field recorder is not about track count. It is about whether one lost channel has a backup, a wrong gain can be saved, and post can sync to timecode. For Field Recorder, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>A field recorder is not about track count. It is about whether one lost channel has a backup, a wrong gain can be saved, and post can sync to timecode. For Field Recorder, confirm the real rig and conditions first, then tick every item in the check table; when a “Field Recorder: Channels, 32-bit Float, and Timecode” check fails, price and one standout spec are not reasons to buy.</strong></p>
 <p>use one reproducible check to turn Field Recorder: Channels, 32-bit Float, and Timecode from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -86,8 +85,8 @@ Check the figures: camera and recorder hold timecode for 30 seconds with 0 drift
 - [ ] Pull a card mid-record
 - [ ] 30-second timecode test
 - [ ] Price batteries and cards
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Total “Field Recorder: Channels, 32-bit Float, and Timecode” spend checked beyond the sticker price: cards, batteries, adapters, stands, software, repair.
+- [ ] For “Field Recorder: Channels, 32-bit Float, and Timecode”, the check used real camera files and footage rather than a spec sheet.
 
 <figure data-media-id="tools-buy-audio-field-deep-check">
  <img src="/images/diagrams/en/tools-buy-audio-field-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

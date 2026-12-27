@@ -51,8 +51,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The timeline answer
 A sound bridge should keep viewers oriented in place, emotion or information as picture changes. It should not decorate every transition. First decide whether the hard picture cut works; where it fails, choose one bridge: next-scene sound enters before the cut for a J-cut, or previous-scene sound continues across it for an L-cut. Information and syllables determine length. Twelve to twenty-four frames is a starting test, not a standard.
 
 Both cut points below come from one fictional forty-second dialogue scene at 24 fps. The example demonstrates audio placement and overlap checks; it is not client material or a measured result.

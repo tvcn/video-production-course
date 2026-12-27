@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-stop-motion-set-check-en.svg" width="1280" height="720" alt="Stop-Motion Set: Scale and Perspective three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light.</strong></p>
 <p>More set is not better.</p>
 

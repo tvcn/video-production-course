@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>cut about 40 characters per pass, removing repeated information first, explanatory lines second and splitting long sentences third; 120 characters go and 280 remain.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 400-character draft, 3 passes, about 40 characters cut each. Recalc: 400
 
 ## Failure and fix
 
-The failures below are the ones that most often break Dialogue polish log; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Dialogue polish log; each entry for “Dialogue polish log: 3 passes from 400 to 280 characters” names the cause and the check that proves the fix.
 - Symptom: Key information cut; Cause: A prop clue was treated as filler; Fix: Restore the line and cut another explanation.
 - Symptom: Lines feel choppy; Cause: Sentences shrink to 4 characters; Fix: Merge adjacent lines and keep one pause.
 - Symptom: Voices sound identical; Cause: Speech habits were cut away; Fix: Give one character one repeated verbal habit.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Dialogue polish log; each 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Dialogue polish log: 3 passes from 400 to 280 characters" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Dialogue polish log: 3 passes from 400 to 280 characters” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

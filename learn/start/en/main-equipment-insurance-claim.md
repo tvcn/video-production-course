@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-equipment-insurance-claim-check-en.svg" width="1280" height="720" alt="Gear damage claims: five photos to take on set before wrappi three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to do first
 <p><strong>Five claim photos cover damage wide and close, serial number, scene, time proof and accessories, kept unedited and reported within 24 hours.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Gear damage claims: five photos to take on set before wrapping”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one damaged camera, five photos, 24-hour reporting, two witnesses. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Gear damage claims: five photos to take on set before wrapping" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Gear damage claims: five photos to take on set before wrapping” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

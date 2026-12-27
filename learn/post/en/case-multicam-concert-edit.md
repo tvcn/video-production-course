@@ -90,7 +90,7 @@ Set-up: post-production for four camera angles and console stems of a concert, b
 
 <figure data-media-id="post-case-multicam-concert-edit-deep-check">
  <img src="/images/diagrams/en/case-multicam-concert-edit-check.svg" width="1280" height="720" alt="Multicamera Concert Sync and Mixing Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with multicamera sync and loudness compliance, and step 3 reaches multicamera drift and integrated loudness at drift within 1 frame and -16 LUFS; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with multicamera sync and loudness compliance, and step 3 reaches multicamera drift and integrated loudness at drift within 1 frame and -16 LUFS; compare “Multicamera Concert Sync and Mixing Review” against those checkpoints and redo any step that does not match.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="post-case-multicam-concert-edit-core">

@@ -17,7 +17,7 @@ canonical_path: /en/article/method-dark-footage/
 status: published
 diagram: /images/diagrams/en/method-dark-footage.svg
 diagram_alt: Structure diagram for The Shadows Are Dirty.
-diagram_caption: 'Read this The Shadows Are Dirty diagram from start to finish: Set ISO to its native base; accept a slightly darker image; after that, Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on.'
+diagram_caption: 'Visual walkthrough of The Shadows Are Dirty: Set ISO to its native base; accept a slightly darker image; after that, Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,15 +38,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="method-dark-footage-core">
  <img src="/images/diagrams/en/method-dark-footage.svg" alt="Structure diagram for The Shadows Are Dirty.">
- <figcaption>Read this The Shadows Are Dirty diagram from start to finish: Set ISO to its native base; accept a slightly darker image; after that, Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on.</figcaption>
+ <figcaption>Visual walkthrough of The Shadows Are Dirty: Set ISO to its native base; accept a slightly darker image; after that, Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-method-dark-footage-deep-check">
  <img src="/images/diagrams/en/main-method-dark-footage-check-en.svg" width="1280" height="720" alt="The Shadows Are Dirty three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Lower ISO, add ambient light, and do not lift shadows hard; lifted black is noise.</strong></p>
 <p>For "The Shadows Are Dirty", check three directions first.</p>
 
@@ -80,7 +79,7 @@ Do not use "cinematic" as an excuse for underexposure; crushed shadows do not co
 
 ## Worked example
 
-Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector
+Do a single test run on this page's example subject: Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector
 
 Check the figures: drop ISO to native, shoot 30 seconds across 3 stops to compare noise; accept 1 stop darker rather than raising ISO into colour noise, and pick 1 usable take before the real shoot.
 

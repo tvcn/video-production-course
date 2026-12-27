@@ -19,7 +19,7 @@ stage: animation
 format: case-study
 diagram: /images/diagrams/en/cr-case-3d-arch-walkthrough-en.svg
 diagram_alt: "Four-step check diagram for Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough"
-diagram_caption: 'Read this Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough diagram from start to finish: Split the 45-second path into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; mark three key camera positions on the plan; after that, Attach the camera to a path curve, lock speed at 2 meters per second and check the turn radius clears walls.'
+diagram_caption: 'Visual walkthrough of Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough: Split the 45-second path into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; mark three key camera positions on the plan; after that, Attach the camera to a path curve, lock speed at 2 meters per second and check the turn radius clears walls.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="case-3d-arch-walkthrough-core">
  <img src="/images/diagrams/en/cr-case-3d-arch-walkthrough-en.svg" width="1280" height="720" alt="Four-step check diagram for Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough">
- <figcaption>Read this Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough diagram from start to finish: Split the 45-second path into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; mark three key camera positions on the plan; after that, Attach the camera to a path curve, lock speed at 2 meters per second and check the turn radius clears walls.</figcaption>
+ <figcaption>Visual walkthrough of Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough: Split the 45-second path into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; mark three key camera positions on the plan; after that, Attach the camera to a path curve, lock speed at 2 meters per second and check the turn radius clears walls.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The motion fix
 <p><strong>split 45 seconds into 10 seconds at the entrance, 20 in the atrium and 15 on the roof; lock the camera at 2 meters per second, keep three materials, and render 128 samples per frame for a 24fps export.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 45 seconds, 24fps, 3 path segments, 3 materials. Recalc: 45 seconds x 24
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; the “Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough” failure table ties every symptom to a cause and a check.
 - Symptom: Floor reflection looks like a mirror; Cause: Roughness was left at 0; Fix: Set roughness to 0.25 and re-render the segment.
 - Symptom: Roof segment is overexposed; Cause: Sun strength still at the interior value; Fix: Drop sun strength 2 stops and check the histogram.
 - Symptom: Camera jitters at the path end; Cause: No ease-out on the curve endpoint; Fix: Add ease-out to the last 24 frames and re-render.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../case-2d-explainer-60s/">Case breakdown: 8-layer structure of a 60-second 2D explainer animation</a> · <a href="../case-loop-game-asset/">Case breakdown: delivering an 8-frame looping game prop at 24fps</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

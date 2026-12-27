@@ -48,8 +48,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-color-check-en.svg" width="1280" height="720" alt="Color: Match First, Style Second three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 The color task is to make shots in one scene continuous under controlled viewing conditions, then let style serve the story rather than giving every shot its own settings. The order is to verify input, display and delivery spaces; separate cast from luminance; match exposure, white balance, contrast and skin; then apply one shared look node. If a stage fails, do not hide it with a stronger LUT.
 
 The gray-card regions and character below are fictional teaching examples. The numbers demonstrate how to reason about cast versus luminance. They are not measurements or claims about a camera, display or software output.

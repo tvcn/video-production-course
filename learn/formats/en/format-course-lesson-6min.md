@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-format-course-lesson-6min-check-en.svg" width="1280" height="720" alt="Course lessons: a four-part structure for six-minute lessons three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The format answer
 <p><strong>Six minutes, 360 seconds, split into 30 for the problem, 90 for concept, 180 for demonstration and 60 for practice and recap, each part holding one idea.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Course lessons: a four-part structure for six-minute lessons” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 360 seconds equals 30 + 90 + 180 + 60. Recalc: demonstration steps 180 /
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Course lessons: a four-part structure for six-minute lessons" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Course lessons: a four-part structure for six-minute lessons” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

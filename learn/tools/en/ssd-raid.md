@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-ssd-raid-check-en.svg" width="1280" height="720" alt="SSD RAID: Edit Array, Not Archive three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>SSD RAID is an edit workspace, not an archive; rebuilding costs more than backup.</strong></p>
 <p>For "SSD RAID: Edit Array, Not Archive", check three directions first</p>
 
@@ -78,7 +77,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: Build RAID 0 for working media only.
+Use the page's object for one clean pass first: Build RAID 0 for working media only.
 
 Check the figures: build RAID 0 for working media only, move 30 seconds of footage, run 5 read checks, and relink the project within 30 minutes.
 

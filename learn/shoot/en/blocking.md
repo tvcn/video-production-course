@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>Blocking is not pretty placement; it makes relationships visible in space: who approaches, who retreats, who blocks whom.</strong></p>
 
 ## Make the relationship spatial

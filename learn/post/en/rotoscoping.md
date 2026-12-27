@@ -17,7 +17,7 @@ canonical_path: /en/article/rotoscoping/
 status: published
 diagram: /images/diagrams/en/rotoscoping.svg
 diagram_alt: 'Structure diagram for Rotoscoping: One Frame at a Time.'
-diagram_caption: 'Read this Rotoscoping: One Frame at a Time diagram from start to finish: Test five frames: hair, fingers, and a transparent object; after that, Check each edge and confirm the mask does not eat the subject.'
+diagram_caption: 'Diagram at a glance — Rotoscoping: One Frame at a Time: Test five frames: hair, fingers, and a transparent object; after that, Check each edge and confirm the mask does not eat the subject.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,15 +36,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="rotoscoping-core">
  <img src="/images/diagrams/en/rotoscoping.svg" alt="Structure diagram for Rotoscoping: One Frame at a Time.">
- <figcaption>Read this Rotoscoping: One Frame at a Time diagram from start to finish: Test five frames: hair, fingers, and a transparent object; after that, Check each edge and confirm the mask does not eat the subject.</figcaption>
+ <figcaption>Diagram at a glance — Rotoscoping: One Frame at a Time: Test five frames: hair, fingers, and a transparent object; after that, Check each edge and confirm the mask does not eat the subject.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-rotoscoping-deep-check">
  <img src="/images/diagrams/en/post-rotoscoping-check-en.svg" width="1280" height="720" alt="Rotoscoping: One Frame at a Time three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Rotoscoping is not one drag. Hair, fingers, and transparency need frame-by-frame work.</strong></p>
 
 ## Mark joints before outlines
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | After covering the shot, three random frames show no sudden warp or drift. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Rotoscoping: One Frame at a Time" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Rotoscoping: One Frame at a Time” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

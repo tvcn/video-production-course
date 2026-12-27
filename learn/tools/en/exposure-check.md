@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-exposure-check-check-en.svg" width="1280" height="720" alt="Exposure Check: Waveform, Zebra, False Color three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 <p><strong>Check exposure in order: waveform for distribution, zebra for highlights, false color for skin; roll only after all three.</strong></p>
 
 ## Face, highlights, then the whole frame
@@ -80,6 +79,6 @@ content_type: practical-guide
 | Check 6 | The first take rolls only after all three pass, with a test file. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Exposure Check: Waveform, Zebra, False Color" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Exposure Check: Waveform, Zebra, False Color” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

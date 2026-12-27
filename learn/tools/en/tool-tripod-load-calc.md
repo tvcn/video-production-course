@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-tripod-load-calc-check-en.svg" width="1280" height="720" alt="Tripod load and wind: whether a 10kg head safely carries a 6 three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Usable head margin is rated load minus actual weight: 8kg on a 10kg head leaves 20%, and in wind add ballast and keep the center of gravity below the head.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Tripod load and wind: whether a 10kg head safely carries a 6kg camera” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: camera body 6kg, lens and accessories 2kg, head rated 10kg. Recalc: tota
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Tripod load and wind: whether a 10kg head safely carries a 6kg camera" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Tripod load and wind: whether a 10kg head safely carries a 6kg camera” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

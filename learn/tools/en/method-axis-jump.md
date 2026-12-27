@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-axis-jump-check-en.svg" width="1280" height="720" alt="You Crossed the Axis three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Return to a wide or add a neutral shot; do not hard-cut reversed faces.</strong></p>
 <p>For "You Crossed the Axis", check three directions first.</p>
 

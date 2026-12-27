@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>video assist exists so the director does not wait. There is one honest acceptance test — the director names a random scene and take, and the set pulls it within thirty seconds. If that fails, fix latency and mark granularity before adding equipment. Backup must carry a verification record; copying alone is not a backup. Marks must be fine enough to retrieve; storing a card alone is not marking.</strong></p>
 <p>use one "play it back" request to judge whether the chain can pull the right take within seconds, and whether marks and backups leave a checkable record.</p>
 
@@ -104,6 +103,6 @@ The template carries a monitoring-delay log, mark sheet, backup verification col
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Video Assist: Playback on Set" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Video Assist: Playback on Set” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

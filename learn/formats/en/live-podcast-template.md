@@ -48,7 +48,7 @@ content_type: practical-guide
 
 ## Failure and fix
 
-The failures below cover the most common ways Live & Podcast Template goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Live & Podcast Template goes wrong; the “Live & Podcast Template: One Sheet to Shoot” failure table ties every symptom to a cause and a check.
 
 | Symptom | Real cause | Fix |
 |---|---|---|

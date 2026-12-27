@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-tool-card-storage-kit-check-en.svg" width="1280" height="720" alt="Backup Three-Piece Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>do not format a card before a second copy exists; add checksums and a third location for working jobs; permissions and offsite copies are a team-tier decision, not a substitute for saving the day's footage.</strong></p>
 <p>in one 20-minute check, turn Backup Three-Piece Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -90,6 +89,6 @@ content_type: practical-guide
 <a href="../../../assets/templates/tool-card-storage-kit-record.en.md" download>Download the Backup Three-Piece Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Experience note: "Backup Three-Piece Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Backup Three-Piece Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

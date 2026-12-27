@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Before you begin
 <p><strong>Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.</strong></p>
 
 ## On location

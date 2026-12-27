@@ -41,7 +41,7 @@ content_type: case-study
 
 **Conclusion:** This bookshop film suits "live subject plus local AI inserts". People, the shop sign and reader profiles must be shot live; turning pages, a rainy window and a restored old photo are generated locally. API cost is 0 and the work takes about 2 days (16 hours). This is a teaching debrief with demo figures.
 
-Worked example: a 60-second bookshop film uses 6 live shots and 3 local AI inserts; 14 generation runs produce 3 selects, and the job totals about 16 hours at 0 API cost.
+Numbers check: a 60-second bookshop film uses 6 live shots and 3 local AI inserts; 14 generation runs produce 3 selects, and the job totals about 16 hours at 0 API cost.
 
 ## Shot split
 

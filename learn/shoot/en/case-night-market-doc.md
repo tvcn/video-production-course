@@ -90,7 +90,7 @@ Set-up: four rush hours with three night-market vendors, budget 8000 CNY, 2 sche
 
 <figure data-media-id="shoot-case-night-market-doc-deep-check">
  <img src="/images/diagrams/en/case-night-market-doc-check.svg" width="1280" height="720" alt="Night Market Vendor Documentary: One-Day Shoot Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with hand actions, calls to customers and payment details, and step 3 reaches usable sync-sound shots at at least 10 shots; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with hand actions, calls to customers and payment details, and step 3 reaches usable sync-sound shots at at least 10 shots; during the “Night Market Vendor Documentary: One-Day Shoot Review” review, stop and redo a step whenever the evidence drifts from the stated result.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="shoot-case-night-market-doc-core">

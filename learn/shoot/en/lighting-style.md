@@ -17,7 +17,7 @@ canonical_path: /en/article/lighting-style/
 status: published
 diagram: /images/diagrams/en/lighting-style.svg
 diagram_alt: 'Structure diagram for Lighting Style: Soft, Hard, Natural.'
-diagram_caption: 'Read this Lighting Style: Soft, Hard, Natural diagram from start to finish: Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.'
+diagram_caption: 'One-page diagram: Lighting Style: Soft, Hard, Natural — Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -44,7 +44,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="lighting-style-core">
  <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
- <figcaption>Read this Lighting Style: Soft, Hard, Natural diagram from start to finish: Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.</figcaption>
+ <figcaption>One-page diagram: Lighting Style: Soft, Hard, Natural — Choose 1 of 3 references and mark light direction, shadow hardness and face level; after that, Place 1 key light in that direction and leave the second lamp off.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="nd-gel-core">
@@ -53,8 +53,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>Pick one direction first: soft, hard, or natural. All three at once means no attitude.</strong></p>
 
 ## Style starts with ratio, then color

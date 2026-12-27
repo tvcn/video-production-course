@@ -19,7 +19,7 @@ stage: format
 format: documentary
 diagram: /images/diagrams/en/cr-format-mini-doc-5min-en.svg
 diagram_alt: "Four-step check diagram for Five-minute mini documentary: one character, two locations, three time points"
-diagram_caption: 'Read this Five-minute mini documentary: one character, two locations, three time points diagram from start to finish: Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds; after that, Choose two locations: one main location carries 80% of interview and action, one contrasting location holds evidence of change.'
+diagram_caption: 'One-page diagram: Five-minute mini documentary: one character, two locations, three time points — Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds; after that, Choose two locations: one main location carries 80% of interview and action, one contrasting location holds evidence of change.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="format-mini-doc-5min-core">
  <img src="/images/diagrams/en/cr-format-mini-doc-5min-en.svg" width="1280" height="720" alt="Four-step check diagram for Five-minute mini documentary: one character, two locations, three time points">
- <figcaption>Read this Five-minute mini documentary: one character, two locations, three time points diagram from start to finish: Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds; after that, Choose two locations: one main location carries 80% of interview and action, one contrasting location holds evidence of change.</figcaption>
+ <figcaption>One-page diagram: Five-minute mini documentary: one character, two locations, three time points — Pick character and trouble: cast one person who can explain their situation on camera and write one present-tense problem showable in 30 seconds; after that, Choose two locations: one main location carries 80% of interview and action, one contrasting location holds evidence of change.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="formats-format-mini-doc-5min-deep-check">
  <img src="/images/diagrams/en/formats-format-mini-doc-5min-check-en.svg" width="1280" height="720" alt="Five-minute mini documentary: one character, two locations, three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What this format needs
 <p><strong>A five-minute mini documentary follows one character across two locations and three time points: 30 seconds of present trouble, three 70-second beats and 60 seconds back at the start.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Five-minute mini documentary: one character, two locations, three time points”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 300 seconds total, 30-second open, three 70-second beats and a 60-second
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Five-minute mini documentary: one character, two locations, three time points" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Five-minute mini documentary: one character, two locations, three time points” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

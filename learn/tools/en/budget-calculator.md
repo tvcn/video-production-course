@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-budget-calculator-check-en.svg" width="1280" height="720" alt="Budget Calculator: Four Buckets three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The working answer
 Start with shoot execution at 50%, post at 25%, gear and location at 15%, and central contingency at 10%. Then replace those percentages with crew day rates, rental quotes, location fees and post workload. Contingency is risk budget, not profit, and it should not be added again as a separate 10% buffer inside every bucket.
 
 For a hypothetical 20,000 budget, the four amounts are 10,000, 5,000, 3,000 and 2,000. When a bucket is forecast to overspend, reduce scope or change the solution first. Any transfer from contingency needs approval and a change record before the balances are updated.

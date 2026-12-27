@@ -16,7 +16,7 @@ canonical_path: /en/article/boom-swing/
 status: published
 diagram: /images/diagrams/en/boom-swing.svg
 diagram_alt: 'Structure diagram for Boom Swing: Follow the Chest.'
-diagram_caption: 'Read this Boom Swing: Follow the Chest diagram from start to finish: Track the boom head to the chest; after that, Keep forty to sixty centimeters away.'
+diagram_caption: 'Diagram at a glance — Boom Swing: Follow the Chest: Track the boom head to the chest; after that, Keep forty to sixty centimeters away.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,12 +39,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="boom-swing-core">
  <img src="/images/diagrams/en/boom-swing.svg" alt="Structure diagram for Boom Swing: Follow the Chest.">
- <figcaption>Read this Boom Swing: Follow the Chest diagram from start to finish: Track the boom head to the chest; after that, Keep forty to sixty centimeters away.</figcaption>
+ <figcaption>Diagram at a glance — Boom Swing: Follow the Chest: Track the boom head to the chest; after that, Keep forty to sixty centimeters away.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>Follow the chest, not the mouth; the mouth turns, the chest stays in range.</strong></p>
 
 ## The boom follows action without crossing frame

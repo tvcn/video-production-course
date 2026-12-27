@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-child-actor-direction-check-en.svg" width="1280" height="720" alt="Directing child actors: three rules instead of repeating act three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The scene answer
 <p><strong>Three rules for child actors: one playful action per note, at most three takes per setup and get the required reaction first, avoiding abstract notes like look sadder.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Directing child actors: three rules instead of repeating action endlessly” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one eight-year-old, three takes maximum per setup, ten minutes shooting 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Directing child actors: three rules instead of repeating action endlessly" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Directing child actors: three rules instead of repeating action endlessly” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

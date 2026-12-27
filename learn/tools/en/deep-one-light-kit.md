@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-one-light-kit/
 status: published
 diagram: /images/diagrams/en/deep-one-light-kit.svg
 diagram_alt: 'Decision map for One-light kit: softbox, reflector, colour: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read this One-light kit: softbox, reflector, colour diagram from start to finish: Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet; after that, Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.'
+diagram_caption: 'Visual walkthrough of One-light kit: softbox, reflector, colour: Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet; after that, Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -45,12 +45,11 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="reflector-core">
  <img src="/images/diagrams/en/reflector.svg" width="1280" height="720" alt="Comparison diagram of One-light kit: softbox, reflector, colour and Reflector: Five Surfaces, One Job.">
- <figcaption>Read this One-light kit: softbox, reflector, colour diagram from start to finish: Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet; after that, Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.</figcaption>
+ <figcaption>Visual walkthrough of One-light kit: softbox, reflector, colour: Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet; after that, Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>set the input with the light at 45 degrees and one metre from the face with its position logged, run one minimal action with the nose shadow clearly showing light direction, and judge hand-off with softbox size chosen only after direction is confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>set a single-light portrait and leave a record another person can use to reproduce the same shadow direction.</p>
 

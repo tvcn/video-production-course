@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-ending-weak-check-en.svg" width="1280" height="720" alt="The Ending Has No Force three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Weak endings usually mean no cost; make the character choose, then stop.</strong></p>
 
 ## Three causes

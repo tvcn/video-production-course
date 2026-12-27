@@ -17,7 +17,7 @@ canonical_path: /en/article/path-literacy/
 status: published
 diagram: /images/diagrams/en/path-literacy.svg
 diagram_alt: "Seven checks for judging a video: start with origin and context, examine interests, generation traces, charts and rights, then issue an evidence-based decision"
-diagram_caption: 'Read this Media Literacy diagram from start to finish: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.'
+diagram_caption: 'Visual walkthrough of Media Literacy: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.'
 difficulty: beginner
 stage: field-note
 format: learning-path
@@ -37,15 +37,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="path-literacy-core">
  <img src="/images/diagrams/en/path-literacy.svg" width="1280" height="720" alt="Seven checks for judging a video: start with origin and context, examine interests, generation traces, charts and rights, then issue an evidence-based decision">
- <figcaption>Read this Media Literacy diagram from start to finish: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.</figcaption>
+ <figcaption>Visual walkthrough of Media Literacy: **Write the claim. ** State who, where, when and what action in one sentence, then state the intended use; after that, **Trace the source chain. ** Work backward from the current page to the earliest visible version, recording account, time, original film or file.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-path-literacy-deep-check">
  <img src="/images/diagrams/en/main-path-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to do first
 Media literacy produces an evidence sheet and a graded decision, not a binary verdict that a video is true or false. Write the exact claim, then examine origin, context, editing, interests, generation traces, charts and rights. Use only when critical evidence is closed, limit use when only noncritical context is missing, and hold when origin, event or permission has a critical gap. A generation trace or commercial relationship is not a truth verdict by itself.
 
 ## When to use it

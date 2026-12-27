@@ -54,8 +54,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.</strong></p>
 
 ## Bring every shot to the same start line

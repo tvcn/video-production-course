@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-tool-card-lighting-kit-check-en.svg" width="1280" height="720" alt="One-Light Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>set the direction of the first light before buying a second; add soft-source size and colour-temperature records for working jobs; add backup lights and shadow control only for high-risk or location work.</strong></p>
 <p>in one 20-minute check, turn One-Light Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -88,6 +87,6 @@ content_type: practical-guide
 <a href="../../../assets/templates/tool-card-lighting-kit-record.en.md" download>Download the One-Light Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Experience note: "One-Light Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “One-Light Kit” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

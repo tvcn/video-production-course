@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-tutorial-template-check-en.svg" width="1280" height="720" alt="Tutorial Template: Goal, Steps, Check three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Goal, steps, check; every step needs an observable result.</strong></p>
 <p>This page only covers "Tutorial Template: Goal, Steps, Check"; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way</p>
 

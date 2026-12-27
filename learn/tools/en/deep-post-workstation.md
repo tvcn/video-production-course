@@ -48,8 +48,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>set the input with one minute cut in three apps from the same footage, run one minimal action with proxies, collaboration, subtitles and export compared, and judge hand-off with the choice following the project's weakest need rather than popularity. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.</strong></p>
 <p>try a post workflow on one shared clip and leave a timeline record another person can reproduce.</p>
 

@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>Crew management is not sending a call sheet. It makes everyone know the day, the owner of each risk, and when they can leave. Call sheet, sign-in, and wrap report make a project controllable.</strong></p>
 
 ## Steps to run
@@ -77,7 +76,7 @@ content_type: practical-guide
 
 ## Worked example
 
-Reproduce once with this page's object: Call sheet 24 hours ahead with address, contact, hospital, weather backup
+Before scaling, run the page's own subject once: Call sheet 24 hours ahead with address, contact, hospital, weather backup
 
 Check the figures: send the call sheet 24 hours ahead, log 7:30 call, 8:30 roll and 10:40 move, and keep 1 copy of the weather backup for the day.
 

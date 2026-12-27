@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-proxy-create-check-en.svg" width="1280" height="720" alt="Proxy Creation: Match the Timeline three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Generate proxies to match timeline and delivery; full-res editing makes subtitles and framing wrong.</strong></p>
 
 ## Proxies keep names, timecode and reel

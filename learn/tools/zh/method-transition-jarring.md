@@ -50,7 +50,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“转场很硬”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>只有硬切</td><td>每个转场都是 cut，时间/空间没有桥</td><td>给转场加一个动作或声音桥</td></tr><tr><td>前后信息不接</td><td>上一场结束在 A，下一场突然到 B</td><td>让结尾和开头共享一个对象</td></tr><tr><td>音乐硬切</td><td>画面切了，音乐还在上一段</td><td>让音乐在转场前收或延</td></tr></tbody></table></div>
+<p>针对“转场很硬”，先按三个方向排查；练“转场很硬”时一次只动一个变量，录 30 秒对照，看画面变化落在哪个环节。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>只有硬切</td><td>每个转场都是 cut，时间/空间没有桥</td><td>给转场加一个动作或声音桥</td></tr><tr><td>前后信息不接</td><td>上一场结束在 A，下一场突然到 B</td><td>让结尾和开头共享一个对象</td></tr><tr><td>音乐硬切</td><td>画面切了，音乐还在上一段</td><td>让音乐在转场前收或延</td></tr></tbody></table></div>
 
 ## 修法
 

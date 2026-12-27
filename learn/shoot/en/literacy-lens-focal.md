@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The shooting fix
 <p><strong>wide stretches edges and exaggerates near-far, good for space; normal matches the eye for dialogue and documentary; telephoto pulls the background closer and compresses it, good for isolating a figure or enlarging distant detail.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one position, one take each at 24mm and 85mm, subject 3 meters away. Rec
 
 ## Failure and fix
 
-The failures below cover the most common ways Focal length language goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Focal length language goes wrong; for “Focal length language: what wide, normal and telephoto each tell the viewer”, the symptom list pairs each problem with its cause and fix check.
 - Symptom: Phone zoom looks soft; Cause: Digital zoom used; Fix: Switch to an optical lens or walk closer.
 - Symptom: Telephoto shot shakes; Cause: Long lens magnifies shake; Fix: Raise shutter 1 stop or use support.
 - Symptom: Background too busy; Cause: Wide lens takes in too much; Fix: Switch to telephoto or move to remove elements.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Focal length language goes wrong; 
 <a href="../article-exposure-swap/">Exposure swaps: doubling ISO equals one stop of shutter</a> · <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a>
 
 <!-- SOURCES_START -->
-Experience note: "Focal length language: what wide, normal and telephoto each tell the viewer" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Focal length language: what wide, normal and telephoto each tell the viewer” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

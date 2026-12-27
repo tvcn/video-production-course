@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-kpi-video-brief-check-en.svg" width="1280" height="720" alt="Video briefs: turning make it premium into four testable cri three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Where to start
 <p><strong>Four brief metrics: average shot length, shot-size ratio, colour direction and music BPM, replacing adjectives with numbers and reference timecodes.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Video briefs: turning make it premium into four testable criteria” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60-second film, four-second average shot, wide/medium/close at 20/50/30%
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Video briefs: turning make it premium into four testable criteria" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Video briefs: turning make it premium into four testable criteria” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

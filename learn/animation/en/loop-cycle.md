@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-loop-cycle-check-en.svg" width="1280" height="720" alt="Loop Cycle: Match the First and Last Frame three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The animation brief
 <p><strong>The first and last frames must match, or the loop twitches every cycle.</strong></p>
 
 ## Loops live or die at the seam

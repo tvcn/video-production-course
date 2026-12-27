@@ -53,7 +53,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“改稿：先删解释，再补动作”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>解释主题</td><td>人物说出“我学会了放下”，戏就没有了</td><td>把主题改成动作和代价</td></tr><tr><td>重复信息</td><td>同一件事说三遍，观众提前走</td><td>每场只保留一个新信息</td></tr><tr><td>缺动作</td><td>整页都在说，没有人物做事</td><td>每页至少一个动作改变关系</td></tr></tbody></table></div>
+<p>针对“改稿：先删解释，再补动作”，先按三个方向排查；练“改稿：先删解释，再补动作”时一次只动一个变量，录 30 秒对照，看画面变化落在哪个环节。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>解释主题</td><td>人物说出“我学会了放下”，戏就没有了</td><td>把主题改成动作和代价</td></tr><tr><td>重复信息</td><td>同一件事说三遍，观众提前走</td><td>每场只保留一个新信息</td></tr><tr><td>缺动作</td><td>整页都在说，没有人物做事</td><td>每页至少一个动作改变关系</td></tr></tbody></table></div>
 
 ## 修法
 

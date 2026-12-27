@@ -17,7 +17,7 @@ canonical_path: /en/article/scene-description/
 status: published
 diagram: /images/diagrams/en/scene-description.svg
 diagram_alt: 'Structure diagram for Scene Description: Only What the Camera Can See.'
-diagram_caption: 'Read this Scene Description: Only What the Camera Can See diagram from start to finish: Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside; after that, Keep 1-2 actions per paragraph and delete pure decoration.'
+diagram_caption: 'Visual walkthrough of Scene Description: Only What the Camera Can See: Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside; after that, Keep 1-2 actions per paragraph and delete pure decoration.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="scene-description-core">
  <img src="/images/diagrams/en/scene-description.svg" alt="Structure diagram for Scene Description: Only What the Camera Can See.">
- <figcaption>Read this Scene Description: Only What the Camera Can See diagram from start to finish: Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside; after that, Keep 1-2 actions per paragraph and delete pure decoration.</figcaption>
+ <figcaption>Visual walkthrough of Scene Description: Only What the Camera Can See: Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside; after that, Keep 1-2 actions per paragraph and delete pure decoration.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="storyboard-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor.</strong></p>
 
 <p><strong>Write only what the camera can see and hear</strong></p>

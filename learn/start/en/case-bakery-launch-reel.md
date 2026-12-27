@@ -90,7 +90,7 @@ Set-up: a 12-square-metre neighbourhood bakery launch, budget 6500 CNY, 2 schedu
 
 <figure data-media-id="main-case-bakery-launch-reel-deep-check">
  <img src="/images/diagrams/en/case-bakery-launch-reel-check.svg" width="1280" height="720" alt="Neighbourhood Bakery Launch Reel: 30-Second Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with steam from the oven and the torn-crumb texture shot, and step 3 reaches message completion inside 30 seconds at all 3 key selling points present; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with steam from the oven and the torn-crumb texture shot, and step 3 reaches message completion inside 30 seconds at all 3 key selling points present; for “Neighbourhood Bakery Launch Reel: 30-Second Review”, treat any mismatch at those checkpoints as a stop-and-redo signal.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-case-bakery-launch-reel-core">

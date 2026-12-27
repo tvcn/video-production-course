@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-backup-recovery-check-en.svg" width="1280" height="720" alt="Backup Recovery: Rehearse One Restore three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Backup is not finished when the copy ends; restore one random file to prove it.</strong></p>
 
 ## Put 3-2-1 on the desk

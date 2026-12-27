@@ -46,8 +46,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-method-one-location-check-en.svg" width="1280" height="720" alt="You Only Have One Room three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 A single room is not several shot sizes against one wall. Give the door, table, window and character fixed coordinates, then let each stage change an object, position or power relationship. Time cues, off-screen sound and camera changes should explain that progression. A camera position may repeat so viewers can compare states, not to simulate a new location.
 
 In the example, Roy must hide broken headphones before his mother returns. The door is the pressure source, the table the work area and the window a failed escape. He repairs, hides and finally hands them over. The same room progresses through prop states, positions and sound direction. If the story survives deleting every new room, its structure comes from blocking rather than location count.

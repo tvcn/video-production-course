@@ -47,8 +47,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/post-mix-dialogue-check-en.svg" width="1280" height="720" alt="Dialogue Mixing: Clarity, Natural Dynamics and Masking three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 A dialogue premix should not make every line equally loud. It should make a reference line intelligible, preserve emotional variation, and keep words intact when music and ambience arrive. Repair intelligibility first, retain natural dynamics next, then resolve masking; A/B every added layer. Headphones, phone and laptop reveal different faults, but listening volumes and attenuation values belong to the project, not to a universal standard.
 
 ## When to use it

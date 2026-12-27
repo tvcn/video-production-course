@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format fix
 <p><strong>5 episodes x 3 minutes = 15 minutes total; each episode splits into 20 seconds for the problem, 120 for the operation, 30 for acceptance and 10 for the next-episode teaser; one exercise file per episode, 5 files total.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recalc: 2
 <a href="../case-sports-highlight/">Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</a> · <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

@@ -46,8 +46,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/story-interview-questions-check-en.svg" width="1280" height="720" alt="Stop Asking &quot;How Did You Feel&quot;: Ask for an Action three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 **Task:** prepare questions for a roughly 30-minute interview and obtain evidence passages that return to an original question, timecode and consent scope.
 
 **Answer:** do not stop at "How did you feel?" Ask when, where, the first action and the specific object, then follow a noun from the answer. A first pause of about three seconds can create room, but do not take the turn back. Only answers with locatable detail enter the candidate pool. Private, uncertain or insufficiently cleared material must be followed up, verified or removed.

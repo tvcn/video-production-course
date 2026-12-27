@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-story-dialogue-subtext-pass-check-en.svg" width="1280" height="720" alt="Subtext rewrite: turning ten on-the-nose lines into action i three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The story fix
 <p><strong>Three subtext steps: name the intention per line, turn half into filmable action and keep one direct line; dialogue gets shorter while the information gets clearer.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Subtext rewrite: turning ten on-the-nose lines into action in three steps”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: ten direct lines, five turned into action, one kept direct. Recalc: dire
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Subtext rewrite: turning ten on-the-nose lines into action in three steps" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Subtext rewrite: turning ten on-the-nose lines into action in three steps” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

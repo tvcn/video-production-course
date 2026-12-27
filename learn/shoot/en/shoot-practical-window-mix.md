@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-shoot-practical-window-mix-check-en.svg" width="1280" height="720" alt="Window light plus practicals: colour temperature and ratio i three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to capture
 <p><strong>Choose one key colour first: the face receives one dominant colour temperature, while practicals are either corrected toward it or kept behind as warm layers.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Window light plus practicals: colour temperature and ratio in one afternoon”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 5,600K window, 3,000K room lamp, background lamp two stops under key. Re
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Window light plus practicals: colour temperature and ratio in one afternoon" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Window light plus practicals: colour temperature and ratio in one afternoon” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

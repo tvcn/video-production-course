@@ -42,8 +42,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-tool-card-basic-kit-check-en.svg" width="1280" height="720" alt="Minimum Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Minimum kit: a camera, one standard zoom, a tripod, and a mic that works.</strong></p>
 
 ## Build backwards from the job
@@ -85,6 +84,6 @@ content_type: practical-guide
 <ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li></ul>
 
 <!-- SOURCES_START -->
-Experience note: "Minimum Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Minimum Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

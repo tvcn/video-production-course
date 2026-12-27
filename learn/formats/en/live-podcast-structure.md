@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The audience answer
 <p><strong>Live/podcast is not uploading a long video. Design cuttable units: one complete question every 3–5 minutes so a viewer entering late still understands.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

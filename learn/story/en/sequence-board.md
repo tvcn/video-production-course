@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rewrite answer
 <p><strong>A sequence board does not illustrate every line; it decides what the audience sees first.</strong></p>
 
 ## Lay out the cuts before drawing panels

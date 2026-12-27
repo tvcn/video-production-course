@@ -56,8 +56,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The camera-day answer
 The job of B-roll is not to collect beautiful shots; it is to give facts in the main line something visible, editable and checkable. Circle concrete nouns and actions, then prepare a whole, a detail and an action frame for every information unit. Capture a complete and a detail take of important actions with at least ten seconds before and after, and record at least thirty seconds of clean room tone at every location. Play back before leaving and prioritise unrepeatable hands, feet and processes. Next, write a three-line pickup list and tick through space, action and environmental change.
 
 ## When to use it

@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-nd-stops-calc-check-en.svg" width="1280" height="720" alt="ND stops: how many stops take 1/1000 to 1/50 three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>ND stops are powers of two: divide target shutter time by current shutter time, take log2 for the stops needed, round to the nearest whole stop and trim with ISO.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“ND stops: how many stops take 1/1000 to 1/50” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: baseline 1/1000 second, target 1/50. Recalc: shutter-time ratio (1/50) /
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "ND stops: how many stops take 1/1000 to 1/50" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “ND stops: how many stops take 1/1000 to 1/50” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

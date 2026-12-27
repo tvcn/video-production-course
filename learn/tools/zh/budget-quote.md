@@ -27,7 +27,7 @@ review_due: '2027-05-29'
 sources:
 - S41
 - S22
-test_context: 复核环境（预算与报价）：Windows 11 工作站 + iPhone 13，Chrome 131；按公开规格与短时样片核对，不做实验室仪器测量。
+test_context: 复核环境（预算与报价）：Windows 11 工作站 + iPhone 13，Chrome 131；对“预算与报价：把风险写进数字”的验证停在公开规格与短时样片层面，不冒充实验室测试。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-22
 depth: deep

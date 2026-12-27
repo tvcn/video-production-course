@@ -17,7 +17,7 @@ canonical_path: /en/article/tool-card-interview-kit/
 status: published
 diagram: /images/diagrams/en/tool-card-interview-kit.svg
 diagram_alt: 'Decision map for Interview Two-Camera Kit: minimum, working and insured tiers, then same-condition acceptance.'
-diagram_caption: 'Read this Interview Two-Camera Kit diagram from start to finish: Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.'
+diagram_caption: 'One-page diagram: Interview Two-Camera Kit — Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,15 +38,14 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="tool-card-interview-kit-core">
  <img src="/images/diagrams/en/tool-card-interview-kit.svg" width="1280" height="720" alt="Decision map for Interview Two-Camera Kit: minimum, working and insured tiers, then same-condition acceptance.">
- <figcaption>Read this Interview Two-Camera Kit diagram from start to finish: Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.</figcaption>
+ <figcaption>One-page diagram: Interview Two-Camera Kit — Write Minimum as three condition rows: material, environment and acceptance; after that, Run only the minimum tier for 20 minutes. Do not add Working yet.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="main-tool-card-interview-kit-deep-check">
  <img src="/images/diagrams/en/main-tool-card-interview-kit-check-en.svg" width="1280" height="720" alt="Interview Two-Camera Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>give the two cameras different framings and a shared timecode, or the edit has no choices; add dual audio and sync records for working jobs; a third camera or backup recorder is only for critical interviews.</strong></p>
 <p>in one 20-minute check, turn Interview Two-Camera Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.</p>
 
@@ -94,6 +93,6 @@ content_type: practical-guide
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
-Experience note: "Interview Two-Camera Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Interview Two-Camera Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

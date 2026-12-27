@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## On-set answer
 <p><strong>apply fixes in order, add a windscreen and furry cover, place the mic on the person's leeward side, then move the lav within 15-20 centimeters of the mouth; a 30-second playback passes only if three sentences have no whoosh.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: force-3 wind, lav mic, 30-second test with 3 sentences, mic 20 centimete
 
 ## Failure and fix
 
-The failures below cover the most common ways Windproof location sound goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Windproof location sound goes wrong; each symptom for “Windproof location sound: 3 fixes and one 30-second test” names its cause and the check that proves the fix.
 - Symptom: Wind noise mixed with clothing rustle; Cause: Mic rubs the collar; Fix: Tape a strain relief loop and route cable behind the back.
 - Symptom: Sibilance too sharp; Cause: Mic points straight at the mouth; Fix: Offset the lav 2 centimeters below and beside the mouth.
 - Symptom: Only one channel has sound; Cause: Wireless receiver cable loose; Fix: Reseat the receiver and confirm two channels on playback.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Windproof location sound goes wron
 <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a> · <a href="../literacy-lens-focal/">Focal length language: what wide, normal and telephoto each tell the viewer</a>
 
 <!-- SOURCES_START -->
-Experience note: "Windproof location sound: 3 fixes and one 30-second test" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Windproof location sound: 3 fixes and one 30-second test” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

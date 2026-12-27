@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The set answer
 <p><strong>Continuity lives in photos: shoot the table, hands, and wardrobe before and after the take.</strong></p>
 
 <p><strong>Prop continuity uses photos and a sheet, not memory</strong></p>

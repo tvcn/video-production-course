@@ -17,7 +17,7 @@ canonical_path: /en/article/led-panel/
 status: published
 diagram: /images/diagrams/en/led-panel.svg
 diagram_alt: 'Structure diagram for LED Panel: CRI and Brightness.'
-diagram_caption: 'Read this LED Panel: CRI and Brightness diagram from start to finish: Set the light to 5600K at 100% and shoot white paper and the back of a hand at fixed white balance; after that, Look for green or magenta in skin; shoot red cloth and green plants to confirm colours are not dirty.'
+diagram_caption: 'One-page diagram: LED Panel: CRI and Brightness — Set the light to 5600K at 100% and shoot white paper and the back of a hand at fixed white balance; after that, Look for green or magenta in skin; shoot red cloth and green plants to confirm colours are not dirty.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -37,7 +37,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="led-panel-core">
  <img src="/images/diagrams/en/led-panel.svg" alt="Structure diagram for LED Panel: CRI and Brightness.">
- <figcaption>Read this LED Panel: CRI and Brightness diagram from start to finish: Set the light to 5600K at 100% and shoot white paper and the back of a hand at fixed white balance; after that, Look for green or magenta in skin; shoot red cloth and green plants to confirm colours are not dirty.</figcaption>
+ <figcaption>One-page diagram: LED Panel: CRI and Brightness — Set the light to 5600K at 100% and shoot white paper and the back of a hand at fixed white balance; after that, Look for green or magenta in skin; shoot red cloth and green plants to confirm colours are not dirty.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="camera-choice-core">
@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>check colour first, real output second, never the wattage on the box. Set the light to 5600K at 100% and shoot white paper and a hand; green or magenta skin means bad colour — however bright it is, it can only fill. Once colour passes, measure one-metre illuminance to see if it can key. The light is usable here only when both checks pass on their own.</strong></p>
 <p>with a sheet of white paper, the back of a hand and a one-metre illuminance reading, check separately whether this panel's colour is right and whether it is bright enough to key, then decide its role in this shoot.</p>
 

@@ -17,7 +17,7 @@ canonical_path: /en/article/prime-lens/
 status: published
 diagram: /images/diagrams/en/prime-lens.svg
 diagram_alt: 'Structure diagram for Prime Lens: Move Your Feet.'
-diagram_caption: 'Read this Prime Lens: Move Your Feet diagram from start to finish: Fit a 35mm (or the prime you have) and shoot the same person''s half-body portrait; after that, Walk two meters forward and back to find at least three framings; no zoom ring to turn anyway.'
+diagram_caption: 'Prime Lens: Move Your Feet, shown as a working diagram: Fit a 35mm (or the prime you have) and shoot the same person''s half-body portrait; after that, Walk two meters forward and back to find at least three framings; no zoom ring to turn anyway.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,12 +36,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="prime-lens-core">
  <img src="/images/diagrams/en/prime-lens.svg" alt="Structure diagram for Prime Lens: Move Your Feet.">
- <figcaption>Read this Prime Lens: Move Your Feet diagram from start to finish: Fit a 35mm (or the prime you have) and shoot the same person's half-body portrait; after that, Walk two meters forward and back to find at least three framings; no zoom ring to turn anyway.</figcaption>
+ <figcaption>Prime Lens: Move Your Feet, shown as a working diagram: Fit a 35mm (or the prime you have) and shoot the same person's half-body portrait; after that, Walk two meters forward and back to find at least three framings; no zoom ring to turn anyway.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a prime does not forbid zooming; it forces you to step in, back and change position — usually more useful than turning a zoom ring. Choose focal length from camera-to-subject distance, not "most popular"; a 50mm can be too tight indoors. Get used to moving before arguing about which prime is better.</strong></p>
 <p>shoot the same half-body portrait with one prime, walk two meters for three framings, then decide between 24 and 50.</p>
 
@@ -109,6 +108,6 @@ The template has a walking log, framing comparisons, failure attribution and an 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Prime Lens: Move Your Feet" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Prime Lens: Move Your Feet” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

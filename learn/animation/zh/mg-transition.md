@@ -16,7 +16,7 @@ canonical_path: /article/mg-transition/
 status: published
 diagram: /images/diagrams/zh/mg-transition.svg
 diagram_alt: 图形转场：形状接形状的结构示意图。
-diagram_caption: 看“选一个形状：圆变方、线变箭头”和“用 8 到 12 帧完成变形”两处，核对本页“图形转场让一个形状变成另一个形状，别用白闪或随便推拉”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“选一个形状：圆变方、线变箭头”和“用 8 到 12 帧完成变形”两处；回放时把这两处放回“图形转场：形状接形状”的完整过程里复核，只有看到可观察变化才算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="mg-transition-core">
   <img src="/images/diagrams/zh/mg-transition.svg" alt="图形转场：形状接形状的结构示意图。">
-  <figcaption>看“选一个形状：圆变方、线变箭头”和“用 8 到 12 帧完成变形”两处，核对本页“图形转场让一个形状变成另一个形状，别用白闪或随便推拉”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“选一个形状：圆变方、线变箭头”和“用 8 到 12 帧完成变形”两处；回放时把这两处放回“图形转场：形状接形状”的完整过程里复核，只有看到可观察变化才算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-mg-transition-deep-check">

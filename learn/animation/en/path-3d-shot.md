@@ -19,7 +19,7 @@ stage: animation
 format: learning-path
 diagram: /images/diagrams/en/cr-path-3d-shot-en.svg
 diagram_alt: "Four-step check diagram for 5-day single-shot 3D learning path"
-diagram_caption: 'Read this 5-day single-shot 3D learning path diagram from start to finish: block three main objects and one camera with gray models, locking start and end positions within 5 seconds; after that, apply only three materials and log each color, roughness value and license source.'
+diagram_caption: 'One-page diagram: 5-day single-shot 3D learning path — block three main objects and one camera with gray models, locking start and end positions within 5 seconds; after that, apply only three materials and log each color, roughness value and license source.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="path-3d-shot-core">
  <img src="/images/diagrams/en/cr-path-3d-shot-en.svg" width="1280" height="720" alt="Four-step check diagram for 5-day single-shot 3D learning path">
- <figcaption>Read this 5-day single-shot 3D learning path diagram from start to finish: block three main objects and one camera with gray models, locking start and end positions within 5 seconds; after that, apply only three materials and log each color, roughness value and license source.</figcaption>
+ <figcaption>One-page diagram: 5-day single-shot 3D learning path — block three main objects and one camera with gray models, locking start and end positions within 5 seconds; after that, apply only three materials and log each color, roughness value and license source.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>advance one stage per day; a 5-second shot at 24fps is 120 frames. Confirm blockout scale and camera before materials and lighting, and compare at least two sample settings when rendering.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 5 seconds, 24fps, 1 shot, 3 materials, 2 lights. Recalc: 5 seconds x 24f
 
 ## Failure and fix
 
-The failures below are the ones that most often break 5-day single-shot 3D learning path; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break 5-day single-shot 3D learning path; each failure below ties “5-day single-shot 3D learning path” to a named cause and a concrete check.
 - Symptom: Blockout proportions look top-heavy; Cause: Objects were scaled without real units; Fix: Rescale in meters and check camera height.
 - Symptom: Materials look like plastic; Cause: Roughness was set to 0.1 everywhere; Fix: Set per-material roughness between 0.35 and 0.6.
 - Symptom: Rendered frames show noise; Cause: Sampling stayed at 64; Fix: Switch to 128 samples and re-render the frame.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break 5-day single-shot 3D learn
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "5-day single-shot 3D learning path" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “5-day single-shot 3D learning path” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

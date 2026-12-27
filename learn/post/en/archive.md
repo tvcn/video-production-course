@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-archive-check-en.svg" width="1280" height="720" alt="Archive: Open It in Three Years three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Archiving is not dragging files to a drive; it means findable, openable, and editable in three years.</strong></p>
 
 <p><strong>Archiving is not zipping; it is opening next time</strong></p>

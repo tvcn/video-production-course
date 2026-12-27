@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-audio-description-check-en.svg" width="1280" height="720" alt="Audio Description: Say What Matters three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The post fix
 <p><strong>Audio description says what is invisible but necessary: who moves, where, and what they hold.</strong></p>
 
 ## Describe what is unseen but necessary

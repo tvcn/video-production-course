@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/animation-mg-rhythm-check-en.svg" width="1280" height="720" alt="Motion Rhythm: Music Beats and Frames three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The frame-by-frame answer
 <p><strong>Land music hits on frames before easing. Miss the hit and smoothness is still chaos.</strong></p>
 
 ## Rhythm comes from grouping, not constant motion

@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-multilingual-subtitles-check-en.svg" width="1280" height="720" alt="Multilingual Subtitles: One Language at a Time three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Do not stack two languages in one line; switch tracks or deliver separate versions.</strong></p>
 
 ## One track per language, never mixed

@@ -47,8 +47,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/shoot-set-dressing-check-en.svg" width="1280" height="720" alt="Set Dressing: Props Tell the Character three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The camera-day answer
 <p><strong>Set dressing is not shopping for pretty objects; each prop answers why this person kept it.</strong></p>
 
 ## Dressing answers who lives here

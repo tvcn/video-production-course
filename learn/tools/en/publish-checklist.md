@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/publish-checklist.svg
 diagram_alt: "Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence"
-diagram_caption: 'Read this Twelve Checks Before Publishing: Do Not Lose the Last Hour diagram from start to finish: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.'
+diagram_caption: 'Twelve Checks Before Publishing: Do Not Lose the Last Hour, shown as a working diagram: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -45,7 +45,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="publish-checklist-core">
  <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence">
- <figcaption>Read this Twelve Checks Before Publishing: Do Not Lose the Last Hour diagram from start to finish: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.</figcaption>
+ <figcaption>Twelve Checks Before Publishing: Do Not Lose the Last Hour, shown as a working diagram: Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload; after that, Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-copyright-chain-core">
@@ -54,8 +54,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 Divide the 12 checks into rights, technical delivery and publishing. Each needs a file, reading or playback result, not an assumption that it is probably fine. Unclear rights, an unplayable film, mistimed subtitles or a cover that crops the subject are blockers: pause until they are closed.
 
 After the checks pass, upload privately and inspect the real publication page on a phone. Confirm ratio, subtitles, sound and cover before switching to public. Archive the export, cover, rights index and platform preview with the release record.

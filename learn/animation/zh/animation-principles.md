@@ -16,7 +16,7 @@ canonical_path: /article/animation-principles/
 status: published
 diagram: /images/diagrams/zh/animation-principles.svg
 diagram_alt: 十二原则：别一次全用的结构示意图。
-diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，核对本页“十二原则不是十二个滤镜”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处；检查“十二原则：别一次全用”时以这两处为必查项，结论写清通过还是回到对应步骤。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="animation-principles-core">
   <img src="/images/diagrams/zh/animation-principles.svg" alt="十二原则：别一次全用的结构示意图。">
-  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，核对本页“十二原则不是十二个滤镜”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处；检查“十二原则：别一次全用”时以这两处为必查项，结论写清通过还是回到对应步骤。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-animation-acting-core">
@@ -69,7 +69,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的演练，不是客户案例或实测。1 个动作（伸手拿杯），只用 2 条原则（预备 + 缓入缓出），12 帧 = 5 帧预备 + 3 帧动作 + 4 帧缓冲。
+为把“十二原则：别一次全用”练成可检查的动作，本页设一个编辑推演场景；它不是真实项目，也不冒充实测结果。1 个动作（伸手拿杯），只用 2 条原则（预备 + 缓入缓出），12 帧 = 5 帧预备 + 3 帧动作 + 4 帧缓冲。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|

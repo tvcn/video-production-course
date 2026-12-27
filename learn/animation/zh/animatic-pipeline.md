@@ -16,7 +16,7 @@ canonical_path: /article/animatic-pipeline/
 status: published
 diagram: /images/diagrams/zh/animatic-pipeline.svg
 diagram_alt: Animatic：配音、定时、改镜头的结构示意图。
-diagram_caption: 看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，核对本页“Animatic 先放配音、定每条时长、再改分镜”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处；复测“Animatic：配音、定时、改镜头”时逐项对照这两处，别用“看起来差不多”代替结果。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="animatic-pipeline-core">
   <img src="/images/diagrams/zh/animatic-pipeline.svg" alt="Animatic：配音、定时、改镜头的结构示意图。">
-  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，核对本页“Animatic 先放配音、定每条时长、再改分镜”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处；复测“Animatic：配音、定时、改镜头”时逐项对照这两处，别用“看起来差不多”代替结果。</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
@@ -74,7 +74,7 @@ content_type: practical-guide
 
 ## 完整例子
 
-设定：TVCN 编写的演练，不是客户案例或实测。8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。
+演练场景（TVCN 自拟，用于练习“Animatic：配音、定时、改镜头”）：以下按本页步骤走一遍，不代表客户案例或实测成效。8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|

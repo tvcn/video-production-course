@@ -19,7 +19,7 @@ stage: producing
 format: checklist
 diagram: /images/diagrams/en/cr-tool-budget-trim-en.svg
 diagram_alt: "Four-step check diagram for Budget trim tool: which 3 lines to cut first when trimming 10%"
-diagram_caption: 'Read this Budget trim tool: which 3 lines to cut first when trimming 10% diagram from start to finish: Mark four protected classes on the budget sheet, safety, insurance, post and contingency, and lock their totals out of cuts; after that, Rank trimmable lines in three tiers: upgraded lodging first, upgraded vehicles second, gear upgrades third.'
+diagram_caption: 'How Budget trim tool: which 3 lines to cut first when trimming 10% works, step by step: Mark four protected classes on the budget sheet, safety, insurance, post and contingency, and lock their totals out of cuts; after that, Rank trimmable lines in three tiers: upgraded lodging first, upgraded vehicles second, gear upgrades third.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: practical-guide
 
 <figure data-media-id="tool-budget-trim-core">
  <img src="/images/diagrams/en/cr-tool-budget-trim-en.svg" width="1280" height="720" alt="Four-step check diagram for Budget trim tool: which 3 lines to cut first when trimming 10%">
- <figcaption>Read this Budget trim tool: which 3 lines to cut first when trimming 10% diagram from start to finish: Mark four protected classes on the budget sheet, safety, insurance, post and contingency, and lock their totals out of cuts; after that, Rank trimmable lines in three tiers: upgraded lodging first, upgraded vehicles second, gear upgrades third.</figcaption>
+ <figcaption>How Budget trim tool: which 3 lines to cut first when trimming 10% works, step by step: Mark four protected classes on the budget sheet, safety, insurance, post and contingency, and lock their totals out of cuts; after that, Rank trimmable lines in three tiers: upgraded lodging first, upgraded vehicles second, gear upgrades third.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>cut 4,000 from upgraded lodging, 3,000 from upgraded vehicles and 3,000 from gear upgrades for 10,000 total; never cut safety, insurance, post or the 10% contingency.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: original budget CNY 100,000, target 90,000, cut 10,000. Recalc: lodging 
 
 ## Failure and fix
 
-The failures below are the ones that most often break Budget trim tool; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Budget trim tool; each failure below ties “Budget trim tool: which 3 lines to cut first when trimming 10%” to a named cause and a concrete check.
 - Symptom: Cut total misadded; Cause: Three items sum to 9,500; Fix: Re-add each line and confirm 10,000.
 - Symptom: Crew loses one role; Cause: A role's fee was cut; Fix: Restore the role and cut gear upgrade instead.
 - Symptom: Contingency shrinks; Cause: Contingency used as balance; Fix: Hold contingency at 10% and find three other lines.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Budget trim tool; each one
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Budget trim tool: which 3 lines to cut first when trimming 10%" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Budget trim tool: which 3 lines to cut first when trimming 10%” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

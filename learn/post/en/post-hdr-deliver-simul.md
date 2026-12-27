@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-post-hdr-deliver-simul-check-en.svg" width="1280" height="720" alt="Simultaneous HDR and SDR delivery: four checks from one time three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The finishing answer
 <p><strong>Master HDR first: grade in HDR, render SDR through colour management, then check highlights, skin, subtitle brightness and peak nits in both versions.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Simultaneous HDR and SDR delivery: four checks from one timeline”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: HDR master peak 1,000 nits, SDR target peak 100 nits, 60-second runtime.
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Simultaneous HDR and SDR delivery: four checks from one timeline" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Simultaneous HDR and SDR delivery: four checks from one timeline” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

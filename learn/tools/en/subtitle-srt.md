@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-subtitle-srt-check-en.svg" width="1280" height="720" alt="SRT Subtitles: Encoding, Timing, Punctuation three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>SRT needs UTF-8, timing, and punctuation; wrong encoding shows garbage on platform.</strong></p>
 
 ## Three causes
@@ -74,7 +73,7 @@ Do not save Chinese SRT as ANSI; platforms show question marks
 
 ## Worked example
 
-Reproduce once with this page's object: Save as UTF-8.
+When you try it once on the page's own subject: Save as UTF-8.
 
 Check the figures: save as UTF-8, align captions to 1 frame, check timecodes on 3 lines, and review 30 seconds of footage within 5 minutes.
 

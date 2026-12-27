@@ -44,9 +44,8 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
-<p><strong>A battery is not "it powers on." Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save. For Buying Batteries, confirm the real rig and conditions first, then tick every item in the check table; do not buy on price or a single spec when one fails.</strong></p>
+## What to check first
+<p><strong>A battery is not "it powers on." Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save. For Buying Batteries, confirm the real rig and conditions first, then tick every item in the check table; when a “Buying Batteries: Capacity, Communication, and Safety” check fails, price and one standout spec are not reasons to buy.</strong></p>
 <p>use one reproducible check to turn Buying Batteries: Capacity, Communication, and Safety from a spec sheet into a purchase decision you can put in a project file.</p>
 
 ## Scope and limits
@@ -86,8 +85,8 @@ Check the figures: measured capacity reaches 80% of the rating, and all 5 checks
 - [ ] Check camera communication
 - [ ] Charge heat/swelling
 - [ ] Calculate 2.5× daily draw
-- [ ] Total cost of ownership checked: cards, batteries, adapters, stands, software and repair.
-- [ ] The test was run with your own camera and footage, not a spec sheet alone.
+- [ ] Checked the full “Buying Batteries: Capacity, Communication, and Safety” cost: cards, batteries, adapters, stands, software, repair.
+- [ ] “Buying Batteries: Capacity, Communication, and Safety” must be verified with your camera and footage, not just the spec sheet.
 
 <figure data-media-id="tools-buy-batteries-deep-check">
  <img src="/images/diagrams/en/tools-buy-batteries-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">

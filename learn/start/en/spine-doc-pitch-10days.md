@@ -90,7 +90,7 @@ Set-up: a 12-page documentary pitch and sample reel, budget 45000 CNY, 10 schedu
 
 <figure data-media-id="main-spine-doc-pitch-10days-deep-check">
  <img src="/images/diagrams/en/spine-doc-pitch-10days-check.svg" width="1280" height="720" alt="Project Spine: Ten-Day Documentary Pitch Development three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real personal conflict, shootability and use of funds, and step 3 reaches due-diligence questions the pitch can answer at at least 12 questions; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with real personal conflict, shootability and use of funds, and step 3 reaches due-diligence questions the pitch can answer at at least 12 questions; if “Project Spine: Ten-Day Documentary Pitch Development” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="main-spine-doc-pitch-10days-core">

@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-parallel-editing-check-en.svg" width="1280" height="720" alt="Parallel Editing: When Do Two Lines Meet? three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Parallel editing is not back-and-forth; it makes the audience ask when the two lines will collide.</strong></p>
 
 <p><strong>Parallel editing needs a shared problem, not constant switching</strong></p>

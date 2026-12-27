@@ -45,8 +45,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/story-short-drama-script-check-en.svg" width="1280" height="720" alt="Short Drama: A Hook Every Thirty Seconds three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The directing answer
 <p><strong>Short drama runs on hook, turn, cliff: every thirty seconds something must change the board.</strong></p>
 <p>For "Short Drama: A Hook Every Thirty Seconds", check three directions first</p>
 
@@ -72,7 +71,7 @@ Do not let a character explain the reversal; it must happen on screen
 
 ## Worked example
 
-Reproduce once with this page's object: List one situation change every thirty seconds: identity exposed, money taken, door locked
+Make one pass using the same object the page works with: List one situation change every thirty seconds: identity exposed, money taken, door locked
 
 Check the figures: list 1 state change every 30 seconds, giving a 60-second drama 2 change points, with a hook in the first 3 seconds; choose 1 of identity, money or a locked door as the first change.
 

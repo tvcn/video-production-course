@@ -90,7 +90,7 @@ content_type: practical-guide
 
 <a href="../../assets/templates/interval-shooting-record.zh.md" download>下载延时摄影工作记录模板（Markdown）</a>
 
-模板含条件表、间隔/时长/帧率算式、曝光锁定记录与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+模板含条件表、间隔/时长/帧率算式、曝光锁定记录与验收栏；验收“延时摄影：定间隔，锁曝光”只认可观察事实：参数表与风格标签都不能代替现场结论。
 
 <figure class="article-photo" data-media-id="photo-shoot-video-assistant-referee-en-el-estadio-azteca-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-400.webp 640w, /assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp" alt="延时摄影：定间隔，锁曝光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>

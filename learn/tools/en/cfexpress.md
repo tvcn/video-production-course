@@ -46,8 +46,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The tool answer
 <p><strong>match the camera's write ceiling first, then test sustained write and heat, then size for dual-card backup. The advertised peak holds for seconds; a long take runs on sustained write. When the card is faster than the camera's write ceiling, the extra money does not become image quality. If any of the three fails, change the card or lower the bitrate — do not let "the box says it records for hours" override the test.</strong></p>
 <p>with one maximum-bitrate recording and one sustained-write copy to an SSD, check separately whether the card drops mid-take and whether the camera can use its speed, then decide if a faster spec is worth paying for.</p>
 

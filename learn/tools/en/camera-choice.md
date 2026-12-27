@@ -22,7 +22,7 @@ authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 diagram: /images/diagrams/en/camera-choice.svg
 diagram_alt: "Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them."
-diagram_caption: 'Read this How to Choose a Camera: Constraints Before Brands diagram from start to finish: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.'
+diagram_caption: 'How to Choose a Camera: Constraints Before Brands, shown as a working diagram: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -43,7 +43,7 @@ content_type: practical-guide
 
 <figure class="article-diagram" data-media-id="camera-choice-core">
  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them.">
- <figcaption>Read this How to Choose a Camera: Constraints Before Brands diagram from start to finish: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.</figcaption>
+ <figcaption>How to Choose a Camera: Constraints Before Brands, shown as a working diagram: Write acceptance conditions from the project specification: resolution, frame rate, codec, bit depth, chroma sampling, colour space and deadline; after that, Write shooting-day conditions: longest take, daily recording volume, temperature, operator, handheld time, sync, audio input and available power.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
@@ -52,8 +52,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 The task is not to find the camera with the highest specifications. It is to find a system that completes delivery on a real shooting day. Write delivery format, maximum recording duration, mobility, lenses, power, media and total budget as verifiable hard conditions before comparing candidates. The body is only one part of the system: lenses, cards, batteries, monitoring, audio, support, backup and service determine whether the day can run. Brand preference or one impressive specification must not cancel a failed hard condition.
 
 When uncertain, rent or borrow first and test with the project's format, temperature, movement and duration. Public specifications screen candidates; actual files and a full shooting day accept them.

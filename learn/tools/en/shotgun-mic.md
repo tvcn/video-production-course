@@ -40,8 +40,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>a shotgun's useful reach is bought with proximity, not conjured by directionality. Hear the dialogue-to-ambience ratio at one meter, then step back one meter at a time; the moment dialogue is buried, switch to a closer pickup (a lav or boom) rather than hoping post will save it. Denoising a three-meter take lowers the hiss but does not return the words.</strong></p>
 <p>with one shotgun, record the same line at one, two and three meters, find where dialogue starts to drown in ambience, then decide whether this scene needs the shotgun or a lav/boom.</p>
 
@@ -110,6 +109,6 @@ The template has a condition sheet, a distance-series recording log, failure att
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Shotgun Mic: Point It, Get Close" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Shotgun Mic: Point It, Get Close” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

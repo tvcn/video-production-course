@@ -48,8 +48,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-lut-check-en.svg" width="1280" height="720" alt="LUT: A Starting Point, Not a Finish three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.</strong></p>
 
 ## Kinds of LUT

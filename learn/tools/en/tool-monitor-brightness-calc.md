@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-tool-monitor-brightness-calc-check-en.svg" width="1280" height="720" alt="Monitor brightness: choosing 1,000 or 2,000 nits from ambien three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Outdoor monitor brightness follows ambient lux: about 10,000 lux suits 1,000 nits, 50,000 lux or more needs 2,000 nits with a hood, and every brightness step costs battery.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Monitor brightness: choosing 1,000 or 2,000 nits from ambient light” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 50,000 lux ambient, monitor draws 12W at 1,000 nits and 20W at 2,000 nit
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Monitor brightness: choosing 1,000 or 2,000 nits from ambient light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Monitor brightness: choosing 1,000 or 2,000 nits from ambient light” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

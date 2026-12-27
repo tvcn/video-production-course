@@ -46,8 +46,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/tools-bitrate-calculator-check-en.svg" width="1280" height="720" alt="Bitrate Calculator: Set the Average, Then Plan Capacity three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 The job is to turn duration and target size into an average bitrate you can verify, not to find one universal recording setting. The default teaching case is **10 minutes and decimal 4GB**: 4×8000÷(10×60)=**53.333…Mbps, displayed as about 53.3Mbps**. This is the average represented by pure video data and **explicitly excludes audio and container overhead**.
 
 If 4GB is a total-file ceiling including audio and the container, budget those items independently or apply one clearly stated planning allowance. This page demonstrates 10%, leaving a 3.6GB video budget and about 48Mbps video average. Average bitrate predicts long-term data volume; VBR peak belongs in encoder and link checks; storage capacity must separately accumulate shots, overhead and copies. None of the three replaces the others.

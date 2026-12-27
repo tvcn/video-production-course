@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical answer
 <p><strong>calculate upload time first, output cost second, download and rerun last. Total media divided by real upstream bandwidth is often longer than the render itself; whether priced by frame, node minute or GPU hour, get the real unit cost from a test shot. Go cloud only when all three together are faster and cheaper than local; otherwise stay local.</strong></p>
 <p>time one real upload and price one ten-second test shot, work out the three bills — upload, render, and download-and-rerun — then decide whether this shoot goes cloud or stays local.</p>
 
@@ -97,6 +96,6 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 - Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.
 
 <!-- SOURCES_START -->
-Experience note: "Cloud Render: Cost and Transfer" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Cloud Render: Cost and Transfer” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

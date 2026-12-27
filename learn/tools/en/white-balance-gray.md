@@ -17,7 +17,7 @@ canonical_path: /en/article/white-balance-gray/
 status: published
 diagram: /images/diagrams/en/white-balance-gray.svg
 diagram_alt: 'Structure diagram for Gray Card White Balance: Mixed Light.'
-diagram_caption: 'Read this Gray Card White Balance: Mixed Light diagram from start to finish: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.'
+diagram_caption: 'How Gray Card White Balance: Mixed Light works, step by step: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,12 +36,11 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="white-balance-gray-core">
  <img src="/images/diagrams/en/white-balance-gray.svg" alt="Structure diagram for Gray Card White Balance: Mixed Light.">
- <figcaption>Read this Gray Card White Balance: Mixed Light diagram from start to finish: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.</figcaption>
+ <figcaption>How Gray Card White Balance: Mixed Light works, step by step: Place the gray card at the subject position with light falling on it; after that, Set manual white balance and shoot.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 <p><strong>A gray card neutralizes mixed light; place it where the subject stands before reading.</strong></p>
 
 <p><strong>Put the gray card where the subject is lit</strong></p>
@@ -73,6 +72,6 @@ content_type: practical-guide
 | Check 3 | Mixed-light cast is removed or explicitly logged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Gray Card White Balance: Mixed Light" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Gray Card White Balance: Mixed Light” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

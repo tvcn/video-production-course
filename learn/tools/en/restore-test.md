@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-restore-test-check-en.svg" width="1280" height="720" alt="Restore Test: Pick One Random File three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The tool answer
 <p><strong>Restore one random file from backup; a backup that will not open does not exist.</strong></p>
 
 <p><strong>A backup passes when it restores, not when it exists</strong></p>
@@ -81,6 +80,6 @@ content_type: practical-guide
 | Check 3 | The file opens and plays; failures trigger a redo log. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Restore Test: Pick One Random File" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Restore Test: Pick One Random File” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

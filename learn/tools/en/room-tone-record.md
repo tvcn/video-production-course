@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-room-tone-record-check-en.svg" width="1280" height="720" alt="Room Tone: Thirty Seconds per Location three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Before you fill it in
 <p><strong>Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum.</strong></p>
 
 ## Record thirty seconds of empty room per space
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | Playback contains no sustained air-conditioner or fridge hum. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Room Tone: Thirty Seconds per Location" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Room Tone: Thirty Seconds per Location” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

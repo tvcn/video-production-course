@@ -54,7 +54,7 @@ content_type: practical-guide
 
 ## 三种原因
 
-<p>针对“SSD RAID：剪辑阵列”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>RAID 0 当唯一备份</td><td>一块盘坏，全部素材丢失</td><td>RAID 0 只做工作盘，另做备份</td></tr><tr><td>接口带宽不够</td><td>USB 10Gbps 跑不满多盘阵列</td><td>确认主机接口和线材</td></tr><tr><td>散热不足</td><td>持续写入降速，剪辑卡顿</td><td>测 30 分钟持续写入</td></tr></tbody></table></div>
+<p>针对“SSD RAID：剪辑阵列”，先按三个方向排查；练“SSD RAID：剪辑阵列”时一次只动一个变量，录 30 秒对照，看画面变化落在哪个环节。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>RAID 0 当唯一备份</td><td>一块盘坏，全部素材丢失</td><td>RAID 0 只做工作盘，另做备份</td></tr><tr><td>接口带宽不够</td><td>USB 10Gbps 跑不满多盘阵列</td><td>确认主机接口和线材</td></tr><tr><td>散热不足</td><td>持续写入降速，剪辑卡顿</td><td>测 30 分钟持续写入</td></tr></tbody></table></div>
 
 ## 修法
 

@@ -51,8 +51,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The working answer
 The task is to make crew, cast, locations and transport act on one executable plan for the day. A call sheet needs three blocks: arrival, execution and synchronisation. Arrival information contains call time, a navigable address, entrance and on-site contact. Time blocks state who does what, when and with which requirements. Version and change records identify the live version and everyone affected. Call time is not roll time, and a group-chat message does not replace an updated call sheet.
 
 A useful call sheet is not the longest one. It lets a first-timer arrive without asking for directions, tells each owner the next action and prevents a change from living in one person's memory.

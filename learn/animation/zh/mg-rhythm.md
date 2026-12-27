@@ -16,7 +16,7 @@ canonical_path: /article/mg-rhythm/
 status: published
 diagram: /images/diagrams/zh/mg-rhythm.svg
 diagram_alt: 动效节奏：音乐点与帧的结构示意图。
-diagram_caption: 看“把音乐波形放到时间线，标出 8 个重拍”和“每个重拍对应一个关键帧”两处，核对本页“动效节奏先把音乐点对到帧，再决定缓入缓出”是否在同一次回放里成立；只说有变化不算通过。
+diagram_caption: 看“把音乐波形放到时间线，标出 8 个重拍”和“每个重拍对应一个关键帧”两处；检查“动效节奏：音乐点与帧”时以这两处为必查项，结论写清通过还是回到对应步骤。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: practical-guide
 <h2>图解</h2>
 <figure data-media-id="mg-rhythm-core">
   <img src="/images/diagrams/zh/mg-rhythm.svg" alt="动效节奏：音乐点与帧的结构示意图。">
-  <figcaption>看“把音乐波形放到时间线，标出 8 个重拍”和“每个重拍对应一个关键帧”两处，核对本页“动效节奏先把音乐点对到帧，再决定缓入缓出”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+  <figcaption>看“把音乐波形放到时间线，标出 8 个重拍”和“每个重拍对应一个关键帧”两处；检查“动效节奏：音乐点与帧”时以这两处为必查项，结论写清通过还是回到对应步骤。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-mg-rhythm-deep-check">

@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/post-cg-integration-check-en.svg" width="1280" height="720" alt="CG Integration: Match Light, Shadow, Atmosphere three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>CG integration matches light direction, shadow softness, and atmosphere before detail.</strong></p>
 
 ## Share light and lens before color
@@ -77,6 +76,6 @@ content_type: practical-guide
 | Check 3 | Grain and distortion align and the CG boundary disappears at delivery size. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "CG Integration: Match Light, Shadow, Atmosphere" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “CG Integration: Match Light, Shadow, Atmosphere” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

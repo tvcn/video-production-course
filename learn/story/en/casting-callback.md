@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the scene needs
 <p><strong>a callback is not a second audition of a new scene. Give every actor the same action and lines; the difference you see is whether they can make a choice under pressure, not who reads better.</strong></p>
 <p>when auditioning a callback, ask every candidate to perform the same 30-second action, then compare reactions shot from the same camera position.</p>
 

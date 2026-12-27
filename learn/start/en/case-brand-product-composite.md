@@ -47,8 +47,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to do first
 The task is to prove one product claim in 30 seconds, using one office desk, one battery-powered portable coffee maker and six shots. The answer is not to shoot six flattering angles. It is to pass an **evidence gate** first: the original composite brief says "92°C coffee at your desk," but a timer can record a 90-second wait without proving temperature. Without a verifiable temperature record, rewrite the line as non-numeric "hot coffee at your desk," or obtain the measurement before shooting.
 
 The six shots answer six separate questions: why it is needed, whether it can be operated, how long it takes, what result is visible, whether it is convenient and whether someone would share it. Allocate the six durations to total 30 seconds. Check the evidence before polishing the images or delivery format.

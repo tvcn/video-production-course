@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/tools-nd-calculator-check-en.svg" width="1280" height="720" alt="ND Calculator: Change Filters Without Guessing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>The ND calculator puts shutter, aperture, ISO, and target exposure in one formula; calculate before swapping.</strong></p>
 
 ## Formula and stops
@@ -60,7 +59,7 @@ content_type: practical-guide
 <div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
 <p class="calc-formula">Formula: stops = log₂(current ÷ target); ND factor = 2^stops.</p>
 <noscript><p class="calc-noscript">With JavaScript off, use the formula; 50 → 25 is about one stop, ND2.</p></noscript>
-<script src="/assets/calculators.js" defer></script>
+
 ## Boundary
 <p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p>
 

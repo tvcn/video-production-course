@@ -43,8 +43,7 @@ content_type: practical-guide
   <img src="/images/diagrams/en/main-tool-card-live-kit-check-en.svg" width="1280" height="720" alt="Live Streaming Kit three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first.</strong></p>
 
 ## Steps to run
@@ -98,6 +97,6 @@ Do not rely on venue Wi-Fi alone; one drop erases the stream
 | Check 3 | The disconnect drill logs switchover and recovers within ten seconds. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Experience note: "Live Streaming Kit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Live Streaming Kit” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

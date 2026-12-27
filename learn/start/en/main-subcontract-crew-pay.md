@@ -42,13 +42,12 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-main-subcontract-crew-pay-check-en.svg" width="1280" height="720" alt="Subcontractor payment milestones: writing staged payments th three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The quick-start answer
 <p><strong>Subcontractor pay uses three milestones: 30% at start, 40% on draft acceptance and 30% on final delivery, each with named deliverables and payment within five working days.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Subcontractor payment milestones: writing staged payments that avoid disputes”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 10,000-yuan contract, three milestones at 30/40/30 and payment within fi
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Subcontractor payment milestones: writing staged payments that avoid disputes" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Subcontractor payment milestones: writing staged payments that avoid disputes” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

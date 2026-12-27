@@ -50,8 +50,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The first-step answer
 Teaching setup: a three-person team records the closing of a 12 m² watch-repair shop during one unrepeatable 90-minute window, with an 18-minute short and a ¥26,000 budget. The answer is not to record everything. Use a question chain to decide what must be answered, consent and privacy to decide what cannot be recorded, and sound and edit permissions to decide what can enter the film. Unrepeatable does not mean permission can be overridden.
 
 This cross-project teaching setup is not a record of any real watch repairer or client. People, places, amounts and outcomes cannot be mapped to one project, and there are no audience or effectiveness findings.

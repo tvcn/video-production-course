@@ -17,7 +17,7 @@ canonical_path: /en/article/slider/
 status: published
 diagram: /images/diagrams/en/slider.svg
 diagram_alt: 'Structure diagram for Slider: Start and Stop Quietly.'
-diagram_caption: 'Read this Slider: Start and Stop Quietly diagram from start to finish: Choose rail length by the heaviest rig; confirm the shot distance first, do not buy the longest — longer rails are harder to level; after that, Put a cup of water on the carriage and ease in, travel evenly, and ease out once each; watch for spill and shake.'
+diagram_caption: 'Slider: Start and Stop Quietly, shown as a working diagram: Choose rail length by the heaviest rig; confirm the shot distance first, do not buy the longest — longer rails are harder to level; after that, Put a cup of water on the carriage and ease in, travel evenly, and ease out once each; watch for spill and shake.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -36,7 +36,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="slider-core">
  <img src="/images/diagrams/en/slider.svg" alt="Structure diagram for Slider: Start and Stop Quietly.">
- <figcaption>Read this Slider: Start and Stop Quietly diagram from start to finish: Choose rail length by the heaviest rig; confirm the shot distance first, do not buy the longest — longer rails are harder to level; after that, Put a cup of water on the carriage and ease in, travel evenly, and ease out once each; watch for spill and shake.</figcaption>
+ <figcaption>Slider: Start and Stop Quietly, shown as a working diagram: Choose rail length by the heaviest rig; confirm the shot distance first, do not buy the longest — longer rails are harder to level; after that, Put a cup of water on the carriage and ease in, travel evenly, and ease out once each; watch for spill and shake.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
@@ -45,8 +45,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>ease in, move evenly, ease out — the hardest part, the start and stop, is checked with a cup of water: no spill, no shake, then it passes. Sound is a separate matter: if wheel noise gets into dialogue, a steady image does not make the take usable. Judge the two on their own; do not let "the image looks fine" cover "there is noise in the sound".</strong></p>
 <p>use a cup of water to test the start and stop, and one playback to test the sound, then judge whether this slider works for the scene you are about to shoot.</p>
 
@@ -106,6 +105,6 @@ The template carries distance and payload notes, a cup test, a headphone-listeni
 > Intent split: this page covers the practical details of "Slider: Start and Stop Quietly"; start with <a href="https://learn.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Experience note: "Slider: Start and Stop Quietly" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Slider: Start and Stop Quietly” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

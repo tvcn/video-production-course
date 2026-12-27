@@ -17,7 +17,7 @@ canonical_path: /en/article/proxy-workflow/
 status: published
 diagram: /images/diagrams/en/proxy-workflow.svg
 diagram_alt: 'Structure diagram for Proxy Workflow: Cut First, Quality Later.'
-diagram_caption: 'Read this Proxy Workflow: Cut First, Quality Later diagram from start to finish: Test 3 4K streams on 1 machine before generating proxies; after that, Generate quarter-resolution proxies and keep original filename, timecode and reel.'
+diagram_caption: 'Proxy Workflow: Cut First, Quality Later, shown as a working diagram: Test 3 4K streams on 1 machine before generating proxies; after that, Generate quarter-resolution proxies and keep original filename, timecode and reel.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -45,7 +45,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="proxy-workflow-core">
  <img src="/images/diagrams/en/proxy-workflow.svg" alt="Structure diagram for Proxy Workflow: Cut First, Quality Later.">
- <figcaption>Read this Proxy Workflow: Cut First, Quality Later diagram from start to finish: Test 3 4K streams on 1 machine before generating proxies; after that, Generate quarter-resolution proxies and keep original filename, timecode and reel.</figcaption>
+ <figcaption>Proxy Workflow: Cut First, Quality Later, shown as a working diagram: Test 3 4K streams on 1 machine before generating proxies; after that, Generate quarter-resolution proxies and keep original filename, timecode and reel.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
@@ -54,8 +54,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The timeline answer
 <p><strong>Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.</strong></p>
 
 <p><strong>A proxy is an editing copy, not a delivery file</strong></p>

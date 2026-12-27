@@ -44,8 +44,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/main-path-story-check-en.svg" width="1280" height="720" alt="Story, Script &amp; Storyboard three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Where to start
 <p><strong>Turn an idea into a repeatable line, three scenes that change, eight to twelve executable shots, and one table read that removes explanation.</strong></p>
 
 ## How the path runs

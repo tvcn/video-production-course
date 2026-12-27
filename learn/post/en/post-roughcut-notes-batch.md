@@ -19,7 +19,7 @@ stage: post
 format: guide
 diagram: /images/diagrams/en/cr-post-roughcut-notes-batch-en.svg
 diagram_alt: "Four-step check diagram for Rough-cut feedback: turning 50 notes into ten decisions"
-diagram_caption: 'Read this Rough-cut feedback: turning 50 notes into ten decisions diagram from start to finish: Collect notes: require every comment in one shared sheet with timecode, problem and desired result, rejecting scattered voice messages; after that, Sort and deduplicate: group into content, pace, picture, sound and delivery; merge notes on the same moment into one line and record who asked.'
+diagram_caption: 'One-page diagram: Rough-cut feedback: turning 50 notes into ten decisions — Collect notes: require every comment in one shared sheet with timecode, problem and desired result, rejecting scattered voice messages; after that, Sort and deduplicate: group into content, pace, picture, sound and delivery; merge notes on the same moment into one line and record who asked.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="post-roughcut-notes-batch-core">
  <img src="/images/diagrams/en/cr-post-roughcut-notes-batch-en.svg" width="1280" height="720" alt="Four-step check diagram for Rough-cut feedback: turning 50 notes into ten decisions">
- <figcaption>Read this Rough-cut feedback: turning 50 notes into ten decisions diagram from start to finish: Collect notes: require every comment in one shared sheet with timecode, problem and desired result, rejecting scattered voice messages; after that, Sort and deduplicate: group into content, pace, picture, sound and delivery; merge notes on the same moment into one line and record who asked.</figcaption>
+ <figcaption>One-page diagram: Rough-cut feedback: turning 50 notes into ten decisions — Collect notes: require every comment in one shared sheet with timecode, problem and desired result, rejecting scattered voice messages; after that, Sort and deduplicate: group into content, pace, picture, sound and delivery; merge notes on the same moment into one line and record who asked.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="post-post-roughcut-notes-batch-deep-check">
  <img src="/images/diagrams/en/post-post-roughcut-notes-batch-check-en.svg" width="1280" height="720" alt="Rough-cut feedback: turning 50 notes into ten decisions three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The edit-room answer
 <p><strong>Handle rough-cut feedback in four steps: collect timecoded notes, sort and deduplicate into five categories, merge into ten or fewer decisions, then execute by cost and reply.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Rough-cut feedback: turning 50 notes into ten decisions”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 50 notes, five categories, ten decisions maximum. Recalc: merging to ten
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Rough-cut feedback: turning 50 notes into ten decisions" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Rough-cut feedback: turning 50 notes into ten decisions” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

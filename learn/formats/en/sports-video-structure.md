@@ -44,8 +44,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The format answer
 <p><strong>A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.</strong></p>
 
 <p><strong>First decision: when to use it</strong></p>

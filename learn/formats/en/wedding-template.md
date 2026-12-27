@@ -43,8 +43,7 @@ content_type: practical-guide
  <img src="/images/diagrams/en/formats-wedding-template-check-en.svg" width="1280" height="720" alt="Wedding Template: Opening, Ceremony, Blessing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What this format needs
 <p><strong>Opening, ceremony, blessing. The opening gives the day, not a dress close-up.</strong></p>
 <p>This page only covers "Wedding Template: Opening, Ceremony, Blessing"; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way</p>
 

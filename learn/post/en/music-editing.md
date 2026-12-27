@@ -17,7 +17,7 @@ canonical_path: /en/article/music-editing/
 status: published
 diagram: /images/diagrams/en/music-editing.svg
 diagram_alt: 'Structure diagram for Music Editing: Let the Music Follow the Action.'
-diagram_caption: 'Read this Music Editing: Let the Music Follow the Action diagram from start to finish: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.'
+diagram_caption: 'Music Editing: Let the Music Follow the Action, shown as a working diagram: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="music-editing-core">
  <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
- <figcaption>Read this Music Editing: Let the Music Follow the Action diagram from start to finish: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.</figcaption>
+ <figcaption>Music Editing: Let the Music Follow the Action, shown as a working diagram: Watch 45 seconds muted and mark 3 action points; after that, Lay 1 temp music track with an entrance, change and exit at the 3 points.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="cutting-points-core">
@@ -49,8 +49,7 @@ content_type: practical-guide
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the cut needs
 <p><strong>Music does not run wall to wall; it enters, exits, and leaves space at the turn.</strong></p>
 
 ## Cut the story first, then the music

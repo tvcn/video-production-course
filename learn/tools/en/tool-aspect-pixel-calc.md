@@ -19,7 +19,7 @@ stage: gear
 format: guide
 diagram: /images/diagrams/en/cr-tool-aspect-pixel-calc-en.svg
 diagram_alt: "Four-step check diagram for Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16"
-diagram_caption: 'Read this Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16 diagram from start to finish: Set target ratio: confirm 16:9, 1:1 or 9:16 and write the fraction; after that, Calculate crop size: keeping height, new width equals height times nine divided by sixteen; 1,080 x 9 / 16 = 607.5 pixels.'
+diagram_caption: 'One-page diagram: Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16 — Set target ratio: confirm 16:9, 1:1 or 9:16 and write the fraction; after that, Calculate crop size: keeping height, new width equals height times nine divided by sixteen; 1,080 x 9 / 16 = 607.5 pixels.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: practical-guide
 
 <figure data-media-id="tool-aspect-pixel-calc-core">
  <img src="/images/diagrams/en/cr-tool-aspect-pixel-calc-en.svg" width="1280" height="720" alt="Four-step check diagram for Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16">
- <figcaption>Read this Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16 diagram from start to finish: Set target ratio: confirm 16:9, 1:1 or 9:16 and write the fraction; after that, Calculate crop size: keeping height, new width equals height times nine divided by sixteen; 1,080 x 9 / 16 = 607.5 pixels.</figcaption>
+ <figcaption>One-page diagram: Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16 — Set target ratio: confirm 16:9, 1:1 or 9:16 and write the fraction; after that, Calculate crop size: keeping height, new width equals height times nine divided by sixteen; 1,080 x 9 / 16 = 607.5 pixels.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="tools-tool-aspect-pixel-calc-deep-check">
  <img src="/images/diagrams/en/tools-tool-aspect-pixel-calc-check-en.svg" width="1280" height="720" alt="Aspect pixel math: how many pixels remain cropping 1920x1080 three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical answer
 <p><strong>For a 9:16 crop, width equals height times nine divided by sixteen; at 1,080 high it leaves 607.5 pixels, 31.6% of 1,920, losing 68.4% of width.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: source 1,920 by 1,080, target 9:16 at 1,080 high. Recalc: crop width 1,0
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

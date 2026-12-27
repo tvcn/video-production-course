@@ -16,7 +16,7 @@ canonical_path: /en/article/materials/
 status: published
 diagram: /images/diagrams/en/materials.svg
 diagram_alt: 'Structure diagram for Materials: Roughness and Specular.'
-diagram_caption: 'Read this Materials: Roughness and Specular diagram from start to finish: Test three spheres under one light with roughness from 0.2 to 0.8; after that, Compare highlight size and edge softness.'
+diagram_caption: 'How Materials: Roughness and Specular works, step by step: Test three spheres under one light with roughness from 0.2 to 0.8; after that, Compare highlight size and edge softness.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,15 +39,14 @@ content_type: practical-guide
 <h2>Diagram</h2>
 <figure data-media-id="materials-core">
  <img src="/images/diagrams/en/materials.svg" alt="Structure diagram for Materials: Roughness and Specular.">
- <figcaption>Read this Materials: Roughness and Specular diagram from start to finish: Test three spheres under one light with roughness from 0.2 to 0.8; after that, Compare highlight size and edge softness.</figcaption>
+ <figcaption>How Materials: Roughness and Specular works, step by step: Test three spheres under one light with roughness from 0.2 to 0.8; after that, Compare highlight size and edge softness.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="animation-materials-deep-check">
  <img src="/images/diagrams/en/animation-materials-check-en.svg" width="1280" height="720" alt="Materials: Roughness and Specular three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## How this applies to the shot
 <p><strong>Roughness and specular decide plastic, wood, or metal before texture maps.</strong></p>
 
 ## Ask what the surface does before naming it
