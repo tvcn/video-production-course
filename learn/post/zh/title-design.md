@@ -34,6 +34,8 @@ sources:
 - S30
 - S30
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>一个好标题让目标观众在 0.5 秒内知道“这条片讲什么、对我有什么用”。先写一个“内容型标题”，再写一个“钩子型标题”，最后合并；不要一上来就追热点词。</p>
 <!-- DIAGRAM_START -->

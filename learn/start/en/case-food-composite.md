@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar food-film projects; durations, ingredient batches, equipment, budget and outcomes are teaching assumptions, with no real client data, taste test or effectiveness statistics."
 known_failures: "Water release, light colour, display colour and microphone placement can alter results; a passing image does not establish food safety, and the page's timing lines cannot replace local food rules."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All timing, batches and settings demonstrate production decisions only.</p>

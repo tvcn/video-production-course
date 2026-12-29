@@ -31,6 +31,8 @@ sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "sound", "generation"]
 ---
 <p>Check rights and audio quality before features; a cloned voice's license matters more than timbre. A tool that can produce a convincing voice does not thereby give you the right to put it in a deliverable — news, documentary, testimony and real-person endorsement especially must not replace an original voice with a clone. This page splits "can I use it" into two gates that must each pass: test audio quality with your own script (sibilance, phrasing, tails), and read the license down to clone scope and output ownership. Judging by the demo or by the words "commercial use" alone will fail at delivery.</p>
 <!-- DIAGRAM_START -->

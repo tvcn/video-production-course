@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.local-life, tools.template.tool-vertical-safe-area]
 source_kind: sourced
 content_type: format-guide
+formats: ["game-tech-trailer"]
+stages: ["initiation", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：高光片的核心是让观众在 3 秒内看到“有危险/有对抗”，然后在 30 秒内看到结果。没有冲突的操作展示只能算教程，不算高光。</p>

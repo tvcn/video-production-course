@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <p>Task: a learner with basic modeling knowledge has 5 days for one 5-second 3D shot, handing off one file for each of five stages: blockout, materials, lighting, render and delivery.</p>
 <!-- DIAGRAM_START -->

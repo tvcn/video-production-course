@@ -33,6 +33,8 @@ sources:
 - S28
 - S29
 content_type: practical-guide
+formats: []
+stages: ["initiation", "delivery"]
 ---
 <p>The team relaxes when the cut is done; risk starts exactly there. Who holds the master, which version the platform wants, and whether "received" means approved — if any one is vague, rework lands in the last hour.</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ related:
 - tools.guide.buy-audio-first
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive", "photo-memoir"]
+stages: ["initiation"]
 ---
 三集微纪录要跟完老匠人完整工序，同时不打断他的工作节奏，还要把工具声和手部动作留下来。 现场条件写着：老匠人每天只工作四小时且工序不能打断；现有资源约 32000 元预算、8 次排期、28 条镜头和 5 个岗位，最终交付是三集各 4 分钟微纪录与 12 条工艺短视频。
 

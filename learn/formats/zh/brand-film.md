@@ -35,6 +35,8 @@ test_context: "90 秒案例为虚构手工维修品牌教学推演；未声称�
 known_failures: "需主动检查：口号空泛、产品摆拍、结果无证据、隐性夸大、音乐或字体授权不清，以及删掉品牌标识后仍靠字幕解释。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 

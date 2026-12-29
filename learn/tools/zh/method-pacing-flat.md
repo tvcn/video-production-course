@@ -31,6 +31,8 @@ related: [main.method.method-phone-only, main.method.method-platform-reject, con
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>针对“节奏平”，先按三个方向排查；围绕“节奏平”做对照试验：单变量修改，录 30 秒并排比较，再判断变化来源。</p>
 <!-- DIAGRAM_START -->

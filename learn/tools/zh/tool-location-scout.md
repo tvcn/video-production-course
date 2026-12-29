@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-lighting-power-plan, formats.case.case-guesthouse-opening]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：勘景不是去场地转一圈拍照，而是带着问题清单给每个候选地点打分，再决定机位、时间和备选。</p>

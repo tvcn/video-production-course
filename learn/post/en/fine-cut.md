@@ -34,6 +34,8 @@ sources:
 - S30
 
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>A fine cut does three things: remove the extra half second around each shot, align action cuts, and drop reactions the performance does not need. Structural problems go back to the rough cut; do not hide them with transitions here.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ test_context: "文案与公开资料复核：未做话筒、录音机或场地�
 known_failures: "已知限制：不同指向、服装和房间会改变结果；32-bit float 不能恢复未录入、模拟过载或无线断频的声音。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

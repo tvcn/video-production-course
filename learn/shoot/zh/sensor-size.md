@@ -34,6 +34,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>传感器越大，同一视角需要更长焦距，景深更浅，低光通常更好；但它不自动带来更好的颜色、编码或宽容度。先按工作距离和景深选画幅，再看处理器和录制规格。</p>
 <!-- DIAGRAM_START -->

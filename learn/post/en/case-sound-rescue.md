@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-sound, formats.case.case-craft-interview, formats.article.review-unboxing]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: When sound breaks, do not reach for a denoiser first. Look for backups, close-mic takes and usable segments; the rescue usually comes from complete source, not an expensive plug-in.</p>

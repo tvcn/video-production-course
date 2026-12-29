@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, formats.ad.product-ad, formats.product-ad.product-ad-breakdown]
 source_kind: sourced
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 <p>先准备：一份商品事实表、一个目标投放平台与版位、一个明确 KPI、3 个目标用户问题、一张能放产品的桌子、两盏可调色温的灯和一支领夹或桌面麦。先确认商品不能说什么，再设计画面。</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ sources:
 - S53
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>False color maps luminance into color blocks, so overexposed skin or a dead sky is obvious. Check skin first, then highlights.</p>
 <!-- DIAGRAM_START -->

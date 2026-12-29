@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Structure is not a three-act template; the midpoint turns direction and the ending charges for the choice. This page joins Midpoint Turn: Change the Method, Not the Goal, Ending: Stop After the Choice and Script Format: Make the Whole Crew Read It the Same Way into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-editor-colorist, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Mixed light is not the problem; auto white balance changing between angles is. Grading starts by making adjacent shots look like the same time and room, not by applying a look.</p>

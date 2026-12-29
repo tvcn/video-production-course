@@ -39,6 +39,8 @@ known_failures: 'Known failures: older-version timelines break; camera Logs need
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Proxies solve "the machine cannot cut the originals," not "quality can drop." Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
 <!-- DIAGRAM_START -->

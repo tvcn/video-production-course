@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>硬光不是缺点；问题是硬光、实用光和色温三种来源有没有被安排在同一张脸上。 本页把「硬光：影子也是构图」「混合光：两种色温别打平」「实用光：画面里的灯怎么用」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

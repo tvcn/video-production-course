@@ -34,6 +34,8 @@ sources:
 - S36
 - S23
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Permits have three layers: private property needs the owner; public space may need city or police permission; special areas—airport, subway, park, historic building—have their own authority. Call first; do not gamble on the day.</p>
 <!-- DIAGRAM_START -->

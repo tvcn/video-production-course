@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>运镜不是让画面动起来，而是让运动服务走位、覆盖和剪辑点。 本页把「手持：让呼吸进画面」「稳定器：走路的节奏」「覆盖：别只拍一个角度」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

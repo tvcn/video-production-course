@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a school athletics meet in steady drizzle with one camera, a 24–70mm lens, a rain cover and two lens cloths across two hours, delivering a 60-second recap. Student likenesses require prior school and guardian consent.</p>
 

@@ -34,6 +34,8 @@ sources:
 - S23
 - S28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>码率按上传带宽的 70% 设，留余量；关键帧间隔 2 秒，音频 128–192 kbps。分辨率高但码率不够，运动画面会糊成块；宁可 720p 稳，不要 4K 卡。</p>
 <!-- DIAGRAM_START -->

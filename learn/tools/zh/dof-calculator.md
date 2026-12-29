@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "文案与公式复算：未使用相机、镜头或测距仪实测；35mm、f/2.8、3m、CoC 0.03mm 及走位范围均为教学假设，不是设备测试或拍摄报告。"
 known_failures: "已知失败：简化几何模型不包含镜头像差、衍射、拍摄格式、观看尺寸与主体运动；CoC 选错、单位混用或把传感器平面距离当作镜头前端距离都会使结果失真。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

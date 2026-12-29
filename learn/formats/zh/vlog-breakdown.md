@@ -34,6 +34,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

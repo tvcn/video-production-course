@@ -30,6 +30,8 @@ deep_minutes: 9
 sources: [S127, S141, S142, S115]
 related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.color]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

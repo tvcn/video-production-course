@@ -33,6 +33,8 @@ sources:
 - S31
 - S52
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation"]
 ---
 <p>访谈布光最常见的错误，是两盏灯从左右同时打平。脸是亮了，但人物没有立体感，眼睛没有眼神光，剪辑时也找不到反应。访谈不是肖像，人物要说话，光要让他愿意说。</p>
 <!-- DIAGRAM_START -->

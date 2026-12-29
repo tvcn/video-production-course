@@ -33,6 +33,8 @@ sources:
 - S16
 - S10
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>全景里的小动作观众看不见，近景里的夸张会显得假。先定景别，再定表演幅度：全景用身体和走位，近景用呼吸、眼神和手指。</p>
 <!-- DIAGRAM_START -->

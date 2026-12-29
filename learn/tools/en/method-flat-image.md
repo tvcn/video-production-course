@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. People, objects, camera heights, focal lengths, distances, exposures and comparison outcomes are teaching assumptions, with no real project, audience blind test or equipment performance test."
 known_failures: "Perspective, light and layers can affect perceived depth together, and automatic exposure may disturb a one-variable test. Displays, viewing distance and room conditions alter judgements of contrast and sharpness."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

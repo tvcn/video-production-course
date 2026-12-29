@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-career, formats.article.format-vertical-cliffhanger]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Prepare one defined audience, a thirty-day topic sheet, a phone or camera, a lavalier mic, a fill light and a publishing log. Write one testable sentence explaining why the account publishes before deciding what to shoot.</p>
 <!-- DIAGRAM_START -->

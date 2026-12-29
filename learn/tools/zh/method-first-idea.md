@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本页采用原创虚构教学场景；人物、目标句、道具、障碍、动作和三镜结果均为教学设定，没有真实项目、观众反馈或拍摄效果统计。"
 known_failures: "一句目标和三镜测试只能证明基本因果可拍，不能证明人物弧光完整或短片有感染力；测试镜头顺序也可能因剪辑和声音而改变。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

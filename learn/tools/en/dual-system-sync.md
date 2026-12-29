@@ -35,6 +35,8 @@ sources:
 - S67
 - S67
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Dual-system sync claps first, then checks timecode; both must align before post stops listening shot by shot.</p>
 <!-- DIAGRAM_START -->

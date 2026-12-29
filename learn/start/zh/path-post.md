@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文提供可复用的后期门禁流程；完整例子是教学设定，没有真实项目、客户审片或软件性能实测。"
 known_failures: "软件版本、代理、色彩管理、监听环境和交付规范不同会改变操作与结果；门禁通过不等于平台过审。"
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

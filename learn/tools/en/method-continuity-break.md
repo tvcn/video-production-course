@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. People, shot numbers, timecodes, movement ranges, prop states and repair outcomes are worked assumptions, with no real project, client footage or audience test."
 known_failures: "Photographs record visible states, not movement or sound; proxy workflows and editing software may display different timecodes. A missing reference or an intentional story-time jump can make mechanical matching wrong."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

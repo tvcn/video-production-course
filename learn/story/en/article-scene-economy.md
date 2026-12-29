@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Task: a short-film team with one interior location has 2 days for six scenes, needing three zones, two lighting setups and one schedule to order the shoot.</p>
 <!-- DIAGRAM_START -->

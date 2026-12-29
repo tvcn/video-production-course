@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。本页把「无线稳不稳」拆成扫频、藏麦和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->

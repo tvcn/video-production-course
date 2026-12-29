@@ -33,6 +33,8 @@ sources:
 - S23
 - S27
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>领夹麦最怕衣服摩擦和布料遮住。把麦头固定在衣领内侧，线与皮肤之间留一层胶带，外套和纽扣远离麦头；不要直接把麦塞进头发或围巾。</p>
 <!-- DIAGRAM_START -->

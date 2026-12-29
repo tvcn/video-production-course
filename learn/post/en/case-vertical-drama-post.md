@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: []
 ---
 <p>Task: a vertical short drama needs a 2-minute post delivery, and the platform takes only 9:16 1080x1920; post must hand over master, subtitles, cover, vertical version and clean version as five checked items.</p>
 <!-- DIAGRAM_START -->

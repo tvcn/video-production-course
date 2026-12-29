@@ -30,6 +30,8 @@ sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>柔光箱越大、越近，光越柔；换灯不如先把柔光箱靠近人物。柔度由发光面积和距离决定，不由品牌或标称功率决定。本页把「距离」和「面积」当成两个可以分别调整的变量：先用同一盏灯换距离，看影子边缘和眼神光怎么变；再在空间允许时换更大的箱，确认柔度提升是否来自面积。混着调，就不知道是哪一步起了作用。</p>
 <!-- DIAGRAM_START -->

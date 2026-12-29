@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.proxy-create, tools.delivery.publish-checklist, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要快速覆盖多景别、空间狭小时，变焦更实用；定焦不是「更专业」，只是更受限制。本页把定焦的价值落到一件可验证的事上：逼你换机位，而换机位往往比拧变焦环更有用。</p>
 <!-- DIAGRAM_START -->

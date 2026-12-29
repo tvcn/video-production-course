@@ -35,6 +35,8 @@ sources:
 - S13
 - S61
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["delivery"]
 ---
 <p>The package includes final project, originals or proxies, fonts, LUTs, music licenses, captions, delivery files and a one-page note. Missing fonts and LUTs means a wall of errors next time.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ known_failures: 已知失败：不同机型菜单/固件差异；现场色温与
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>开机前走一遍现场：电线有没有绊人的路径、灯架有没有配重、高处有没有固定点、道路有没有封闭和反光衣。每个风险写一个负责人和一个停止拍摄的条件。</p>
 <!-- DIAGRAM_START -->

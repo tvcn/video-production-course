@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次拍片的人要在 7 天内从口播、产品展示、活动快剪 3 个片型中选定 1 个，并完成 1 条 60 秒成片和 1 份交付表。</p>

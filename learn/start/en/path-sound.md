@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [formats.case.case-sound-rescue, formats.case.case-craft-interview, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Audiences forgive ordinary pictures far sooner than dialogue they cannot hear. Get every word clear, unclipped and backed up before chasing space or style.</p>

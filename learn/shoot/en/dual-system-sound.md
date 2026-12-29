@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>The camera mic is scratch; the external recorder captures clean dialogue. Clap or slate before rolling so both files share a sync point; do not align by camera audio alone.</p>
 <!-- DIAGRAM_START -->

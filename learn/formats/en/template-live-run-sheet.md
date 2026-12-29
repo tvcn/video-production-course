@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Task: before a 60-minute live show the director uses one run sheet to confirm picture, audio, captions and owner for 12 five-minute segments; a missing entry blocks going live.</p>
 <!-- DIAGRAM_START -->

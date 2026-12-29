@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 

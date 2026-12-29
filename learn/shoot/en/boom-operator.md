@@ -33,6 +33,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>It is not holding the pole high. Listen to breath and footsteps, anticipate the next line and action; the tip follows action, not dialogue. When the actor stops, the pole stops; when they turn, go around the outside.</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ test_context: "编辑复核：文章结构、中英对应、下载物和SVG；�
 known_failures: "已知风险：把演示当成性能证明、前后比较条件不一致、促销或平台规则变化使旧文案失效。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

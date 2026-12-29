@@ -31,6 +31,8 @@ related: [main.method.method-budget-overrun, main.method.method-client-revision,
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A line jump: return to a wide or add a neutral shot. Do not hard-cut two faces looking in opposite directions.</p>
 <!-- DIAGRAM_START -->

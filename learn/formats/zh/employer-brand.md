@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.industrial-auto, formats.article.local-life]
 source_kind: sourced
 content_type: format-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：招聘片最怕“我们是一家有爱的公司”却不展示工作是什么。让员工讲清一天在做什么、难在哪、为什么留下，比口号更可信。</p>

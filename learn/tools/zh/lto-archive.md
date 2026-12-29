@@ -30,6 +30,8 @@ sources: [S127, S118, S128]
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["generation", "delivery"]
 ---
 <p>需要随机访问、频繁修改或小于 10TB 的项目，LTO 不划算。先用硬盘加云冷备，等归档规模真的上来再上磁带。本页把「恢复时间」和「每 TB 成本」当成两件独立的事：磁带便宜，但取回一次要几小时；先确认能用多快拿回素材，再谈它省了多少钱。只看每 TB 单价，最容易把冷备当工作盘。</p>
 <!-- DIAGRAM_START -->

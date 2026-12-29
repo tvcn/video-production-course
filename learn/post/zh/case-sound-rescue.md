@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-sound, formats.case.case-craft-interview, formats.article.review-unboxing]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：声音坏了先别急着套降噪。第一反应应该是找备份、找近讲、找可用片段；能救回来的，往往不是最贵的插件，而是最完整的原始素材。</p>

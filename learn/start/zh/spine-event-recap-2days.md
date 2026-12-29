@@ -36,6 +36,8 @@ related:
 - tools.calculator.storage-calculator
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 峰会只有一天拍摄，次日中午前必须交付回顾片和五条金句，议程还可能临场调整。 现场条件写着：议程当天可能调整且主会场不能架设轨道；现有资源约 26000 元预算、2 次排期、16 条镜头和 5 个岗位，最终交付是2 分钟回顾片、5 条金句短视频与 1 份全景图集。
 

@@ -34,6 +34,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>波形图告诉你亮度落在哪：左边是黑，右边是白。先看肤色是否落在中间偏上，再看高光是否贴顶、暗部是否堆底。一个镜头“平均曝光正确”但脸在黑里，仍然不能用。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S57
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>3-2-1 is not "upload to cloud and done." On a shoot day make at least three copies: card/camera, on-set drive, and another offline drive or cloud. One copy sits in a different building.</p>
 <!-- DIAGRAM_START -->

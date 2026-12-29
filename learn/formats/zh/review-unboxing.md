@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.local-life, formats.case.case-shop-anniversary-zero-budget]
 source_kind: sourced
 content_type: format-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：观众点开测评不是来看你拆盒子，而是想知道“值不值得买、适合谁”。结论先说，细节做证据；没有实测就别装成评测。</p>

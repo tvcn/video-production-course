@@ -34,6 +34,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["keyframes"]
 ---
 <p>交接包必须让别人在没有你的电脑上打开：贴图用相对路径、缓存写清版本、文件名带场景和日期。不要用“最终版 final final”当版本号。</p>
 <!-- DIAGRAM_START -->

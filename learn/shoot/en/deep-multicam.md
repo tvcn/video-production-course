@@ -33,6 +33,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Multicam is not more cameras; sync, shot-size division and repeatable blocking make it editable. This page joins Multicam Sync: Timecode and a Camera Map, Coverage: Do Not Shoot One Angle and Blocking: Let the Body Tell the Story into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>结构不是三幕模板，而是中点把方向翻一次、结尾把选择付一次代价。 本页把「中点转向：换方法，不换目标」「结尾：停在选择之后」「剧本格式：让全组读得懂」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

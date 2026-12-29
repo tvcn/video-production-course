@@ -33,6 +33,8 @@ sources:
 - S16
 - S81
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

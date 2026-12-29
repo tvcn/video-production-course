@@ -34,6 +34,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>别用解释补漏洞；解释越多，动作越少。</p>
 <!-- DIAGRAM_START -->

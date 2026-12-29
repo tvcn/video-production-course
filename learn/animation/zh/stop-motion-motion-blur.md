@@ -34,6 +34,8 @@ sources:
 - S12
 - S50
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>定格不是真实快门连续曝光，运动模糊要靠后期或多次曝光模拟。先决定哪些帧需要模糊：快速挥手、转头、掉落；静态帧不要加，否则会糊。</p>
 <!-- DIAGRAM_START -->

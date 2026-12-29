@@ -31,6 +31,8 @@ sources: [S134, S127, S131]
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality. This page treats peak speed and sustained write as two separate jobs: first match the camera's write ceiling, then test whether sustained write drops, then size capacity for a day of footage. The card is usable only when all three hold — reading the advertising number as one lump is how a long take stops midway.</p>
 <!-- DIAGRAM_START -->

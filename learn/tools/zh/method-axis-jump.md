@@ -31,6 +31,8 @@ related: [main.method.method-budget-overrun, main.method.method-client-revision,
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别靠“观众不会注意”赌；方向一乱，空间就散。</p>
 <!-- DIAGRAM_START -->

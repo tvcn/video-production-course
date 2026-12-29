@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "editing"]
 ---
 <p>剪辑软件按项目选：团队协作、代理、调色、字幕、交付，各有所长；别按教程数量选。教程多的软件说明用户多，不等于它能解决你这个项目最缺的那一环。本页用同一段素材在几个软件里各剪一分钟，把"能不能用"变成四项可对比的记录。</p>
 <!-- DIAGRAM_START -->

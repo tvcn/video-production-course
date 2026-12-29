@@ -35,6 +35,8 @@ test_context: "例子采用 24 fps 非丢帧时间码，人物、台词与时间
 known_failures: "需主动检查：辅音截断、双人对白意外重叠、环境声突然中断、桥长遮挡叙事揭示、静音画面不成立。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.video-essay, formats.case.case-guesthouse-opening]
 source_kind: sourced
 content_type: format-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A travel film is not a landscape music video; it tells someone who has not been there whether to go, how and what to expect. Clear route and practical info make the feeling credible.</p>

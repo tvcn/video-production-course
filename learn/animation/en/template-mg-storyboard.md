@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>Task: before producing a motion-graphics film, use one board to split 30 seconds into three 10-second scenes and log the entry second and motion for four layers in each scene.</p>
 <!-- DIAGRAM_START -->

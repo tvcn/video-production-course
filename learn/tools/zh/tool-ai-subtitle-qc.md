@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, formats.case.case-ai-subtitle-voice-doc, tools.template.tool-ai-voice-license]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：把 AI 生成或 AI 翻译的字幕在交付前查一遍。读完拿走五步检查表、每步的量化阈值、一份常见错误对照表与交付清单。</p>

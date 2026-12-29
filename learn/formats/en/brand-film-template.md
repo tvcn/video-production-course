@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <p>A brand-film template uses claim, evidence, landing; the claim must be opposable and the evidence specific.</p>
 <!-- DIAGRAM_START -->

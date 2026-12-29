@@ -31,6 +31,8 @@ related: [main.method.method-no-actor, main.method.method-no-budget, context.his
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Music over dialogue: drop the music six dB first, then ask whether the scene needs it at all.</p>
 <!-- DIAGRAM_START -->

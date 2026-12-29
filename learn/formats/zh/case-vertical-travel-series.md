@@ -36,6 +36,8 @@ related:
 - main.case.case-vlog
 source_kind: sourced
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 12 集竖屏系列必须在六个拍摄日内完成，每一集都要能单独看懂，也能按顺序连成一条街区路线。 现场条件写着：每集只能在半天内拍完且不能阻断店铺营业；现有资源约 24000 元预算、6 次排期、24 条镜头和 4 个岗位，最终交付是12 集各 45 秒竖屏片与 1 套封面模板。
 

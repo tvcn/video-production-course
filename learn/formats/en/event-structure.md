@@ -37,6 +37,8 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>The common event-film mistake is chronological coverage from check-in to load-out. The audience wants "what happened here," so open on the hottest second or the finished room, then return to arrival and process.</p>
 <!-- DIAGRAM_START -->

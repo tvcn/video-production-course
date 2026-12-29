@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-story, context.path.path-archive-doc, formats.article.format-mini-doc-5min]
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 <p>先准备：一个你能够持续接触的拍摄对象、一份初步调研笔记、一份知情同意说明、一台能外接麦克风的相机和至少 2 张存储卡。先确认伦理边界与人身安全，再谈故事。</p>
 <!-- DIAGRAM_START -->

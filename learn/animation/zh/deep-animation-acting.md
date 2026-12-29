@@ -33,6 +33,8 @@ sources:
 - S62
 - S42
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>3D 角色最容易“动作正确但像机器”：手到了门把，脚走到了位置，头转对了方向，但观众不觉得它想开门。问题不在绑定，在动画师只 K 了姿势，没有给角色一个意图。</p>
 <!-- DIAGRAM_START -->

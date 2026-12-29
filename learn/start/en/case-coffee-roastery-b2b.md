@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 For café buyers the film has to prove quality control clearly, without exposing customer labels or proprietary recipes on camera. The field conditions are: no close lighting while the roaster runs and proprietary recipes must stay off camera. Available resources are about 20000 CNY, 4 schedule slots, 16 shots and 4 crew positions, with a three-minute B2B lead film and four credential shorts as the final deliverable.
 

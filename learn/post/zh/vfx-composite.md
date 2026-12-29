@@ -30,6 +30,8 @@ deep_minutes: 9
 sources: [S73, S106, S110]
 related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composition]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

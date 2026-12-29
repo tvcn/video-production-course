@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page teaches rejection handling. Its platform, rule labels, timecodes, file settings and appeal outcome are teaching assumptions, not universal platform rules, a real rejection or a device test."
 known_failures: "Rules, region, account status and review queues change; a notice may be broad or identify several issues. A fix does not guarantee approval, an appeal may not suspend every action, and a licence does not ensure platform acceptance."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>The first response to a rejection is not a recut, but to <strong>preserve the rejection text</strong>: capture or export the notice and record its time, account, region, content link, rejected version and corresponding file. Split each sentence into technical, copyright, community-rule and content issues. Follow explicit wording; mark unstated reasons as unconfirmed. All examples below are teaching assumptions.</p>

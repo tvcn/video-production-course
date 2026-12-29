@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.audio.audio-position, tools.tutorial.backup-3-2-1, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Three kinds: constant floor (AC, fan), intermittent (door, car), voice flaws (sibilance, plosives). Constant floor can be reduced; intermittent must be cut or re-recorded; sibilance uses EQ and de-essing, not global denoise.</p>
 <!-- DIAGRAM_START -->

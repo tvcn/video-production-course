@@ -34,6 +34,8 @@ test_context: "ROI values, characters and shots are fictional teaching assumptio
 known_failures: "Check for wrong input transforms, duplicate display LUTs, contaminated gray-card samples, cast confused with exposure, per-shot look drift, and shadow or highlight clipping."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

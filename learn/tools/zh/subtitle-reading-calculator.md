@@ -36,6 +36,8 @@ related:
 - main.case.case-music-video
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 字幕不是把听写稿按字数平均切开，而是要让观众在镜头切走前读完并理解每一条。 现场条件写着：单行不超过 16 个汉字且最短停留不低于 1.2 秒；现有资源约 0 元预算、1 次排期、10 条镜头和 1 个岗位，最终交付是通过阅读速度检查的 SRT 字幕表。
 

@@ -33,6 +33,8 @@ sources:
 - S62
 - S63
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>动态图形转场不是加一个花哨划像。它要把上一段的信息带到下一段：一个圆变成图表、一条线变成时间轴、一个词拆成新词。转场结束，观众应该多知道一件事。</p>
 <!-- DIAGRAM_START -->

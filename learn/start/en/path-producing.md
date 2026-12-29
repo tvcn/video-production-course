@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "This page provides a production-planning method. The worked example uses a fictional project, relative dates and cost units, with no real client, quote, location permission or shoot record."
 known_failures: "Contract, labour, tax, insurance, permit, privacy and safety requirements vary by region and project. This page cannot replace local professionals or the on-site lead."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

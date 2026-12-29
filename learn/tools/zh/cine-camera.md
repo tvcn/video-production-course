@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.cloud-render, tools.capability.cob-light, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>预算有限、团队小于三人或只需要轻便单机时，电影机不是必需；微单加外录可能更适合。不要用机器等级替代故事。本页把「判断一台电影机能不能用」拆成三项可复现的自测，而不是比参数表。</p>
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 The 12-episode vertical series must be shot within six days, with every episode standing alone while still forming one old-town route. The field conditions are: each episode must finish in half a day without blocking shopfronts. Available resources are about 24000 CNY, 6 schedule slots, 24 shots and 4 crew positions, with twelve 45-second vertical episodes and one cover template set as the final deliverable.
 

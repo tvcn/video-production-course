@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.tutorial.room-tone-record, tools.capability.scope-monitor, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Once a month, restore one random project to a different drive, open it, relink media and export ten seconds. If restore fails, the backup is not there.</p>
 <!-- DIAGRAM_START -->

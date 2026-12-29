@@ -34,6 +34,8 @@ sources:
 - S58
 - S52
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Rolling shutter shows most in fast lateral moves: poles lean, faces narrow, hands bend. Avoid fast pans, use a wider lens and steadier support; stabilization can crop but cannot restore shape.</p>
 <!-- DIAGRAM_START -->

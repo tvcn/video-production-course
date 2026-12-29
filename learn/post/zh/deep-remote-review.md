@@ -33,6 +33,8 @@ sources:
 - S35
 - S28
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>远程审片最消耗人的不是距离，是信息散。客户在三个城市，意见在微信群、邮件、语音、截图里；剪辑师每次打开工程，都要先猜“这条说的是哪一版、哪一分钟”。</p>
 <!-- DIAGRAM_START -->

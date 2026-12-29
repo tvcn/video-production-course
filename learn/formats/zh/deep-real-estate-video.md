@@ -33,6 +33,8 @@ sources:
 - S31
 - S29
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>房产片最容易拍成“广角扫全屋”：每个房间都拍到，观众看完还是不知道住进去是什么感觉。问题不是镜头不够广，是没有动线；观众看见的是面积，不是生活。</p>
 <!-- DIAGRAM_START -->

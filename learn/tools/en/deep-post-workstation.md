@@ -32,6 +32,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A workstation is not a spec sheet; NLE, proxies, cache and nodes must not fight in one project. This page joins Choosing an NLE: Start With the Project, Proxy Creation: Match the Timeline and DaVinci Nodes: Nodes Are Not Filters into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

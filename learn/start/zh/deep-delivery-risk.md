@@ -33,6 +33,8 @@ sources:
 - S28
 - S29
 content_type: practical-guide
+formats: []
+stages: ["initiation", "delivery"]
 ---
 <p>片子做完，团队最容易松一口气；风险恰好从这一刻开始。母版在谁手上、平台要哪一版、客户说的“收到”算不算确认，三件事只要有一件含糊，返工就会在最后一小时发生。</p>
 <!-- DIAGRAM_START -->

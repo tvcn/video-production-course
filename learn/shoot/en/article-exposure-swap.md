@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Task: indoors at 1/50 second and ISO 100 with normal exposure, you want 1/100 second to reduce motion blur; calculate what ISO restores brightness.</p>
 <!-- DIAGRAM_START -->

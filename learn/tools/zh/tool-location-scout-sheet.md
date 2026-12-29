@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：勘景时要在 30 分钟里看完 1 个场地并写清光线、电源、噪声、进出、撤场和最近医院 6 项，最后给出能拍或不能拍的 1 个结论。</p>

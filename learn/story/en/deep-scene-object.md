@@ -33,6 +33,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Many scenes stall because the character keeps announcing how they feel. Take that line away and give them something they can hold, put down, hand over or break. The audience cannot see psychology, but they can see a cup go from full to empty.</p>
 <!-- DIAGRAM_START -->

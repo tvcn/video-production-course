@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: ["talking-head-ugc", "documentary-archive"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人小组要用 1 天采访 1 位社区修表匠，剪出 5 分钟纪录短片，只用 3 个问题段落和 2 段空镜讲清他为何坚持这门手艺。</p>

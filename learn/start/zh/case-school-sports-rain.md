@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一场校级运动队比赛在持续小雨中进行，1 台机位、1 支 24–70mm 镜头、1 件雨衣和 2 块擦镜布，拍摄 2 小时，需交 60 秒回顾片。涉及学生肖像，需提前取得学校与监护人同意。</p>
 

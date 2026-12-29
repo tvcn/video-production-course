@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是原创虚构教学流程，人物、项目、参数与结果均为演示设定；没有调用或评测具体模型，没有观众研究、真实客户或效果统计。"
 known_failures: "不同工具对参考图、角色参考和镜头参数的支持不同；种子相同也不保证跨版本一致。近景身份、复杂遮挡和连续动作可能仍需人工重绘、实拍或缩短镜头。"
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下人物、镜头和数值只用于演示记录方法，不是模型实测、观众测试或真实客户案例。</p>

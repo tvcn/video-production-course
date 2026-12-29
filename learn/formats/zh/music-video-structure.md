@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>音乐片的结构先从歌词和段落来：主歌建立空间，副歌给一个可重复的记忆动作，桥段换关系或空间。每个段落只承担一个功能，不要在一段里既讲故事又炫技。</p>
 <!-- DIAGRAM_START -->

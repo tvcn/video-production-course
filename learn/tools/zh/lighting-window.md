@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.producing.location-scout, tools.capability.lto-archive, shoot.lighting.lighting-style]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>窗光不是固定光源，它会随时间变冷、变弱、变方向。先定拍摄时段，再用纱帘、百叶或反光板控制硬度和方向；不要在同一天混用早晨和下午的光。</p>
 <!-- DIAGRAM_START -->

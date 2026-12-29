@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 Shoot-day budgets fail when overtime arrives, so the quote must show six cost lines and a 15 percent contingency together in front of the client. The field conditions are: the client demands a capped total and no same-day gear add-ons. Available resources are about 0 CNY, 1 schedule slots, 6 shots and 6 crew positions, with one printable shoot-day cost sheet as the final deliverable.
 

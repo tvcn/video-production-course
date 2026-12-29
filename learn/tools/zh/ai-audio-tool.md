@@ -30,6 +30,8 @@ sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "sound", "generation"]
 ---
 <p>AI 音频工具先查授权和音质，再看功能；克隆声音的授权范围比音色重要。工具能读出以假乱真的声音，不等于你有权把它用在交付里——新闻、纪录片、证词和真实人物代言尤其不能用克隆声替代原声。本页把"能不能用"拆成两道必须各自通过的关：一是用自己的稿子实测音质（齿音、断句、尾音），二是把授权条款读到克隆范围和输出归属那一层。只听 demo、只看"可商用"三个字，都会在交付时出问题。</p>
 <!-- DIAGRAM_START -->

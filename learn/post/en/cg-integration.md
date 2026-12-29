@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [post.vfx.cleanup, post.color.color, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>CG-live integration fails at light direction and lens distortion. Record the live key position, color temperature, focal length and aperture, then render CG with the same set. Color can be graded; light position cannot.</p>
 <!-- DIAGRAM_START -->

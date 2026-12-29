@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>场景之间不是靠转场特效接上，而是靠一个未完成的动作和下一场的第一个信息。 本页把「场与场之间：用动作接，不用字幕」「插入镜头：一个细节顶一句台词」「分镜评审：让摄影和剪辑先挑错」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

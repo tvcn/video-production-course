@@ -31,6 +31,8 @@ related: [main.method.method-no-light, main.method.method-no-script, context.his
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别一个长镜头拍完就收工；剪辑时没有替代。</p>
 <!-- DIAGRAM_START -->

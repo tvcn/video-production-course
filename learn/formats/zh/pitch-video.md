@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.course-promo, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: format-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：投资人看 pitch 视频不是被口号打动，而是想快速判断“这解决谁的什么问题、凭什么你能做、你要什么”。90 秒足够，前提是删掉铺垫。</p>

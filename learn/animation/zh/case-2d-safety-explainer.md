@@ -36,6 +36,8 @@ related:
 - tools.deep-lighting-safety
 source_kind: sourced
 content_type: practical-guide
+formats: ["kids-storybook", "animation-comic", "explainer-tutorial", "public-service"]
+stages: []
 ---
 这门六分钟安全培训要在老投影仪上依然看得清，还得让五个高风险动作的因果一眼成立。 现场条件写着：不得使用真实事故监控素材且需适配 720p 投影；现有资源约 28000 元预算、7 次排期、30 条镜头和 5 个岗位，最终交付是6 分钟培训动画与 1 份分镜检查表。
 

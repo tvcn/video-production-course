@@ -31,6 +31,8 @@ sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <p>Choose animation software by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for capture control — no single app covers all. The usual mistake is comparing feature counts: 2D, 3D and stop motion are three different pipelines, and more brushes does not mean it can composite, while good modeling does not guarantee a render handoff. This page takes the same five-second action through each of the three pipelines, sees which reaches a watchable result fastest, and lets your real bottleneck decide. On a small project with a fluent team, switching costs more than it returns — get naming, versions and handoff working in the current pipeline first.</p>
 <!-- DIAGRAM_START -->

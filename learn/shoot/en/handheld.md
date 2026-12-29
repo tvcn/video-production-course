@@ -34,6 +34,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Handheld is not random shake; it turns the operator&#x27;s breath into rhythm. Stabilize the feet first, then allow movement.</p>
 <!-- DIAGRAM_START -->

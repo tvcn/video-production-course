@@ -33,6 +33,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>分镜评审按四列走：这一格谁在做什么、摄影机在哪、需要什么、多久。画得再漂亮，如果摄影机位置说不清，现场仍然拍不出来。</p>
 <!-- DIAGRAM_START -->

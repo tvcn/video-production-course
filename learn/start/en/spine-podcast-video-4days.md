@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 A weekly podcast cannot survive on overtime: the four-day workflow must reliably turn a 45-minute interview into an episode, three cuts and a transcript. The field conditions are: only two cameras and three microphones are available and the show ships weekly. Available resources are about 4200 CNY, 4 schedule slots, 12 shots and 3 crew positions, with a 25-minute video podcast, three vertical cuts and one transcript as the final deliverable.
 

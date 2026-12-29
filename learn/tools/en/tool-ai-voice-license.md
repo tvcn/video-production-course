@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-subtitle-qc, formats.case.case-ai-subtitle-voice-doc]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: build a clearance list for a project's voices, keeping human narration, voice cloning and TTS synthesis separate. Take five rows, how to fill each, and one complete example.</p>

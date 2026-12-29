@@ -32,6 +32,8 @@ related: [main.method.method-music-over, main.method.method-no-actor, context.hi
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Flat lines: cut explanation, add action, and have the actor speak to a person. More adjectives will not help.</p>
 <!-- DIAGRAM_START -->

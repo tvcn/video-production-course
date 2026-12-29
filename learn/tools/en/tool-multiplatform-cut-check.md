@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-vertical-safe-area, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Multi-platform cutting is not squashing horizontal into vertical; it re-frames from original footage, rebuilds the opening and resets subtitle safe areas for each export.</p>

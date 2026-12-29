@@ -38,6 +38,8 @@ sources:
 - S28
 
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

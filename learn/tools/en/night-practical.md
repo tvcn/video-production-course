@@ -34,6 +34,8 @@ sources:
 - S29
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>In a practical-lit night scene, keep lamps and windows colored, not blown to white. Lift the face half a stop with a small fill or wall bounce and leave the rest to post; control noise on set rather than fixing it later.</p>
 <!-- DIAGRAM_START -->

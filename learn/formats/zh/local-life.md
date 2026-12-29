@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.employer-brand, formats.case.case-shop-anniversary-zero-budget]
 source_kind: sourced
 content_type: format-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：小店片好看不是因为店漂亮，而是因为有一个具体的人在做一件具体的事，并且观众能从 1 个小变化里感到时间流过。</p>

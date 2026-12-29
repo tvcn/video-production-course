@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>AI 工作流不是“写一句提示词就出片”。先锁剧本、人物设定、镜头清单、授权范围和交付规格，再决定哪几个镜头交给生成。</p>
 <!-- DIAGRAM_START -->

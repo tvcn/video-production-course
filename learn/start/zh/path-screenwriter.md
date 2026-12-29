@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [story.screenplay.logline, story.screenplay.scene-goal, formats.article.video-essay]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：短片剧本的标准不是台词漂亮，而是每场戏都有明确目标、阻力与变化，并且预算拍得起。先写 8 分钟以内的剧本。</p>

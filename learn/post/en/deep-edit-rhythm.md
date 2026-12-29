@@ -33,6 +33,8 @@ sources:
 - S30
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>Rhythm is not fast cutting; fine cut, parallel scenes and music advance on the same beat. This page joins Fine Cut: Remove the Rough Edges, Parallel Editing: When Do Two Lines Meet? and Music Editing: Let the Music Follow the Action into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, formats.ad.product-ad, formats.product-ad.product-ad-breakdown]
 source_kind: sourced
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 <p>Prepare a product fact sheet, one target platform and placement, a single KPI, three audience questions, a tabletop, two colour-adjustable lights and a lavalier or desktop mic. Confirm what the product may not claim before designing shots.</p>
 <!-- DIAGRAM_START -->

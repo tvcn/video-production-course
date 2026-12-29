@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [post.color.primary-correction, post.assets.project-structure, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

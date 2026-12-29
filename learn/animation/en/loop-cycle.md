@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>Walk, run and breathing cycles must connect first and last frame invisibly. Build key poses, then in-betweens; overlap one frame at the seam so the loop does not pop.</p>
 <!-- DIAGRAM_START -->

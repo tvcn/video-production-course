@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [story.screenplay.logline, formats.article.video-essay, formats.case.case-rain-interview]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：导演不是“喊开始”，而是把想法拆成能被团队执行、能被观众看懂的决定。先做完一条 90 秒短片，再回头补理论，比空看课有效。</p>

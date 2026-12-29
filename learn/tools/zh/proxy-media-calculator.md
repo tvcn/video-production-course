@@ -36,6 +36,8 @@ related:
 - main.article.main-shoot-day-contingency
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 4K 原片还没开拍就可能塞满硬盘，先在剪辑前把代理、缓存和备份四个数字算清。 现场条件写着：代理长边不超过 1280 且必须保留原始时间码；现有资源约 0 元预算、1 次排期、4 条镜头和 2 个岗位，最终交付是一张含原片、代理、缓存和备份的硬盘规划表。
 

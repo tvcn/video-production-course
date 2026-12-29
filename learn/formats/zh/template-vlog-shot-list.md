@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：一个人用 1 天拍 Vlog 时，需要 1 张 8 镜清单写清每镜景别、时长、地点和 1 个动作，控制每镜 2 条、总素材 30 分钟内。</p>

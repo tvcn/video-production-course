@@ -31,6 +31,8 @@ deep_minutes: 9
 sources: [S113, S114, S127]
 related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

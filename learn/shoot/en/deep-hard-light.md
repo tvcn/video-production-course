@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Hard light is not a defect; the question is whether hard, practical and colour are arranged on the same face. This page joins Hard Light: The Shadow Is the Shape, Mixed Light: Keep the Two Temperatures and Practical Light: Use the Lamp in the Frame into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

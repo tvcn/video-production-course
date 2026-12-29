@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>循环不是把首尾接上，而是让重心、接触和节奏在同一拍里闭合。 本页把「循环动作：首尾怎么接」「跑步循环：脚与重心」「十二原则：别一次全用」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Task: recording dialogue outdoors in a force-3 breeze, apply a windscreen, shelter the mic and move closer, then run one 30-second test to confirm clear speech before rolling.</p>
 <!-- DIAGRAM_START -->

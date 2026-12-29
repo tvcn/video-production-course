@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本页采用原创虚构教学场景；人物、镜头号、时间码、动作幅度、道具状态和修复结果均为演算设定，没有真实项目、客户素材或观众测试。"
 known_failures: "照片只能记录可见状态，不能替代录音和动作记录；时间码可能因素材代理或剪辑软件而变化。若基准镜头本身缺失或故事时间故意跳跃，机械对齐反而会制造错误。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

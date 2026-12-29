@@ -30,6 +30,8 @@ sources: [S97, S100, S101]
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>把预算分成四块：前期、拍摄、后期、 contingency。每块至少留 10% 缓冲；把已超和将超的项目写成两列，只处理“将超”的前三项。不要用“到时候再说”盖住缺口。</p>
 <!-- DIAGRAM_START -->

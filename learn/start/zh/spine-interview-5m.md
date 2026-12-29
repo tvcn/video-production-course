@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S102, S148, S97]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.ad.product-ad, context.law.music-license]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：2 人采访小组、1 天、1 位受访者、1 个安静房间、2 台机位、6 个段落合计 300 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 

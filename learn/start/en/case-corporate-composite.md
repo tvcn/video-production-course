@@ -31,6 +31,8 @@ related: [main.case.case-documentary-composite, main.case.case-event-composite, 
 sources: [S102, S148, S96]
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

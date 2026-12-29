@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.fashion.fashion-beauty-video-template, formats.food.food-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

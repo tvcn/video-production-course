@@ -34,6 +34,8 @@ sources:
 - S30
 
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>细剪只处理三件事：删掉每个镜头前后多余的半秒、把动作接点对准、把表演里不需要的反应拿掉。结构问题回粗剪解决，不要在这里靠转场遮。</p>
 <!-- DIAGRAM_START -->

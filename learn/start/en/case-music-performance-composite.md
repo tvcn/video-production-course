@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar music-performance projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Composition, recording, playback, synchronisation and venue permissions may have different rights holders; timebase drift, player latency, location noise and dangerous actions change results, and a clearance sheet does not replace project-specific professional review."
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>

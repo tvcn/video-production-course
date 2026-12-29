@@ -31,6 +31,8 @@ sources: [S127, S132, S151]
 related: [shoot.camera.frame-rate, shoot.camera.exposure, post.delivery.mastering]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Time-lapse is not video played fast. You shoot one frame every so often and play them back at normal speed. Work out the clip length first, then lock exposure; auto exposure changing frame by frame will ruin the result when the light shifts.</p>
 <!-- DIAGRAM_START -->

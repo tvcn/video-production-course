@@ -32,6 +32,8 @@ related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.c
 test_context: "编辑复核：逐项核对同一压力、三次选择、失败回退、代价和首尾状态；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：没有观众理解数据；并非所有人物都需要正向成长或三次选择；文化、类型和片长会改变节奏；外部课程不验证本文虚构案例或固定模型。"
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

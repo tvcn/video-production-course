@@ -33,6 +33,8 @@ sources:
 - S57
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。 本页把「3-2-1 备份：当天做完」「NAS：团队共享」「LTO 归档：长期冷备」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

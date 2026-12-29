@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.</p>
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>代理解决的是“机器剪不动原素材”，不是“画质可以降”。生成代理时保留原文件名、时间码和卷名，剪辑完成后回批原素材，再输出母版。</p>
 <!-- DIAGRAM_START -->

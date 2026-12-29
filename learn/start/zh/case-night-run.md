@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["scenery-atmosphere"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一场 300 人城市夜跑，起终点同地，路线 5 公里，设 4 个安全检查点。1 台机位、1 支 24–70mm f/2.8 镜头、1 支小型补光灯；拍摄 2.5 小时，要求 90 秒回顾片。路线与服务点均为演练假设。</p>
 

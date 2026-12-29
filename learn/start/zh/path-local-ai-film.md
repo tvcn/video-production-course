@@ -28,6 +28,8 @@ deep_minutes: 12
 related: [story.screenplay.logline, tools.template.tool-ai-budget-time, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：用一台 24GB 显存的电脑，把一条 60 秒短片从想法做到能交片。读完这条路径，你能把传统拍片流程拆成七个工位，知道每一站交付什么、怎么验收、AI 该用在哪一步、哪一步必须回到实拍或人工。</p>

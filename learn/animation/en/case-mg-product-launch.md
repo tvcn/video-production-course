@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["product-ecommerce", "animation-comic", "motion-graphics-loop"]
+stages: ["generation"]
 ---
 <p>Task: a small team has 5 days to deliver a 30-second motion-graphics product launch film with four layers and three scenes, logging layer durations, entry order and delivery checks in a table.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>1/50 at 25p or 1/48 at 24p approximates 180 degrees and film-like motion. A faster shutter sharpens the instant; a slower one lengthens blur but risks flicker and skew.</p>
 <!-- DIAGRAM_START -->

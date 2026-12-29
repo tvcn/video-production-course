@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-interview-kit, main.tool.tool-card-lighting-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>Sound first, light second, lenses last. Viewers forgive a flat image; they do not forgive dialogue they cannot hear. The body sets the ceiling; sound and lighting set the floor.</p>
 <!-- DIAGRAM_START -->

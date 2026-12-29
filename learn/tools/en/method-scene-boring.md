@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.method.method-shoot-alone, main.method.method-story-slow, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <p>Write three sentences: what they want at the start, what blocks them, what they do by the end. If the third sentence does not exist, the scene has no event. Do not rescue it with more angles and music.</p>
 <!-- DIAGRAM_START -->

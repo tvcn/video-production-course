@@ -31,6 +31,8 @@ sources: [S124, S127, S125]
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Nodes are not filter stacks; one node does one job, and disabling it reveals what it did. A node's value is not in how many you add but in which one you can turn off to locate a problem. If the fault came from the camera side — white balance, exposure or lighting — more nodes only make it dirtier: go back to the footage before grading. This page uses five clearly named nodes as a backbone and shows how to toggle each one to verify its role, instead of stacking twenty and losing track of which to disable.</p>
 <!-- DIAGRAM_START -->

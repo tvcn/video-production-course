@@ -33,6 +33,8 @@ sources:
 - S06
 - S29
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>音频描述不是把画面全念一遍。只写三类：谁在做什么、空间关系、屏幕上出现的文字。人物已经说出的内容，不要重复。</p>
 <!-- DIAGRAM_START -->

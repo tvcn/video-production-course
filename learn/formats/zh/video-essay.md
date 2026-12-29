@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [formats.article.video-essay, his.literacy.fair-use-remix]
 source_kind: sourced
 content_type: format-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：视频论文不是把喜欢的片段剪在一起，而是用镜头、声音和字幕提出一个可被反驳的观点，再用证据一步步证明。</p>

@@ -36,6 +36,8 @@ known_failures: 已知失败：不同机型菜单/固件差异；现场色温与
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>每个场景至少三种材料：一条能独立讲清空间的保底主镜头、一条反打或过肩、两三个能插入的动作特写。剪辑时需要靠它们改节奏、藏穿帮、救表演。</p>
 <!-- DIAGRAM_START -->

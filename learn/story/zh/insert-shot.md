@@ -33,6 +33,8 @@ sources:
 - S43
 - S10
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>每个场景准备 2–3 个插入：手部动作、道具状态、环境细节。它们要能接在主镜头任何位置，帮剪辑藏跳切、压节奏、补信息。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>二维动画的摄影机移动，先想多层景片怎么排：前景、中景、背景各在一层，移动时速度不同，才有空间。所有层一起平移，观众只看到一张画在滑。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>Short drama is not a shortened feature; template, breakdown and script are rebuilt around a 30-second hook. This page joins Short Drama Template: A Hook Every Thirty Seconds, Short Drama Breakdown: One Turn in Thirty Seconds and Short Drama: A Hook Every Thirty Seconds into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

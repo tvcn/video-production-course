@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-interview-kit, main.tool.tool-card-lighting-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>先补声音，再补光，最后才补镜头。观众能容忍画面平，但忍不了对白听不清。机身决定上限，录音和布光决定下限。</p>
 <!-- DIAGRAM_START -->

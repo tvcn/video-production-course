@@ -36,6 +36,8 @@ related:
 - tools.deep.deep-storage-chain
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["initiation"]
 ---
 剧院只有彩排和首演两次拍摄机会，必须用有限灯光素材让观众分清三台戏的气质。 现场条件写着：只能在彩排和首演当晚拍摄且舞台照度低；现有资源约 12000 元预算、3 次排期、12 条镜头和 4 个岗位，最终交付是90 秒演出季宣传片与 3 条剧目切片。
 

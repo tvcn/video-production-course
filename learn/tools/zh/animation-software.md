@@ -30,6 +30,8 @@ sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <p>动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。选软件最常犯的错，是拿功能列表比数量——2D、3D、定格是三条不同的工序，画笔多不等于能合成，能建模不等于能交接渲染。本页用同一段 5 秒动作在三条流程各做一版，看哪条最快出可看结果，再按你真正的工序短板选。项目小、团队已熟练时，换软件的成本往往高于收益，先把手上管线的命名、版本和交接跑通。</p>
 <!-- DIAGRAM_START -->

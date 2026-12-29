@@ -34,6 +34,8 @@ test_context: "Layout method reviewed on 2026-11-28 using a five-by-four-metre t
 known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only \"toward the door\" without start and endpoint; a plan replaces review in the delivery frame."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

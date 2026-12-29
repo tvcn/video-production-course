@@ -36,6 +36,8 @@ test_context: "Review method: check the operating conditions and acceptance acti
 known_failures: "Check explicitly for music masking consonants, metallic denoise artefacts, ambience dropping to zero at cuts, mismatched room tone, a weak no-music structure, and confusing audio-only order."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

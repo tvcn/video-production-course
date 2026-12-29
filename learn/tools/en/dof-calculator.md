@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "Copy and formula review only: no camera, lens or distance-measuring test was performed. The 35mm, f/2.8, 3m, CoC 0.03mm and blocking values are teaching assumptions, not a device test or production report."
 known_failures: "Known limits: the simplified geometric model omits lens aberrations, diffraction, recording format, viewing size and subject motion. A wrong circle of confusion, mixed units or measuring from the lens front while modelling the sensor plane will distort the result."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

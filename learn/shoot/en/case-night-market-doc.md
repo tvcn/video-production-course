@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 With only four evening rush hours, grease smoke, crowd noise and stalls under two square metres squeeze the shoot at every turn. The field conditions are: filming only happens during the evening rush in stalls smaller than two square metres. Available resources are about 8000 CNY, 2 schedule slots, 14 shots and 3 crew positions, with a 90-second documentary and six vendor profile cards as the final deliverable.
 

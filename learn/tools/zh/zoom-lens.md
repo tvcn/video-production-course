@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.ai-audio-tool, tools.capability.ai-video-tool, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>变焦镜头省时间，但要在重量、光圈和画质之间付账；先问今天最缺哪一样。变焦的价值是少换镜头、不错过机位，代价则分散在三处：恒定大光圈变焦更重，边缘和逆光比中心更容易露馅，对焦时画面还会呼吸。本页不替你宣布哪支更好，而是给一套现场可做的检查——把"方便"具体化成省了哪一步，再把"代价"逐项量出来，然后你才知道这笔账划不划算。</p>
 <!-- DIAGRAM_START -->

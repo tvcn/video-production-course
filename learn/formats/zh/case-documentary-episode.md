@@ -36,6 +36,8 @@ related:
 - main.playbook.spine-phone-75s
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 纪录单集要跟完面包房的真实夜班，在 18 天里积累 40 条关键场景并控制粗剪节奏。 现场条件写着：只能在真实夜班跟拍且不能安排重演；现有资源约 120000 元预算、18 次排期、40 条镜头和 9 个岗位，最终交付是45 分钟纪录单集与 1 份素材授权台账。
 

@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: []
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> This is a clearly labelled teaching exercise: zero extra equipment budget, one operator, 10:00–13:00, one mirrorless camera, one zoom lens, one on-camera mic and one tripod. Treat the numbers as exercise constraints, not real wedding quotes or field measurements.</p>
 

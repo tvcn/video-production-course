@@ -32,6 +32,8 @@ sources:
 - S35
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。 本页把「声音后期：从对白到终混的顺序」「响度：平台目标与真峰值」「Foley：脚步、衣服、门把手」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

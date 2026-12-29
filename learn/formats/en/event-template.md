@@ -30,6 +30,8 @@ sources: [S89, S90, S99]
 related: [formats.experimental.experimental-breakdown, formats.experimental.experimental-structure, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>An event template runs opening, site, close; the site section needs ambient sound, not wall-to-wall music.</p>
 <!-- DIAGRAM_START -->

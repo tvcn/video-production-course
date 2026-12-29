@@ -34,6 +34,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>快门 1/50（25p）或 1/48（24p）对应 180 度，运动模糊接近电影感。想要更“锐”的瞬间，可以提高快门；想要更柔的拖影，可以降低，但要注意频闪和果冻。</p>
 <!-- DIAGRAM_START -->

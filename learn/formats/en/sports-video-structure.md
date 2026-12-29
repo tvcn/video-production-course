@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.sports.sports-video-template, formats.talk.talking-head, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

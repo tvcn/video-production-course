@@ -31,6 +31,8 @@ related: [main.method.method-deadline, main.method.method-ending-weak, context.h
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别用“电影感”当欠曝借口；欠曝的暗部救不回来。</p>
 <!-- DIAGRAM_START -->

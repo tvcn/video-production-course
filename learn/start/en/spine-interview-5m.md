@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S102, S148, S97]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, formats.ad.product-ad, context.law.music-license]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: two-person crew, one day, one interviewee, one quiet room, two cameras, 6 segments totalling 300 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
 

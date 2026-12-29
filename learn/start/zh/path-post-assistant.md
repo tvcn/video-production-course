@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-post, post.article.post-archive-lto-verify, post.article.post-proxy-crash-recovery]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先准备：一台能跑剪辑软件的电脑、两块工作硬盘、一份项目命名规范、一张交付规格表和 ffprobe（或同类检查工具）。先确认项目帧率、分辨率、色彩空间和最终交片日期，再动第一条素材。</p>
 <!-- DIAGRAM_START -->

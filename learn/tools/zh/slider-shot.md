@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.softbox, tools.capability.speedbooster, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>用滑轨时先问：移动要让观众多看到什么关系？前景遮挡到露出人物、从一个人的背到另一个人的脸、从空椅到门口。没有关系变化，移动就是多余。</p>
 <!-- DIAGRAM_START -->

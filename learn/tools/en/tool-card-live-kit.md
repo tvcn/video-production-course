@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-storage-kit, main.tool.tool-card-travel-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>If the stream drops, viewers do not wait; if audio clips, a sharp image does not save it. The order is network, audio, backup recording, cameras, lighting.</p>
 <!-- DIAGRAM_START -->

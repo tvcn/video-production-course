@@ -33,6 +33,8 @@ sources:
 - S22
 - S42
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>一页纸写清：观众跟谁走、遇到什么、最后看到什么变化。不要写镜头清单，也不要写导演阐述；这两样属于后面两步。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S42
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>别让台词把潜台词说破；说破就没有潜台词了。</p>
 <!-- DIAGRAM_START -->

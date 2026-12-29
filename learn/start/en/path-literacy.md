@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-live-film, main.path.path-post, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

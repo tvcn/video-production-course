@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: 'This page is an anonymised composite teaching review, merged and rewritten from several similar vertical-series projects. Equipment, headcount, budget, runtimes and outcomes are teaching settings, not client data, client quotations or performance statistics.'
 known_failures: 'Episode runtime, character state and cross-episode props can each appear correct while the series still breaks. Batching multiplies continuity errors, platform controls can invalidate an old safe area, and a summary cannot substitute for master-version acceptance.'
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page was merged and rewritten from several similar vertical-series projects. Its people, location, client and amounts do not describe one real job; there are no client data, client quotations or performance statistics. All equipment, budget, headcount, runtimes and outcomes are teaching settings used to demonstrate actionable decisions.</p>

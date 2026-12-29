@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue. Whether a move looks good comes down to its two ends — anyone can push the middle at a steady speed, but a sharp start tips both the frame and the cup. This page uses one cup of water and one playback to check "steady image" and "clean sound" separately.</p>
 <!-- DIAGRAM_START -->

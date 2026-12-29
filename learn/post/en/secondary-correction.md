@@ -35,6 +35,8 @@ sources:
 - S30
 - S24
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>Use masks, HSL or qualifiers to move one range: sky, skin, clothing or background. Primary first, secondary second; without a primary, secondary locks the cast in.</p>
 <!-- DIAGRAM_START -->

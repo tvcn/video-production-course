@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

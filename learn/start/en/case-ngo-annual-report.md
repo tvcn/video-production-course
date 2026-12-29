@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: []
+stages: ["initiation"]
 ---
 <p><strong>Worked example (simulated case):</strong> Simulated scenario: a rural children’s reading charity needs a three-minute annual film with four interviews — project lead, two volunteers and one parent. Minors appear only as hands and books, never faces. People and figures are fictional exercise inputs.</p>
 

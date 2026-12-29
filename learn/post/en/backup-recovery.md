@@ -35,6 +35,8 @@ sources:
 - S29
 - S61
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>A backup is not done until a random file restores. Test recovery, not just copying.</p>
 <!-- DIAGRAM_START -->

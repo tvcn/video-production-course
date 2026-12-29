@@ -35,6 +35,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A waveform shows where brightness sits: black on the left, white on the right. Check whether skin sits slightly above the middle, then whether highlights touch the top and shadows pile at the bottom. A shot can average correctly and still leave the face in black.</p>
 <!-- DIAGRAM_START -->

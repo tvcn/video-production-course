@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "This is an original fictional teaching diagnostic. Clips, people, timecodes and judgements are illustrative; no model was tested, and there is no audience research, psychological measurement or real-client feedback."
 known_failures: "Naturalness depends on shot context, playback size and viewer; it cannot be converted into one universal score. Local repairs can create new edge, lip-sync or movement problems. A passing still does not make continuous action pass."
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the clips and judgements below demonstrate symptom logging. They are not a model benchmark, audience study or real-client feedback.</p>

@@ -33,6 +33,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>场景转换不是“然后他去了公司”。写上一个动作留下的后果：他摔门，下一场门还在响；她把杯子放下，下一场杯子在别人手里。后果把两个空间连起来。</p>
 <!-- DIAGRAM_START -->

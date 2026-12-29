@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [story.directing.performance-scale, story.directing.rehearsal, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Obstacle escalation is not piling more misfortune on the hero. It makes the same goal demand a higher price each time: first face, then time, then a relationship. The audience stays because the next choice is harder than the last.</p>
 <!-- DIAGRAM_START -->

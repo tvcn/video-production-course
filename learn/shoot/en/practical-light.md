@@ -34,6 +34,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Lamps, windows and neon can be in frame, but confirm color, output and flicker. Swap bulbs for adjustable temperature, add diffusion or dimmers; do not let a practical blow out the face.</p>
 <!-- DIAGRAM_START -->

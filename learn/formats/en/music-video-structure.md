@@ -38,6 +38,8 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>Music-video structure starts from lyrics and sections: verse establishes space, chorus gives a repeatable motif, bridge changes relationship or location. Each section carries one job; do not tell the story and show off in the same section.</p>
 <!-- DIAGRAM_START -->

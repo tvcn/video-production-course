@@ -35,6 +35,8 @@ sources:
 - S53
 - S50
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Log is not "brighter is better." Expose with one to one-and-a-half stops of highlight headroom, midtones in the middle of the waveform; shadows may underexpose but must not crush. Use false color or zebra, not the monitor LUT.</p>
 <!-- DIAGRAM_START -->

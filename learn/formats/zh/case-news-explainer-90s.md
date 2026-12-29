@@ -36,6 +36,8 @@ related:
 - main.playbook.spine-course-5m
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 政策解释片只有 90 秒，必须让适用对象、数字门槛和办理顺序都能回到公开文件原文核对。 现场条件写着：只能使用公开文件与授权素材且不得改写政策口径；现有资源约 9000 元预算、2 次排期、12 条镜头和 3 个岗位，最终交付是90 秒政策解释片与 1 张一图读懂长图。
 

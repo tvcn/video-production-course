@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先确认：你能找到 2–4 个愿意连续干两周的人；有一台能拍 4K 或 1080p 的相机、一支能收音的麦；有一个能控制的地点；演员和场地各有一个备选。</p>
 <!-- DIAGRAM_START -->

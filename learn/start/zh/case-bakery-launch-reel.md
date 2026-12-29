@@ -36,6 +36,8 @@ related:
 - tools.deep.deep-backup-321
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 小店开业预算只有六千多元，后厨空间狭窄，成片必须在 30 秒内把新鲜出炉这件事讲清楚。 现场条件写着：后厨只有两盏顶灯且无法停机清场；现有资源约 6500 元预算、2 次排期、10 条镜头和 3 个岗位，最终交付是30 秒竖版主片与 3 条 6 秒切片。
 

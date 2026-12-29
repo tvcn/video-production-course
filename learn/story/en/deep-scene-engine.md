@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>A scene is not information exchange; someone wants something, is blocked, and has to change. This page joins A Sequence: Three Scenes, One Change, Want and Stakes: What Does Losing Cost? and Escalation: Same Wall, Higher Cost into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

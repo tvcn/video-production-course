@@ -34,6 +34,8 @@ sources:
 - S52
 - S53
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

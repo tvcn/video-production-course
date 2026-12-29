@@ -33,6 +33,8 @@ sources:
 - S59
 - S35
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>移除电线、麦克风、灯架前，先看背景：纯墙容易补，纹理、树叶、人群难补。拍摄时多拍一条“干净板”或空镜，后期才有源可补。</p>
 <!-- DIAGRAM_START -->

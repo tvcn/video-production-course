@@ -32,6 +32,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>直播不是把相机接上电脑；无线、监看、时码和备份任何一环断了，现场就停。 本页把「无线图传：延迟与干扰」「视频助理：现场回放」「时间码：多机同步」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

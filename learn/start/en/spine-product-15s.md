@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S98, S101, S102]
 related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: a small shop, one to three people, two days, one folding table, a 15-second vertical cut in six shots (3 seconds problem, 7 demonstration, 3 result, 2 action). Claim, shot numbers, timecodes and filenames stay identical at every stage; every claim needs one shootable piece of evidence.</p>
 

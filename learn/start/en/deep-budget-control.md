@@ -33,6 +33,8 @@ sources:
 - S38
 - S41
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Budgets rarely fail because one line is expensive. They fail because the quote turned several variables into a single total. On day three the client adds a location, money moves out of post, and nobody can reconstruct what the original number was meant to cover.</p>
 <!-- DIAGRAM_START -->

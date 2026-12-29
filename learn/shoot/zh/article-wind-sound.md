@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：外景 3 级风下录对白，要按防风罩、挡风位置、近距离收音 3 招处理后做 1 次 30 秒测试，确认人声清楚再开拍。</p>

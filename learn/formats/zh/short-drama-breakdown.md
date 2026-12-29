@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Start at a fixed distance: the subject walks a straight line while you only breathe and micro-adjust the wrist. Shoot ten seconds, play back and check whether focus stays on the eye, not whether the frame is steady.</p>
 <!-- DIAGRAM_START -->

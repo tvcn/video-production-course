@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 The launch pack has to cover landscape, vertical and graphic channels within seven days while protecting the only two sample units. The field conditions are: only two sample units exist and their surfaces must stay scratch-free. Available resources are about 32000 CNY, 7 schedule slots, 18 shots and 5 crew positions, with a 60-second launch film, 30-second vertical ad, six motion graphics and three unboxing shorts as the final deliverable.
 

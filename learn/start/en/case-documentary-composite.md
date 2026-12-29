@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges multiple similar documentary projects. People, places, clients, amounts, runtimes, equipment and outcomes are teaching assumptions; there are no real client data or effectiveness statistics."
 known_failures: "Consent can be withdrawn or unclear; masking and blurring do not remove every re-identification risk; unrepeatable events can lack picture or sound; interview, music and archive clips may lack editing or distribution permission."
 content_type: practical-guide
+formats: ["documentary-archive", "photo-memoir"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption.</p>

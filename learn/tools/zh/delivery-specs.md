@@ -34,6 +34,8 @@ sources:
 test_context: "本文是交付流程与教学算例，没有真实客户文件、平台上传结果或设备实测；例子中的码率、容量和文件名均为演示设定。"
 known_failures: "平台要求会变化；编码器、素材、色彩流程、播放设备和接收方环境都可能改变结果。规格表不能替代实际文件检查。"
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

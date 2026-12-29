@@ -33,6 +33,8 @@ sources:
 - S04
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>A first film is not proof that you can shoot; it is one finishable project that earns the next chance. This page joins first-film, You Only Have a Vague Idea and Career & Clients into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

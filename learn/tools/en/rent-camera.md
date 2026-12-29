@@ -35,6 +35,8 @@ sources:
 - S53
 - S33
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A cheap day rate with no backup, a long pickup and no insurance can cost more than the rental when the camera stops. Ask: same-model backup, early pickup, damage liability, tech support hours.</p>
 <!-- DIAGRAM_START -->

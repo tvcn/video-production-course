@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型美食短片项目合并改写；时长、食材批次、设备、预算和结果均为教学设定，没有真实客户数据、口感测试或效果统计。"
 known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位都会改变结果；画面通过不等于食品安全，模板中的时限与参考方法不能替代当地食品规范。"
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有时间、批次和参数只用于演示制作决策。</p>

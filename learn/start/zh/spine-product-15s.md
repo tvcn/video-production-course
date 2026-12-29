@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S98, S101, S102]
 related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一家小店、1–3 人、2 天、一件折叠桌、15 秒竖版、6 个镜头（3 秒问题、7 秒演示、3 秒结果、2 秒行动）。主张、镜头号、时间码、文件名在每阶段一致；每条主张都要有一个能拍到的证据。</p>
 

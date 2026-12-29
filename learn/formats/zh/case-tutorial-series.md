@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人教学小组要在 10 天内完成 5 集各 3 分钟教程，每集只教 1 个动作，并保证 5 集片头、字幕规范、练习文件和交付清单统一。</p>

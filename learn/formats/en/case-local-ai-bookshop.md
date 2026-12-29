@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-hybrid-call-sheet, story.screenplay.logline]
 source_kind: sourced
 content_type: case-study
+formats: ["narrative-short"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: an independent bookshop wants a 60-second promo film on a two-person, two-day budget. This teaching debrief shows how live shots and local AI inserts split the work, how cost and hours add up, and where rework is most likely.</p>

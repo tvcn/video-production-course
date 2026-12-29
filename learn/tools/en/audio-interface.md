@@ -31,6 +31,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes. This page treats "is there enough gain" and "is the noise floor acceptable" as two separate jobs: too little gain and quiet dialogue cannot be raised; enough gain but high noise and raising it produces hiss. Read them together to know whether this interface can record the sound you need.</p>
 <!-- DIAGRAM_START -->

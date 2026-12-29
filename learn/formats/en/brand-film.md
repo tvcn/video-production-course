@@ -36,6 +36,8 @@ test_context: "The 90-second case is a fictional teaching exercise for a repair 
 known_failures: "Check vague slogans, staged product displays, unsupported results, implied claims, uncleared music or fonts, and dependence on subtitles after brand identifiers are removed."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 

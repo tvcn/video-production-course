@@ -34,6 +34,8 @@ sources:
 - S30
 - S60
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>两条线交叉，观众要知道它们共享同一个问题：同一时间、同一笔钱、同一个人。每次切回另一条线，都要让问题更紧，而不是单纯换场景。</p>
 <!-- DIAGRAM_START -->

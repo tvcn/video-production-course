@@ -30,6 +30,8 @@ sources: [S96, S97]
 related: [main.method.method-title-boring, main.method.method-too-long, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: ["motion-graphics-loop"]
+stages: ["generation"]
 ---
 <p>Place three candidates side by side at phone width, cover the titles, and look only at the images: can you say what it is about in three seconds? Then reveal the title and check that image and words tell the same story. Pick the one that needs no explanation. When not to bait A thumbnail can be specific, but must not promise what the video lacks. One bait click buys long-term distrust, and platforms punish it through retention and negative feedback.</p>
 <!-- DIAGRAM_START -->

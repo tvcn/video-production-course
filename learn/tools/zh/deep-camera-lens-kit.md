@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>机身决定下限，镜头决定你能拍到什么；一机三镜比一机十镜更容易拍完。 本页把「微单拍视频：过热、果冻、裁切」「定焦镜头：先走动，再变焦」「变焦镜头：方便与画质」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

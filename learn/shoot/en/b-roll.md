@@ -41,6 +41,8 @@ sources:
 test_context: 'Review method: public equipment documentation compared with the shooting workflow; no new client footage or field test was performed. The line, shot count and time budget are explicitly labelled process examples.'
 known_failures: 'Known failures: actions cannot be repeated; focus or obstruction hides detail; room tone contains sudden noise; footage can imply facts that were never established.'
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

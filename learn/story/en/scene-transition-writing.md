@@ -35,6 +35,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>A scene change is not "then he went to the office." Write what the last action left behind: he slams the door and it is still ringing; she sets down a cup and someone else holds it. Consequence connects the spaces.</p>
 <!-- DIAGRAM_START -->

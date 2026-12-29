@@ -35,6 +35,8 @@ sources:
 test_context: "编辑复核：文章结构、中英对应、下载物和SVG；未进行实拍、设备性能、客户或观众测试。"
 known_failures: "已知风险：把纸面计时当真实语速、把字幕当口播稿、用未授权平台规则代替当前发布规范。"
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

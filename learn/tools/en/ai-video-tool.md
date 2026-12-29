@@ -31,6 +31,8 @@ sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats "can it make a nice frame" and "can it reliably produce what I ask" as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
 <!-- DIAGRAM_START -->

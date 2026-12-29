@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：导播要在 60 分钟直播前用 1 张流程单确认 12 段各 5 分钟的画面、声音、字幕和检查人，任何一段缺项就不开播。</p>

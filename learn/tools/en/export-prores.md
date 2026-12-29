@@ -35,6 +35,8 @@ sources:
 - S29
 - S35
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>ProRes is for archive and regrading, not direct upload to every platform; files are large but re-editable.</p>
 <!-- DIAGRAM_START -->

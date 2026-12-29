@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>客户说“再改一版”时，先问要解决哪个具体问题：节奏、信息还是情绪？然后给两个方案，分别说明代价。让他在选项里选，而不是在下一次会议里重新定义。</p>
 <!-- DIAGRAM_START -->

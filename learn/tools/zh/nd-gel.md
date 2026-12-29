@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.night-practical, tools.capability.nle-compare, shoot.camera.nd-filter]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要精确、可重复的减光时，用镜头 ND 或电子 ND，不要靠灯前色纸猜档位。色纸适合调色温和氛围，不适合当计量工具。本页把「贴哪张、贴哪里」变成三件可观察的事。</p>
 <!-- DIAGRAM_START -->

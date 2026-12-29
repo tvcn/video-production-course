@@ -34,6 +34,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

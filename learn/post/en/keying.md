@@ -31,6 +31,8 @@ sources: [S106, S110, S111]
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Keying starts with the edge, then color. If the edge is mushy, grading cannot save it.</p>
 <!-- DIAGRAM_START -->

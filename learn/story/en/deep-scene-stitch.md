@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Scenes connect through an unfinished action and the next scene's first information, not a transition effect. This page joins Scene Transitions: Carry an Action Across the Cut, Insert Shot: One Detail Beats One Line and Board Review: Let Camera and Edit Find the Gaps into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

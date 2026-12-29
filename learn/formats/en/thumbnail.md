@@ -36,6 +36,8 @@ test_context: "Dimensions, ratios and crop coordinates are calculated for the fi
 known_failures: "Check desktop-only review, obsolete platform sizes, text obstruction, cross-ratio cropping, promises the film cannot keep, and preference scores presented as traffic data."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["motion-graphics-loop"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

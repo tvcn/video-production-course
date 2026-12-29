@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [shoot.case.case-rain-interview, formats.case.case-craft-interview, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: case-study
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：雨戏不是“把伞一撑就拍”，镜头、收音和人物状态会同时出问题。先保设备和安全，再想办法把声音录干净。</p>

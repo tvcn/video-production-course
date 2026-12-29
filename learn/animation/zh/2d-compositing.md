@@ -34,6 +34,8 @@ sources:
 - S59
 
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>二维合成最容易露馅的是线宽和颜色不一致。先统一线稿粗细、抗锯齿和色阶，再谈光影；每个图层单独调，不要全局加滤镜。</p>
 <!-- DIAGRAM_START -->

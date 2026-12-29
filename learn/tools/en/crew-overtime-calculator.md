@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 Three extra hours sounds small until twelve crew, day rates and the late-night multiplier are calculated together. The field conditions are: the standard day is 10 hours with a 30-minute break after 6 continuous hours. Available resources are about 0 CNY, 2 schedule slots, 8 shots and 12 crew positions, with a role-by-role overtime cost sheet and next-day call sheet as the final deliverable.
 

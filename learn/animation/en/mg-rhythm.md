@@ -34,6 +34,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
+stages: ["storyboard", "generation"]
 ---
 <p>Motion graphics is not every element moving at once. Group main information, support lines and background; each gets its own entrance and rest. The viewer reads main, then support, then background.</p>
 <!-- DIAGRAM_START -->

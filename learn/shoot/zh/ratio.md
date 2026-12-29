@@ -33,6 +33,8 @@ test_context: "2026-11-28 方法复核：按入射照度、反射亮度、距离
 known_failures: "已知失败：把入射光当成脸部反射亮度；测光点移动后直接比较；在软光或非点光源上硬套平方反比；忽略表面颜色、背景光、镜头曝光与监视器校准；把光比当成情绪保证。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

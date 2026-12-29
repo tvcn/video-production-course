@@ -33,6 +33,8 @@ sources:
 - S43
 - S10
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Prepare two or three inserts per scene: hand action, prop state, environment detail. They must cut anywhere into the master and help hide jumps, pace the scene or add information.</p>
 <!-- DIAGRAM_START -->

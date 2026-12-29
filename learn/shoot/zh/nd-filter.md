@@ -34,6 +34,8 @@ sources:
 - S53
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>ND 的作用是把快门拉回电影感而不让画面过曝。先按“目标光圈 + 快门 1/50 + 当前 ISO”算差几档，再选 ND；不要凭“看起来暗”随手加。</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,8 @@ source_kind: experience
 test_context: "This page teaches outdoor recording. Wind descriptions, distances, test durations, gain settings and listening outcomes are teaching assumptions, with no device measurements or uniform wind-protection standard."
 known_failures: "Gusts, capsule direction, clothing rub, wireless interference and handling noise change results. Denoise cannot guarantee recovery of masked speech; unintelligible key words require pickups or revised content."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Wind noise is not one "rushing" sound. Identify whether <strong>wind hits the microphone</strong>, or whether <strong>clothing, supports and wireless links</strong> create noise. Make one change at a time through <strong>wind protection, position and clothing isolation</strong>. Monitor on <strong>headphones</strong> and retain test files. Post may treat usable audio only; dialogue swallowed by wind needs a pickup or rewrite, not music or denoise as cover.</p>

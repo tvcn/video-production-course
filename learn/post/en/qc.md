@@ -35,6 +35,8 @@ sources:
 - S13
 - S29
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>QC runs a checklist: black frames, freeze, audio dropout, subtitle overflow, channel swap.</p>
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ test_context: "Copy and public-specification review only: no candidate camera wa
 known_failures: "Known limits: firmware, lenses, temperature, codec and media change recording behaviour; published runtime, thermal performance and body weight do not describe a complete working system."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

@@ -33,6 +33,8 @@ sources:
 - S42
 - S16
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>很多人一写无对白就加旁白，或者让演员用表情“演”情绪。真正的无对白不是没有声音，而是人物不说话也能让观众知道他要什么、谁挡着他、他付出了什么。声音还在，只是不由台词承担信息。</p>
 <!-- DIAGRAM_START -->

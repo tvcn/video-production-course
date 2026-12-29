@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.cloud-render, tools.capability.cob-light, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits "can this camera do the job" into three repeatable self-tests instead of a spec-sheet contest.</p>
 <!-- DIAGRAM_START -->

@@ -38,6 +38,8 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Blocking is not pretty placement; it turns who approaches, who retreats and who blocks whom into visible information. Tape the door, chair and camera on the floor, then let one action carry the actor across that distance.</p>
 <!-- DIAGRAM_START -->

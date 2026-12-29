@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance. This page splits "is the wireless reliable" into three checkable things: scan, hide and back up.</p>
 <!-- DIAGRAM_START -->

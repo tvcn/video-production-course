@@ -34,6 +34,8 @@ sources:
 - S29
 - S35
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>别把 ProRes 当平台交付格式；上传一半就会被压回 H.264。</p>
 <!-- DIAGRAM_START -->

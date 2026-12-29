@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 The real risk in road-closure filming is not the rental fee but filing deadlines, fire-lane access and deposits locking up cash. The field conditions are: closures cannot exceed 4 hours and must be filed 10 working days ahead. Available resources are about 0 CNY, 1 schedule slots, 4 shots and 5 crew positions, with a permit application schedule and cost sheet as the final deliverable.
 

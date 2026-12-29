@@ -34,6 +34,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>别用 5 Mbps 传 4K；一有运动，画面就糊成块。</p>
 <!-- DIAGRAM_START -->

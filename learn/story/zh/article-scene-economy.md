@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：只有 1 个室内空间的短片小组要在 2 天内拍完 6 场戏，需要把空间分成 3 个区角、准备 2 套灯光，并按 1 份时间表安排拍摄顺序。</p>

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "文案与公式复算：未对存储卡、相机、读卡器或备份系统做写入实测；128GB、200Mbps、10% 预留及三份拷贝均为教学假设，不是市场数据或设备性能报告。"
 known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文件系统、额外音频、封装、可变码率、分段写入、卡速与过热；把 GiB 当 GB 再输入会重复扣容量，预留比例也不等于实测可用空间。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

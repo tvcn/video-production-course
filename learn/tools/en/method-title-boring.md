@@ -31,6 +31,8 @@ related: [main.method.method-too-long, main.method.method-transition-jarring, co
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A title with no information: write "who hits what result." More adjectives means fewer clicks.</p>
 <!-- DIAGRAM_START -->

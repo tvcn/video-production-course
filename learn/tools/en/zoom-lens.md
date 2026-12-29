@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.ai-audio-tool, tools.capability.ai-video-tool, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A zoom saves time but charges you in weight, aperture and image quality; ask which one you can least afford to lose today. The value of a zoom is fewer lens changes and fewer missed angles. Its cost is spread across three places: constant fast apertures are heavier, edges and backlight fail sooner than the center, and the image breathes while focusing. This page does not declare a winner. It gives a set of on-set checks — turn "convenience" into the specific step it saves, measure each cost, and then decide whether the trade is worth it.</p>
 <!-- DIAGRAM_START -->

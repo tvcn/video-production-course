@@ -32,6 +32,8 @@ sources:
 - S20
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>AI 工具不是一键出片；生成、配音、渲染和人工复核必须排成一条可追溯的链。 本页把「AI 视频工具：先看可控性」「AI 音频工具：授权与音质」「云渲染：成本与传输」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

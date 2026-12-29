@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [main.method.method-actor-stiff, main.method.method-ai-consistency, context.literacy.media-literacy]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

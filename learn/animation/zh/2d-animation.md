@@ -36,6 +36,8 @@ test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公�
 known_failures: "常见失败：关键姿势读不清、breakdown 只补距离不改变速度、分层同步造成贴纸感、循环末帧速度与首帧不连续、导出帧率解释错误。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

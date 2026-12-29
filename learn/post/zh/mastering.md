@@ -34,6 +34,8 @@ sources:
 - S13
 - S27
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>母版是唯一高质量文件：最高分辨率、最高码率、无字幕或独立字幕、声音分轨。平台版从母版导出，不要拿平台版再二次压缩。</p>
 <!-- DIAGRAM_START -->

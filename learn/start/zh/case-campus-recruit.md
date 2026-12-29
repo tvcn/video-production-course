@@ -36,6 +36,8 @@ related:
 - tools.guide.buy-camera-cine
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 招生片要经得起考生和家长对照真实课堂的检验，所以拍摄必须服从实训室的安全规程。 现场条件写着：拍摄不能影响正常教学且实训设备须按规程操作；现有资源约 22000 元预算、5 次排期、20 条镜头和 5 个岗位，最终交付是3 分钟招生片与 6 条专业介绍短片。
 

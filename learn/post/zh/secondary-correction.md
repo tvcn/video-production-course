@@ -34,6 +34,8 @@ sources:
 - S30
 - S24
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>二级校正用蒙版、HSL 或限定器，只动一个范围：天空、肤色、衣服或背景。先做一级统一，再做二级；一级没统一，二级会把偏色锁死。</p>
 <!-- DIAGRAM_START -->

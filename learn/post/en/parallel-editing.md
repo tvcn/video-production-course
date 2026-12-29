@@ -35,6 +35,8 @@ sources:
 - S30
 - S60
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>Two lines intercut because they share a question: the same time, the same money, the same person. Every return must tighten the question, not just change location.</p>
 <!-- DIAGRAM_START -->

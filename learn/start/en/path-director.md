@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [story.screenplay.logline, formats.article.video-essay, formats.case.case-rain-interview]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Directing is not calling action; it is turning an idea into decisions a crew can execute and an audience can follow. Finish a 90-second film first, then fill your theory gaps.</p>

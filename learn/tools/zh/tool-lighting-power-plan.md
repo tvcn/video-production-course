@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-night-run, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：灯越多不代表画面越好，先算清功率和回路。220V 下一个普通 10A 插座约 2200W，留 20% 余量只用到约 1760W。</p>

@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [main.case.case-news, main.case.case-short-drama-composite, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "sound"]
 ---
 <p>This is an anonymized composite review. It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client&#x27;s ledger, and no client is named. Use it to test your own project, not as a single job&#x27;s diary.</p>
 <!-- DIAGRAM_START -->

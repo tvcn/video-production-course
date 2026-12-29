@@ -33,6 +33,8 @@ sources:
 - S42
 - S10
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: []
 ---
 <p>每增加一个场景、一个演员、一个特效镜头，都增加一次协调、一次搬运、一次失败可能。把剧本压到一个主场景、两个演员、一个时间段，省下的钱放进声音和排练。</p>
 <!-- DIAGRAM_START -->

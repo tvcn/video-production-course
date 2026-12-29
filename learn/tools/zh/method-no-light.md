@@ -30,6 +30,8 @@ sources: [S100, S101, S105]
 related: [main.method.method-no-script, main.method.method-one-location, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

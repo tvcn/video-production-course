@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪一条 60 秒短片时，需要用 3 秒和 6 秒两个节奏单位排镜头，先确定 10 个主切点，再检查哪里该停 6 秒、哪里 3 秒就切。</p>

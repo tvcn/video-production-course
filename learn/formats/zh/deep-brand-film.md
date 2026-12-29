@@ -32,6 +32,8 @@ sources:
 - S42
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <p>品牌片不是企业简介；一个卖点、一个人物和一个可记住的动作比十个部门更重要。 本页把「品牌片模板：主张、证据、落点」「品牌片拉片：90 秒怎么建立世界」「企业宣传结构：六个拍点」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

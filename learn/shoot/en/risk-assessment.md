@@ -34,6 +34,8 @@ sources:
 - S36
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A risk sheet is not every possible bad thing; it is the three to five that would make today unshootable: weather, key person absent, gear failure, location refused, transport cut. For each, write trigger, backup and decision time.</p>
 <!-- DIAGRAM_START -->

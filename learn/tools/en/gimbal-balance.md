@@ -36,6 +36,8 @@ sources:
 - S53
 - S32
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Balance order: lock axes, mount camera, adjust fore-aft and left-right, check that all three axes rest at any angle. Rebalance after every lens or filter change; an unbalanced motor drains power, heats and jitters.</p>
 <!-- DIAGRAM_START -->

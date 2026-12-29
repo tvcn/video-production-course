@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-ngo-annual-report, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Consent is not handing over paper after shooting; it explains before rolling where the video goes, for how long and whether it can be withdrawn. Clear terms make a yes easier.</p>

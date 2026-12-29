@@ -33,6 +33,8 @@ sources:
 - S16
 - S16
 content_type: practical-guide
+formats: ["kids-storybook"]
+stages: ["story"]
 ---
 <p>儿童演员的现场规则要写进通告：每天最长工作时间、休息与吃饭时间、监护人始终在场、不得单独进入封闭空间、不得拍摄危险动作。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>杆操不是把杆举高。先听演员的呼吸和脚步，预判下一句和下一个动作；杆头跟着动作走，不跟着台词走。演员停，杆也停；演员转身，杆从外侧绕。</p>
 <!-- DIAGRAM_START -->

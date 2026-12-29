@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <p>Task: a first-time 2D filmmaker has 7 days to cover four stages for a 15-second short, handing off one checkable file per stage and exporting one subtitled master.</p>
 <!-- DIAGRAM_START -->

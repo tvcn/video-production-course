@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["scenery-atmosphere", "brand-corporate"]
+stages: ["initiation"]
 ---
 The cooperative must finish a trustworthy brand film before a seven-day trade fair, without asking farmers to change their work schedule. The field conditions are: farmers only have one hour at dawn and dusk for filming. Available resources are about 18000 CNY, 5 schedule slots, 14 shots and 4 crew positions, with a four-minute brand documentary and nine clip cards as the final deliverable.
 

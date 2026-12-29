@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>A shotgun is a directional tool; distance gives you room, not dialogue. Get close before denoising. Directionality only makes the sound in front relatively louder — it cannot pull distant dialogue out of the ambience. The farther away the speaker, the more dialogue and room tone fade together; noise reduction can lower the noise floor but cannot rebuild words already buried. This page turns "how close is close enough" into something you can hear, using the same line recorded at three distances, instead of the fantasy of one all-purpose shotgun.</p>
 <!-- DIAGRAM_START -->

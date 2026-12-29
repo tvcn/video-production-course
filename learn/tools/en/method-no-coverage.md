@@ -31,6 +31,8 @@ related: [main.method.method-no-light, main.method.method-no-script, context.his
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>You cannot cut because every setup has only one shot size. Add wides, close-ups, and inserts.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S42
 - S16
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>课程视频最容易被“讲完”骗过去：老师讲了 12 分钟，画面清楚，字幕准确，学员看完点头。第二天让他拍一段，他还是不会。问题不在信息量，在课程没有设计“学员做什么”。</p>
 <!-- DIAGRAM_START -->

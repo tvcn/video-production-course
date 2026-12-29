@@ -34,6 +34,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Bring two people who do not know the story, read it start to finish without interruption. Log three columns: unclear, boring, unbelievable. Do not log "add a shot here"; that is the next pass.</p>
 <!-- DIAGRAM_START -->

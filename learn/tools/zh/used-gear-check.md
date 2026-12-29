@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.video-assist, tools.tutorial.white-balance-gray, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>机身看快门数、CMOS 坏点、卡槽、接口和螺丝痕迹；镜头看霉、雾、划痕、光圈叶片和自动对焦；录音设备看电池仓腐蚀和 XLR 锁扣。每一项都能当场测。</p>
 <!-- DIAGRAM_START -->

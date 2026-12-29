@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>A board is not a pretty drawing; shot sheet, coverage and animatic must cash out on the timeline. This page joins Shot Sheet: Number, Framing, Action, Duration, Sequence Board: Shoot the Scene, Not the Script and Animatic: Time the Scene Before You Draw It into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

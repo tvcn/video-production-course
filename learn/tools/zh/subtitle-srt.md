@@ -34,6 +34,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>别用 ANSI 存中文 SRT；到平台上全是问号。</p>
 <!-- DIAGRAM_START -->

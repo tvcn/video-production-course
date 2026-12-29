@@ -33,6 +33,8 @@ sources:
 - S35
 
 content_type: practical-guide
+formats: ["scenery-atmosphere", "music-video", "photo-memoir", "game-tech-trailer"]
+stages: ["sound", "editing"]
 ---
 <p>不要一开始就按节拍切画面。先把故事剪到成立，再把音乐铺上去；需要时移动音乐段落，而不是把画面切碎去凑拍子。</p>
 <!-- DIAGRAM_START -->

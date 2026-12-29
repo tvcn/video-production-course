@@ -33,6 +33,8 @@ sources:
 - S15
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. This page joins Food & Table Template: One Sheet to Shoot, Food & Table Structure: Six Beats and Food & Table Breakdown: Six Beats in Practice into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

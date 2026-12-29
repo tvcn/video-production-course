@@ -33,6 +33,8 @@ sources:
 - S15
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>美食片不是食物特写合集；桌面、声音和 30 秒动作顺序决定它好不好吃。 本页把「美食桌面模板：一张表拍完」「美食桌面结构：六个拍点」「美食桌面拉片：六个段落怎么落地」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

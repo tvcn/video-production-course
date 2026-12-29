@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-one-scene-night-lighting, formats.case.case-one-scene-night]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: keep live and locally generated shots from "jumping" when cut together. Take six continuity items, how to write each live baseline, how to check regenerated shots, and a filled example.</p>

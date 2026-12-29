@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.nas, tools.tutorial.nd-calculate, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For long interviews, extreme low light or professional audio, a mirrorless body is a compromise; use an actively cooled camera or camcorder. Do not hide overheating behind "cinematic." This page splits mirrorless video into three independent self-tests, each with its own verdict.</p>
 <!-- DIAGRAM_START -->

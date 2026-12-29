@@ -35,6 +35,8 @@ sources:
 - S59
 
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>An animatic uses temporary voice, simple drawings and exact durations to test whether shots connect and pacing works. Mark seconds per shot and record voice first; do not wait for finished animation.</p>
 <!-- DIAGRAM_START -->

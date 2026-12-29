@@ -31,6 +31,8 @@ related: [main.method.method-first-client, main.method.method-first-idea, contex
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别用哭戏或音乐硬推情绪；代价要看得见。</p>
 <!-- DIAGRAM_START -->

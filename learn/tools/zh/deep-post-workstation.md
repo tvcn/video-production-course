@@ -32,6 +32,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架。 本页把「剪辑软件怎么选：项目先定」「代理生成：剪辑不卡」「达芬奇节点：节点不是滤镜」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

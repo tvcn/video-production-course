@@ -36,6 +36,8 @@ test_context: "编辑复核：文章结构、中英对应、下载物和SVG；�
 known_failures: "已知风险：横屏裁切损失人物与手部、伏笔在翻转后才出现、平台界面变化使旧安全区失效。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

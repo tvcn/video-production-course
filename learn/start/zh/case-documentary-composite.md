@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型纪录片项目合并改写；人物、地点、客户、金额、片长、设备和结果均为教学设定，没有真实客户数据或效果统计。"
 known_failures: "同意可能被撤回或范围不清；遮挡和模糊不能消除所有再识别风险；不可重复事件可能缺镜头或声音；音乐、档案和受访者片段可能没有剪辑与发行授权。"
 content_type: practical-guide
+formats: ["documentary-archive", "photo-memoir"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型纪录片项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有项目、金额、时长和结果均为教学设定。</p>

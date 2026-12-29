@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page teaches a phone workflow. The worked example uses 4K, 25 fps, 100 megabits per second, 45 minutes, temperature prompts and file sizes as teaching assumptions, not a device test, platform specification or measured result."
 known_failures: "Storage speed, thermal control, wireless interference, clothing rub, autofocus and playback compression change outcomes. Specifications and a passing exercise do not guarantee picture quality; interrupted heat-limited recordings and missing dialogue require pickups."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>A phone can support a deliverable short film, but "it records" must become seven controls: <strong>storage, heat, power, focus, stabilization, sound and delivery</strong>. Test the real target format first, then secure the phone, lock focus and monitor audio. Every number here is for teaching, not a universal phone or platform standard.</p>

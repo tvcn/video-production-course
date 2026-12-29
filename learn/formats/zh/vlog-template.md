@@ -34,6 +34,8 @@ sources:
 - S29
 - S14
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <p>别让改变只发生在旁白里；画面没有变化，观众不信。</p>
 <!-- DIAGRAM_START -->

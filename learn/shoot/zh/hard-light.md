@@ -33,6 +33,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>硬光的特征是影子边缘清楚、反差高。用小块光源、裸灯或远距离太阳光；想要硬但不想过曝，就降输出或加 ND，不要用大柔光箱。</p>
 <!-- DIAGRAM_START -->

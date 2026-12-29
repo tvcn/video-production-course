@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：短剧小组要在 2 分钟内写完首集，让没看过前情的观众看懂人物想要什么，并在 0–3 秒、30 秒、90 秒各放 1 次钩子。</p>

@@ -31,6 +31,8 @@ sources: [S122, S139, S112]
 related: [tools.workflow.first-shoot-day, tools.capability.fluid-head, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>If one camera input is enough and sound is controlled, a separate recorder adds a sync step; solve mic distance and camera preamp first. Do not hide missing monitoring behind more gear. This page uses one clipped take and one wind test to draw the real line of 32-bit float.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Theme is not a voiceover line; it is an action that recurs with a different meaning each time. Someone wipes the table when nervous: first a habit, then a cover, then a goodbye. The audience reads the theme from the change.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ test_context: "复核方式：对照 Blender 官方手册核对关键帧、插�
 known_failures: "常见失败：把等距当作节奏、用改帧率掩盖时间错误、接触帧没有停顿、循环首尾速度冲突、在错误关键姿势上继续加中间画。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

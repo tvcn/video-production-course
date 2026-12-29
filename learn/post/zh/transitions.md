@@ -30,6 +30,8 @@ deep_minutes: 9
 sources: [S106, S108, S111]
 related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composition]
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ sources:
 test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, device-performance, client or audience testing was conducted."
 known_failures: "Known risks: treating paper timing as real speech rate, using subtitles as the script, and substituting old platform rules for current publishing specifications."
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 

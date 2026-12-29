@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：竖屏短剧要交 2 分钟后期成片，平台只收 9:16 的 1080×1920，后期需一次交齐母版、字幕、封面、竖屏版和无字版 5 件并逐项验收。</p>

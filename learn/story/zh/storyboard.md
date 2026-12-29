@@ -35,6 +35,8 @@ test_context: "复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: "已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["storyboard"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

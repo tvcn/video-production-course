@@ -35,6 +35,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Comedy lets the audience predict the next beat, then removes one key condition.</p>
 <!-- DIAGRAM_START -->

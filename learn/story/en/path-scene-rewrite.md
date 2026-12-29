@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["script"]
 ---
 <p>Task: a writer has 5 days to rewrite one two-page scene so it ends with one clear change, logging the work across diagnosis, defining the change, reordering beats and reading aloud.</p>
 <!-- DIAGRAM_START -->

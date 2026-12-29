@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-hybrid-call-sheet, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: produce a signable budget and schedule sheet for a local AI generation job. You leave with three things: a VRAM tier table, a schedule formula and copyable columns.</p>

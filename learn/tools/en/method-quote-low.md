@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Split the quote into four: days, gear, post, licensing. Low quotes count only the shoot day, missing prep, revisions, delivery and archiving—plus gear depreciation and software subscriptions.</p>
 <!-- DIAGRAM_START -->

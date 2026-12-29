@@ -33,6 +33,8 @@ sources:
 - S31
 - S52
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>Low-budget sets cut safety first: three lamps on one strip, a stand with no sandbag, cables across a walkway. Nothing happens and the shoot wraps, but that does not make it right; it only means nothing fell this time. Safety is not luck; it is lowering probability.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Do not wait for a big project. Choose three films you can actually finish: a 60-second portrait, a 30-second product, a 15-second event. For each, state your role, gear and deliverable.</p>
 <!-- DIAGRAM_START -->

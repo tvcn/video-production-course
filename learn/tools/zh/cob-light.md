@@ -30,6 +30,8 @@ sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>COB 灯是裸光源，必须配柔光箱或灯笼；裸着照人脸，影子会硬得没法看。COB 的价值在于功率和可控的卡口系统，但裸灯本身只是一盏点光源——想让它照人好看，柔光箱、距离和功率三者要一起调。本页用"装 90 厘米柔光箱、灯距人脸 1 米、功率 50%"作为起点，看影子边缘判断柔不柔：还硬就加柔光布或把灯靠近，而不是去加功率。同时记住瓦数不等于亮度、风扇在安静现场会成为录音问题。</p>
 <!-- DIAGRAM_START -->

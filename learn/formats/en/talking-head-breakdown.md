@@ -34,6 +34,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

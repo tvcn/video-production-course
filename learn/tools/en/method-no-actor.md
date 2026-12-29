@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Ask for three actions: enter, look for something, hear bad news. Give verbs, not adjectives. Watch whether the response is natural and repeatable. Someone who cannot repeat it will consume the whole day on set.</p>
 <!-- DIAGRAM_START -->

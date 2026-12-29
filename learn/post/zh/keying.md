@@ -30,6 +30,8 @@ sources: [S106, S110, S111]
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别在 400% 下修观众看不到的瑕疵；成片尺寸才是判断标准。</p>
 <!-- DIAGRAM_START -->

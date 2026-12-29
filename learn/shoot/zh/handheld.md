@@ -33,6 +33,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别为了晃而晃；没有理由的抖动会抢走表演。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S16
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

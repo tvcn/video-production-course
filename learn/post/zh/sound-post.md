@@ -32,6 +32,8 @@ related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "复核方式为交付 brief 字段核对、BS.1770 术语检查、虚构数值演算和接收链路故障分段；未声称客户文件实测、特定软件复跑、平台转码通过或广播认证。"
 known_failures: "需主动检查：预混未锁定即终混、总线增益重复计入、响度达标却真峰值超限、立体声缺相或左右反转、母版与编码文件混淆、平台转码后削顶、接收端解码或播放路由错误、用试听参数代替书面目标。"
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

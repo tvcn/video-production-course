@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>二维的空间不是画出来的，是分层、速度差和遮挡一起算出来的。 本页把「二维运镜：pan 与 multiplane」「二维合成：背景、前景、光」「Layout：镜头与资产交接」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

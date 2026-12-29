@@ -34,6 +34,8 @@ sources:
 - S29
 - S61
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>别只复制不恢复；坏盘不会提前通知你。</p>
 <!-- DIAGRAM_START -->

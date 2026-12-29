@@ -34,6 +34,8 @@ sources:
 - S53
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>伪色把亮度分成色块，一眼就能看到脸是不是过曝、天空是不是死了。先看肤色区，再看高光区。</p>
 <!-- DIAGRAM_START -->

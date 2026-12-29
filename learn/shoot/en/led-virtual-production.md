@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [shoot.virtual-production.led-volume, shoot.camera.lens-distance, post.color.color]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

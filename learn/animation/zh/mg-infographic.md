@@ -33,6 +33,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic", "explainer-tutorial", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>信息图不是把数字放大再加箭头。先确定关系：比较、趋势、占比、流程；每种关系对应一种图形。关系错了，动画再顺也读不懂。</p>
 <!-- DIAGRAM_START -->

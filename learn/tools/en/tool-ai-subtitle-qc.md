@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, formats.case.case-ai-subtitle-voice-doc, tools.template.tool-ai-voice-license]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: check AI-generated or AI-translated subtitles before delivery. Take a five-step checklist, measurable thresholds for each step, a common-error table and a delivery list.</p>

@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.video-assist, tools.tutorial.white-balance-gray, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Body: shutter count, sensor dead pixels, card slots, ports, screw marks. Lens: fungus, haze, scratches, aperture blades, autofocus. Audio: battery corrosion and XLR locks. Test each in person.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S32
 - S33
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A camera that fails at call time usually did not break at that moment. The mount has been loose for months, the sensor has dust, the battery sits full, salt mist was never wiped after a beach shoot. The fault was there; the call only revealed it. Maintenance is not repair; it is making faults show up early.</p>
 <!-- DIAGRAM_START -->

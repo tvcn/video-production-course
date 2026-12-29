@@ -31,6 +31,8 @@ related: [main.method.method-ai-consistency, main.method.method-ai-rights, conte
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>When an actor stands still and only moves their mouth, first take the lines away, give them one concrete action, then reconnect the lines. Use two walk-throughs and one wide take to check whether the body is doing the work.</p>
 <!-- DIAGRAM_START -->

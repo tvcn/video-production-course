@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Confirm a crew of two to four for two weeks, a camera that shoots 4K or 1080p, one working mic, one controllable location, and a backup for cast and location.</p>
 <!-- DIAGRAM_START -->

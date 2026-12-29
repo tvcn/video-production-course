@@ -33,6 +33,8 @@ sources:
 - S30
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>节奏不是切得快，而是精剪、并行场景和音乐在同一拍上推进。 本页把「细剪：把粗剪的毛边修掉」「平行剪辑：两条线什么时候交叉」「配乐剪辑：让音乐跟着动作」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

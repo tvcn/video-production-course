@@ -37,6 +37,8 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>Walk the set before rolling: cable paths that trip, stands without sandbags, heights without tie-offs, roads without closure and hi-vis. Give every risk an owner and a stop-work condition.</p>
 <!-- DIAGRAM_START -->

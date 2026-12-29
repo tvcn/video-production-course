@@ -35,6 +35,8 @@ test_context: "本文用虚构教学场景演示证据链、时间码与记录�
 known_failures: "需主动检查：同意范围变化、人物临时撤回、变化未发生、采访与现场声矛盾，以及用旁白补造因果。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["documentary-archive", "photo-memoir"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 

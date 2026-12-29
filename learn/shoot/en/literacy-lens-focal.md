@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Task: when watching or shooting, distinguish what wide, normal and telephoto lenses each convey, then shoot one take at each of two focal lengths in one scene to compare.</p>
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.capability.headphone-monitor, tools.guide.jelly-fix, shoot.movement.handheld]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Two hands on the camera, elbows against ribs, viewfinder to brow, feet shoulder-width, knees soft. Walk heel-first and move the body with the camera; do not let the arms swing alone.</p>
 <!-- DIAGRAM_START -->

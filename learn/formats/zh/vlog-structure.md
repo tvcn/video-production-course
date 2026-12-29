@@ -36,6 +36,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <p>Vlog 的开场不是航拍风景，而是“我为什么来这里”。一句话交代理由，再接第一个动作；观众有了问题，才会容忍路上的空白。</p>
 <!-- DIAGRAM_START -->

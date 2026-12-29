@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.local-life, formats.case.case-shop-anniversary-zero-budget]
 source_kind: sourced
 content_type: format-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Viewers do not open a review to watch you cut tape; they want to know whether it is worth buying and for whom. Give the verdict first and let details serve as evidence.</p>

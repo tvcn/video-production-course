@@ -34,6 +34,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Scene description is not novelistic atmosphere. Write "one unwashed cup on the table, another soaking in the sink," not "she feels her life out of control." The first can be shot; the second can only be acted.</p>
 <!-- DIAGRAM_START -->

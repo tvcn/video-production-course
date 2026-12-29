@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "Copy and geometry review only: no real footage, platform preview or sharpness test was used. The 3840×2160 source, 9:16 target, 1080×1920 delivery size and subject positions are teaching assumptions."
 known_failures: "Known limits: maximum inscribed crop ignores subject position, action margin, subtitles, secondary platform crop, pixel aspect ratio, anamorphic processing and output scaling. Integer rounding can also create small differences in retained proportions."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

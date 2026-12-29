@@ -34,6 +34,8 @@ test_context: "编辑复核：公开机身资料、菜单说明与曝光算术�
 known_failures: "已知失败：不同机型与固件菜单不同；未校准监视器、LUT 位置错误、灯光频闪和错误测光方式都会造成误判。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 

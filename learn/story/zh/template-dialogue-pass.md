@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：把一场 400 字对白压到 280 字以内，同时保留人物目标和结尾变化；需要 3 轮删改记录，每轮写清删了多少字和为什么。</p>

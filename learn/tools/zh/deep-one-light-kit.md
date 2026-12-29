@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>一盏灯够不够，不取决于灯，而取决于柔光面积、反光位置和色温是否统一。 本页把「单灯人像：先有方向」「柔光箱：尺寸决定柔度」「反光板：五合一怎么用」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

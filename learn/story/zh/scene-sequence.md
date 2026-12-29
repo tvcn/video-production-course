@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>三场戏不是三个场景，而是三次状态改变。每场开始写“人物进场时想要什么”，结束写“离场时什么已经不一样”；两行之间必须能画出一个动作。</p>
 <!-- DIAGRAM_START -->

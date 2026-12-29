@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-subtitle-qc, tools.template.tool-ai-voice-license]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：给一条 8 分钟人物纪录短片做字幕，并额外做一版无障碍语音朗读版，全程本地完成。读完你能按五步走完转写、校对、字幕 QC、朗读与交付，知道哪里必须人工、哪里要加标识。</p>

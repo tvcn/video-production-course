@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：校园体育社要在比赛后 2 小时内发出 90 秒集锦，需要从 4 路机位素材里先记 12 个时间码，再按 6 段各 15 秒剪出节奏。</p>

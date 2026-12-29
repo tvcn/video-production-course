@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本页采用原创虚构教学场景；人物、桌面物件、机位高度、焦距、距离、曝光与对照结果均为教学设定，没有真实项目、观众盲测或摄影器材性能测试。"
 known_failures: "透视、光线和层次常同时影响空间感，单变量对照也可能受构图与自动曝光影响；监视器、观看距离和房间环境会改变对平锐与反差的判断。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

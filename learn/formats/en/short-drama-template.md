@@ -30,6 +30,8 @@ sources: [S89, S90, S91, S93]
 related: [formats.sports.sports-video-breakdown, formats.sports.sports-video-structure, story.screenplay.short-drama-script]
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>A short-drama template hooks every thirty seconds: new information, new obstacle, new cost.</p>
 <!-- DIAGRAM_START -->

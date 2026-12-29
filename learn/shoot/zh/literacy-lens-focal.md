@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：看片或自己拍摄时，需要分清广角、标准、长焦 3 种焦段各传递什么信息，并能在 1 个场景里用 2 个焦段各拍 1 条做对照。</p>

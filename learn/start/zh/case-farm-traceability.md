@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：某合作社需要一条 2 分钟溯源片，涉及种植田、分拣包装点和冷链仓 3 个地点，车程合计约 90 分钟，拍摄 1 天。品牌认证与检测数据均为教学虚构，不得当作真实认证传播。</p>
 

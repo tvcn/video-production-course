@@ -33,6 +33,8 @@ sources:
 - S06
 - S29
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>听障字幕不只写对白，还要写声音事件：关门、脚步、电话铃、音乐情绪。说话人变化要标名字或位置；多人重叠时，标“同时”。</p>
 <!-- DIAGRAM_START -->

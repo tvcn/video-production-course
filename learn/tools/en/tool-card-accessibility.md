@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation", "delivery"]
 ---
 <p>Accessibility check: captions, contrast, audio description, loudness, flicker; one by one before delivery. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->

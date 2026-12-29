@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [post.case.case-color-match-mixed, formats.case.case-podcast-vertical, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：剪辑先解决“看不看得懂”，再解决“好不好看”。调色不是套滤镜，而是统一曝光、白平衡和镜头匹配，让观众不跳出故事。</p>

@@ -33,6 +33,8 @@ sources:
 - S42
 - S43
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

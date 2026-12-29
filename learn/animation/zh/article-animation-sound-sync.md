@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "sound", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：动画师要在 24fps 的 15 秒短片里对齐口型、动作音和音乐 3 条音轨，需要按帧记录对白起点，并把最终声画误差控制在 1 帧以内。</p>

@@ -34,6 +34,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>At least one practical must motivate the light: lamp, window, TV, hallway. Fill the face from that direction, not flat from camera. Protect the shade and window; keep some shadow detail.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ sources:
 - S53
 - S32
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>稳定器调平顺序：锁轴、装相机、调前后和左右、看三轴是否都停在任意角度。每次换镜头或加滤镜都要重调；不平衡的电机耗电、发热、抖动。</p>
 <!-- DIAGRAM_START -->

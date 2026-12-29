@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.method.method-one-location, main.method.method-overexposed, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>把这三行写成开头、冲突、结尾三个 beat，每个 beat 只写一个动作。读给一个没看过的人，问他能不能复述。不能复述，不是演员问题，是结构还没写清。</p>
 <!-- DIAGRAM_START -->

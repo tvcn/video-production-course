@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>Task: when cutting a 60-second film, plan shots in 3- and 6-second units, lock ten main cut points first, then check where a 6-second hold beats a 3-second cut.</p>
 <!-- DIAGRAM_START -->

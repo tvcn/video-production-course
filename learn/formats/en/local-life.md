@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.employer-brand, formats.case.case-shop-anniversary-zero-budget]
 source_kind: sourced
 content_type: format-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A shop film works not because the shop is pretty but because one person does one specific thing, and a small change lets viewers feel time pass.</p>

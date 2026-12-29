@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>让对方做三个动作：进门、找东西、听到一个坏消息。不要给形容词，只给动词。看反应是否自然、是否能重复。不能重复的人，进现场会耗掉所有时间。</p>
 <!-- DIAGRAM_START -->

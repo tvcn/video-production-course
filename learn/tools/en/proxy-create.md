@@ -34,6 +34,8 @@ sources:
 - S60
 - S60
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Do not rename files or change folder structure when generating proxies. The editor relinks by original name and timecode; renaming turns relinking into manual hunting.</p>
 <!-- DIAGRAM_START -->

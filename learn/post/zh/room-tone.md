@@ -32,6 +32,8 @@ related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "复核方式为录音条件对照、切点波形与仅声音播放、转换任务记录；算例是虚构 40 秒、24 fps、48 kHz 室内片段，未声称现场录音实测、观众数据或平台认证。"
 known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增益变化造成音色跳、切点底噪归零、循环痕迹、场景转换用音乐硬盖、未经许可关闭设备、录到私人谈话或敏感地点。"
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ sources: [S89, S90, S91, S93]
 related: [formats.sports.sports-video-breakdown, formats.sports.sports-video-structure, story.screenplay.short-drama-script]
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>别让每段都靠新角色救场；人物没变，钩子就假。</p>
 <!-- DIAGRAM_START -->

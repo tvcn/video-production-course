@@ -33,6 +33,8 @@ sources:
 - S35
 - S34
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>剪辑对白时，最容易把所有气口都切掉，让对话像乒乓球一样来回。听起来很“顺”，但没有反应，也没有人物思考的时间。观众听到的不是交流，是台词接力。</p>
 <!-- DIAGRAM_START -->

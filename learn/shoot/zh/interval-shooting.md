@@ -31,6 +31,8 @@ sources: [S127, S132, S151]
 related: [shoot.camera.frame-rate, shoot.camera.exposure, post.delivery.mastering]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>延时摄影不是把视频放快，而是隔一段时间拍一张，再按正常速度连放。先算成片秒数，再锁曝光；光线会变时，自动曝光逐帧跳变会把成片毁掉。</p>
 <!-- DIAGRAM_START -->

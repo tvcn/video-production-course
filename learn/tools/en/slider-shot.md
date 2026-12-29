@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.capability.softbox, tools.capability.speedbooster, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Ask what relationship the move reveals: foreground blocking giving way to a face, one person&#x27;s back to another&#x27;s face, an empty chair to a doorway. Without a change in relationship, the move is decoration.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources: [S127, S139, S97]
 test_context: "Copy, arithmetic and record-structure review only: no real client location, circuit test, sound-level measurement or weather instrument test. Projects, amounts, durations, loads and results are teaching assumptions."
 known_failures: "Verbal permission may lack authority; nominal circuit capacity is not usable measured load; short noise samples miss intermittent sound; weather and venue conditions change, and fallback locations need the same checks."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

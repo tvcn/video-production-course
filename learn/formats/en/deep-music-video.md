@@ -32,6 +32,8 @@ sources:
 - S14
 source_kind: sourced
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>A music video is not images over a song; structure, performance and cuts follow the music, not dialogue. This page joins Music Video Template: Verse, Chorus, Memory, Music Video Structure: The Song Is the Timeline and Music Video Breakdown: Map Song Structure to Image into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ related:
 - tools.calculator.tool-nd-stops-calc
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 纪录片提案只有十天准备期，评审会追问人物是否可拍、钱怎么花、风险怎么兜底。 现场条件写着：提案预算不得超过 45000 元且主要拍摄对象尚未签约；现有资源约 45000 元预算、10 次排期、20 条镜头和 4 个岗位，最终交付是12 页提案、3 分钟样片与 1 份风险与资金表。
 

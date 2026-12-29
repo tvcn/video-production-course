@@ -32,6 +32,8 @@ related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual
 test_context: "复核方式为逐句可懂度检查、单变量 A/B、设备交叉试听与时间码记录；算例是虚构 60 秒、24 fps、48 kHz 预混，未声称观众数据、特定软件实机复跑或平台测量通过。"
 known_failures: "需主动检查：逐句拉平造成表演失真、压限过重、辅音被音乐或环境掩蔽、手机漏词、耳机刺耳、设备结果互相否定、自动化跟错字头、把预混峰值误当交付响度。"
 content_type: practical-guide
+formats: []
+stages: ["script", "sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

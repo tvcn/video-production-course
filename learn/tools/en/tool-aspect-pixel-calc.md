@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <!-- DIAGRAM_START -->
 

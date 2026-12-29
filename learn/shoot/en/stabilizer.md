@@ -33,6 +33,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Post stabilization zooms and cuts edges. Confirm the frame has margin; without it you get black or soft edges. Handheld wide is easier to rescue than long lens.</p>
 <!-- DIAGRAM_START -->

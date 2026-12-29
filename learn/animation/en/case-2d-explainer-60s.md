@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["kids-storybook", "animation-comic", "explainer-tutorial"]
+stages: []
 ---
 <p>Task: a two-person team has 4 days to make a 60-second 2D explainer in four 15-second sections, keeping the film to eight layers or fewer and delivering an editable layered project.</p>
 <!-- DIAGRAM_START -->

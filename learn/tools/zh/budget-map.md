@@ -33,6 +33,8 @@ sources:
 - S22
 - S35
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DIAGRAM_START -->
 

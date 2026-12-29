@@ -32,6 +32,8 @@ related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoo
 test_context: "编辑复核：逐项核对双方目标、阻力、代价、升级和示例因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：未量化观众理解效果；类型、文化和制作规模会改变有效冲突强度；外部课程不证明本文示例；三幕比例、片长和现场安全须另按项目确认。"
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -31,6 +31,8 @@ sources: [S127, S142, S123]
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For wide, light, fast autofocus or clean images, do not use an anamorphic. It is a style choice with a cost. This page treats anamorphic and cropping as two separate jobs: cropping merely cuts top and bottom, while anamorphic squeezes horizontally and restores it — which is why you get oval bokeh and horizontal stretch. Flare is only a by-product; what has to pass is the desqueezed image.</p>
 <!-- DIAGRAM_START -->

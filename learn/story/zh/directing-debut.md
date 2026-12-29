@@ -33,6 +33,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>第一次导演最容易高估三件事：拍摄天数、演员可用时间、后期耐心。先写一个 3–5 个场景、2–3 个角色、一个主场地的剧本；每增加一个场地，就多一次许可、搬运和天气风险。</p>
 <!-- DIAGRAM_START -->

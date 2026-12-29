@@ -31,6 +31,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>只需一支领夹进相机时，接口盒是多余环节；先解决麦距和增益。不要用设备数量替代录音基本功。本页把「增益够不够」和「底噪能不能接受」当成两件独立的事：增益不够，小声对白推不上去；增益够了但底噪大，推上去全是嘶声。两项要一起看，才知道这支接口能不能录你要的声音。</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.local-life, tools.template.tool-vertical-safe-area]
 source_kind: sourced
 content_type: format-guide
+formats: ["game-tech-trailer"]
+stages: ["initiation", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A highlight shows danger or competition within 3 seconds and a result within 30. A calm display of inputs is a tutorial, not a highlight.</p>

@@ -35,6 +35,8 @@ sources:
 test_context: "复核方式：公开设备资料与本页拍摄流程对照；未新增客户素材或现场实测。原话、镜头数量和时间预算均为明确标注的流程演算示例。"
 known_failures: "已知失败：动作不可重演；焦点或遮挡使细节不可用；环境声含突发噪声；镜头可能暗示未经证实的事实。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

@@ -32,6 +32,8 @@ sources:
 - S36
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>现场安全不是一张签字表；风险评估、许可和收工检查要落到每一个会动的人。 本页把「现场安全：电线、高处、道路」「风险评估：开机前填一张表」「拍摄许可：公园、地铁、商铺」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

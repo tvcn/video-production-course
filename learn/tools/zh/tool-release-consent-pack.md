@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-ngo-annual-report, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：授权不是“拍完递张纸签字”，而是开拍前让受访者明白视频用在哪、用多久、能不能撤回。写清楚反而更容易获得同意。</p>

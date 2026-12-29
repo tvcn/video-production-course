@@ -32,6 +32,8 @@ sources:
 - S35
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>Mixing is not making it louder; dialogue, loudness and foley need their places so the audience is not tired. This page joins Sound Post: The Order from Dialogue to Final Mix, Loudness: Platform Target and True Peak and Foley: Steps, Cloth, Doors into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ test_context: "Copy and public-document review only: no real client call sheet w
 known_failures: "Known limits: the template does not replace contracts, local labour rules, location permits or a dedicated safety plan; emergency and medical details require on-site confirmation."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

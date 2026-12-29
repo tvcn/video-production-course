@@ -35,6 +35,8 @@ sources:
 - S30
 - S30
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>A good title tells the right viewer in half a second what the film is and what it does for them. Write one "content title" and one "hook title," then merge. Do not start with trending words.</p>
 <!-- DIAGRAM_START -->

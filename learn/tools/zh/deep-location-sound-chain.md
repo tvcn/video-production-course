@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>现场声音不是一支麦克风，而是麦克风、无线、录音机、备份和场记的一条链。 本页把「录音机：32-bit 浮点」「枪麦：指向性与离轴」「无线领夹系统：频段与备份」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

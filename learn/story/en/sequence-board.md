@@ -34,6 +34,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>A sequence board is not a spread of beautiful panels. First decide how the previous shot ends and how the next begins. Each cut names the match—action, gaze or sound—then the panels fill in.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Task: cut a 400-character scene to 280 or fewer while preserving the lead's goal and ending change, logging three passes with characters cut and reasons.</p>
 <!-- DIAGRAM_START -->

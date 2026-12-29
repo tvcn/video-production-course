@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [tools.capability.davinci-node, tools.deep.deep-ai-toolchain, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

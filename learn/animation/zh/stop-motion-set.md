@@ -34,6 +34,8 @@ sources:
 - S12
 - S50
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>定格布景不是微缩景观。每个需要调整的位置都要留出至少两指宽的操作口；墙、家具和地面要能单独拆装，否则一碰就全倒。</p>
 <!-- DIAGRAM_START -->

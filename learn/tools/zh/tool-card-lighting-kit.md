@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-live-kit, main.tool.tool-card-storage-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>单灯组合：一盏 COB、一个柔光箱、一块反光板、两个沙袋；先有一个方向。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

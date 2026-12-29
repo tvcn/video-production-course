@@ -32,6 +32,8 @@ related: [story.story.ending-choice, story.directing.ensemble-scene, shoot.camer
 test_context: "编辑复核：逐项核对同意、安全、动作任务、排练、拍摄、停止流程与剪辑因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或现场复拍。"
 known_failures: "已知限制：同意书和隐私要求随地区、平台与主体身份变化；未提供法律意见；动作任务不保证消除紧张；剪辑可能改变原意；高风险动作、未成年人与危机题材需另找专业支持。"
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

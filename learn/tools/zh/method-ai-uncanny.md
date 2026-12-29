@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是原创虚构教学诊断流程，片段、人物、时间码与判断均为演示设定；没有模型实测、观众研究、心理测量或真实客户反馈。"
 known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，不能换算成统一分数。局部修补可能制造新的边缘、口型或运动问题；静帧通过也不代表连续动作通过。"
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下片段与判断只演示如何记录现象，不是模型评测、观众调查或真实客户反馈。</p>

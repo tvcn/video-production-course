@@ -35,6 +35,8 @@ known_failures: 已知失败：插件/版本差异导致绑定或渲染失败；
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>十二原则是诊断工具，不是检查清单。一个动作先看重心、弧线和时间，再决定要不要加挤压伸展；全用会把动作变成橡皮玩具。</p>
 <!-- DIAGRAM_START -->

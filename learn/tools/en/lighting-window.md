@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.producing.location-scout, tools.capability.lto-archive, shoot.lighting.lighting-style]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Window light is not a fixed source; it cools, dims and moves. Lock the shooting window, then use sheer curtains, blinds or bounce to control hardness and direction. Do not mix morning and afternoon light in one scene.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "Purpose separation, PQ/HLG and metadata QC workflow, and teaching-budget arithmetic reviewed on 2026-11-28. No monitor, signal generator, probe or platform was instrument-tested; 1000nit, D65, 30-minute warm-up, 10% brightness and the 29100 budget are teaching assumptions, not quotes or product findings."
 known_failures: "Known failures: visual samples reveal functional problems but cannot certify luminance, gamut, EOTF or ΔE; correct PQ/HLG tags do not prove the transform; local dimming, panel finish, firmware, ambient light and calibration drift affect judgement. Rental terms, prices, warranty and availability require supplier confirmation."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

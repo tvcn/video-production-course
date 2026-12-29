@@ -35,6 +35,8 @@ sources:
 - S53
 - S58
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For long takes, lower resolution, frame rate, bitrate and screen brightness to a stable setting; disable IBIS and wireless, remove the battery to cool. Check temperature every twenty to thirty minutes and swap cards early.</p>
 <!-- DIAGRAM_START -->

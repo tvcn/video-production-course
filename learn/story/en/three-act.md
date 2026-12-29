@@ -33,6 +33,8 @@ related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.com
 test_context: "Editorial review: checked act functions, turn triggers, method change, causal chain and final cost item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or frame-by-frame film analysis was performed."
 known_failures: "Known limits: three acts are not the only structure and set no minute ratio; genre and nonlinear form change functional order; the course does not validate the fictional case; runtime, resources and platform limits require separate checks."
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

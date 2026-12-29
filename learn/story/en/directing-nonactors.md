@@ -33,6 +33,8 @@ related: [story.story.ending-choice, story.directing.ensemble-scene, shoot.camer
 test_context: "Editorial review: checked consent, safety, action task, rehearsal, filming, stop process and edit causality item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or location rerun was performed."
 known_failures: "Known limits: consent and privacy rules vary by region, platform and participant; this is not legal advice; tasks may not remove nervousness; editing can alter meaning; high-risk action, minors and crisis material require specialist support."
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S59
 - S59
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别把点贴在纯色墙或反光面；跟踪器没有信息可抓。</p>
 <!-- DIAGRAM_START -->

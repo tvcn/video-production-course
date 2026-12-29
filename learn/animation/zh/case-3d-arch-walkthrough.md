@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：建筑可视化小组要在 3 天内交出 45 秒 3D 建筑漫游，只用 1 台虚拟相机、3 种材质与 1 条路径，并记录镜头速度、采样和导出参数。</p>

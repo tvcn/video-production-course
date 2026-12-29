@@ -35,6 +35,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Rewrite by deleting explanation first, then adding one visible action; often they are the same fix.</p>
 <!-- DIAGRAM_START -->

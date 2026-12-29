@@ -32,6 +32,8 @@ related: [story.story.want-stakes, story.directing.actor-adjustment, shoot.camer
 sources:
 - S42
 content_type: practical-guide
+formats: ["kids-storybook", "photo-memoir"]
+stages: ["story", "script", "sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

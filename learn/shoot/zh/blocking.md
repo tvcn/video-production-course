@@ -35,6 +35,8 @@ known_failures: 已知失败：不同机型菜单/固件差异；现场色温与
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>走位不是把演员摆得好看，而是让谁靠近、谁退、谁挡住谁变成画面信息。先在地上标门、椅子和摄影机，再让演员用一个动作穿过这段距离。</p>
 <!-- DIAGRAM_START -->

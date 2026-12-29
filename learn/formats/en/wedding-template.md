@@ -30,6 +30,8 @@ sources: [S89, S90, S99]
 related: [formats.brand.brand-film, formats.brand-film.brand-film-breakdown, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>A wedding template runs opening, ceremony, blessing; the opening gives the feel of the day, not a dress close-up.</p>
 <!-- DIAGRAM_START -->

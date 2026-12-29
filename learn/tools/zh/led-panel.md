@@ -30,6 +30,8 @@ sources: [S124, S134, S127]
 related: [tools.capability.light-stand, tools.tutorial.lighting-one-light, shoot.virtual-production.led-virtual-production]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要强方向、远距离或大面积时，面板灯的输出和控光不如 COB 加柔光箱。它适合近距、低功率和快速布置。本页把「显色」和「亮度」当成两件独立的事：人脸发绿是显色问题，加再多瓦数也救不回来；1 米照度不够是亮度问题，换更高显色的灯也补不上。两项分开测，才知道这盏灯该当主光还是只能当补光。</p>
 <!-- DIAGRAM_START -->

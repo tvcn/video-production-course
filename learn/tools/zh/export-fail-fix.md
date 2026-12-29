@@ -33,6 +33,8 @@ sources:
 - S29
 
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>按顺序排查：时间线是否有坏帧/离线素材、磁盘是否满、编码器是否支持、文件名是否有特殊字符、是否开了硬件加速。每次只改一项，记录结果。</p>
 <!-- DIAGRAM_START -->

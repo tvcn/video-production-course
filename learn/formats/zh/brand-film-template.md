@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <p>别用梦想、匠心当主张；没有证据，它们只是词。</p>
 <!-- DIAGRAM_START -->

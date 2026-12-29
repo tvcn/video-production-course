@@ -36,6 +36,8 @@ test_context: "Review method: keyframe, interpolation and curve terminology chec
 known_failures: "Common failures: treating equal spacing as rhythm, hiding timing errors with a frame-rate change, omitting contact holds, conflicting loop-entry and loop-exit velocities, and adding inbetweens to incorrect key poses."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

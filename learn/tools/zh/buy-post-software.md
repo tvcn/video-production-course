@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>先别记结论：后期软件与交付：先定流程，再买工具 这一页只回答一个现场问题——交付格式、素材组织与软件版本先定，再决定买哪套后期工具；倒过来买，导出时才发现流程对不上。</p>
 <!-- DIAGRAM_START -->

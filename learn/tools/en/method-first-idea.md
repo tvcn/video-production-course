@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. Characters, goal sentences, props, obstacles, actions and three-shot outcomes are teaching assumptions, with no real project, audience feedback or performance statistics."
 known_failures: "A goal sentence and three-shot test establish that a basic cause can be filmed, not that the character arc or short film is compelling. Editing and sound may also change the test's meaning."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 The episode has to follow a real bakery night shift, collecting forty key scenes across eighteen days while keeping the rough cut on pace. The field conditions are: filming happens only during real night shifts with no reenactments. Available resources are about 120000 CNY, 18 schedule slots, 40 shots and 9 crew positions, with a 45-minute episode and one footage consent ledger as the final deliverable.
 

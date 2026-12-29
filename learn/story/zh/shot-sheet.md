@@ -33,6 +33,8 @@ sources:
 - S43
 
 content_type: practical-guide
+formats: []
+stages: ["storyboard"]
 ---
 <p>每行写：镜号、景别、机位、动作、台词、时长、道具、声音。少一项，现场就要停下来问。镜头表不是分镜的替代，而是分镜的可执行版。</p>
 <!-- DIAGRAM_START -->

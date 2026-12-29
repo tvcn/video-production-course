@@ -34,6 +34,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Photograph the full prop layout before each scene: position, count, state—water level, ash, papers, wounds. Reset against the photo before every setup; do not rely on actor or script-supervisor memory.</p>
 <!-- DIAGRAM_START -->

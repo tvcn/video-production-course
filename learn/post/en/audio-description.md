@@ -34,6 +34,8 @@ sources:
 - S06
 - S29
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>Audio description is not narrating every image. Write three kinds: who does what, spatial relations, on-screen text. Do not repeat what characters already say.</p>
 <!-- DIAGRAM_START -->

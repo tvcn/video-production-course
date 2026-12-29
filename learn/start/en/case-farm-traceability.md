@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 <p><strong>Worked example (simulated case):</strong> Simulated scenario: a cooperative needs a two-minute traceability film across a field, a sorting/packing shed and a cold store, with about 90 minutes total driving in one shoot day. Certifications and test data are fictional exercise inputs and must not be presented as real claims.</p>
 

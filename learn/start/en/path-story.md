@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-accessibility, main.tool.tool-card-ai-kit, context.literacy.media-literacy]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Bring three things: a real location you can shoot, a person you can cast, and a real action you have seen. Do not start from a theme; start from what someone wants.</p>
 <!-- DIAGRAM_START -->

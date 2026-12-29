@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文把多个同类型活动的拍摄经验合并为匿名复合教学复盘；议程、时长、预算、设备和交付结果均为明确教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "议程变更、场地视线、灯光色温、无线环境和存储速度会改变覆盖结果；双副本只防部分介质故障，不替代场地授权、保险与现场安全负责人。"
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有数值只用于演示决策与记录。</p>

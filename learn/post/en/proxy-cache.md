@@ -34,6 +34,8 @@ sources:
 - S29
 - S60
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>A proxy is a low-resolution copy for editing; a cache is a preview file generated for playback. Deleting cache does not lose media; deleting proxies takes the timeline offline. Keep them in separate folders.</p>
 <!-- DIAGRAM_START -->

@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.headphone-monitor, tools.guide.jelly-fix, shoot.movement.handheld]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>双手握机，肘贴肋骨，取景器贴眉骨；脚与肩同宽，膝盖微屈。移动时脚跟先着地，身体带着相机走，不要手臂单独晃。</p>
 <!-- DIAGRAM_START -->

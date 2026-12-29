@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>活动片最常犯的错，是按时间顺序从签到讲到散场。观众要的是“这场活动发生了什么”，所以开场先给最热的一秒或结束后的现场，再回到进场和过程。</p>
 <!-- DIAGRAM_START -->

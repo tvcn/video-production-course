@@ -31,6 +31,8 @@ related: [main.method.method-wind-noise, main.path.path-career, context.literacy
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A hard transition: find an action, sound, or shape to bridge it. White flashes and whip pans only work once.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar interview projects; question durations, equipment, budget and edit outcomes are teaching assumptions, with no real client data, interviewee quotations or effectiveness statistics."
 known_failures: "Consent scope, third-party privacy, withdrawal requests and platform rules vary by region and project; this page offers no legal guarantee, and a permission record does not replace local professional advice."
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All answer themes, timecodes and edit allocations are teaching designs.</p>

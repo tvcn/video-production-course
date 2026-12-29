@@ -31,6 +31,8 @@ sources:
 - S84
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>表演指导的任务不是把“再来一条”喊得更响，而是让下一条发生可辨认的变化。本页把排练、给笔记和镜头尺度接成一条可回放的工作链：先确认人物在这场要得到什么，再用身体完成它，最后用同条件对比决定保留还是撤销。</p>
 <!-- DIAGRAM_START -->

@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [post.vfx.cleanup, post.color.color, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>CG 与实拍合成，最容易露馅的是光线方向和镜头畸变。先记录实拍的光位、色温、镜头焦距和光圈，再让 CG 用同一套参数渲染；颜色可以后期，光位不行。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>看到一个动画案例，先记三样限制：预算、周期、团队规模。风格是这些限制的结果，不是起点。把“好看”拆成可执行的取舍：少角色、少场景、用重复镜头、用有限帧率。</p>
 <!-- DIAGRAM_START -->

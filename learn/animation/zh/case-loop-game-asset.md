@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
+stages: ["keyframes"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 名动画师要在 1 天内交付一个 8 帧循环游戏道具，画布 128×128、循环 3 秒，需要输出精灵图和 2 档尺寸并写清循环检查结果。</p>

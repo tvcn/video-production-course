@@ -32,6 +32,8 @@ sources:
 source_kind: sourced
 related: [story.directing.directing-debut, story.directing.directing-nonactors, shoot.camera.composition]
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

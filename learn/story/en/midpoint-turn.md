@@ -34,6 +34,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>The midpoint is not a plot twist; it is the hero discovering that the old method fails and choosing a different approach. The goal remains, the cost rises, and the audience sees a choice rather than a writer pushing.</p>
 <!-- DIAGRAM_START -->

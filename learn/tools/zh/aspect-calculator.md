@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "文案与几何复算：未导入真实素材、未做平台预览或清晰度实测；3840×2160、9:16、1080×1920 交付假设及主体位置均为教学设定。"
 known_failures: "已知失败：最大内接裁切不考虑主体位置、动作余量、字幕、平台二次裁切、像素比、变形或输出缩放；整数取整也会让保留比例产生小数差异。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

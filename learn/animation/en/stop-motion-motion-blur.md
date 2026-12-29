@@ -35,6 +35,8 @@ sources:
 - S12
 - S50
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>Stop motion does not capture continuous shutter exposure; blur is simulated in post or multiple exposure. Decide which frames need it: fast hand, turn, fall. Do not blur static frames.</p>
 <!-- DIAGRAM_START -->

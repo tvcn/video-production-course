@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [main.path.path-local-ai-film, tools.template.tool-one-scene-night-lighting, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: case-study
+formats: ["narrative-short"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: make the same 4-shot night scene three ways — live, local AI-generated and hybrid — and answer whether night scenes should be shot or generated. You get a shot-splitting table plus methods for night lighting and continuity checks.</p>

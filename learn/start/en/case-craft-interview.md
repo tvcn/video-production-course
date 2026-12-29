@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p><strong>Worked example (simulated case):</strong> Simulated scenario: a woodblock New Year print maker works in a 25-square-metre workshop with fan, carving and paper noise. Two cameras, 90 minutes, one lav and one shotgun mic, one interviewer also logging. Interviewee and works are simulated for the exercise.</p>
 

@@ -32,6 +32,8 @@ sources:
 - S14
 source_kind: sourced
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>MV 不是把歌配画面；结构、表演和剪辑点要跟着音乐走，而不是跟着台词走。 本页把「MV 模板：主歌、副歌、记忆点」「MV 结构：歌是时间轴」「MV 拉片：歌的结构怎么变成画面」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

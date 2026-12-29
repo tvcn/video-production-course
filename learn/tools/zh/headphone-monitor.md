@@ -30,6 +30,8 @@ sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>监听耳机要封闭、贴合、不美化；用消费耳机监听，等于闭眼调色。现场监听的职责是让你听见真实的底噪、齿音和电平，不是让声音更好听——蓝牙降噪和消费耳机的低频加重恰好把这些信息藏起来。本页用一段 30 秒环境声做自检：戴封闭耳机听，如果听见自己的呼吸，说明耳罩漏音或麦克风太近，你听到的"干净"是假的。耳机也不能替代电平表和房间测试，它只是判断链里的一环。</p>
 <!-- DIAGRAM_START -->

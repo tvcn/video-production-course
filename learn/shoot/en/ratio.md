@@ -34,6 +34,8 @@ test_context: "Method review on 2026-11-28: incident illuminance, reflected lumi
 known_failures: "Known failures: incident light is treated as facial reflected luminance; readings are compared after moving the point; inverse-square distance is applied rigidly to soft sources; surface colour, background light, lens exposure and monitor calibration are ignored; ratio is treated as an emotional guarantee."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

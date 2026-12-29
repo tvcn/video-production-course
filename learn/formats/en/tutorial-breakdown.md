@@ -33,6 +33,8 @@ sources:
 - S29
 - S42
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

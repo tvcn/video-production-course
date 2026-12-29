@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "2026-11-28 做公式、默认值与双语文案复核：10 分钟、十进制 4GB 复算为 53.333…Mbps。未录制或上传真实样片；5%–10%、双副本和 20GB 可用容量均为教学设定，不是平台规则、市场报价或实测。"
 known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平均码率，不识别音频、封装、代理、GiB、VBR 峰值、编码器缓冲、卡速、网络吞吐或平台动态限制；目标大小若包含全部轨道，直接得到的 53.3Mbps 会高估纯视频平均码率。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S04
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Zero budget can shoot a small space, few characters, natural light, short runtime. Compress the script to one room, two people, one afternoon; do not keep five locations and call it low budget.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>副线不是加一对情侣让片子丰富。它要在某个点迫使主角做一个不同选择：因为副线的人，他迟到了；因为副线的事，他少了一条退路。</p>
 <!-- DIAGRAM_START -->

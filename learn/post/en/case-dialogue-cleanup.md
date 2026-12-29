@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["script"]
 ---
 With two hours of interview carrying air-conditioning and wind noise, the finished twelve-minute cut and both subtitle formats still have to meet delivery tolerance. The field conditions are: meaning cannot change and only existing footage and cleared music may be used. Available resources are about 14000 CNY, 3 schedule slots, 10 shots and 3 crew positions, with a 12-minute cut with SRT and VTT subtitle sets as the final deliverable.
 

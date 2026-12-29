@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. Room dimensions, coordinates, people, times, prop states, shot arrangements and sound outcomes are teaching assumptions, with no real project, location permission or audience test."
 known_failures: "Coordinates do not create drama by themselves, and time changes must matter to the character's goal. Off-screen sound expands narrative space but can also create continuity or localisation errors."
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

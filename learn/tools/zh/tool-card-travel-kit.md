@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["generation", "delivery"]
 ---
 <p>旅拍轻装：一机一镜、小型稳定器、两电池、一块 ND、一个腰包；先能走一天。 本页把「轻装」「完整」「不要带」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

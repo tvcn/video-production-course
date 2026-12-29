@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.guide.crew-management, tools.capability.davinci-node, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "editing"]
 ---
 <p>The chart is not an opening ritual; it is an anchor for post. At each scene, lamp change or color-temperature change, fill one third of frame with the chart, sharp and correctly exposed. Do not shoot it only on take one.</p>
 <!-- DIAGRAM_START -->

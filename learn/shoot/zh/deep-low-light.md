@@ -33,6 +33,8 @@ sources:
 - S52
 - S53
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>低照度拍摄最容易走进一个循环：画面暗，升 ISO；噪点出来，降噪；细节没了，再加锐化；最后画面又脏又假。问题不在相机，在开机前没有决定“这块黑要不要看见”。</p>
 <!-- DIAGRAM_START -->

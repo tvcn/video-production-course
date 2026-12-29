@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：在室内 1/50 秒、ISO 100 曝光正常时，想把快门提到 1/100 秒减少运动模糊，需要算出 ISO 应调到多少并确认画面亮度不变。</p>

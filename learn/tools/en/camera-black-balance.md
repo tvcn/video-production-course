@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.camera.camera-choice, tools.producing.casting, shoot.production.camera-height]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Cap the lens, turn off all light, and black-balance at the shooting frame rate, shutter and gain. A balance made at other settings does not carry over. Shoot a black frame and zoom in for fixed bright dots or color patches.</p>
 <!-- DIAGRAM_START -->

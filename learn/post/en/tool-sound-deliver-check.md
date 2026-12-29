@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>Task: before platform delivery, split sound into dialogue, effects and music tracks, check peaks, total loudness and accidental silence on each, and play back on three devices.</p>
 <!-- DIAGRAM_START -->

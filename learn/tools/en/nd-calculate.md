@@ -35,6 +35,8 @@ sources:
 - S29
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>ND calculation fixes shutter and aperture first, then counts stops; guessing the filter is dark nine times out of ten.</p>
 <!-- DIAGRAM_START -->

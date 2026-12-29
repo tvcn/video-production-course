@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-shot-continuity, tools.template.tool-ai-budget-time]
 source_kind: sourced
 content_type: case-study
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: shoot a 30-second e-commerce film for a small countertop appliance with no studio and no model. This teaching debrief compares "build a set and shoot live" with "live subject plus local AI backgrounds" on cost, hours and acceptance.</p>

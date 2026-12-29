@@ -38,6 +38,8 @@ known_failures: 'Known failures: older-version timelines break; camera Logs need
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["sound", "finish"]
 ---
 <p>Make dialogue clear at normal monitoring, then match overall loudness to the platform target. Do not raise the master gain to rescue dialogue. Check true peak before export and leave 1–2 dB for encoding so platform compression does not clip.</p>
 <!-- DIAGRAM_START -->

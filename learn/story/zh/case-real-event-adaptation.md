@@ -36,6 +36,8 @@ related:
 - tools.delivery.delivery-specs
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 真实事件只有三小时可用素材，却要改编成十五分钟四场戏，还要守住当事人授权和事实边界。 现场条件写着：必须取得当事人授权并隐去可识别门牌与真实姓名；现有资源约 21000 元预算、6 次排期、16 条镜头和 4 个岗位，最终交付是15 分钟剧本、分镜与成片。
 

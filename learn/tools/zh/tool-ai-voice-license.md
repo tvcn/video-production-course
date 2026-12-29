@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-subtitle-qc, formats.case.case-ai-subtitle-voice-doc]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：给一个项目的声音做授权清单，分清真人口播、声音克隆与 TTS 合成三种情况。读完拿走五行清单、每行的填法与一份完整填表示例。</p>

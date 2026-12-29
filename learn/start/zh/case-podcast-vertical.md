@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：1 期 60 分钟双人谈话播客，现场 2 支动圈麦、2 台手机或 1 台 4K 相机；成片需求为 8 条 30–60 秒竖屏切片，供视频号/短视频平台发布。所有选题与收听数据均为演练假设。</p>
 

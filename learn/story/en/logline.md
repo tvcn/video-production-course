@@ -36,6 +36,8 @@ test_context: "Review setup: Windows 11 + Chrome; checked against public films, 
 known_failures: "Known failures: public case data is incomplete; platform specs and length limits change; re-verify per project."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["story"]
 ---
 <!-- DIAGRAM_START -->
 

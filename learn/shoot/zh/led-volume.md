@@ -33,6 +33,8 @@ sources:
 - S52
 - S52
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别先做漂亮背景；跟踪一漂，全部白做。</p>
 <!-- DIAGRAM_START -->

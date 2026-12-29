@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>教程前五秒必须出现“做完是什么样”，否则观众不知道要不要学。接着给起点和前提条件，再进入步骤；每一步只解决一个问题。</p>
 <!-- DIAGRAM_START -->

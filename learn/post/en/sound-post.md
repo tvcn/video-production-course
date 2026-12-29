@@ -33,6 +33,8 @@ related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "Checked through delivery-brief fields, BS.1770 terminology, fictional arithmetic and receiving-chain fault isolation. No client-file measurement, specific software rerun, platform-transcode pass or broadcast certification is claimed."
 known_failures: "Check deliberately for final mixing before premix lock, duplicated bus gain, compliant loudness with excessive true peak, stereo cancellation or swapped channels, master/encode confusion, clipping after platform transcoding, receiver decoding or routing faults, and listening values substituted for written targets."
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

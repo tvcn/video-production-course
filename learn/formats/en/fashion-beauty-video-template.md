@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.food.food-video-breakdown, formats.food.food-video-structure, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

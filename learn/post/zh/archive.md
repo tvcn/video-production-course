@@ -34,6 +34,8 @@ sources:
 - S13
 - S61
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["delivery"]
 ---
 <p>归档包要包含：最终工程、原素材或代理、字体、LUT、音乐授权、字幕、交付文件和一页说明。缺字体和 LUT，下次打开就是满屏报错。</p>
 <!-- DIAGRAM_START -->

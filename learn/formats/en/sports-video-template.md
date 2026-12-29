@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.talk.talking-head, formats.talking-head.talking-head-breakdown, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

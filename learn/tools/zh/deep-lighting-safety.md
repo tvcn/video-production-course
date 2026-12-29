@@ -33,6 +33,8 @@ sources:
 - S31
 - S52
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>小成本现场最容易省掉安全：一个插排串三盏灯、灯架不挂沙袋、线缆横在过道。片子拍完没事，不代表做法对；只是这一次没有倒。安全不是运气，是把概率降下来。</p>
 <!-- DIAGRAM_START -->

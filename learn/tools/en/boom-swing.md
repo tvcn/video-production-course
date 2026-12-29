@@ -33,6 +33,8 @@ sources:
 - S23
 - S35
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>The operator must know where the actor goes next: watch rehearsal, listen for cues, track feet. Keep the tip 40–60 cm above and ahead, out of the shadow; move around outside frame, never across the head.</p>
 <!-- DIAGRAM_START -->

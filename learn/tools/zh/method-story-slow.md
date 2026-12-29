@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.method.method-subtitle-bad, main.method.method-thumbnail-weak, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>把前 8 秒单独放给没看过的人，关掉声音，问他：你看到谁、想要什么、被什么挡住？如果答不出，开头就还没开始。不要用音乐和字幕补答案。</p>
 <!-- DIAGRAM_START -->

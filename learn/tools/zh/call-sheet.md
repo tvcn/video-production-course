@@ -35,6 +35,8 @@ test_context: "文案与公开资料复核：未使用真实客户通告单；�
 known_failures: "已知限制：模板不替代合同、当地劳动规则、场地许可或专项安全计划；紧急信息和医疗资源必须由项目现场确认。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

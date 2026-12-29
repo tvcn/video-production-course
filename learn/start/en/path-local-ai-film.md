@@ -28,6 +28,8 @@ deep_minutes: 12
 related: [story.screenplay.logline, tools.template.tool-ai-budget-time, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: take a 60-second short film from idea to deliverable on a 24GB GPU machine. After this path you can split a traditional production into seven stations and know what each delivers, how it is accepted, where AI helps and where you must return to live shooting or human review.</p>

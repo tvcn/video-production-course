@@ -33,6 +33,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>“再难过一点”通常无效。换成可执行的动作：把杯子推到桌边、看对方一眼再低头、说到一半停住。动作变了，情绪自然变。</p>
 <!-- DIAGRAM_START -->

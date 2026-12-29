@@ -33,6 +33,8 @@ related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual
 test_context: "Checked by line-level intelligibility, single-variable A/B, device cross-checks and timecode records. The example is a fictional 60-second, 24 fps, 48 kHz premix; no audience data, specific software rerun or platform measurement pass is claimed."
 known_failures: "Check deliberately for flattened performance from line-by-line levelling, heavy compression, consonants masked by music or ambience, missed words on phone, harsh headphones, contradictory device results, automation following the wrong word starts, and premix peaks mistaken for delivery loudness."
 content_type: practical-guide
+formats: []
+stages: ["script", "sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

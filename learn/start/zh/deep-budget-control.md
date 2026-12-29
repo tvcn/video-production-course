@@ -33,6 +33,8 @@ sources:
 - S38
 - S41
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>预算失控很少是因为某一项特别贵，而是因为报价时把变量写成了一个总价。拍摄第三天客户加一个外景，钱从后期挪；后期不够，再从利润里补。等发现时，已经没人记得最初那笔钱对应什么。</p>
 <!-- DIAGRAM_START -->

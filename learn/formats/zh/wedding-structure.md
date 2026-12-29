@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>婚礼片的结构从“今天发生了什么”开始：早晨的一个动作、两个人各自准备、仪式完整发生、仪式后的第一个拥抱。每个段落只选一个动作，不要把所有环节平均收录。</p>
 <!-- DIAGRAM_START -->

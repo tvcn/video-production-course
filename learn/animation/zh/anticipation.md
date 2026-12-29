@@ -33,6 +33,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <p>动作开始前，先做一个相反的小动作：跳之前先蹲，打之前先收手，跑之前先后仰。这个反向帧让观众预判力量方向，动作才不突然。</p>
 <!-- DIAGRAM_START -->

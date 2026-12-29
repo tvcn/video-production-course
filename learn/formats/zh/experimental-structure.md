@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>实验片不是随便剪。先写一条规则：固定机位、固定时长、固定颜色，或每镜只做一个动作；整片按这条规则变化，观众才能感到“怪得有道理”。</p>
 <!-- DIAGRAM_START -->

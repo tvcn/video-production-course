@@ -33,6 +33,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
+stages: ["storyboard", "generation"]
 ---
 <p>动态图形不是所有元素同时动。先分组：主信息、辅助线、背景；每组有各自的入场和停顿。观众先读主信息，再读辅助，最后看背景。</p>
 <!-- DIAGRAM_START -->

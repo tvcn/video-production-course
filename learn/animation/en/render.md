@@ -34,6 +34,8 @@ sources:
 - S59
 - S59
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>Confirm frame rate, resolution, color space and audio sample rate; render settings must match the delivery sheet. Do not edit while rendering; the file will not match.</p>
 <!-- DIAGRAM_START -->

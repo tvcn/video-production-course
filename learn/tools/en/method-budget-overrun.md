@@ -31,6 +31,8 @@ sources: [S97, S100, S101]
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with "we&#x27;ll figure it out."</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,8 @@ related:
 - tools.workflow.storage
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 每周一期的播客不能靠加班续命，四天流程要把四十五分钟访谈稳定变成正片、切片和文稿。 现场条件写着：只用 2 台相机和 3 支麦克风且每周固定更新；现有资源约 4200 元预算、4 次排期、12 条镜头和 3 个岗位，最终交付是25 分钟视频播客、3 条竖版切片和 1 份逐字稿。
 

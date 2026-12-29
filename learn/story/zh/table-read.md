@@ -33,6 +33,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>找两个不知道故事的人，从头读到尾，不打断。你只记三列：哪里听不懂、哪里不想看、哪里不相信。不要记“这里可以加个镜头”，那是下一轮的事。</p>
 <!-- DIAGRAM_START -->

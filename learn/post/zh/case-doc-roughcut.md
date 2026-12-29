@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪辑师要在 1 天内把 90 分钟纪录片素材剪出 5 分钟粗剪，不先加音乐和转场，只用 4 步把故事主线拼清楚。</p>

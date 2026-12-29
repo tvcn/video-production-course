@@ -31,6 +31,8 @@ related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.cam
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>只有一块阵列、没有离线备份时，不要把它当唯一素材库。RAID 解决速度或单盘故障，不解决“整个项目消失”。</p>
 <!-- DIAGRAM_START -->

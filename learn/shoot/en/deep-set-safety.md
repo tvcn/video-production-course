@@ -32,6 +32,8 @@ sources:
 - S36
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["generation"]
 ---
 <p>Set safety is not a signature; risk, permit and wrap checks must reach every moving person. This page joins Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

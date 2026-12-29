@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [formats.live-podcast.live-podcast-template, formats.music-video.music-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

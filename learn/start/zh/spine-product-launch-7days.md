@@ -36,6 +36,8 @@ related:
 - tools.calculator.budget-calculator
 source_kind: sourced
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation"]
 ---
 新品发布内容包要在七天内覆盖横屏、竖屏与图文多个渠道，同时保护仅有的两台样机。 现场条件写着：产品样机只有 2 台且必须保持外观无划痕；现有资源约 32000 元预算、7 次排期、18 条镜头和 5 个岗位，最终交付是60 秒发布片、30 秒竖版广告、6 张动图与 3 条开箱片。
 

@@ -34,6 +34,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Scan the room, avoid TV and crowded Wi-Fi bands; keep the transmitter on the body, receiver above the crowd, antennas off metal. Every wireless pair needs a wired backup to camera or a second recorder.</p>
 <!-- DIAGRAM_START -->

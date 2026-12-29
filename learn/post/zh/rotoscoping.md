@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [post.editing.rough-cut, post.color.scopes, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>转描不是描边。先标关节位置和运动方向，再画外轮廓；关节对了，轮廓才有体积。每 5–10 帧检查一次，漂移就修关键帧。</p>
 <!-- DIAGRAM_START -->

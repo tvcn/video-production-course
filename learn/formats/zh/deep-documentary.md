@@ -32,6 +32,8 @@ sources:
 - S16
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>纪录片不是把真实拍下来；模板、拆解和伦理决定你保留了谁的声音。 本页把「纪录模板：一个人、一件事、一个变化」「纪录短片拉片：一个人、一件事、一个变化」「纪录片伦理：拍脆弱的人」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

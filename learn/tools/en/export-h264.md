@@ -35,6 +35,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>H.264 export fixes platform and bitrate first, then two-pass encoding; low bitrate destroys motion first.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S16
 - S16
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>别让背景段变成历史课；观众要的是这件事为什么现在发生。</p>
 <!-- DIAGRAM_START -->

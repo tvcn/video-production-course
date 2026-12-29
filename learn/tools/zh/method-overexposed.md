@@ -31,6 +31,8 @@ related: [main.method.method-pacing-flat, main.method.method-phone-only, context
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>高光爆了先降一档、上 ND、关掉不必要的 practical；爆掉的像素救不回来。</p>
 <!-- DIAGRAM_START -->

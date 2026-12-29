@@ -34,6 +34,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>First-time directors overestimate three things: shoot days, actor availability and post patience. Write three to five scenes, two to three characters, one main location. Every extra location adds a permit, a move and weather risk.</p>
 <!-- DIAGRAM_START -->

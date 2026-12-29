@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>先别记结论：测试协议库：十项现场可复现测试 这一页只回答一个现场问题——同一项测试在不同机器上能不能得到同样结构的记录；先写条件与读数，再比较结论，不拿单次结果当通用性能。</p>
 <!-- DIAGRAM_START -->

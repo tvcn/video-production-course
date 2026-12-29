@@ -33,6 +33,8 @@ sources:
 - S14
 - S14
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>别让桥段只是降音量；没有视觉转折，歌一过就忘。</p>
 <!-- DIAGRAM_START -->

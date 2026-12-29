@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.follow-focus, tools.tutorial.follow-focus-practice, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>液压云台的价值在阻尼：起停要顺，不能一碰就飞。它解决的是"三脚架上把镜头摇得平顺"，不是"更稳"的万能答案。本页用装完整机器后的一次 3 秒起幅、5 秒横摇、3 秒落幅，把阻尼和动态平衡调到一个可复现的设置。</p>
 <!-- DIAGRAM_START -->

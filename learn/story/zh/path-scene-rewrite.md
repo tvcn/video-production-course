@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["script"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：编剧要在 5 天内重写 1 场 2 页戏，让场景结尾发生 1 个明确变化，并按诊断、定变化、重排节拍、朗读验证 4 步留下修改记录。</p>

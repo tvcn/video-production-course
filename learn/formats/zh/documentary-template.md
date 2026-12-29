@@ -33,6 +33,8 @@ sources:
 - S16
 
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>别从时代背景开始；那通常是论文，不是片子。</p>
 <!-- DIAGRAM_START -->

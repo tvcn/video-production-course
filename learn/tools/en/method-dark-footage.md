@@ -32,6 +32,8 @@ related: [main.method.method-deadline, main.method.method-ending-weak, context.h
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Noisy shadows: lower ISO, add a little ambient light, and do not force the shadows up. Lifted blacks are noise.</p>
 <!-- DIAGRAM_START -->

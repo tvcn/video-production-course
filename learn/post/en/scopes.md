@@ -34,6 +34,8 @@ sources:
 - S30
 - S24
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>Waveform shows overall brightness and clipped highlights; vector shows saturation and hue; RGB parade shows channel alignment. Use all three to separate "bright" from "cast."</p>
 <!-- DIAGRAM_START -->

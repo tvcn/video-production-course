@@ -33,6 +33,8 @@ sources:
 - S42
 - S16
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>When asked to write without dialogue, many writers add voice-over or ask the actor to "act" the feeling with the face. A silent scene is not an absence of sound; it is a scene where the audience knows what the character wants, who blocks it and what it costs without a line. Sound remains; it just is not carried by dialogue.</p>
 <!-- DIAGRAM_START -->

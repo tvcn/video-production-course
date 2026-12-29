@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先确认：你有一条定版母版；知道主平台和两个分发平台；能拿到平台的画幅、时长、字幕、封面规格；发布后 48 小时能回来看数据。</p>
 <!-- DIAGRAM_START -->

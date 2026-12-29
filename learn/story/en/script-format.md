@@ -34,6 +34,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Format exists so the director, camera, sound and editor can find scene, action, dialogue and time on the same page. The slug line states location and time; action describes only what the camera can see; the character name sits above the line.</p>
 <!-- DIAGRAM_START -->

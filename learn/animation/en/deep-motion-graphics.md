@@ -33,6 +33,8 @@ sources:
 - S59
 - S62
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
+stages: ["generation"]
 ---
 <p>The most common failure in information motion is that every element moves: the title flies in, icons rotate, numbers count, background particles drift. The audience sees a lot of motion and does not know where to look first. Motion is not decoration; it is the order of attention.</p>
 <!-- DIAGRAM_START -->

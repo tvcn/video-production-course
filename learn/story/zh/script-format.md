@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>剧本格式的目的，是让导演、摄影、录音、剪辑在同一页上找到场景、动作、对白和时间。场景头写地点与时间，动作段只写镜头能拍到的东西，对白上面标角色名。</p>
 <!-- DIAGRAM_START -->

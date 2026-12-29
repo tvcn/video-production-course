@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["script"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：拆解 1 场 2 页戏时，用 1 张表写清 6 个节拍里每拍的动作、回应和悬念，并确认最后 1 拍带来可观察变化。</p>

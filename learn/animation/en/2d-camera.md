@@ -34,6 +34,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>Camera moves in 2D start with layer layout: foreground, middle and background on separate planes, moving at different speeds to create space. Move them together and the audience sees a sliding drawing.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本页采用原创虚构教学场景；房间尺寸、坐标、人物、时刻、道具状态、镜头安排和声音结果均为教学设定，没有真实项目、场地许可或观众测试。"
 known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人物目标相关；画外声会扩展叙事空间，但也可能造成连续性或定位错误。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

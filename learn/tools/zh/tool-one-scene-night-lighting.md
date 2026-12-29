@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-shot-continuity, formats.case.case-one-scene-night]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：给一场夜戏写一张布光单，让实拍组与本地 AI 生成用同一套光。读完拿走五行灯位表、实拍参数示例、AI 提示写法与逐项验收方法。</p>

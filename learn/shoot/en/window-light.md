@@ -36,6 +36,8 @@ sources:
 test_context: "Review method: public camera, SMPTE and BT.709 documentation compared with the workflow; no new window-light field test was performed. Values such as 4:1 are labelled calculation examples, not readings from a camera or location."
 known_failures: "Known failures: window light changes over time; reflectors can create a second catchlight; mixed colour and an uncalibrated monitor cause misreads."
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.wireless-video, tools.capability.zoom-lens, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>白平衡不是对着天空或白墙点一下。把灰卡放在人物脸的位置，朝摄影机，确保它和人物受同一束光；混合光下，灰卡只能代表一个方向。</p>
 <!-- DIAGRAM_START -->

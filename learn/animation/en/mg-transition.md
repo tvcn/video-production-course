@@ -34,6 +34,8 @@ sources:
 - S62
 - S63
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>Motion-graphics transitions are not decorative wipes. They carry meaning: a circle becomes a chart, a line becomes a timeline, a word splits into a new word. After the transition, the viewer knows one more thing.</p>
 <!-- DIAGRAM_START -->

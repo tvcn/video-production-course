@@ -34,6 +34,8 @@ sources:
 - S29
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别用“看起来差不多”换 ND；档数不对，人脸会暗两档。</p>
 <!-- DIAGRAM_START -->

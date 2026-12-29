@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [formats.article.employer-brand, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: format-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Industrial films persuade through visible process and data that matches. Viewers may not know the technology, but they can tell whether footage is real and figures sourced.</p>

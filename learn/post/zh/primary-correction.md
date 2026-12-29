@@ -37,6 +37,8 @@ known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>一级校正只做曝光、白平衡和对比度的统一：先把每个镜头的黑位、白位和肤色对齐，再谈风格。用示波器看，不靠眼睛在暗房里猜。</p>
 <!-- DIAGRAM_START -->

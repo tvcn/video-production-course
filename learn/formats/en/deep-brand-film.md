@@ -32,6 +32,8 @@ sources:
 - S42
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <p>A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. This page joins Brand Film Template: Stance, Evidence, Landing, Brand Film Breakdown: Build a World in Ninety Seconds and Corporate Video Structure: Six Beats into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

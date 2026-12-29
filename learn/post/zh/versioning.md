@@ -34,6 +34,8 @@ sources:
 - S30
 
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>文件名用 v001、v002，不用“最终”“最终2”。每次输出写一行变更：改了哪一场、哪个镜头、为什么。没有变更说明，版本号只是数字。</p>
 <!-- DIAGRAM_START -->

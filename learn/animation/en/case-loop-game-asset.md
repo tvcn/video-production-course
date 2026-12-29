@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
+stages: ["keyframes"]
 ---
 <p>Task: one animator has 1 day to deliver an 8-frame looping game prop on a 128x128 canvas with a 3-second loop, exporting a sprite sheet and two sizes plus a loop-check record.</p>
 <!-- DIAGRAM_START -->

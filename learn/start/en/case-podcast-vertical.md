@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: one 60-minute two-person talk episode with two dynamic mics and either two phones or one 4K camera. Deliver eight 30–60s vertical clips for social platforms. Topics and listening figures are exercise assumptions.</p>
 

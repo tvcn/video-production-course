@@ -33,6 +33,8 @@ sources:
 - S16
 
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>A documentary template is one person, one concrete task, one visible change; do not start with the era.</p>
 <!-- DIAGRAM_START -->

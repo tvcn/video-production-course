@@ -34,6 +34,8 @@ sources:
 - S52
 - S52
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>LED volume work starts with tracking, then light. If tracking drifts, a beautiful background will not stick.</p>
 <!-- DIAGRAM_START -->

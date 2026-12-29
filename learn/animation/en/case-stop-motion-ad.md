@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["generation"]
 ---
 <p>Task: a three-person team has 15 days to finish a 15-second clay stop-motion ad, shooting at 12fps and delivering at 24fps, with a checkable handoff record for storyboard, props, shooting and post.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.review-unboxing, formats.article.live-commerce]
 source_kind: sourced
 content_type: format-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：直播带货不是一直喊“买它”，而是让观众在 20 分钟内看懂用途、相信效果、知道怎么下单。一个循环讲透 1 个卖点。</p>

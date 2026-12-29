@@ -33,6 +33,8 @@ sources:
 - S14
 - S14
 content_type: practical-guide
+formats: ["music-video"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>An MV template uses verse, chorus, memory point; the hook can be an action or an image.</p>
 <!-- DIAGRAM_START -->

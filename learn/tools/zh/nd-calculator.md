@@ -30,6 +30,8 @@ sources: [S127, S128, S124]
 related: [tools.capability.nd-gel, tools.tutorial.night-practical, shoot.camera.nd-filter]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>先固定光圈和 ISO，只把快门放慢到目标值；需要的减光档数是 ND 档数 = log2(当前快门 ÷ 目标快门) 。例如 1/50 放到 1/200，差 4 倍，就是 2 档。</p>
 <!-- DIAGRAM_START -->

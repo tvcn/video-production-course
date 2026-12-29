@@ -36,6 +36,8 @@ test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公�
 known_failures: "常见失败：支撑脚世界坐标漂移、四组姿势没有重心起伏、手脚同拍、循环末帧速度与首帧不连续、脚掌滚动生硬、图层注册变化造成轮廓闪烁。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

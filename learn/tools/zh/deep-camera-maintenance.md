@@ -33,6 +33,8 @@ sources:
 - S32
 - S33
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>相机在开机时突然报错，通常不是那一刻坏的。卡口松了几个月、传感器沾了灰、电池长期满电、海边拍完没有擦盐雾，问题一直在，只是开机才发现。维护不是维修，是让故障提前出现。</p>
 <!-- DIAGRAM_START -->

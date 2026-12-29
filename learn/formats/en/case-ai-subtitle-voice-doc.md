@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-subtitle-qc, tools.template.tool-ai-voice-license]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: subtitle an 8-minute interview documentary and add an accessible narrated version, all locally. After this you can run the five steps — transcribe, check, subtitle QC, narrate and deliver — and know where humans must decide and where labels are required.</p>

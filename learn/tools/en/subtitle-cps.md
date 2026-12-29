@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "Copy and formula review only: no audience study, platform upload or device playback test was performed. The 24 characters, 2 seconds, 12 CPS project workline and revisions are teaching assumptions, not regional law, platform rules or measured reading performance."
 known_failures: "Known limits: CPS is an average and does not capture visual load, names, numbers, language proficiency or display devices. Platform counting and time bases can differ, and the calculator's 9/15 hints are not compliance certification."
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S59
 - S35
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Before removing a cable, mic or stand, read the background: a plain wall is easy; foliage, crowds and texture are not. Shoot a clean plate or empty frame so post has a source.</p>
 <!-- DIAGRAM_START -->

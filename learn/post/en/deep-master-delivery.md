@@ -33,6 +33,8 @@ sources:
 - S13
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>Delivery is not one export; master, QC and platform specs must align once or the launch comes back. This page joins Mastering: One File to Rule the Delivery, QC: Black Frames, Frozen Frames, Dead Audio and Platform Deliverables: One Master, Many Safe Areas into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

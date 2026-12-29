@@ -34,6 +34,8 @@ sources:
 - S23
 - S23
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Props are not abundance. Write three habits: where shoes go, where the cup sits, what stays on the wall. Each habit leaves a visible trace; the audience reads life from traces, not quantity.</p>
 <!-- DIAGRAM_START -->

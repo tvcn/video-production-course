@@ -31,6 +31,8 @@ related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.
 source_kind: sourced
 known_failures: "比例可能不符合真实报价结构；税费、汇率、现金流、押金与变更审批未纳入计算；示例不能当作市场报价或结算结果。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

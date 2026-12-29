@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [tools.guide.buy-light-led, tools.guide.buy-monitor, shoot.camera.axis-line]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [post.case.case-color-match-mixed, formats.case.case-podcast-vertical, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Editing solves comprehension before beauty; colour is not a filter but matching exposure, white balance and shots so viewers stay inside the story.</p>

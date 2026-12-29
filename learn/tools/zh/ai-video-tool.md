@@ -30,6 +30,8 @@ sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍。没有授权链的镜头不进交付。本页把「能不能生成好看的画面」和「能不能按你的要求稳定复现」当成两件独立的事：样片只证明前者，商单要的是后者。锁角色、锁镜头、锁时长三项都能复现，才谈得上付费。</p>
 <!-- DIAGRAM_START -->

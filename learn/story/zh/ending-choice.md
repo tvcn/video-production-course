@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>结尾不是把选择解释清楚，而是让观众看到选择带来的第一个后果。她留下，就拍她放下行李；她走，就拍门在身后关上。停在动作之后，观众自己补那句话。</p>
 <!-- DIAGRAM_START -->

@@ -38,6 +38,8 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>An experimental film is not random cutting. Write one rule first: fixed camera, fixed duration, fixed color, or one action per shot. The whole piece varies that rule so the strangeness has a logic.</p>
 <!-- DIAGRAM_START -->

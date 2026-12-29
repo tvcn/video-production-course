@@ -37,6 +37,8 @@ test_context: "Review method: public equipment documentation compared with the c
 known_failures: "Known failures: perspective and camera distance alter visual weight; vertical cropping and an uncalibrated monitor can alter judgement."
 verified: 2026-11-22
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

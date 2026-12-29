@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Task: in a 30-minute scout, log six items for one location, light, power, noise, access, wrap and nearest hospital, then give one can-shoot or cannot-shoot verdict.</p>
 <!-- DIAGRAM_START -->

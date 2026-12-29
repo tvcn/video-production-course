@@ -34,6 +34,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>"Be sadder" rarely works. Replace it with a playable action: push the cup to the edge, glance then look down, stop mid-sentence. Change the action and the feeling follows.</p>
 <!-- DIAGRAM_START -->

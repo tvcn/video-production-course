@@ -37,6 +37,8 @@ test_context: "Review method: exposure, sequence and frame-by-frame terminology 
 known_failures: "Common failures: bumped cameras or lamps, automatic settings changing the image, misread light flicker, unrepeatable travel, hands or supports in frame, and contact poses out of sync with sound."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

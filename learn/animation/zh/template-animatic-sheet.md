@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：做 15 秒动画前的样片时，需要用 1 张表检查 6 个镜头是否都在 2.5 秒内完成 1 个可见变化，并把配音和停顿点标出来。</p>

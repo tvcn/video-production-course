@@ -35,6 +35,8 @@ sources:
 - S12
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>Test three moves: standing without wobble, raising an arm without sag, sitting without collapse. Use a metal armature with silicone pads and enlarge the feet; do not start with fingers before the center of gravity and knees are stable.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型竖屏系列项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "单集时长、人物状态和跨集道具容易各自正确而整体断裂；批拍会放大连续性错误，平台控件变化也会让旧安全区失效，摘要不能代替主版本验收。"
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型竖屏系列项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>

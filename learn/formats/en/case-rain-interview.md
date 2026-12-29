@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [shoot.case.case-rain-interview, formats.case.case-craft-interview, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: case-study
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Rain is not solved by opening an umbrella: lens, sound and subject comfort fail together. Protect gear and safety first, then get clean sound.</p>

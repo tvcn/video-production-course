@@ -33,6 +33,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>A tutorial template uses goal, steps, acceptance; every step has an observable result.</p>
 <!-- DIAGRAM_START -->

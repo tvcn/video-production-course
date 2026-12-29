@@ -34,6 +34,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Prose enters the mind through narration; film can only show action and sound. First translate "what he thinks" into "what he does," then decide which line to cut.</p>
 <!-- DIAGRAM_START -->

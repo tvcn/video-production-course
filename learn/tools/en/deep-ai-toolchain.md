@@ -32,6 +32,8 @@ sources:
 - S20
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>AI tools are not one-click films; generation, voice, render and human review need a traceable chain. This page joins AI Video Tool: Controllability First, AI Audio Tool: Rights and Quality and Cloud Render: Cost and Transfer into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

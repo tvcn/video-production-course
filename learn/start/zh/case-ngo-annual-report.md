@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: []
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一家做乡村儿童阅读的公益机构，需要在 3 分钟年报片中呈现 4 场采访：项目负责人、2 位志愿者、1 位家长。涉及未成年人时只拍手部和书本，不拍正脸。所有人物与数据均为演练设定。</p>
 

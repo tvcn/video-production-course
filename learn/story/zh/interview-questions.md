@@ -31,6 +31,8 @@ depth: deep
 deep_minutes: 9
 related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.composition]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

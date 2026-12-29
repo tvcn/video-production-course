@@ -34,6 +34,8 @@ sources:
 - S22
 - S42
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director&#x27;s statement; those belong to later steps.</p>
 <!-- DIAGRAM_START -->

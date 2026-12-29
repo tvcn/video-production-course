@@ -33,6 +33,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪。 本页把「项目结构：文件夹比软件重要」「代理与缓存：别让硬盘先满」「版本管理：别用“final 真的 final”」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

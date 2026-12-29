@@ -33,6 +33,8 @@ sources:
 - S23
 - S32
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>先画光位：主光、补光、轮廓、背景。每个位置需要多大面积、可不可调色温、要不要柔光。再按位置租，不按“越多越好”租。</p>
 <!-- DIAGRAM_START -->

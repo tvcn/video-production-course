@@ -32,6 +32,8 @@ sources:
 - S16
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>Documentary is not capturing reality; template, breakdown and ethics decide whose voice remains. This page joins Documentary Template: One Person, One Thing, One Change, Documentary Breakdown: One Person, One Event, One Change and Documentary Ethics: Filming Vulnerable People into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

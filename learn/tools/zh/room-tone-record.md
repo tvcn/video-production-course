@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.scope-monitor, tools.tutorial.set-mediabay, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>房间声不是静音，是空间底噪。每个主要机位录 30 秒：所有人不动、不说话的同一麦克风、同一增益。剪辑时用它填对白之间的缝，声音才不会突然“死掉”。</p>
 <!-- DIAGRAM_START -->

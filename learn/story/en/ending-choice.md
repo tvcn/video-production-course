@@ -34,6 +34,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>The ending does not explain the choice; it shows the first consequence. If she stays, show her setting down the bag. If she leaves, show the door closing behind her. Stop after the action and let the audience supply the sentence.</p>
 <!-- DIAGRAM_START -->

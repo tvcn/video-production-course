@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-lighting-power-plan, formats.case.case-guesthouse-opening]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Scouting is not a walk with photos; it scores each candidate against a checklist so you can decide positions, timing and backups.</p>

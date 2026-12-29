@@ -31,6 +31,8 @@ related: [main.method.method-ai-consistency, main.method.method-ai-rights, conte
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>针对“演员很僵”，先按三个方向排查；“演员很僵”的复测方法是单变量：改一处、录 30 秒、对比，确认变化跟着哪一步走。</p>
 <!-- DIAGRAM_START -->

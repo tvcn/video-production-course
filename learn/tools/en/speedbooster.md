@@ -31,6 +31,8 @@ sources: [S142, S143, S127]
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A speed booster squeezes a full-frame lens onto a smaller sensor: wider view, about one stop faster, softer edges. It is an adapter solution, not a free upgrade — the extra stop of light is paid for with edge sharpness, vignetting and possible autofocus compromise. This page uses same-position, same-lens frames with and without the adapter to measure all three gains and costs separately: how much wider the view gets, whether the light gain is really a stop, and whether the corners soften. Then decide if the adapter deserves a place in the bag.</p>
 <!-- DIAGRAM_START -->

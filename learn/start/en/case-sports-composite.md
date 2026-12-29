@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar sports-following projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Event moments cannot be replayed and weather, spectators and athlete state remain uncontrollable; haze and obstructions affect telephoto images, while wind, wrong names and platform rules create irreversible errors requiring fallback plans."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar sports-following projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>

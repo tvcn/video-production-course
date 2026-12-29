@@ -33,6 +33,8 @@ test_context: "例子中的 ROI 数值、人物与镜头均为虚构教学设定
 known_failures: "需主动检查：输入变换错误、双重显示 LUT、灰卡受环境光污染、白平衡与曝光混淆、逐镜风格漂移、暗部与高光裁切。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

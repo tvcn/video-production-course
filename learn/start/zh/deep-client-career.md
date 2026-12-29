@@ -33,6 +33,8 @@ sources:
 - S04
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>接客户不是报价越低越容易；范围、交付和修改次数决定这是不是一门能持续的生意。 本页把「职业与接单」「第一个客户怎么接」「报价太低」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

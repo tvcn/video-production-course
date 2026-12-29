@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "文案、付款与预算算术复核：未服务真实客户，未核验合同效力或收款结果；项目、金额、时长、修改轮数和交付结果均为教学设定。"
 known_failures: "客户口头需求可能不断变化；不同地区对合同、押金、税务和权利转让要求不同；按时付款不等于授权完整；模板不能替代法律意见。"
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

@@ -34,6 +34,8 @@ sources:
 - S30
 - S24
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>波形图看整体亮度和高光贴顶；矢量示波器看饱和度和色相；RGB parade 看三个通道是否对齐。三者一起用，才能判断“亮”和“偏色”是两件事。</p>
 <!-- DIAGRAM_START -->

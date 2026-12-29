@@ -34,6 +34,8 @@ sources:
 - S16
 - S10
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Small action is invisible in a wide; exaggeration looks false in a close-up. Lock the framing, then the scale: wides use body and blocking, closes use breath, eyes and fingers.</p>
 <!-- DIAGRAM_START -->

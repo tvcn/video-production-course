@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 On a small launch budget and inside a cramped kitchen, the film has to explain fresh baking clearly within 30 seconds. The field conditions are: the kitchen has only two ceiling lights and cannot close for the crew. Available resources are about 6500 CNY, 2 schedule slots, 10 shots and 3 crew positions, with a 30-second vertical hero plus three 6-second cutdowns as the final deliverable.
 

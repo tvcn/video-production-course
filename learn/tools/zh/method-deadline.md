@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>先定交付日和不可动的节点：客户审片、平台上线、活动日期。再倒推后期、拍摄、准备、勘景；每一步留出返工时间，不是留出“应该够”。</p>
 <!-- DIAGRAM_START -->

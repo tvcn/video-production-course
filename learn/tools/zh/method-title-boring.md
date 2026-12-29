@@ -31,6 +31,8 @@ related: [main.method.method-too-long, main.method.method-transition-jarring, co
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别用夸张承诺换点击；正文接不住会掉粉。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "Checked by recording-condition comparison, cut-point waveform and audio-only playback, and transition-task records. The example is a fictional 40-second, 24 fps, 48 kHz interior sequence; no field recording test, audience data or platform certification is claimed."
 known_failures: "Check deliberately for one bed reused across spaces, timbre jumps from microphone/gain changes, room tone dropping to zero at cuts, audible loops, music covering scene transitions, equipment switched off without permission, and captured private conversations or sensitive locations."
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

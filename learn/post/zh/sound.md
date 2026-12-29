@@ -35,6 +35,8 @@ test_context: "复核方式为逐层检查操作条件与验收动作；例子�
 known_failures: "需主动检查：音乐掩盖辅音、降噪后人声金属化、环境声在切点归零、房间声音色不一致、无音乐版结构散、仅声音顺序混乱。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

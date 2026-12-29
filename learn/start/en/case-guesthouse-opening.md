@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: the day before opening a small guesthouse with three rooms, a lounge and a courtyard. Two people, one 4K camera and one phone. Deliver a 60-second landscape film and a 30-second vertical teaser; prices and occupancy are assumptions.</p>
 

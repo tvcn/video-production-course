@@ -34,6 +34,8 @@ sources:
 - S06
 - S29
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

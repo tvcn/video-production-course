@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Task: for a three-day shoot needing one camera and two lenses, use three break-even checks: rental at 15% of price, annual use beyond 20 days and manageable maintenance and depreciation.</p>
 <!-- DIAGRAM_START -->

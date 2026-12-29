@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["kids-storybook", "animation-comic", "explainer-tutorial", "public-service"]
+stages: []
 ---
 The six-minute safety animation must remain legible on an older 720p projector while making the cause of five high-risk actions obvious. The field conditions are: no real accident footage and output must stay legible on a 720p projector. Available resources are about 28000 CNY, 7 schedule slots, 30 shots and 5 crew positions, with a six-minute training animation and one storyboard check sheet as the final deliverable.
 

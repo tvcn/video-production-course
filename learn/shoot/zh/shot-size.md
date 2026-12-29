@@ -33,6 +33,8 @@ test_context: "2026-11-28 景别方法复核：用人物高度占比、画幅纵
 known_failures: "已知失败：先报景别名称再补任务；把焦距当景别；忽略竖屏或宽银幕裁切；按监视器大字判断手机端表情；字幕压住关键动作；改变画幅后沿用旧构图；近景过近导致动作或环境失去参照。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

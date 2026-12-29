@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>场景不是信息交换，而是一个人想要东西、被挡住、被迫改变。 本页把「场景序列：三场戏推一个变化」「欲望与赌注：输了会失去什么」「障碍升级：同一堵墙越收越紧」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

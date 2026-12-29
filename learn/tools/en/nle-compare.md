@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "editing"]
 ---
 <p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns "does it work" into four comparable records.</p>
 <!-- DIAGRAM_START -->

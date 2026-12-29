@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.nas, tools.tutorial.nd-calculate, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要长时间采访、极端低光或专业音频时，微单是妥协方案；用带主动散热的机器或摄像机。不要用「电影感」掩盖过热停机。本页把微单拍视频拆成三项独立自测，各自给结论。</p>
 <!-- DIAGRAM_START -->

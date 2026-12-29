@@ -35,6 +35,8 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>新闻开场先给现场发生了什么，再给核实：谁确认、什么时候、还有哪些未知；最后给影响和下一步。背景只保留解释当前事件必需的部分，不要从历史课讲起。</p>
 <!-- DIAGRAM_START -->

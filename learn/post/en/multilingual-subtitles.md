@@ -34,6 +34,8 @@ sources:
 - S06
 - S65
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>Deliver multilingual captions as separate tracks: one language each, aligned timecode, separate styles. Do not stack Chinese and English on one line; mobile collapses and neither can be turned off.</p>
 <!-- DIAGRAM_START -->

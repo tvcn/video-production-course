@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>动手前先备齐四样东西：一到三条你能公开的成片、每条的如实分工说明、一个具体到能叫出名字的客户类型，以及一条你接了不会后悔的最低价。</p>
 <!-- DIAGRAM_START -->

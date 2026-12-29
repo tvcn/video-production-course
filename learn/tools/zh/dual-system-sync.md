@@ -34,6 +34,8 @@ sources:
 - S67
 - S67
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别只拍一次手；一次没对上，就没有第二次可查。</p>
 <!-- DIAGRAM_START -->

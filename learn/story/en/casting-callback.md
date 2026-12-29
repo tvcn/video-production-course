@@ -34,6 +34,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Do not let each actor perform a different scene: if the material differs, comparison stops being valid.</p>
 <!-- DIAGRAM_START -->

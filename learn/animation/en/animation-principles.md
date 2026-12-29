@@ -38,6 +38,8 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>The twelve principles are diagnostic tools, not a checklist. Read weight, arc and timing first, then decide whether squash and stretch is needed. Using all of them turns the action into a rubber toy.</p>
 <!-- DIAGRAM_START -->

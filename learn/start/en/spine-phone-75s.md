@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S104, S97, S98]
 related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One data set runs through the whole piece: Lin, a first-timer alone with a phone, seven days, two locations at home (a window and a desk), a 75-second cut in eight shots. People, runtime, shot numbers, timecodes and filenames stay identical at every stage so you can line each artifact up against the same film.</p>
 

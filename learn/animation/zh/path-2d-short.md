@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次做 2D 短片的个人要在 7 天内走完 15 秒短片的 4 个阶段，每阶段交出 1 件可检查文件，并最终导出 1 条带字幕母版。</p>

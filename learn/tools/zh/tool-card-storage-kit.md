@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-travel-kit, main.case.case-brand-product-composite, context.literacy.media-literacy]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>备份三件套：读卡器、SSD、机械硬盘；当天拷、当天校验、当天异地。 本页把「最低档」「工作档」「团队档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

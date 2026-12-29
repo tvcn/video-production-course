@@ -32,6 +32,8 @@ related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composi
 test_context: "复核方式为逐项核对决策表、时间码换算与可观察验收；算例是虚构 12 秒、24 fps 片段，未声称观众实测、软件实机复跑或统一切点规律。"
 known_failures: "需主动检查：为追动作而丢信息、视线方向误读为唯一空间依据、J/L 切尾音被截、动作重复或速度跳变、用音乐遮盖无依据切口、只盯单帧未看前后语境。"
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

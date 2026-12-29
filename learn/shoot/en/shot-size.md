@@ -34,6 +34,8 @@ test_context: "Shot-size method reviewed on 2026-11-28 using subject-height occu
 known_failures: "Known failures: the size is named before its task; focal length is mistaken for shot size; vertical or widescreen crop is ignored; a large monitor substitutes for a phone; subtitles cover action; old framing survives a frame change; an excessively close shot removes action or environmental reference."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

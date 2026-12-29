@@ -35,6 +35,8 @@ sources:
 - S29
 - S60
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>The project root holds only three things: 01_media, 02_project, 03_delivery. Media sorts by date and scene; project by edit, grade and sound; delivery by platform and date. Every path should tell you which stage a file belongs to.</p>
 <!-- DIAGRAM_START -->

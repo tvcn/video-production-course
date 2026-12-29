@@ -35,6 +35,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>When studying an animation case, note three limits first: budget, schedule, team size. Style is the result of those limits, not the starting point. Translate "beautiful" into trade-offs: fewer characters, fewer sets, repeated shots, limited frame rate.</p>
 <!-- DIAGRAM_START -->

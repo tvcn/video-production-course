@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.camera.camera-choice, tools.producing.casting, shoot.production.camera-height]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>盖住镜头、关掉所有光，用拍摄时的同一帧率、快门和增益做黑平衡；不同设置做的黑平衡不能通用。做完拍一条纯黑，放大看有没有固定亮点或色斑。</p>
 <!-- DIAGRAM_START -->

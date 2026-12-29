@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Log 不是万能；曝光、ND 和假色要一起定，否则后期只剩一张灰片。 本页把「Log 素材：拍的时候想后期」「伪色：一眼看高光」「ND 滤镜：白天大光圈怎么拍」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

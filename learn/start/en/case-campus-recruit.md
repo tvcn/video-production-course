@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 The admissions film must match what applicants will actually see in class, so the shoot has to follow lab safety rules first. The field conditions are: filming cannot disrupt teaching and lab equipment must follow safety rules. Available resources are about 22000 CNY, 5 schedule slots, 20 shots and 5 crew positions, with a three-minute admissions film and six programme shorts as the final deliverable.
 

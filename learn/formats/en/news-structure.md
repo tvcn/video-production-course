@@ -37,6 +37,8 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>A news open shows what happened, then verification: who confirmed it, when, and what is still unknown. End with impact and next step. Keep only background needed to explain this event; do not start with a history lecture.</p>
 <!-- DIAGRAM_START -->

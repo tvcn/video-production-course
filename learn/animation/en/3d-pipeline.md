@@ -36,6 +36,8 @@ test_context: "Review method: scene, dependency, render and output terminology c
 known_failures: "Common failures: broken dependency paths, unapproved late camera changes, damaged extreme rig poses, mismatched animation caches, different lighting and final-render settings, and incorrect downstream frame interpretation."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

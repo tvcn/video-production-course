@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["initiation", "storyboard", "generation"]
 ---
 <p>Render time is not a final-stage surprise; resolution, samples, layers and retries are a budget. This page joins Render: Samples and Noise, Cloud Render: Cost and Transfer and Asset Handoff: Names, Versions, Cache into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

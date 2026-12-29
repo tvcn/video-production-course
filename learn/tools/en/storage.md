@@ -35,6 +35,8 @@ sources:
 - S57
 
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

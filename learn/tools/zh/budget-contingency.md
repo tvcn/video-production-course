@@ -32,6 +32,8 @@ deep_minutes: 9
 sources: [S127, S128, S139, S130]
 related: [tools.producing.budget-map, tools.guide.budget-quote]
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

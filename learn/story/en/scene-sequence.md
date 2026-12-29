@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Three scenes are not three locations; they are three state changes. Each scene starts with what the character wants on entry and ends with what is different on exit. Between those two lines there must be a playable action.</p>
 <!-- DIAGRAM_START -->

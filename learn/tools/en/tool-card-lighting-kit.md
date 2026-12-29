@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-live-kit, main.tool.tool-card-storage-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>One light: COB, soft box, reflector, two sandbags; one direction first. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->

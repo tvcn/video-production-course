@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-hybrid-call-sheet, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：给本地 AI 出片项目做一张能签字确认的预算与工期表。读完拿走三样东西：显存档位对照、工期计算公式、可直接抄进表格的栏位。</p>

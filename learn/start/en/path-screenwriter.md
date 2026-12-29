@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [story.screenplay.logline, story.screenplay.scene-goal, formats.article.video-essay]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A short script is judged by clear goals, obstacles and change in every scene, not pretty dialogue—and by whether it can be shot on budget. Start under 8 minutes.</p>

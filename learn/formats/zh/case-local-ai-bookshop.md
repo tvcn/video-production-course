@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-hybrid-call-sheet, story.screenplay.logline]
 source_kind: sourced
 content_type: case-study
+formats: ["narrative-short"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：一家独立书店想拍 60 秒宣传片，预算只够两个人两天。读完这份教学复盘，你能看清实拍与本地 AI 空镜怎样分工、成本与工时怎么算、哪一步最容易返工。</p>

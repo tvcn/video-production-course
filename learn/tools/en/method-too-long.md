@@ -30,6 +30,8 @@ sources: [S100, S104]
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Watch the whole cut without looking at the timeline, holding only a sheet of paper. Every time you reach for your phone or drift, note the time. See which scene those points share; cut that scene before changing speed.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Live is not camera-to-laptop; wireless, monitoring, timecode and backup are one chain. This page joins Wireless Video: Latency and Interference, Video Assist: Playback on Set and Timecode: Sync Without Guessing into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

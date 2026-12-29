@@ -35,6 +35,8 @@ sources:
 - S30
 - S30
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>A LUT is a starting point, not a finish. After applying it, return to primary correction for blacks and highlights.</p>
 <!-- DIAGRAM_START -->

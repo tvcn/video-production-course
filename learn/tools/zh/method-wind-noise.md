@@ -31,6 +31,8 @@ source_kind: experience
 test_context: "本文是外景录音方法；示例风速描述、距离、试录时长、增益和监听结果均为教学设定，没有设备实测，也不冒充统一防风标准。"
 known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪声会变化；后期降噪无法保证恢复被遮蔽的语音，若关键词不可辨必须补录或改写内容。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>风噪不是单一的“呼呼声”。先确认是风撞到<strong>麦克风</strong>，还是<strong>衣物、支架和无线链路</strong>产生噪声；再用<strong>防风、位置、衣物隔离</strong>做最小改变。每次现场<strong>戴耳机监听</strong>并留测试文件。后期只处理仍可用的录音，被风吞掉的对白必须补录或改稿，不用音乐和降噪掩盖。</p>

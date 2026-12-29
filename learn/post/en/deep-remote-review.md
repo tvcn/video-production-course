@@ -33,6 +33,8 @@ sources:
 - S35
 - S28
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Remote review is exhausting not because of distance but because information scatters. The client is in three cities, notes live in chat, email, voice messages and screenshots; every time the editor opens the project, they have to guess which version and which minute a note refers to.</p>
 <!-- DIAGRAM_START -->

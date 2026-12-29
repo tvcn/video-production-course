@@ -34,6 +34,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>跑步循环的关键不是腿抬多高，而是脚什么时候落地、身体什么时候最低。先标接触帧和腾空帧，再做中间；接触帧错了，整段会滑。</p>
 <!-- DIAGRAM_START -->

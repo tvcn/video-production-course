@@ -34,6 +34,8 @@ sources:
 - S23
 - S28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Set bitrate at 70% of upload, keyframe every two seconds, audio 128–192 kbps. High resolution without bitrate turns motion into blocks; stable 720p beats stuttering 4K.</p>
 <!-- DIAGRAM_START -->

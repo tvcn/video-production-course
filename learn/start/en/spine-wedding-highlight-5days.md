@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 A wedding gives only one chance at the ceremony, and the five-day deadline still includes a highlight plus vertical cuts, so each day must end with a checkable deliverable. The field conditions are: the wedding has only five hours of key events and cannot be reshot. Available resources are about 18800 CNY, 5 schedule slots, 22 shots and 4 crew positions, with a five-minute highlight, three vertical shorts and one client handoff sheet as the final deliverable.
 

@@ -36,6 +36,8 @@ related:
 - tools.deep.deep-camera-lens-kit
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 没有实物样盒，只有二维工程图，三分钟内要让客户看懂七个结构件的折叠顺序与承重点。 现场条件写着：只能依据二维工程图建模且不得虚构未确认结构；现有资源约 36000 元预算、8 次排期、20 条镜头和 5 个岗位，最终交付是90 秒 3D 拆解演示与 4 张爆炸图。
 

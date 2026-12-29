@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-multiplatform-cut-check, formats.case.case-podcast-vertical]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Vertical is not horizontal jammed into a tall frame; reserve the zones platform UI covers, then place people and captions in the truly visible middle.</p>

@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "文案与公式复算：未招募观众、未做平台上传或设备播放测试；24 字、2 秒、项目工作线 12 CPS 与修改方案均为教学假设，不是地区法规、平台规则或阅读实测。"
 known_failures: "已知失败：CPS 是平均值，不反映画面信息量、专名、数字、语言熟练度与显示设备；不同平台计数口径和时间制式可能不同，计算器的 9/15 提示不是合规认证。"
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

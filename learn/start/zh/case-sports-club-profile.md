@@ -36,6 +36,8 @@ related:
 - tools.guide.audio-noise-fix
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 俱乐部招生季需要用真实训练画面回答家长最关心的安全与教学问题，同时遵守未成年人拍摄边界。 现场条件写着：只能在放学后两小时拍摄且未成年人须家长陪同；现有资源约 16000 元预算、4 次排期、16 条镜头和 4 个岗位，最终交付是2 分钟招生片与 5 条训练要点短片。
 

@@ -34,6 +34,8 @@ sources:
 - S35
 
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>Foley passes first on sync: the frame the foot lands, cloth rubs, cup meets table. Match the action, then add weight and material; out-of-sync Foley is worse than none.</p>
 <!-- DIAGRAM_START -->

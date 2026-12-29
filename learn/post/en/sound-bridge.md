@@ -36,6 +36,8 @@ test_context: "The example uses 24 fps non-drop-frame timecodes. Characters, lin
 known_failures: "Check for clipped consonants, accidental dialogue overlap, abrupt ambience gaps, bridges that reveal story information early, and picture that fails when muted."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-story, context.path.path-archive-doc, formats.article.format-mini-doc-5min]
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 <p>Prepare a subject you can reasonably access over time, research notes, an informed-consent sheet, a camera with an external microphone input and at least two cards. Settle ethics and personal safety before discussing story.</p>
 <!-- DIAGRAM_START -->

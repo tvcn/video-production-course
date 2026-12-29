@@ -36,6 +36,8 @@ test_context: "示例采用 25 fps、00:00:00:00 起点的非丢帧时间码演�
 known_failures: "需主动检查：旧版时间线兼容、不同 Log 素材映射、代理丢失后的回套，以及波纹删除后的时间码漂移。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

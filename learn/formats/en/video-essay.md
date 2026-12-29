@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [formats.article.video-essay, his.literacy.fair-use-remix]
 source_kind: sourced
 content_type: format-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A video essay is not a montage of favourite clips; it makes a contestable claim through shots, sound and captions, then proves it step by step.</p>

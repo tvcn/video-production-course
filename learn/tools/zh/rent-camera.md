@@ -34,6 +34,8 @@ sources:
 - S53
 - S33
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>日租便宜但缺备件、取还远、保险不覆盖，停机一天可能比租金更贵。先问：有没有同型号备机、能否提前一天取、损坏责任怎么算、技术支援几点到几点。</p>
 <!-- DIAGRAM_START -->

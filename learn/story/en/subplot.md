@@ -34,6 +34,8 @@ sources:
 - S42
 - S42
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>A subplot is not a second couple to make the film rich. At some point it forces the hero to choose differently: because of this person they are late; because of this event they lose an exit.</p>
 <!-- DIAGRAM_START -->

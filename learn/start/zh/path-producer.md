@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [tools.template.tool-ai-hybrid-call-sheet, tools.template.tool-location-scout, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：制片的目标不是把预算花完，而是让团队在约定时间内交出一个符合范围、可验收的成片。先学四张表，再谈谈判。</p>

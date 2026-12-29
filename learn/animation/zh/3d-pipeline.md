@@ -35,6 +35,8 @@ test_context: "复核方式：对照 Blender 与 After Effects 公开文档核�
 known_failures: "常见失败：依赖路径失效、机位在后期被偷偷修改、绑定极限姿势损坏、动画缓存版本错配、灯光预览与最终渲染设置不一致、合成端帧解释错误。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

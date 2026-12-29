@@ -34,6 +34,8 @@ sources:
 - S59
 - S59
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>3D layout is not pretty placement. Draw the ground line, camera height and focal length first, then the character. With those three, space exists. Wrong scale makes later animation look pasted on.</p>
 <!-- DIAGRAM_START -->

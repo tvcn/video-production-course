@@ -34,6 +34,8 @@ sources:
 - S29
 - S14
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <p>A vlog template runs departure, encounter, change; the change can be small but must happen.</p>
 <!-- DIAGRAM_START -->

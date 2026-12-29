@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>Task: for a five-episode series, one bible page records the shared open, character rules, caption style, episode runtime and deliverables for checking before each shoot.</p>
 <!-- DIAGRAM_START -->

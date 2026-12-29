@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S102, S148, S96]
 related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one teacher, one student reviewer, three days, a five-minute course video in four parts (goal 30 seconds, demo 150, exercise 90, summary 30) and eight shots. Goal, exercise, shot numbers, timecodes and filenames stay identical at every stage; if the student cannot do the L1 exercise, go back and re-shoot the demo.</p>
 

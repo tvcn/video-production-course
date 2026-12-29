@@ -33,6 +33,8 @@ sources:
 - S06
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>Subtitle delivery is not transcription alone. SDH gives deaf and hard-of-hearing viewers dialogue, speaker identity and important sounds; each translation track must stand on its own; audio description supplies visual information needed to follow the film. They share a timebase, but they cannot share one catch-all text track.</p>
 <!-- DEEP_DIVE_START -->

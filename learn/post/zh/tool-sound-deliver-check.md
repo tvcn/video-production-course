@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：成片交平台前要检查声音，需把对白、音效、音乐分成 3 条音轨，逐轨核对峰值、总响度和有没有意外静音，再在 3 个设备上回放。</p>

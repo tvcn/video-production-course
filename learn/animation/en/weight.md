@@ -33,6 +33,8 @@ sources:
 - S62
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>Weight in animation is not a fatter character. Watch three things: feet pressing the ground, knees bending, delay at start and stop. Heavy objects start slow and stop slow; light objects start fast and stop abruptly.</p>
 <!-- DIAGRAM_START -->

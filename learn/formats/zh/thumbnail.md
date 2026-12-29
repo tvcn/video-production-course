@@ -35,6 +35,8 @@ test_context: "尺寸、比例和裁切坐标按本文虚构母版计算；未�
 known_failures: "需主动检查：只看大图、误用平台历史尺寸、标题遮挡、跨比例裁切、正片承诺不符和把试看意见冒充流量数据。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["motion-graphics-loop"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

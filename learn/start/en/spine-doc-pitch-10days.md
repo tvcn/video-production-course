@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 A documentary pitch gets ten days of preparation, and the panel will ask who is truly filmable, how the money is spent and how risks are covered. The field conditions are: the pitch budget cannot exceed 45000 CNY and key subjects have not signed yet. Available resources are about 45000 CNY, 10 schedule slots, 20 shots and 4 crew positions, with a 12-page pitch, three-minute sample and risk/fund table as the final deliverable.
 

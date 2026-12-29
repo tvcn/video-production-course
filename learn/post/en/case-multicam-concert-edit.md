@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: []
 ---
 Four camera angles came from different recorders, and post has four days to bring an eighteen-minute concert film into sync and loudness compliance. The field conditions are: only four working days of post are available and no reshoots are possible. Available resources are about 22000 CNY, 4 schedule slots, 24 shots and 4 crew positions, with an 18-minute concert film and one multitrack mix project as the final deliverable.
 

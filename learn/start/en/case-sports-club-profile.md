@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 During recruitment season the club must answer parents' safety and coaching questions with real training footage while respecting rules for filming minors. The field conditions are: filming only happens in the two hours after school with parents present. Available resources are about 16000 CNY, 4 schedule slots, 16 shots and 4 crew positions, with a two-minute recruitment film and five coaching shorts as the final deliverable.
 

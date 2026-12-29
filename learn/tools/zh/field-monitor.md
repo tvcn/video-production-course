@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.field-recorder, tools.workflow.first-shoot-day, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>如果最终交付只需相机自带屏幕，不要为了「专业感」加监视器。它会增加重量、线缆和供电故障点。本页把「屏幕看着对不对」换成三件可核对的事：标准亮度、波形、监看 LUT。</p>
 <!-- DIAGRAM_START -->

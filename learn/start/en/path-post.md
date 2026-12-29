@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "This page provides a reusable post-production gate workflow. The worked example is a teaching setup with no real project, client review or software-performance test."
 known_failures: "Software versions, proxies, colour management, monitoring conditions and delivery specifications change operations and results. Passing the gates does not guarantee platform approval."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

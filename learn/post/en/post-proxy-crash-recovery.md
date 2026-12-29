@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 

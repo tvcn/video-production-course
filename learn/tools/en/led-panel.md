@@ -31,6 +31,8 @@ sources: [S124, S134, S127]
 related: [tools.capability.light-stand, tools.tutorial.lighting-one-light, shoot.virtual-production.led-virtual-production]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For strong direction, long throws or large areas, a panel loses to a COB with a softbox. It is best for close, low-power and fast setups. This page treats colour rendering and brightness as two separate jobs: green skin is a colour problem that more wattage cannot fix; insufficient one-metre illuminance is a brightness problem that a higher-CRI light cannot fill. Test them separately and you know whether the light can key this shot or only fill it.</p>
 <!-- DIAGRAM_START -->

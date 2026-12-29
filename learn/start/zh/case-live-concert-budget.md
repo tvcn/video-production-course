@@ -36,6 +36,8 @@ related:
 - tools.article.article-gear-rental-math
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 这场演出只有两天进场时间，必须在不干扰演出的前提下同时保留横版回顾与竖版传播素材。 现场条件写着：场地仅允许 2 天进场且不能用大型摇臂；现有资源约 48000 元预算、2 次排期、18 条镜头和 8 个岗位，最终交付是3 分钟回顾片与 6 条竖版切片。
 

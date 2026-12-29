@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [post.editing.rough-cut, post.color.scopes, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Rotoscoping is not tracing. Mark joints and motion direction first, then the outline; correct joints give the shape volume. Check every five to ten frames and fix keys on drift.</p>
 <!-- DIAGRAM_START -->

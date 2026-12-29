@@ -34,6 +34,8 @@ sources:
 - S23
 - S27
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>The enemy is cloth friction and muffling. Anchor the capsule inside a collar, tape the cable away from skin, keep jacket and buttons off the capsule. Do not bury it in hair or a scarf.</p>
 <!-- DIAGRAM_START -->

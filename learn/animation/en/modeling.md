@@ -34,6 +34,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
 <!-- DIAGRAM_START -->

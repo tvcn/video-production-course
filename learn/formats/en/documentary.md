@@ -36,6 +36,8 @@ test_context: "A fictional teaching scenario demonstrates evidence chains, timec
 known_failures: "Check changing consent, subject withdrawal, an unrealized change, conflicts between interviews and location sound, and narration that manufactures causality."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["documentary-archive", "photo-memoir"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 

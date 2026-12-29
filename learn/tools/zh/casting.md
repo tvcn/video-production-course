@@ -32,6 +32,8 @@ deep_minutes: 9
 sources: [S127, S128, S135, S121]
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
 content_type: practical-guide
+formats: []
+stages: ["story", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

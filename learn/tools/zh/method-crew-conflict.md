@@ -30,6 +30,8 @@ sources: [S98, S96]
 related: [main.method.method-dark-footage, main.method.method-deadline, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>开拍前让每个组长说一句：今天最重要的一个镜头、最可能失败的一个环节、需要谁配合。只记录行动，不评价人。冲突发生时，先复述对方的要求，再给一个可执行的选择。</p>
 <!-- DIAGRAM_START -->

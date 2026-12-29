@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-post, post.article.post-archive-lto-verify, post.article.post-proxy-crash-recovery]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Prepare a computer that runs the edit software, two working drives, a naming convention, a delivery spec sheet and ffprobe or an equivalent inspection tool. Confirm frame rate, resolution, colour space and final delivery date before touching the first clip.</p>
 <!-- DIAGRAM_START -->

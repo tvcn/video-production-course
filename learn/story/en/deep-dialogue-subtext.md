@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>Good dialogue does not say the inner truth; a character says one thing and does another. This page joins Subtext: The Thing Under the Line, Monologue: Give It a Listener and a Block and Ensemble Scene: Give Everyone a Task into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

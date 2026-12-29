@@ -35,6 +35,8 @@ sources:
 - S13
 - S27
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>The master is the single high-quality file: max resolution, max bitrate, no burned-in captions or separate tracks. Platform versions export from it; never re-compress a platform file.</p>
 <!-- DIAGRAM_START -->

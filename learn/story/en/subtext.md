@@ -34,6 +34,8 @@ sources:
 - S42
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Subtext is saying A while wanting B; the director makes B visible.</p>
 <!-- DIAGRAM_START -->

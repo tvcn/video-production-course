@@ -30,6 +30,8 @@ sources: [S89, S90, S99]
 related: [formats.experimental.experimental-breakdown, formats.experimental.experimental-structure, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>别全铺音乐；现场声一没，观众就像在看宣传片。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>把报价拆成四块：人天、器材、后期、授权。低价往往只算了拍摄当天，漏掉前期、修改、交付和素材归档；也漏掉设备折旧和软件订阅。</p>
 <!-- DIAGRAM_START -->

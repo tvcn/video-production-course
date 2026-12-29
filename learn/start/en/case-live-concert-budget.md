@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 With only two load-in days, the crew has to protect the live show while delivering both a horizontal recap and vertical social cuts. The field conditions are: load-in is limited to two days with no large crane. Available resources are about 48000 CNY, 2 schedule slots, 18 shots and 8 crew positions, with a three-minute recap and six vertical cuts as the final deliverable.
 

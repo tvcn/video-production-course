@@ -38,6 +38,8 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>The usual mistake is every letter flying, spinning and morphing while nobody finishes reading. Give the line enough hold time, then animate the entrance: under 0.3 seconds in, at least 1.5 seconds hold.</p>
 <!-- DIAGRAM_START -->

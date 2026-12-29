@@ -34,6 +34,8 @@ sources:
 - S53
 - S50
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Log 不是“越亮越好”。曝光时让高光留 1–1.5 档余量，中间调落在波形中段；暗部可以欠，但不要死黑。用假色或斑马确认，不要靠监视器 LUT 判断。</p>
 <!-- DIAGRAM_START -->

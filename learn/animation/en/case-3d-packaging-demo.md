@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 There is no physical sample, only 2D drawings, yet the three-minute demo must make seven parts and their fold order legible to buyers. The field conditions are: modelling must follow 2D engineering drawings only with no invented parts. Available resources are about 36000 CNY, 8 schedule slots, 20 shots and 5 crew positions, with a 90-second 3D teardown and four exploded views as the final deliverable.
 

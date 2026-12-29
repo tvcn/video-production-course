@@ -34,6 +34,8 @@ test_context: "Record-flow review on 2026-11-28: a teaching record with one scen
 known_failures: "Known failures: duplicate take numbers; \"same as before\" survives a new shoot day; files are not logged; references have no version; changes do not reach camera, wardrobe, props and editorial; preferred entries lack action ranges; records are reconstructed from memory; mirroring, frame or timecode bases differ."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

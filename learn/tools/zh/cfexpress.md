@@ -30,6 +30,8 @@ sources: [S134, S127, S131]
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>只拍低码率照片或短视频时，不必为最高规格付钱。卡的速度超过机身写入上限，多出的钱不会变成画质。本页把「峰值速度」和「持续写入」当成两件独立的事：先看机身写入上限，再测持续写入会不会掉，最后算一天素材量的容量。三项各自成立，这张卡才算能用——混在一起看广告数字，最容易在长镜头中途停下来。</p>
 <!-- DIAGRAM_START -->

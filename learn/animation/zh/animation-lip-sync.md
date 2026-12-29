@@ -36,6 +36,8 @@ test_context: "复核方式：对照 Toon Boom、Blender 与 After Effects 公�
 known_failures: "常见失败：按字母逐字切形、闭唇音早于或晚于释放点、元音停留过长造成咀嚼感、眼睛与嘴同帧、头部逐字点头、换音频后沿用旧帧表。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

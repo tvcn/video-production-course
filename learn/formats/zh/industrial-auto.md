@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [formats.article.employer-brand, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: format-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：工业片的说服力来自“看得见的过程”和“对得上的数据”。观众未必懂技术，但能看出画面是否真实、参数是否有出处。</p>

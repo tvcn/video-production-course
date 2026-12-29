@@ -30,6 +30,8 @@ sources: [S94, S89, S90]
 related: [formats.live-podcast.live-podcast-breakdown, formats.live-podcast.live-podcast-structure, story.interview.interview-questions]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>现场里先看：人物、问题、场景；先拍他能做事的地方，再坐下来。</p>
 <!-- DIAGRAM_START -->

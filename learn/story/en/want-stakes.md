@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>"Wants recognition" is abstract; "needs that signature by Friday" is playable. Loss must also be concrete: the job, the apartment, someone&#x27;s trust. Abstract desire cannot drive action; specific loss can.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-budget-time, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：一张通告单同时管住实拍组和本地 AI 后期，避免“等生成”拖住现场，也避免没有记录的 AI 镜头混进成片。读完直接拿走栏位表与填法示例。</p>

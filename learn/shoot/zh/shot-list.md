@@ -34,6 +34,8 @@ sources:
 - S53
 - S31
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <!-- DIAGRAM_START -->
 

@@ -37,6 +37,8 @@ test_context: "Review method: timeline, keyframe, layer and image-sequence termi
 known_failures: "Common failures: drifting support-foot world positions, key poses without weight shift, synchronous limbs, mismatched loop-seam velocity, stiff foot roll and contour flicker from changing layer registration."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: []
 ---
 A real event offers only three hours of usable material but must become a fifteen-minute, four-scene film without overstepping consent or facts. The field conditions are: consent from involved residents is mandatory and house numbers and real names must be removed. Available resources are about 21000 CNY, 6 schedule slots, 16 shots and 4 crew positions, with a 15-minute script, storyboard and finished film as the final deliverable.
 

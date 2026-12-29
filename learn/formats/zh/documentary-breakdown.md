@@ -33,6 +33,8 @@ sources:
 - S16
 - S16
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

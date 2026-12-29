@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [shoot.camera.shot-size, formats.case.case-rain-interview, formats.case.case-color-match-mixed]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：摄影的核心不是器材清单，而是能在现场快速决定“曝光多少、镜头多长、光从哪来、机器怎么动”。四站各用 30 分钟实拍就能建立手感。</p>

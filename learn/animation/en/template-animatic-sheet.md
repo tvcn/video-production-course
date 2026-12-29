@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard"]
 ---
 <p>Task: before animating a 15-second scene, use one sheet to check that each of six shots shows one visible change within 2.5 seconds and to mark voice cues and pauses.</p>
 <!-- DIAGRAM_START -->

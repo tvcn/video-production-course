@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。 本页把「二维合成：背景、前景、光」「渲染：采样与噪点」「图形转场：形状接形状」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

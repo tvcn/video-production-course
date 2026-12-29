@@ -35,6 +35,8 @@ sources:
 test_context: "复核方式：公开摄影机、SMPTE 与 BT.709 资料对照；未新增窗光现场实测。4:1 等数值为明确标注的演算示例，不是某台相机或某个现场的测量。"
 known_failures: "已知失败：窗光随时间变化；反光板会产生第二眼神光；混色和未校准监视器会导致误判。"
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

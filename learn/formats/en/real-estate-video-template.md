@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.short-drama.short-drama-breakdown, formats.short-drama.short-drama-template, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

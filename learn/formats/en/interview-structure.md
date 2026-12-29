@@ -36,6 +36,8 @@ known_failures: 'Known failures: vague questions, single-camera pickups edited a
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

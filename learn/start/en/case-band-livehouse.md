@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["music-video"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a 200-capacity livehouse, 8m by 5m stage, red-heavy lighting and roughly 100 dB sound pressure. Three cameras, two recorders, a 45-minute set and a three-minute recap. All venue figures are exercise assumptions.</p>
 

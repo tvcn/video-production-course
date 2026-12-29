@@ -32,6 +32,8 @@ related: [story.story.obstacle-escalation, story.directing.performance-scale, sh
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>One executable note is enough; three suggestions equal none.</p>
 <!-- DIAGRAM_START -->

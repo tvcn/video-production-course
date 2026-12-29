@@ -31,6 +31,8 @@ related: [main.method.method-axis-jump, main.method.method-budget-overrun, conte
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Hiss starts with the room, air conditioning, cables, and gain. The microphone is the last thing to replace.</p>
 <!-- DIAGRAM_START -->

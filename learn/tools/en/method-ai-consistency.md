@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "This is an original fictional teaching workflow. The character, project, settings and results are illustrative; no specific model was run or benchmarked, and there is no audience research, real client or performance statistic."
 known_failures: "Tools differ in support for image, character and video references; identical seeds do not guarantee consistency across versions. Close-up identity, complex occlusion and continuous action may still require manual repair, live action or shorter shots."
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the character, shots and values below demonstrate a recording method. They are not model tests, audience tests or a real client case.</p>

@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation"]
 ---
 A cycling film needs a sense of speed while still showing beginners real road conditions, and the crew cannot close any roads. The field conditions are: the crew can only follow riders before morning traffic and cannot close roads. Available resources are about 15000 CNY, 3 schedule slots, 15 shots and 3 crew positions, with a two-minute brand film and eight route guide shorts as the final deliverable.
 

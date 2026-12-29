@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-craft-interview, tools.template.tool-release-consent-pack, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Interviews fail when roles, questions, consent timing and backups live only in chat. One sheet fixes the answers before anyone arrives.</p>

@@ -37,6 +37,8 @@ test_context: "Review method: timeline, keyframe, layer and audio-preview termin
 known_failures: "Common failures: cutting a shape for every letter, closed consonants placed before or after release, long vowel holds that look like chewing, eyes landing with the mouth, a nod on every word and reused timing after an audio replacement."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

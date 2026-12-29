@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: ["talking-head-ugc", "documentary-archive"]
+stages: []
 ---
 <p>Task: a two-person team has one day with a community watch repairer to cut a 5-minute documentary using three question sections and two silent sequences to show why he keeps the craft.</p>
 <!-- DIAGRAM_START -->

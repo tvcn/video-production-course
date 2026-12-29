@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-career, main.path.path-post, main.path.path-producing]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Prepare a package scope sheet, a ceremony timeline, two camera bodies, two lavalier microphones, two 128 GB cards and a spare battery. Confirm the three moments the couple cares about most before assigning cameras, rather than starting from the gear list.</p>
 <!-- DIAGRAM_START -->

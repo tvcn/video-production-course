@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [story.directing.performance-scale, story.directing.rehearsal, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>障碍升级不是给主角多塞几件倒霉事，而是让同一个目标每次都要付出更高的代价：先丢面子，再丢时间，最后丢关系。观众留在画面里，是因为下一次选择比上一次更难。</p>
 <!-- DIAGRAM_START -->

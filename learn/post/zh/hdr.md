@@ -34,6 +34,8 @@ sources:
 - S30
 - S26
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>HDR 不是把暗部无限拉亮，而是保留从窗到暗角的信息。曝光时让高光刚好不贴顶，用假色或波形确认；暗部留噪声空间，后期再决定压多少。</p>
 <!-- DIAGRAM_START -->

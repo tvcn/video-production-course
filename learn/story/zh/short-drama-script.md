@@ -31,6 +31,8 @@ related: [story.story.short-film-economy, story.storyboard.shot-sheet, shoot.cam
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["story", "script"]
 ---
 <p>别让角色解释反转；反转要发生在画面上。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S16
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>别让每个人演不同片段；片段不同，比较就不成立。</p>
 <!-- DIAGRAM_START -->

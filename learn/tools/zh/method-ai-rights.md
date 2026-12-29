@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是原创虚构教学核对流程，人物、服务方案、授权范围与交付示例均为演示设定；没有法律结论、真实客户审查、平台承诺或条款实测。"
 known_failures: "服务条款、账号方案、地区、平台规则和授权范围会变化；付款或生成成功不等于取得商用权。本页不能判断权利归属，也不能替代律师、平台或客户法务的书面确认。"
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学，不是法律意见：</strong>以下流程用于发现证据缺口，不判断任何素材或输出是否合法，也不代表真实客户或平台审查结果。</p>

@@ -34,6 +34,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>别解释笑点；角色一笑，观众就不笑了。</p>
 <!-- DIAGRAM_START -->

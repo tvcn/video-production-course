@@ -34,6 +34,8 @@ sources:
 - S29
 - S60
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>项目根下只放三样：01_素材、02_工程、03_交付。素材按日期和场景分，工程按剪辑/调色/声音分，交付按平台和日期分。任何文件都能从路径判断它属于哪一步。</p>
 <!-- DIAGRAM_START -->

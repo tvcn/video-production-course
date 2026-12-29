@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Task: readers planning exterior shoots need three weather-management stages, reading the sky, scheduling on 24-hour forecasts and splitting crews by 3-hour window sheets, and their prep times.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [tools.guide.buy-batteries, tools.guide.buy-camera-budget, shoot.camera.axis-line]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

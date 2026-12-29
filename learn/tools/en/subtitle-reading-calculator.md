@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 Subtitles are not a transcript cut evenly by character count: viewers must finish reading and understanding each line before the shot changes. The field conditions are: a line stays under 16 Chinese characters and dwell is never below 1.2 seconds. Available resources are about 0 CNY, 1 schedule slots, 10 shots and 1 crew positions, with an SRT subtitle sheet that passes reading-speed checks as the final deliverable.
 

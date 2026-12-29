@@ -32,6 +32,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Location sound is not one microphone; it is mic, wireless, recorder, backup and log. This page joins Field Recorder: 32-Bit Is Not Magic, Shotgun Mic: Point It, Get Close and Wireless Lav: Frequency and Backup into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

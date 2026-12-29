@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-career, formats.article.format-vertical-cliffhanger]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先准备：一个明确的目标人群、一个 30 天选题表、一台手机或相机、一个领夹麦、一盏补光灯和一张发布记录表。先把“为什么发”写成一句可验证的话，再决定拍什么。</p>
 <!-- DIAGRAM_START -->

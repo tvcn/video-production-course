@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型访谈项目合并改写；问题时长、设备、预算和剪辑结果均为教学设定，没有真实客户数据、受访者引语或效果统计。"
 known_failures: "同意范围、第三方隐私、撤回请求和发布平台规则因地区与项目而异；本页不提供法律保证，授权记录也不能替代当地专业意见。"
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有回答主题、时间码和剪辑安排均为教学设计。</p>

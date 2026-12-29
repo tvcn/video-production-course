@@ -33,6 +33,8 @@ sources:
 - S52
 - S53
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Low-light shooting easily becomes a loop: the image is dark, raise ISO; noise appears, denoise; detail disappears, sharpen; the frame ends up dirty and fake. The problem is not the camera; nobody decided before the shot which blacks needed to be visible.</p>
 <!-- DIAGRAM_START -->

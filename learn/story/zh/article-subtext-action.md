@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：写完一场对白戏后，要把 3 句潜台词改写成可拍摄动作，让演员不用解释心理也能演出来，并给摄影留下可拍对象。</p>

@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [formats.case.case-craft-interview, formats.article.video-essay, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: case-study
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Two cameras are not there just to both roll; they give the edit reaction shots and line up in a second.</p>

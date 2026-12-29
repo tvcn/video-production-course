@@ -32,6 +32,8 @@ related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.
 source_kind: sourced
 known_failures: "The percentages may not match real quotes; tax, exchange rates, cash flow, deposits and change approval are outside the calculation, and the example is not a market quote or settlement result."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

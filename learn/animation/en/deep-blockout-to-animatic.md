@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>Space and duration first, performance second; blockout and animatic are two different review gates. This page joins Blockout: Proportions and Camera First, Animatic Pipeline: Voice, Timing, Board and Modeling: Silhouette Before Polygons into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

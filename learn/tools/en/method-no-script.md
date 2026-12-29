@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.method.method-one-location, main.method.method-overexposed, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Turn the three lines into three beats: opening, conflict, ending; one action per beat. Read it to someone who has not seen it and ask them to retell it. If they cannot, the structure is unclear, not the actor.</p>
 <!-- DIAGRAM_START -->

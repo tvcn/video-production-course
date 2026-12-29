@@ -36,6 +36,8 @@ related:
 - tools.tutorial.sync-multicam
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 婚礼流程只有一次机会，五天内还要交出快剪和竖版传播片，所有环节必须按阶段产物推进。 现场条件写着：婚礼当天只有 5 小时关键流程且不能重来一次；现有资源约 18800 元预算、5 次排期、22 条镜头和 4 个岗位，最终交付是5 分钟快剪、3 条竖版短视频和 1 份客户交接单。
 

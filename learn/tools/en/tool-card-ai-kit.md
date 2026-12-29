@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>An AI workflow is not "one prompt and a finished film." Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
 <!-- DIAGRAM_START -->

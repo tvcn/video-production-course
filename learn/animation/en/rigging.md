@@ -38,6 +38,8 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>A rig must first do three things: elbows and knees bend one way, shoulders lift, head turns. Limit each joint and test weights before adding dozens of controls.</p>
 <!-- DIAGRAM_START -->

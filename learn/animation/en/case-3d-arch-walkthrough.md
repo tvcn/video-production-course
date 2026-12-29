@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <p>Task: an archviz team has 3 days to deliver a 45-second 3D architecture walkthrough using one virtual camera, three materials and one path, logging camera speed, samples and export settings.</p>
 <!-- DIAGRAM_START -->

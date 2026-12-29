@@ -36,6 +36,8 @@ related:
 - main.case.case-documentary-composite
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 单日拍摄最容易在超时后失控，因此报价必须把六项明细和 15% 不可预见费同时摆在客户面前。 现场条件写着：客户要求封顶总价且当天不能追加器材；现有资源约 0 元预算、1 次排期、6 条镜头和 6 个岗位，最终交付是一张可打印的单日拍摄成本表。
 

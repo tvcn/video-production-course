@@ -33,6 +33,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>台灯、窗、霓虹可以入画，但要确认色温、亮度和频闪。用可调色温灯泡替换原有灯泡，加柔光罩或调光器；不要让实景灯直接照脸过曝。</p>
 <!-- DIAGRAM_START -->

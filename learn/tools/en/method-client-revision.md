@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>When the client says "one more version," ask which problem it solves: pacing, information or emotion. Then offer two options with their costs. Let them choose rather than redefine at the next meeting.</p>
 <!-- DIAGRAM_START -->

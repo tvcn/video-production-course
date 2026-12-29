@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：绑定师要把角色交给动画师前，用 1 张表记录 3 条骨骼链、5 个测试姿势和 1 次重新打开工程后的复查结果，避免交接后才暴露控制器失效。</p>

@@ -33,6 +33,8 @@ sources:
 - S16
 - S10
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>多人场景乱，通常不是因为人太多，而是因为权力关系不清。先画一张视线图：谁想说话、谁在阻止、谁在看戏。每个人的位置和视线都要能回答这三问。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S23
 - S23
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>道具不是摆得满。先写人物的三个习惯：鞋怎么放、杯子放哪、墙上留什么。每个习惯对应一个可见痕迹；观众从痕迹读生活，不从数量读丰富。</p>
 <!-- DIAGRAM_START -->

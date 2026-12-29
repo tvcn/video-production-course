@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>“想要被认可”太抽象，换成“想在周五前拿到那笔签字”。失去也要具体：失去工作、失去住处、失去一个人的信任。抽象欲望无法驱动动作，具体损失才能。</p>
 <!-- DIAGRAM_START -->

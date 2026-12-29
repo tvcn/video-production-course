@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>灯光和材质互相伪装；先固定一个，再判断另一个，才不会越调越糊。 本页把「三维灯光：三点与 HDRI」「材质：粗糙度与高光」「渲染：采样与噪点」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

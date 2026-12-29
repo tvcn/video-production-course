@@ -31,6 +31,8 @@ related: [story.story.obstacle-escalation, story.directing.performance-scale, sh
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>别一次给三条笔记；演员只能执行一条。</p>
 <!-- DIAGRAM_START -->

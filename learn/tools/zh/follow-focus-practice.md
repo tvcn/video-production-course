@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>跟焦练习从固定距离开始：让对象在一条直线上走，你只做呼吸和手腕微调，不做大幅追焦。每次拍 10 秒，回放看焦点是否在眼睛上，而不是看画面抖不抖。</p>
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ sources: [S100, S104]
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>不看时间轴，完整看一遍，手里只拿一张纸。每次想拿手机或走神，记一个时间点；结束后看这些点之间有没有共同场景。先删这些场景，不要先调速度。</p>
 <!-- DIAGRAM_START -->

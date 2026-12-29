@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [post.editing.subtitles, post.titles.title-design, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

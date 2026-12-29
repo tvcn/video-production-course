@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.deep.deep-client-career, main.deep.deep-first-film, context.literacy.media-literacy]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>这是一份匿名复合复盘。 把三次同类项目中反复出现的约束、决定和后果合并成一条可核对的时间线；金额与工期用区间，不对应单一客户，也不虚构客户名。它能用来对照你的项目，但不能当成某一单的流水账。</p>
 <!-- DIAGRAM_START -->

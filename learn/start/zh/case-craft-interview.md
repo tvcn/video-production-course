@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一位做木版年画的师傅在 25 平方米工坊工作，环境有风扇、刻刀与纸声。拍摄时长 90 分钟，2 台机位，1 支领夹麦 + 1 支指向麦，1 名采访者兼场记。受访者与作品均为虚构演练对象。</p>
 

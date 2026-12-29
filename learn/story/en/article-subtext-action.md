@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>Task: after drafting a dialogue scene, rewrite three subtext lines as filmable actions so actors can play intent without explaining psychology and camera has something to shoot.</p>
 <!-- DIAGRAM_START -->

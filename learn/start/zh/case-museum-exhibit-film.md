@@ -36,6 +36,8 @@ related:
 - tools.deep.deep-location-sound-chain
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 博物馆要在不移动文物的前提下拍一条 5 分钟导览片，画面里的展签和路线必须与现场完全一致。 现场条件写着：展柜玻璃反光且不能移动文物与展签；现有资源约 26000 元预算、6 次排期、22 条镜头和 5 个岗位，最终交付是5 分钟导览片与 3 条展品短视频。
 

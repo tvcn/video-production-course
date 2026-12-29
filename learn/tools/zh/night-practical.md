@@ -33,6 +33,8 @@ sources:
 - S29
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>有实景灯的夜景，先让灯和窗在画面里保留颜色，不要把亮部曝到死白。人物脸用一块小补光或墙面反光提半档，剩下的暗部交给后期；现场把噪声控制住，比后期降噪更重要。</p>
 <!-- DIAGRAM_START -->

@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 天 8 小时拍摄日要完成 6 场戏，需要用 30 分钟为 1 个时间块，算清换场、吃饭和每场拍摄各占几块，留出至少 2 块缓冲。</p>

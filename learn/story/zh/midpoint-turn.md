@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>中点不是“剧情反转”，而是主角发现旧办法无效，主动换一种做法。目标还在，代价变高，观众才感到他在做选择，而不是编剧在推他。</p>
 <!-- DIAGRAM_START -->

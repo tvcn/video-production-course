@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要挂大柔光箱或高过人头时，小灯架会翻；用重型架或桁架。不要用背包代替沙袋。本页把"灯架稳不稳"变成两步可复现的动作：先配重，再轻推验证。</p>
 <!-- DIAGRAM_START -->

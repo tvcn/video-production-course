@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to "cancel out" an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks "balanced" and "walk" separately, by listening to the motors at power-on and walking ten metres.</p>
 <!-- DIAGRAM_START -->

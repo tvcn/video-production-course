@@ -37,6 +37,8 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>The first five seconds must show what "finished" looks like, or the viewer cannot decide whether to learn. Then state the starting point and prerequisites before step one; each step solves one problem.</p>
 <!-- DIAGRAM_START -->

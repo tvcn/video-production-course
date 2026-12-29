@@ -35,6 +35,8 @@ test_context: "Editorial review: public camera documentation, menu guidance and 
 known_failures: "Known failures: menus differ by model and firmware; uncalibrated monitors, the wrong LUT position, flicker and incorrect metering can all cause false decisions."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 

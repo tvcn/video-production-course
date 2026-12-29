@@ -30,6 +30,8 @@ sources: [S94, S89, S90]
 related: [formats.live-podcast.live-podcast-breakdown, formats.live-podcast.live-podcast-structure, story.interview.interview-questions]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>An interview template uses person, question, scene; shoot where they work before sitting down.</p>
 <!-- DIAGRAM_START -->

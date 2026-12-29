@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.nd-calculate, tools.calculator.nd-calculator, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了「团队感」提前上复杂存储。本页把「共享是否安全」拆成权限、冲突和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->

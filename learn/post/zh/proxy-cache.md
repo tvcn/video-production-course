@@ -34,6 +34,8 @@ sources:
 - S29
 - S60
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>代理是低分辨率副本，用来剪辑；缓存是软件生成的预览文件，用来播放特效。删缓存不会丢原素材，删代理会让时间线离线；两者要分目录。</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Task: a four-person crew has one day for six scenes and needs one sheet assigning each person three duties, one backup and one handoff time, with no unowned task.</p>
 <!-- DIAGRAM_START -->

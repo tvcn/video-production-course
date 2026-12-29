@@ -33,6 +33,8 @@ sources:
 - S16
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>现场排练只做三件事：走位、道具交接、台词接点。不要从头到尾演一遍，把情绪用光；把力气留给正式条。</p>
 <!-- DIAGRAM_START -->

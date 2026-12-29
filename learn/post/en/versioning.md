@@ -35,6 +35,8 @@ sources:
 - S30
 
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>Use v001, v002, never "final" or "final2." Every export gets one line: which scene, which shot, why. Without a note, a version number is just a number.</p>
 <!-- DIAGRAM_START -->

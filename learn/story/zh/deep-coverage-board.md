@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>分镜不是画得漂亮，而是 shot sheet、coverage 和 animatic 能在剪辑台上兑现。 本页把「镜头表：镜号、景别、动作、时长」「段落分镜：一场戏怎么排镜头」「动态分镜：先定时长，再补画」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

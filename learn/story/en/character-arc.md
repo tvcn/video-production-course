@@ -33,6 +33,8 @@ related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.c
 test_context: "Editorial review: checked repeated pressure, three choices, failed retreat, cost and opening/closing states item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: no audience-comprehension data; not every character needs positive growth or exactly three choices; culture, genre and runtime alter pacing; the course does not validate the fictional case or fixed model."
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

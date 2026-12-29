@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [post.accessibility.audio-description, post.assets.backup-recovery, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

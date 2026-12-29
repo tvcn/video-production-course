@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.case.case-ngo-annual-report, his.literacy.minor-filming]
 source_kind: sourced
 content_type: format-guide
+formats: ["public-service"]
+stages: ["initiation", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: A PSA does not shout a moral louder; it leaves viewers knowing what they can do now. Promote one behaviour so it is remembered.</p>

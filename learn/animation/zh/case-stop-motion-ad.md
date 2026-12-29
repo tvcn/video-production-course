@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：3 人小组要在 15 天内做完一条 15 秒黏土定格广告，按 12fps 实拍、24fps 交付，并把分镜、道具、拍摄和后期四道交接写成可复核记录。</p>

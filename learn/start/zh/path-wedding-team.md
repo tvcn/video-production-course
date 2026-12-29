@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.path.path-career, main.path.path-post, main.path.path-producing]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先准备：一份套餐范围表、一张仪式时间线、两台机身与两支领夹麦、两张 128GB 卡和一块备用电池。先确认新人最在意哪三个瞬间，再决定机位，不从器材清单开始。</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,8 @@ related: [main.case.case-corporate-composite, main.case.case-documentary-composi
 sources: [S97, S100, S103]
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate", "product-ecommerce"]
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

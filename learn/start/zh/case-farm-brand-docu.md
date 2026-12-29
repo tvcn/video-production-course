@@ -36,6 +36,8 @@ related:
 - tools.deep-camera-maintenance
 source_kind: sourced
 content_type: practical-guide
+formats: ["scenery-atmosphere", "brand-corporate"]
+stages: ["initiation"]
 ---
 合作社需要在七天展销会前拿出一条可信的品牌片，但农户的劳作时间不能为拍摄让路。 现场条件写着：农户只在清晨和傍晚各有一小时可拍；现有资源约 18000 元预算、5 次排期、14 条镜头和 4 个岗位，最终交付是4 分钟品牌纪录短片与 9 条素材卡。
 

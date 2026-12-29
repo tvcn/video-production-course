@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剧本围读要在 90 分钟内读完 30 页并记下问题，按节奏、动机、台词 3 类分类，会后 24 小时内分派到人和截止日。</p>

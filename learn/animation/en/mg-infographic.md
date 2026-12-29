@@ -33,6 +33,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic", "explainer-tutorial", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>An infographic is not big numbers plus arrows. Decide the relationship: comparison, trend, proportion, process; each maps to a chart form. Wrong relationship cannot be fixed by animation.</p>
 <!-- DIAGRAM_START -->

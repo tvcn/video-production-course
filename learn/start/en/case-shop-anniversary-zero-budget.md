@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated brief: a neighbourhood bakery open for five years, one owner available on the anniversary, shoot window 14:00–17:00. Kit is limited to one phone, a mini tripod, a sheet of white paper as a reflector and a lens cloth; budget zero.</p>
 

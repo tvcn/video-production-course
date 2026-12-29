@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["scenery-atmosphere"]
+stages: ["initiation"]
 ---
 <p><strong>Teaching exercise (simulated case):</strong> Simulated scenario: a 300-runner city night run with shared start/finish, a 5km route and four safety checkpoints. One camera, a 24–70mm f/2.8 lens and a small fill light across 2.5 hours for a 90-second recap. Route and checkpoints are exercise assumptions.</p>
 

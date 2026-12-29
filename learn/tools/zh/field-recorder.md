@@ -30,6 +30,8 @@ sources: [S122, S139, S112]
 related: [tools.workflow.first-shoot-day, tools.capability.fluid-head, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>单机直接进相机且声音可控时，独立录音机是额外同步步骤；先解决麦距和相机话放。不要用设备数量掩盖监听缺失。本页用一次削波和一次风噪，划出 32-bit 浮点真正的边界。</p>
 <!-- DIAGRAM_START -->

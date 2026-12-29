@@ -36,6 +36,8 @@ related:
 - main.playbook.spine-talk-60s
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["script"]
 ---
 两小时访谈里只有少量空调与风噪，但剪辑需要把 12 分钟成片的对白和两套字幕都对齐到可交付标准。 现场条件写着：不能改变受访者原意且只能使用现有素材与授权音乐；现有资源约 14000 元预算、3 次排期、10 条镜头和 3 个岗位，最终交付是12 分钟成片与 SRT、VTT 两套字幕。
 

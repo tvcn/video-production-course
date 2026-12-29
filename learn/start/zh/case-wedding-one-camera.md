@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: []
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>这是一个明确标注的教学演练：预算按 0 元额外器材计算，团队 1 人，上午 10:00–13:00 拍摄，现场只有 1 台微单、1 支变焦镜头、1 个机顶麦和 1 支三脚架。不要把这组数字当成真实婚礼报价或实测结果。</p>
 

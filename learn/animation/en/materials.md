@@ -33,6 +33,8 @@ sources:
 - S59
 - S59
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>Do not start with "metal" or "wood"; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same "metal" can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
 <!-- DIAGRAM_START -->

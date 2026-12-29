@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "2026-11-28 复核用途划分、PQ/HLG 与元数据核对流程及教学预算算术。未对任何监视器、信号发生器、探色仪或平台做仪器测量；1000nit、D65、30 分钟预热、10% 亮度和 29100 元预算均为教学设定，不是市场报价或产品结论。"
 known_failures: "已知失败：肉眼样片只能发现功能问题，不能认证亮度、色域、EOTF 或 ΔE；PQ/HLG 标签正确不代表整条变换正确；自动局部调光、屏漆、固件、环境光与校准漂移会改变判断；租赁、价格、保修和可用性需另向供应方确认。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

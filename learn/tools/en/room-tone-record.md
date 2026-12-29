@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.capability.scope-monitor, tools.tutorial.set-mediabay, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>Room tone is not silence; it is the space&#x27;s floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S35
 - S35
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Offloading is not dragging a folder. Use a checksum tool to compare source card and destination, and write a manifest. Keep three copies: camera, set drive, offline drive. "Copy completed" without a checksum is not a backup.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ sources:
 - S13
 - S29
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>别用笔记本喇叭判断声音；低频和断音你都听不到。</p>
 <!-- DIAGRAM_START -->

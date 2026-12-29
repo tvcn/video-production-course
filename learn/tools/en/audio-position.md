@@ -36,6 +36,8 @@ test_context: "Copy and public-document review only: no microphones, recorders o
 known_failures: "Known limits: polar pattern, wardrobe and room acoustics change the result; 32-bit float cannot restore uncaptured sound, analog overload or wireless dropouts."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

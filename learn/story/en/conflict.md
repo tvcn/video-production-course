@@ -33,6 +33,8 @@ related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoo
 test_context: "Editorial review: checked goals, obstacles, costs, escalation and example causality item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: audience comprehension is not quantified; genre, culture and production scale change useful intensity; the course does not validate the fictional example; act ratios, runtime and on-set safety require project-specific checks."
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

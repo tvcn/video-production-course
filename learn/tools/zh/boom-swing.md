@@ -33,6 +33,8 @@ sources:
 - S23
 - S35
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>操作杆的人要提前知道演员下一步去哪：看排练、听指令、盯脚步。杆头保持在演员前上方 40–60 厘米，避免影子入画；换位时从画面外绕，不要从头顶横过去。</p>
 <!-- DIAGRAM_START -->

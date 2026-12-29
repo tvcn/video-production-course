@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-vertical-safe-area, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：一稿多剪不是把横屏直接压成竖屏，而是从原素材重新取景、重排开头、重设字幕安全区，再分别导出。</p>

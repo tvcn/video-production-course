@@ -32,6 +32,8 @@ sources:
 - S06
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>字幕交付不是把对白打出来。SDH 要让听障观众获得对白、说话人和重要声音；多语言轨要各自完整；音频描述要补上理解画面所需的信息。三者可以共用时间基准，但不能共用一个“全都写上”的文本轨。</p>
 <!-- DEEP_DIVE_START -->

@@ -36,6 +36,8 @@ test_context: "文案与公开规格复核：未购买、租用或实测任何�
 known_failures: "已知限制：固件、镜头、环境温度、编码和媒体会改变录制表现；公开规格中的续航、散热和重量不等于整套拍摄系统的现场结果。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

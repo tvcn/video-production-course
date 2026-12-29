@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>A rig is delivered when extreme poses, naming and weights can be picked up by the next artist. This page joins Rigging: Make the Joints Turn, Armature: It Must Stand Before It Acts and Asset Handoff: Names, Versions, Cache into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

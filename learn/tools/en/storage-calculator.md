@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "Copy and formula review only: no write test was performed on cards, cameras, readers or backup systems. The 128GB, 200Mbps, 10 percent reserve and three-copy plan are teaching assumptions, not market data or a device-performance report."
 known_failures: "Known limits: the calculator uses decimal GB and does not model file-system overhead, extra audio, containers, variable bitrate, segmented recording, sustained card speed or heat. Entering GiB as GB deducts capacity twice, and a reserve percentage is not measured free space."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

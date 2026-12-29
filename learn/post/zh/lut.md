@@ -34,6 +34,8 @@ sources:
 - S30
 - S30
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>别把 LUT 当修复工具；它只会把问题染成统一的颜色。</p>
 <!-- DIAGRAM_START -->

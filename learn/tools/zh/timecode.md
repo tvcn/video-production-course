@@ -30,6 +30,8 @@ sources: [S132, S139, S122]
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>单机、短片段或后期能轻松手动对齐时，不必上时间码。设备越多，同步链越容易出故障。本页把「对时」和「防漂移」当成两件独立的事：开机前 jam 一次只是起点，真正决定后期能不能一次对上的是拍了一整天之后的漂移量。把时间码当"设一次就完"，正是多机合板翻车的原因。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["delivery"]
 ---
 <p>Post speed is not software; project structure, proxies and versions tell everyone where the latest file is. This page joins Project Structure: Folders Beat Software, Proxy and Cache: Do Not Fill the Drive First and Versioning: Never Name It Final into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

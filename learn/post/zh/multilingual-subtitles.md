@@ -33,6 +33,8 @@ sources:
 - S06
 - S65
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>多语言字幕分轨交付：每条轨只放一种语言，时间码对齐，样式分开。不要把中英叠在同一行；移动端会挤成一团，也无法单独关闭。</p>
 <!-- DIAGRAM_START -->

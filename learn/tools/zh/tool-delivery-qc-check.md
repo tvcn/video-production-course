@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [main.path.path-producer, tools.template.tool-multiplatform-cut-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：成片交付最怕“导出后才发现”。用 5 分钟按 8 项过一遍，能挡住大部分低级错误：黑帧、爆音、字幕错字、文件名混乱。</p>

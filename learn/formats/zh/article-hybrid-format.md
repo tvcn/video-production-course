@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：做 3 分钟混合片型时，需要把口播观点和纪录段落放在 1 条主线上，避免前半口播、后半素材的断裂，并控制 2 次转场。</p>

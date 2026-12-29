@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-night-run, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: More lamps do not make a better image; add up watts and split circuits first. At 220V a normal 10A socket carries about 2200W, so stay near 1760W with headroom.</p>

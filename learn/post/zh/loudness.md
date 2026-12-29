@@ -36,6 +36,8 @@ known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["public-service"]
+stages: ["sound", "finish"]
 ---
 <p>先让对白在正常监听下清楚，再把整体响度对到平台目标；不要用拉总音量救对白。导出前看真峰值，给编码留 1–2 dB 余量，避免平台二次压缩削顶。</p>
 <!-- DIAGRAM_START -->

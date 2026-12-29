@@ -33,6 +33,8 @@ sources:
 - S59
 
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["keyframes"]
 ---
 <p>Blockout 只解决三件事：角色和场景的比例、摄影机放在哪、动作占多少时间。用球体、方块和简单道具，不要先做细节。</p>
 <!-- DIAGRAM_START -->

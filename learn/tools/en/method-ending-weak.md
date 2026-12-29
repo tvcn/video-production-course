@@ -31,6 +31,8 @@ related: [main.method.method-first-client, main.method.method-first-idea, contex
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>A weak ending usually means the character paid no price. Make them choose, then stop.</p>
 <!-- DIAGRAM_START -->

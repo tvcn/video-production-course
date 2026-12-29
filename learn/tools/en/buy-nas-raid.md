@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [tools.guide.buy-post-software, tools.guide.buy-storage, shoot.camera.axis-line]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

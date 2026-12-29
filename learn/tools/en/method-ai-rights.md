@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "This is an original fictional teaching workflow. People, service plans, permissions and delivery examples are illustrative; it contains no legal conclusion, real-client review, platform promise or tested service terms."
 known_failures: "Terms, account plans, regions, platform rules and permission scope change. Payment or successful generation does not establish commercial rights. This page cannot decide ownership or replace written review by counsel, a platform or client legal staff."
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup, not legal advice:</strong> this workflow identifies evidence gaps. It does not decide whether an asset or output is lawful and does not represent a real-client or platform review.</p>

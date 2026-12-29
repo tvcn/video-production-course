@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是原创虚构教学流程，场景、相机设置、灰卡读数与匹配结果均为演示设定；没有真实客户素材、显示器校准、LUT 实测或观众色彩研究。"
 known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较；灰卡也会受光照、曝光、材质和镜头影响。全局偏色可校正不代表混合光、肤色或相邻镜头的局部差异自动消失。"
 content_type: practical-guide
+formats: []
+stages: ["generation", "editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下场景与数值只用于说明排查顺序，不是真实客户素材、设备测试或观众色彩研究。</p>

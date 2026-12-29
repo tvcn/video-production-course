@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 A 90-second policy film must let viewers trace eligibility, thresholds and procedure directly back to the published document. The field conditions are: only public documents and cleared assets may be used and policy wording cannot be altered. Available resources are about 9000 CNY, 2 schedule slots, 12 shots and 3 crew positions, with a 90-second explainer and one visual summary sheet as the final deliverable.
 

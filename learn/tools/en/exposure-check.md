@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.capability.field-monitor, tools.capability.field-recorder, shoot.camera.exposure]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Check in order: face at acceptable brightness, windows and lamps not clipped, shadows holding detail. When all three cannot coexist, protect the face, then highlights; shadows may go under.</p>
 <!-- DIAGRAM_START -->

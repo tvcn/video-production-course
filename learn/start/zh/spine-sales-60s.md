@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S97, S100, S102]
 related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, formats.ad.product-ad, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 名主播 + 1 名剪辑，1 件保温杯，1 天直播回放，60 秒竖版带货短片，6 段 5+10+15+15+10+5 秒。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 

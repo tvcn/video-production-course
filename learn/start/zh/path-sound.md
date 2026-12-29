@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [formats.case.case-sound-rescue, formats.case.case-craft-interview, tools.template.tool-interview-call-sheet]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：观众能忍受画面普通，却很难忍受听不清。录音先做到“每个字都清楚、没有爆音、有备份”，再谈空间感与风格。</p>

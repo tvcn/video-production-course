@@ -33,6 +33,8 @@ sources:
 - S31
 - S52
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation"]
 ---
 <p>The most common interview lighting mistake is two lamps hitting the face from both sides. The face is bright, but flat, the eyes have no catchlight, and the edit has no reactions. An interview is not a portrait; the subject has to talk, and the light has to let them.</p>
 <!-- DIAGRAM_START -->

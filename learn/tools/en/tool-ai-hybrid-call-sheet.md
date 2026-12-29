@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-budget-time, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: one call sheet that controls both the live unit and local AI post, so "waiting for generation" never stalls the set and unlogged AI shots never enter the film. Take the column table and a filled example.</p>

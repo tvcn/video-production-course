@@ -33,6 +33,8 @@ sources:
 - S29
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <p>短剧不是把长片剪短；模板、拆解和剧本要围绕一个 30 秒钩子重新排。 本页把「短剧模板：30 秒一个钩子」「短剧拉片：30 秒一个反转」「短剧剧本：30 秒一个钩子」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

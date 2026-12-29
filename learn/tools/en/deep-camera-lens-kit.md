@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often. This page joins Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

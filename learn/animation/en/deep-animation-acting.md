@@ -33,6 +33,8 @@ sources:
 - S62
 - S42
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>A 3D character most easily becomes "technically correct but mechanical": the hand reaches the handle, the feet reach the mark, the head turns the right way, but the audience does not believe it wants to open the door. The rig is not the problem; the animator keyed poses without giving the character an intention.</p>
 <!-- DIAGRAM_START -->

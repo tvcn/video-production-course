@@ -34,6 +34,8 @@ sources:
 - S23
 - S53
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>有时间码就 jam sync，没有就用共同拍手或闪光。每台机位必须拍到同一事件，剪辑按音频波形对齐；不要靠画面猜。</p>
 <!-- DIAGRAM_START -->

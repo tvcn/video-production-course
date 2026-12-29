@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["music-video"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：200 人 Livehouse，舞台宽 8 米、深 5 米，主灯偏红，现场声压约 100 dB。3 台机位、2 台录音机，演出 45 分钟，最终剪 3 分钟回顾片。所有场地参数为教学设定。</p>
 

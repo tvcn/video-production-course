@@ -33,6 +33,8 @@ related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composi
 test_context: "Checked against the decision table, timecode arithmetic and observable acceptance actions. The worked example is a fictional 12-second, 24 fps sequence; no audience test, software rerun or universal cut rule is claimed."
 known_failures: "Check deliberately for information lost while chasing motion, eye-line direction treated as the only spatial clue, clipped word endings on J/L-cuts, repeated or speed-changing action, music hiding unsupported cuts, and single-frame review without context."
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

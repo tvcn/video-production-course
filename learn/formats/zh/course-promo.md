@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.explainer-whiteboard, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: format-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：课程片最有效的信息不是“名师坐镇”，而是“学完你能做出什么、需要多久、适合什么基础”。把成果放前面，路径放后面。</p>

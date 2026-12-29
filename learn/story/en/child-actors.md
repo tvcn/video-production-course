@@ -34,6 +34,8 @@ sources:
 - S16
 - S16
 content_type: practical-guide
+formats: ["kids-storybook"]
+stages: ["story"]
 ---
 <p>Put child-actor rules on the call sheet: maximum hours, breaks and meals, guardian always present, no closed room alone, no dangerous action.</p>
 <!-- DIAGRAM_START -->

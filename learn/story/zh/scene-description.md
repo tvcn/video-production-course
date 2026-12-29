@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>场景描述不是小说环境描写。写“桌上有一只没洗的杯子，水槽里泡着另一只”，不要写“她感到生活失控”。前者能拍，后者只能演。</p>
 <!-- DIAGRAM_START -->

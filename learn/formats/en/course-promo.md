@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.explainer-whiteboard, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: format-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: The strongest course message is not “famous instructor” but “what you can make, how long it takes and what starting level it suits”. Outcome first, path second.</p>

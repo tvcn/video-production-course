@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Confirm a locked master, one primary and two distribution platforms, the platform specs for frame, runtime, captions, and cover, and time to check data forty-eight hours after launch.</p>
 <!-- DIAGRAM_START -->

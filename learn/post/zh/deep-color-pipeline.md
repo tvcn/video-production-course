@@ -33,6 +33,8 @@ sources:
 - S30
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <p>色彩不是套 LUT；管理、一级校正和 LUT 的顺序错了，越调越脏。 本页把「色彩管理：把 LUT 放在正确的位置」「一级校正：曝光与白平衡」「LUT：起点不是终点」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

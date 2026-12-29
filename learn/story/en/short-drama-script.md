@@ -32,6 +32,8 @@ related: [story.story.short-film-economy, story.storyboard.shot-sheet, shoot.cam
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["story", "script"]
 ---
 <p>Short drama scripts run hook, reversal, cliffhanger, with a situation change every thirty seconds.</p>
 <!-- DIAGRAM_START -->

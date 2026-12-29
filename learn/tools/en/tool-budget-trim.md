@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Task: when a CNY 100,000 short-film budget drops to 90,000, list three priority cuts worth 10,000 in 30 minutes while protecting safety, insurance and post costs.</p>
 <!-- DIAGRAM_START -->

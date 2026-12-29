@@ -32,6 +32,8 @@ related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.cam
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>With one array and no offline backup, do not make it the only media library. RAID solves speed or a single-drive failure, not "the whole project disappeared."</p>
 <!-- DIAGRAM_START -->

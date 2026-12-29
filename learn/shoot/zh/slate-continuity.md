@@ -33,6 +33,8 @@ test_context: "2026-11-28 记录流程复核：用同一场次跨两日、两个
 known_failures: "已知失败：take 编号重复；跨拍摄日后仍写‘同上’；只记板面不记文件；参考照片没标注版本；变更未回写给摄影、服装、道具和剪辑；最佳条目没有动作范围；收工后凭记忆补记；镜像、画幅或时间码基准不一致。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

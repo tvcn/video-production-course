@@ -33,6 +33,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>画面里至少要有一盏可信的实景光源：台灯、窗、电视、走廊灯。人物补光从这盏灯的方向来，不要从摄影机方向打平。曝光保灯罩和窗外，暗部留一点细节。</p>
 <!-- DIAGRAM_START -->

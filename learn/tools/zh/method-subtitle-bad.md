@@ -31,6 +31,8 @@ source_kind: experience
 test_context: "本文为字幕修复方法；示例时间码、25 帧、行宽、位置和字数均为教学设定，不冒充平台统一字幕规范，也未做软件性能或设备实测。"
 known_failures: "变帧率、起始时间偏移、代理、软件版本和播放器渲染会造成不同结果；自动识别会误写专名数字，导出也可能覆盖或叠加旧字幕，必须按目标文件回放。"
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>字幕难读或错误，不要先描粗字体。先确认<strong>时间基准</strong>：序列帧率、时间轴起点、原素材起点和导出起点是否一致；随后处理<strong>语义断行、专名、数字、遮挡</strong>，最后删除旧字幕层并重新导入。所有参数与案例均为教学设定。</p>

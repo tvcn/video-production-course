@@ -34,6 +34,8 @@ sources:
 - S59
 - S59
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Tracking points belong on real, textured, unobstructed surfaces; a flat wall will drift.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <p>A loop is not a matching first and last frame; it is weight, contact and rhythm closing on the same beat. This page joins Loop Cycle: Match the First and Last Frame, Run Cycle: Feet and Center of Gravity and The Twelve Principles: Use One at a Time into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S29
 
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>Check in order: bad frames or offline media, disk space, codec support, special characters in the filename, hardware acceleration. Change one variable and log the result.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.com
 test_context: "编辑复核：逐项核对三幕功能、转折触发、方法变化、因果链和结尾代价；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或影片逐帧分析。"
 known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比例；短片类型与非线性叙事会改变功能顺序；外部课程不验证本文虚构案例；实际片长、制作资源与平台限制须另查。"
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["story"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

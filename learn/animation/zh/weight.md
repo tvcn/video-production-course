@@ -32,6 +32,8 @@ sources:
 - S62
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>动画里的重量不是把角色画胖。看三处：脚是否压住地面、膝盖是否弯曲、动作启动和停止是否有延迟。重物起步慢、停下也慢；轻物起步快、停得急。</p>
 <!-- DIAGRAM_START -->

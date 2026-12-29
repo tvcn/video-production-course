@@ -36,6 +36,8 @@ related:
 - tools.guide.buy-monitor
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 面向咖啡馆采购的 B2B 片子需要把品控讲清楚，同时不能在镜头里泄露客户标签或配方细节。 现场条件写着：烘焙机运行时不能近距离补光且需避开商业机密配方；现有资源约 20000 元预算、4 次排期、16 条镜头和 4 个岗位，最终交付是3 分钟 B2B 询盘片与 4 条资质短片。
 

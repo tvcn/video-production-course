@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>滑轨最容易暴露起停：先慢起、匀走、缓停，别让轮子声进对白。一条横移好不好，观众看的就是头尾那一下——中间匀速谁都能推，起停一急，画面和水杯一起晃。本页用一杯水和一次回放，把"画面稳"和"声音干净"分开验收。</p>
 <!-- DIAGRAM_START -->

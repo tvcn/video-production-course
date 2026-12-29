@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [tools.template.tool-ai-hybrid-call-sheet, tools.template.tool-location-scout, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Producing is not spending the budget; it is delivering an in-scope, acceptable film on time. Learn the four sheets before negotiating.</p>

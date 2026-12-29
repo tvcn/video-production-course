@@ -34,6 +34,8 @@ sources:
 - S16
 - S10
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>A group scene is chaotic not because there are many people but because power is unclear. Draw a gaze map: who wants to speak, who blocks, who watches. Every position and look answers those three questions.</p>
 <!-- DIAGRAM_START -->

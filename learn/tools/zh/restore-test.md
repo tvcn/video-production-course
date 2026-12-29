@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.tutorial.room-tone-record, tools.capability.scope-monitor, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>每月随机抽一个项目，从备份恢复到另一块盘，打开工程、链接素材、导出 10 秒。恢复失败，备份就等于没有。</p>
 <!-- DIAGRAM_START -->

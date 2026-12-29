@@ -36,6 +36,8 @@ test_context: "复核方式：对照公开影像与 Blender 文档核对曝光�
 known_failures: "常见失败：相机或灯具被碰动、自动设置改变画面、灯闪被误判、每帧位移不可复现、手或支撑入画、接触姿势与声音不同步。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

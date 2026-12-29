@@ -33,6 +33,8 @@ sources:
 - S67
 - S67
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>没有时间码时，用一声拍手、一句台词或闪光作为共同事件。每台机器都拍到，剪辑时按波形对齐；不要靠“看起来差不多”手动拖。</p>
 <!-- DIAGRAM_START -->

@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-accessibility, main.tool.tool-card-ai-kit, context.literacy.media-literacy]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>先准备三样东西：一个你想拍的具体地点、一个你能找到的人、一个你见过的真实动作。不要从“主题”开始，从一个人想要什么开始。</p>
 <!-- DIAGRAM_START -->

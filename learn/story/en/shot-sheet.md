@@ -34,6 +34,8 @@ sources:
 - S43
 
 content_type: practical-guide
+formats: []
+stages: ["storyboard"]
 ---
 <p>Each row: shot number, framing, camera position, action, line, duration, props, sound. Miss one and the set stops to ask. A shot sheet is not a substitute for the board; it is the board made executable.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [formats.case.case-craft-interview, tools.template.tool-release-consent-pack, tools.template.tool-location-scout]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：采访翻车多因现场没写清：谁负责收音、问到哪、什么时候签同意书、素材拷几份。一张通告单把这些答案提前写死。</p>

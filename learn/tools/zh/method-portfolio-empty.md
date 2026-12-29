@@ -34,6 +34,8 @@ sources:
 - S04
 
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>不要等大项目。选三个你真正能完成的小片：一个 60 秒人物、一个 30 秒产品、一个 15 秒活动。每个都写清你负责什么、用什么拍、交付了什么。</p>
 <!-- DIAGRAM_START -->

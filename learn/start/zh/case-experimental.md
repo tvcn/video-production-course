@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型实验影像项目合并改写；片长、质量、设备、预算和结果均为教学设定，没有真实客户数据、观众测试或效果统计。"
 known_failures: "箱子质量并不直接等于主观重量感；路径、用力方式、光线与声音都会改变结果。不可比较素材不能用于证明变量效应，实验影像也不等于科学实验。"
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。以下规则与数值用于练习控制变量，不作为观众或科学测量结论。</p>

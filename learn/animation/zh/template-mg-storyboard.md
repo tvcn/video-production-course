@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["animation-comic", "motion-graphics-loop"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：制作 MG 短片前，用 1 张动态分镜表把 30 秒拆成 3 个 10 秒场景，并写清 4 个图层在每个场景的进入秒数与运动方式。</p>

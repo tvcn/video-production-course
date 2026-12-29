@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Camera movement is not motion for its own sake; it serves blocking, coverage and the cut. This page joins Handheld: Let Breathing Into the Frame, Stabilizer: Walk Like You Mean It and Coverage: Do Not Shoot One Angle into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

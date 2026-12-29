@@ -34,6 +34,8 @@ sources:
 - S29
 - S16
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>别用三个形容词当例子；镜头拍不出来，观众记不住。</p>
 <!-- DIAGRAM_START -->

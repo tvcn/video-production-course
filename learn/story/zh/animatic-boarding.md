@@ -33,6 +33,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <p>animatic 的第一任务是时间，不是画面。每个镜头标秒数，配音先录，按声音长度定镜头；不要先画满再配音，节奏一定不对。</p>
 <!-- DIAGRAM_START -->

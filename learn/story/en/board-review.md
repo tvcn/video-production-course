@@ -34,6 +34,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>Go through four columns: who acts, where the camera is, what is needed, and how long. A beautiful panel with no camera position still cannot be shot.</p>
 <!-- DIAGRAM_START -->

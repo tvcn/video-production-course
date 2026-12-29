@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: []
 ---
 <p>Task: a short-drama team must write a 2-minute pilot that explains what the lead wants to a new viewer and places one hook at 0-3, 30 and 90 seconds.</p>
 <!-- DIAGRAM_START -->

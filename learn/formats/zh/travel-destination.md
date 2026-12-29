@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.video-essay, formats.case.case-guesthouse-opening]
 source_kind: sourced
 content_type: format-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：旅行片不是把风景剪成 MV，而是让没去过的人知道“值不值得去、怎么去、会遇到什么”。路线和实用信息越清楚，感受越可信。</p>

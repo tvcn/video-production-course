@@ -36,6 +36,8 @@ deep_minutes: 9
 related: [tools.guide.buy-camera-cine, tools.guide.buy-gimbal-first, shoot.camera.axis-line]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

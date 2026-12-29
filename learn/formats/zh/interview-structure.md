@@ -35,6 +35,8 @@ known_failures: '已知失败：空泛问题、单机误当双机剪辑、遗漏
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

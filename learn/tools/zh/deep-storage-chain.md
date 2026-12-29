@@ -33,6 +33,8 @@ sources:
 - S57
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "delivery"]
 ---
 <p>存储不是买一块硬盘，而是从卡到工作盘、备份盘和离线介质的一条链。 本页把「storage」「SSD RAID：剪辑阵列」「3-2-1 备份：当天做完」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

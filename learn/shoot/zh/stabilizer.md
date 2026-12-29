@@ -33,6 +33,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>后期稳定会放大画面、裁掉边缘。先确认构图四周有余量；没有余量，稳定后会出现黑边或软边。手持广角比长焦更容易救。</p>
 <!-- DIAGRAM_START -->

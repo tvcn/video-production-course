@@ -34,6 +34,8 @@ sources:
 - S53
 - S58
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>长时间录制前，把分辨率、帧率、码率和屏幕亮度降到稳定档；关闭机身防抖和无线传输，取出电池散热。每 20–30 分钟检查温度，提前换卡换电池。</p>
 <!-- DIAGRAM_START -->

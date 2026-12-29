@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一家开了 5 年的街边面包店，周年当天只有店主 1 人配合，拍摄窗口为 14:00–17:00。器材限定为 1 部手机、1 个小三脚架、1 张白纸反光板和 1 条擦镜布，预算 0 元。</p>
 

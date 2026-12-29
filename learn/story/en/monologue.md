@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [story.directing.notes-to-actor, story.story.obstacle-escalation, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>One person talking to camera most easily becomes recitation. Give them a listener—someone absent, the mirror, an object—and an action: packing, writing, driving. The action interrupts the speech so the audience sees thinking, not memorizing.</p>
 <!-- DIAGRAM_START -->

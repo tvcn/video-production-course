@@ -33,6 +33,8 @@ source_kind: sourced
 test_context: "Copy, payment and budget arithmetic review only: no real client was served and no contract validity or payment result was verified. Projects, amounts, durations, revision rounds and delivery outcomes are teaching assumptions."
 known_failures: "Verbal needs can expand; contract, deposit, tax and rights rules vary by jurisdiction; payment on time does not prove complete permission; the template is not legal advice."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

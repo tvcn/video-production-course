@@ -36,6 +36,8 @@ related:
 - tools.guide.budget-quote
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 夜市高峰只有四小时，油烟、噪声和不足两平方米的摊位限制正在同时压缩拍摄空间。 现场条件写着：只能在晚市高峰拍摄且摊位空间不足 2 平方米；现有资源约 8000 元预算、2 次排期、14 条镜头和 3 个岗位，最终交付是90 秒纪录短片与 6 条摊主人物卡。
 

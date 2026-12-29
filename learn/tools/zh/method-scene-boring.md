@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.method.method-shoot-alone, main.method.method-story-slow, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <p>用三句话写：开始他想要什么、什么阻挡、结束他做了什么。写不出第三句，这场戏没有事件。不要用更多机位和音乐去救一个没有变化的场景。</p>
 <!-- DIAGRAM_START -->

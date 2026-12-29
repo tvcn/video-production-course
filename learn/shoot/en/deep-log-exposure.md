@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Log is not magic; exposure, ND and false colour must be decided together or post gets flat grey. This page joins Log Footage: Shoot for the Grade, False Color: Find the Clip at a Glance and ND Filter: Wide Open in Daylight into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

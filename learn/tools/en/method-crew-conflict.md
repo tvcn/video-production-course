@@ -31,6 +31,8 @@ sources: [S98, S96]
 related: [main.method.method-dark-footage, main.method.method-deadline, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 <p>Before rolling, each lead states the most important shot, the most likely failure and who they need. Record actions only, not judgments. In a conflict, repeat the other person&#x27;s request first, then offer one executable option.</p>
 <!-- DIAGRAM_START -->

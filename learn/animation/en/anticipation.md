@@ -34,6 +34,8 @@ sources:
 - S62
 - S62
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: []
 ---
 <p>Before an action, play a small opposite move: crouch before a jump, pull the hand back before a punch, lean back before a run. The reverse frame lets the audience anticipate force.</p>
 <!-- DIAGRAM_START -->

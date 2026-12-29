@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-editor-colorist, formats.case.case-local-ai-bookshop]
 source_kind: sourced
 content_type: case-study
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：混合光不可怕，可怕的是每拍一个机位就换一次自动白平衡。调色第一步不是套风格，而是让相邻镜头看起来像同一时间、同一空间。</p>

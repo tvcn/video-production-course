@@ -31,6 +31,8 @@ related: [main.method.method-phone-only, main.method.method-platform-reject, con
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Flat pacing: change shot lengths. Three shots of the same length in a row lose the audience.</p>
 <!-- DIAGRAM_START -->

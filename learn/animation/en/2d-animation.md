@@ -37,6 +37,8 @@ test_context: "Review method: terminology checked against public Toon Boom, Blen
 known_failures: "Common failures: unreadable key poses, breakdowns that fill distance without changing speed, synchronous layers that look like stickers, a loop seam with mismatched velocity, and incorrect sequence frame-rate interpretation."
 verified: 2026-11-22
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S42
 - S10
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: []
 ---
 <p>Every extra location, actor and VFX shot adds coordination, transport and a failure point. Compress to one main location, two actors, one time block; put the savings into sound and rehearsal.</p>
 <!-- DIAGRAM_START -->

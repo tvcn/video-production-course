@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪辑前把 4K 素材转成 1080p 代理时，需要按 5 项检查确认文件名、帧率、时码、色彩空间和原素材回链都没有变，避免剪完无法套底。</p>

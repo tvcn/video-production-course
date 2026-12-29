@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns "is the stand stable" into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->

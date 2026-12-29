@@ -31,6 +31,8 @@ source_kind: experience
 test_context: "This page teaches subtitle repair. Timecodes, 25 fps, line widths, positions and character counts are teaching assumptions, not uniform platform rules or software and device measurements."
 known_failures: "Variable frame rate, start offsets, proxies, software versions and player rendering produce different results. Automatic recognition can alter names and numbers, while export may replace or stack old captions; review the target file."
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>When subtitles are hard to read or wrong, do not reach for a thicker outline. Confirm the <strong>timebase</strong>: sequence rate, timeline start, source start and export start. Then fix <strong>semantic line breaks, proper names, numbers and obstructions</strong>, disable old subtitle layers and reimport. Every parameter and example is a teaching assumption.</p>

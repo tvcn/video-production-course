@@ -33,6 +33,8 @@ sources:
 - S23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>多机位不是多开几台机器；同步、景别分工和走位重复，缺一个就剪不起来。 本页把「多机位同步：时间码与机位图」「覆盖：别只拍一个角度」「走位：让人用身体说话」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

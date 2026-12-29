@@ -36,6 +36,8 @@ test_context: "复核方式：公开设备资料与构图方法对照；未新�
 known_failures: "已知失败：镜头透视与机位距离改变视觉重心；竖屏裁切和未校准监视器会改变判断。"
 verified: 2026-11-22
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

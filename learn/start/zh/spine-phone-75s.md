@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S104, S97, S98]
 related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇只用一组数据：新手小林，一人一部手机，7 天，家里窗边和书桌两处，成片 75 秒、8 个镜头。人物、时长、镜头号、时间码、文件名在每一阶段都保持一致，方便你把每一步的产物对到同一条片子上。</p>
 

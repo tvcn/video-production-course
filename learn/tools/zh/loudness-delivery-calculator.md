@@ -36,6 +36,8 @@ related:
 - main.case.case-food-composite
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "sound", "generation", "finish"]
 ---
 平台交付最常见的退稿不是画面而是响度超线，所以需要把目标、实测和增益差值一次算清。 现场条件写着：不得改变对白清晰度且只能做线性增益与轻量限幅；现有资源约 0 元预算、1 次排期、8 条镜头和 2 个岗位，最终交付是带响度报告的平台交付母版。
 

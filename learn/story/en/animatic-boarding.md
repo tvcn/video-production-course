@@ -34,6 +34,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <p>The first job is timing, not drawing. Mark seconds per shot and record voice first; let sound length set the shot. Do not draw everything then add voice; pacing will be wrong.</p>
 <!-- DIAGRAM_START -->

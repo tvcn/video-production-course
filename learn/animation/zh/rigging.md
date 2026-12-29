@@ -35,6 +35,8 @@ known_failures: 已知失败：插件/版本差异导致绑定或渲染失败；
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>绑定先保证三个基本动作：肘和膝能单向弯、肩能抬起、头能转。每个关节设限位，再做权重测试；不要先加几十根控制棒。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S23
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>每个场景开拍前拍一张道具全景，记录位置、数量、状态：杯子里的水、烟灰、纸张、伤口。换镜头前对照照片复位；不要凭演员或场记的记忆。</p>
 <!-- DIAGRAM_START -->

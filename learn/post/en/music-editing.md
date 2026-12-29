@@ -34,6 +34,8 @@ sources:
 - S35
 
 content_type: practical-guide
+formats: ["scenery-atmosphere", "music-video", "photo-memoir", "game-tech-trailer"]
+stages: ["sound", "editing"]
 ---
 <p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track&#x27;s sections when needed instead of chopping picture to fit.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ sources:
 - S12
 - S50
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "generation"]
 ---
 <p>It is not a miniature landscape. Every adjustable position needs two fingers of access; walls, furniture and floor must come apart separately or one touch collapses the set.</p>
 <!-- DIAGRAM_START -->

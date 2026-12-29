@@ -29,6 +29,8 @@ verified: 2026-12-01
 source_kind: experience
 sources: []
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 ## At a glance
 

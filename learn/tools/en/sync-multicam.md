@@ -33,6 +33,8 @@ sources:
 - S67
 - S67
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Without timecode, use a clap, a line or a flash seen by every camera. Align by audio waveform in the edit; do not drag by "looks close."</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Task: a campus sports club has 2 hours after a game to post a 90-second highlight, logging 12 timecodes from 4 camera angles before cutting six 15-second parts.</p>
 <!-- DIAGRAM_START -->

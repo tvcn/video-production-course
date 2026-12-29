@@ -30,6 +30,8 @@ review_due: '2027-05-29'
 related: [tools.capability.prime-lens, tools.tutorial.proxy-create, shoot.lighting.practical-light]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns "can I use this bulb" into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->

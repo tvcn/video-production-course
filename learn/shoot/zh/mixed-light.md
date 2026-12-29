@@ -33,6 +33,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>窗光、台灯、霓虹同时出现时，先决定画面主色温：白天偏窗、夜晚偏灯。然后用 gel 或补光把其他光源拉近主色温；不要全部中和成白色，会失去现场感。</p>
 <!-- DIAGRAM_START -->

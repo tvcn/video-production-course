@@ -35,6 +35,8 @@ known_failures: 已知失败：不同机型菜单/固件差异；现场色温与
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>灯光风格不是套预设。先定光比：人脸亮部与暗部差几档；再定方向：主光从哪来；最后定颜色：暖、冷还是混合。三项定下来，风格才可复制。</p>
 <!-- DIAGRAM_START -->

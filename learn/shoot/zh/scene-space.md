@@ -33,6 +33,8 @@ test_context: "2026-11-28 布局方法复核：用五米乘四米教学房间检
 known_failures: "已知失败：只记道具不记位置；家具移动后沿用旧机位；把门宽当净通道；人物站起来后遮挡关系改变；机位或灯具侵入通道；视线只写‘看门口’而没有起点和落点；用俯视图代替目标画幅回放。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

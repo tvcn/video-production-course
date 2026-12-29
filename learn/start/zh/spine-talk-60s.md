@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S97, S102, S104]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.playbook.spine-course-5m, formats.ad.product-ad]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：1 名知识博主、1 天、1 个固定三脚架机位、1 段 60 秒口播、6 个镜头（5+12+14+14+10+5 秒）。主张、镜头号、时间码和文件名在六个阶段保持一致，每个阶段只交一件可以核对的文件。</p>
 

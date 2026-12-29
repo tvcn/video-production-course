@@ -33,6 +33,8 @@ sources:
 - S35
 - S34
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>The easiest way to cut dialogue is to remove every breath and make the lines bounce like a ping-pong ball. It sounds "smooth", but there is no reaction and no time for thought. The audience hears a relay race of lines, not a conversation.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ related: [main.method.method-pacing-flat, main.method.method-phone-only, context
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Clipped highlights: stop down a stop, add ND, and kill unnecessary practicals. Blown pixels do not return.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources:
 - S04
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>第一部片不是证明你会拍，而是用一个能完成的项目换到下一次机会。 本页把「first-film」「只有一个模糊想法」「职业与接单」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

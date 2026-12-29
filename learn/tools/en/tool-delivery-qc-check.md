@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [main.path.path-producer, tools.template.tool-multiplatform-cut-check]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Delivery problems show up after export when nobody checks. Five minutes on eight items catches black frames, clipping, caption typos and messy filenames.</p>

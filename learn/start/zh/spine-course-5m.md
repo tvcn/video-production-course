@@ -28,6 +28,8 @@ deep_minutes: 9
 sources: [S102, S148, S96]
 related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation"]
 ---
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一位教师、一名学生复核、3 天、5 分钟课程视频、4 段（目标 30 秒、演示 150 秒、练习 90 秒、总结 30 秒）、8 个镜头。目标、练习、镜头号、时间码、文件名在每阶段一致；学生做不出 L1 练习就回到演示段重写。</p>
 

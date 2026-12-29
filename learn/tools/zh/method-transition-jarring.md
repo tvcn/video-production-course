@@ -31,6 +31,8 @@ related: [main.method.method-wind-noise, main.path.path-career, context.literacy
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>别用白闪或旋转台标当万能胶；用多了会出戏。</p>
 <!-- DIAGRAM_START -->

@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.cob-light, tools.tutorial.color-checker, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>素材小、渲染短、团队在同一城市时，本地机器更快。云渲染适合峰值排队和临时扩容，不适合替代日常剪辑。本页把「上传」「渲染」「下载与重跑」当成三笔独立的账：先测真实上行，再拿一个测试镜头算单价，最后把重跑和出片下载都算进去。三笔账都算清才谈得上省时间——只看每帧单价，最容易被上传和迭代吃掉。</p>
 <!-- DIAGRAM_START -->

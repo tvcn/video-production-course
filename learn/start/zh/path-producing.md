@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "本文是制片计划方法；完整例子使用虚构项目、相对日期和成本单位，没有真实客户、报价、场地许可或拍摄记录。"
 known_failures: "合同、劳动、税务、保险、许可、隐私与安全要求因地区和项目而异；本页不能替代当地专业人士和现场负责人。"
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

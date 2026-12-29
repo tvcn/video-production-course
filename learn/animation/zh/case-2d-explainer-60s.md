@@ -27,6 +27,8 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: practical-guide
+formats: ["kids-storybook", "animation-comic", "explainer-tutorial"]
+stages: []
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人小组要在 4 天内做完一条 60 秒 2D 科普动画，按 4 段各 15 秒推进，全片图层不超过 8 个，并交付可改字的分层工程。</p>

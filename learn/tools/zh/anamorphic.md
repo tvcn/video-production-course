@@ -30,6 +30,8 @@ sources: [S127, S142, S123]
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>需要广角、轻便、快速自动对焦或干净画面时，不要用变形镜头。它是有代价的风格选择。本页把「变形」和「裁切」当成两件独立的事：裁切只是切掉上下，变形是横向压缩再还原，所以才有椭圆光斑和横向拉伸。炫光只是副产品，真正要验收的是去挤压后的画面还能不能用。</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish"]
 ---
 <p>SRT subtitles protect UTF-8 encoding, timing, and punctuation; wrong encoding shows garbage on platforms.</p>
 <!-- DIAGRAM_START -->

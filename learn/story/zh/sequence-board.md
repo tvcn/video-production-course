@@ -33,6 +33,8 @@ sources:
 - S43
 - S43
 content_type: practical-guide
+formats: []
+stages: ["story", "storyboard"]
 ---
 <p>序列板不是把漂亮单格摊开，而是先定“上一镜怎么结束、下一镜怎么开始”。每个接点写动作、视线或声音的匹配方式，再补中间的画面。</p>
 <!-- DIAGRAM_START -->

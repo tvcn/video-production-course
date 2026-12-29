@@ -33,6 +33,8 @@ sources:
 - S42
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>“主题”不是一句旁白，而是一个反复出现、每次含义不同的动作。比如一个人每次紧张就擦桌子：第一次是习惯，第二次是掩饰，第三次是告别。观众从动作的变化读到主题。</p>
 <!-- DIAGRAM_START -->

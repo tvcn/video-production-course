@@ -33,6 +33,8 @@ sources:
 - S29
 - S29
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>别用“完成即可”当验收；观众不知道什么算完成。</p>
 <!-- DIAGRAM_START -->

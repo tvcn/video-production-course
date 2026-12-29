@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.review-unboxing, formats.article.live-commerce]
 source_kind: sourced
 content_type: format-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Live selling is not repeating “buy it”; it helps viewers understand use, trust the result and know how to order within 20 minutes. One loop, one selling point.</p>

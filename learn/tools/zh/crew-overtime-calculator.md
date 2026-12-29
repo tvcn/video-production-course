@@ -36,6 +36,8 @@ related:
 - main.case.case-sports-composite
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 超时三小时看似只多一点点，但按十二个人、日薪和深夜倍率算下来，往往足以吃掉整天的机动预算。 现场条件写着：标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息；现有资源约 0 元预算、2 次排期、8 条镜头和 12 个岗位，最终交付是按岗位列出的超时成本表与次日通告。
 

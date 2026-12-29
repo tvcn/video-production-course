@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar experimental-film projects; runtime, masses, equipment, budget and outcomes are teaching assumptions, with no real client data, audience test or effectiveness statistics."
 known_failures: "Box mass does not directly equal perceived weight; path, effort, light and sound also alter the result. Incomparable material cannot demonstrate a variable effect, and an experimental film is not a scientific experiment."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. The rules and numbers practise variable control and are not audience or scientific measurements.</p>

@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["storyboard", "keyframes", "generation"]
 ---
 <p>先看空间和时长，再看表演；blockout 与 animatic 是两道不同的审片门。 本页把「Blockout：先定比例和机位」「Animatic：配音、定时、改镜头」「建模：面数与轮廓」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

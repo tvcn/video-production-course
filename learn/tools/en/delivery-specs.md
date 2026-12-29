@@ -35,6 +35,8 @@ sources:
 test_context: "This is a delivery workflow with a teaching calculation. No real client files, platform upload results or device tests were performed; the example bitrate, capacity and filenames are illustrative."
 known_failures: "Platform requirements change. Encoders, source material, colour pipelines, playback devices and recipient environments can all change the result; a specification sheet cannot replace file inspection."
 content_type: practical-guide
+formats: []
+stages: ["generation", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

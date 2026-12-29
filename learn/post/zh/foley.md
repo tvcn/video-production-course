@@ -33,6 +33,8 @@ sources:
 - S35
 
 content_type: practical-guide
+formats: []
+stages: ["sound"]
 ---
 <p>Foley 的第一关是同步：脚步落地的帧、衣服摩擦的帧、杯子放下的帧。先把动作对上，再加重量和材质；不同步的 Foley 比没有更假。</p>
 <!-- DIAGRAM_START -->

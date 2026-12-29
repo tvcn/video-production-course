@@ -34,6 +34,8 @@ sources:
 - S06
 - S29
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>SDH is not only dialogue; it names sound events: door, footsteps, phone, music mood. Mark speaker changes by name or position; overlap gets "together."</p>
 <!-- DIAGRAM_START -->

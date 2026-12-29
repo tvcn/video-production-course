@@ -33,6 +33,8 @@ sources:
 - S58
 - S52
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>滚动快门在横向快速移动时最明显：柱子变斜、脸变窄、手变软。拍前避免快速横摇，用更广的镜头、更稳的支撑；后期稳定只能裁切，不能还原形状。</p>
 <!-- DIAGRAM_START -->

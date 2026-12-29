@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S97, S100, S102]
 related: [main.playbook.spine-product-15s, main.playbook.spine-phone-75s, formats.ad.product-ad, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one host plus one editor, one insulated bottle, one day of live replay, a 60-second vertical sales clip, 6 segments at 5+10+15+15+10+5 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
 

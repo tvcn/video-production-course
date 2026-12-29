@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.case.case-ngo-annual-report, his.literacy.minor-filming]
 source_kind: sourced
 content_type: format-guide
+formats: ["public-service"]
+stages: ["initiation", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：公益广告不是把道理喊得更大声，而是让观众在 30 秒后知道“我现在能做什么”。只推 1 个行为，才记得住。</p>

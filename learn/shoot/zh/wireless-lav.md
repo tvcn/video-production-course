@@ -33,6 +33,8 @@ sources:
 - S23
 
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>现场先扫频，避开电视台和 Wi-Fi 密集段；发射器贴近身体，接收器高于人群，天线不要贴金属。每套麦备一条有线备份，录到机身或第二录音机。</p>
 <!-- DIAGRAM_START -->

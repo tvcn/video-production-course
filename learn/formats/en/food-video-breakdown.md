@@ -35,6 +35,8 @@ verified: 2026-11-22
 related: [formats.food.food-video-structure, formats.food.food-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

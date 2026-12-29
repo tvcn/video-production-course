@@ -36,6 +36,8 @@ related:
 - tools.deep-lighting-safety
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 餐厅不能为了拍片停掉午市，三天内还要同时产出视频、菜品图和发布节奏表。 现场条件写着：不能影响午晚高峰出餐且后厨仅有 40 分钟可用；现有资源约 7200 元预算、3 次排期、14 条镜头和 3 个岗位，最终交付是4 条 20 秒竖版视频、12 张菜品图与 1 份发布表。
 

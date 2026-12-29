@@ -33,6 +33,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>很多场景写不下去，是因为人物一直在说“我现在是什么感受”。把这句话拿走，给他一个能拿、能放、能递、能弄坏的东西，场景就有了身体。观众看不见心理，但看得见杯子从满到空。</p>
 <!-- DIAGRAM_START -->

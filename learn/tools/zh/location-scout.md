@@ -32,6 +32,8 @@ sources: [S127, S139, S97]
 test_context: "文案、算术与记录结构复核：未进入真实客户场地，未做电路、声级或天气仪器实测；文中项目、金额、时长、负载和测试结果均为教学设定。"
 known_failures: "口头授权可能没有权限；标称电路容量不等于实际可用负载；短时噪声样本可能漏掉间歇声；天气和场地状态会在拍摄日变化，替代场地也必须重新核验。"
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [main.path.path-local-ai-film, tools.template.tool-one-scene-night-lighting, tools.template.tool-ai-shot-continuity]
 source_kind: sourced
 content_type: case-study
+formats: ["narrative-short"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：一场 4 个镜头的夜戏，分别用实拍、本地 AI 生成、混合三种方式做一遍，回答“夜戏到底该拍还是该生成”。读完你能拿到一张按镜头分工的选择表，以及夜戏布光与连续性核对方法。</p>

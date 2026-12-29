@@ -37,6 +37,8 @@ test_context: "Editorial review covered structure, bilingual correspondence, dow
 known_failures: "Known risks: losing faces and hands through horizontal cropping, revealing the clue only after the turn, and stale safe areas after platform interfaces change."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["vertical-drama"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

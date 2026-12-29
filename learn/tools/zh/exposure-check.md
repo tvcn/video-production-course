@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.capability.field-monitor, tools.capability.field-recorder, shoot.camera.exposure]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>曝光检查顺序：脸是否在可接受亮度、窗和灯是否贴顶、暗部是否有细节。三项不能同时满足时，先保脸，再保高光；暗部可以欠一点。</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ sources:
 - S84
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>The task in performance direction is not to shout "one more" louder. It is to make the next take visibly different. This page connects rehearsal, notes and shot scale in one replayable chain: establish what each character wants, express it through behavior, then use a matched comparison to keep or reject the change.</p>
 <!-- DIAGRAM_START -->

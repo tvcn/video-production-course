@@ -33,6 +33,8 @@ sources:
 - S16
 - S16
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>A news template runs scene, context, impact; every segment answers a viewer question.</p>
 <!-- DIAGRAM_START -->

@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.mirrorless-video, tools.capability.nas, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>遮光斗先挡杂光，再装滤镜；便宜的遮光斗可能漏光，反而毁画面。本页把「挡光」和「装滤镜」当成两件独立的事：先证明遮光斗本身不漏光，再谈滤镜槽。两件事的测试方法和失败信号完全不同，混在一起调，只会越调越乱。</p>
 <!-- DIAGRAM_START -->

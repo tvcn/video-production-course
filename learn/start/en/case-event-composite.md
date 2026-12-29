@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "This anonymised composite teaching review merges experience from multiple similar projects; the agenda, durations, budget, equipment and delivery outcomes are explicit teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Agenda changes, sightlines, lighting colour, wireless conditions and storage speed can alter coverage; two copies only protect against some media failures and do not replace venue permission, insurance or the safety lead."
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every number demonstrates decisions and record-keeping only.</p>

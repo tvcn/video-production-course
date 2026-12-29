@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [tools.capability.wireless-video, tools.capability.zoom-lens, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>White balance is not clicking on sky or a white wall. Place the card at the face position, facing camera, in the same light as the subject. Under mixed light it represents one direction only.</p>
 <!-- DIAGRAM_START -->

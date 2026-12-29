@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [main.tool.tool-card-lighting-kit, main.tool.tool-card-live-kit, context.history.16mm]
 source_kind: experience
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["generation", "delivery"]
 ---
 <p>采访双机：A 机中景、B 机近景，外加枪麦和备用领夹；剪辑才有选择。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

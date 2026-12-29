@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "sound", "generation", "finish"]
 ---
 The most common delivery rejection is loudness rather than picture, so target, measurement and gain offset must be calculated together. The field conditions are: dialogue clarity cannot change and only linear gain plus light limiting are allowed. Available resources are about 0 CNY, 1 schedule slots, 8 shots and 2 crew positions, with a platform master with a loudness report as the final deliverable.
 

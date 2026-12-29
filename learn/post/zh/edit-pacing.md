@@ -36,6 +36,8 @@ test_context: "例子采用 25 fps 非丢帧时间码，所有人物、镜头和
 known_failures: "需主动检查：代理播放卡顿、源片段句柄不足、声音版本不一致、波纹编辑后字幕与音乐漂移。"
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <!-- DIAGRAM_START -->
 ## 图解

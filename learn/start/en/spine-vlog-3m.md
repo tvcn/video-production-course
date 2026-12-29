@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S97, S102, S98]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-course-5m, main.playbook.spine-product-15s, tools.calculator.subtitle-cps]
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one person, three days, one phone/camera, a 180-second travel vlog, 6 segments at 10+30+40+45+35+20 seconds. Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
 

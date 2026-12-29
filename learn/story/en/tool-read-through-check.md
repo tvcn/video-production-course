@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>Task: a table read must cover 30 pages in 90 minutes, log issues in three categories, pacing, motivation and dialogue, and assign owner and due date within 24 hours.</p>
 <!-- DIAGRAM_START -->

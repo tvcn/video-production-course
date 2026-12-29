@@ -34,6 +34,8 @@ sources:
 - S23
 - S32
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Draw the positions: key, fill, rim, background. For each, decide size, color temperature and diffusion. Rent by position, not "more is better."</p>
 <!-- DIAGRAM_START -->

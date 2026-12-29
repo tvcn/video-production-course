@@ -36,6 +36,8 @@ related:
 - tools.guide.buy-lens-zoom
 source_kind: sourced
 content_type: practical-guide
+formats: ["scenery-atmosphere"]
+stages: ["initiation"]
 ---
 骑行短片既要拍出速度感，又必须让新手看清真实路况；跟拍只能在清晨车流较少时完成。 现场条件写着：只能在清晨封控前跟拍且不能封路；现有资源约 15000 元预算、3 次排期、15 条镜头和 3 个岗位，最终交付是2 分钟品牌短片与 8 条路线攻略短片。
 

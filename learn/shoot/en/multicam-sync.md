@@ -35,6 +35,8 @@ sources:
 - S23
 - S53
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>With timecode, jam sync; without it, use a shared clap or flash. Every camera must see the same event and align by audio waveform; do not guess from picture.</p>
 <!-- DIAGRAM_START -->

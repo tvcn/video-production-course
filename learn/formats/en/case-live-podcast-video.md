@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>Task: a two-host podcast team must live-stream a 60-minute video show within a three-camera, two-mic budget, logging camera roles, audio backup and switching rhythm in a sheet.</p>
 <!-- DIAGRAM_START -->

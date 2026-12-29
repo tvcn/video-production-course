@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.course-promo, tools.template.tool-delivery-qc-check]
 source_kind: sourced
 content_type: format-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Investors watch a pitch to judge who has what problem, why you can solve it and what you need. 90 seconds is enough if you cut the warm-up.</p>

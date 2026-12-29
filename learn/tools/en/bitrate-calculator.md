@@ -32,6 +32,8 @@ source_kind: sourced
 test_context: "Formula, defaults and bilingual wording reviewed on 2026-11-28: 10 minutes and decimal 4GB recalculate to 53.333…Mbps. No real clips were recorded or uploaded; 5%–10%, two copies and 20GB free space are teaching assumptions, not platform rules, market quotes or measurements."
 known_failures: "Known failures: the calculator derives only average bitrate from decimal GB and total seconds; it does not identify audio, containers, proxies, GiB, VBR peaks, encoder buffers, card speed, network throughput or changing platform limits. If target size includes every track, 53.3Mbps overstates the pure-video average."
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation", "finish"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

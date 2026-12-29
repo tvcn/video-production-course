@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [formats.article.industrial-auto, formats.article.local-life]
 source_kind: sourced
 content_type: format-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Recruitment videos fail when they say “we are a caring company” without showing the work. Let employees explain what a day involves, what is hard and why they stay.</p>

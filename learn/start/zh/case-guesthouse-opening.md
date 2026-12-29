@@ -33,6 +33,8 @@ sources:
 - S-BBC
 - S-W3C
 source_kind: sourced
+formats: ["brand-corporate"]
+stages: ["initiation"]
 ---
 <p><strong>教学演练（模拟案例）：</strong>教学模拟场景：一家有 3 间客房、1 个公共客厅和 1 个院子的小民宿开业前 1 天，团队 2 人、1 台 4K 相机 + 1 台手机。需交付 60 秒横版主片和 30 秒竖版种草片，所有价格与入住率均为假设。</p>
 

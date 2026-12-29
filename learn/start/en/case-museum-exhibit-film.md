@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: ["initiation"]
 ---
 Without moving any object, the museum needs a five-minute guide whose labels and route match the gallery floor exactly. The field conditions are: display glass reflects light and neither objects nor labels may move. Available resources are about 26000 CNY, 6 schedule slots, 22 shots and 5 crew positions, with a five-minute guide film and three object shorts as the final deliverable.
 

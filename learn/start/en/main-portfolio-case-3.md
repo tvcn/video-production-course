@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DIAGRAM_START -->
 

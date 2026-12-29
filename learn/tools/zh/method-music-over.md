@@ -31,6 +31,8 @@ related: [main.method.method-no-actor, main.method.method-no-budget, context.his
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>音乐盖对白，先把音乐降六分贝，再检查是不是根本不需要。</p>
 <!-- DIAGRAM_START -->

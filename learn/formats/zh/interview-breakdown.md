@@ -30,6 +30,8 @@ deep_minutes: 9
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
 source_kind: sourced
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

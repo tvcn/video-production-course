@@ -30,6 +30,8 @@ sources: [S124, S127, S125]
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。节点的价值不在"加了多少"，而在"关掉哪个能定位问题"。如果问题来自拍摄端的白平衡、曝光或灯光，节点越多只会越脏——先回素材，再谈调色。本页用五个职责清晰的节点做骨架，教你逐个关闭来验证每一步的作用，而不是叠二十个连自己都找不到该关哪个。</p>
 <!-- DIAGRAM_START -->

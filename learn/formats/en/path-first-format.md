@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Task: a first-time filmmaker has 7 days to choose one of three formats, talking head, product demo or event highlight, and finish one 60-second film plus a delivery sheet.</p>
 <!-- DIAGRAM_START -->

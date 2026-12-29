@@ -37,6 +37,8 @@ test_context: "The example uses 25 fps non-drop-frame timecodes starting at 00:0
 known_failures: "Check proactively for old-version timeline compatibility, camera Log remapping, proxy relinking, and timecode drift after ripple deletions."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["narrative-short"]
+stages: ["editing"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

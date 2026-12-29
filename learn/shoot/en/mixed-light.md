@@ -34,6 +34,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>With window, lamp and neon together, decide the dominant temperature: daylight leans to window, night to lamp. Use gel or fill to bring others closer; do not neutralize everything to white and lose the place.</p>
 <!-- DIAGRAM_START -->

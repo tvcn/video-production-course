@@ -28,6 +28,8 @@ deep_minutes: 9
 related: [main.path.path-local-ai-film, tools.template.tool-ai-shot-continuity, tools.template.tool-ai-budget-time]
 source_kind: sourced
 content_type: case-study
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：给一款桌面小家电拍 30 秒电商短片，没有棚也没有模特。读完这份教学复盘，你能比较“纯实拍搭景”与“实拍主体 + 本地 AI 环境背景”两种方案的成本、工时和验收要点。</p>

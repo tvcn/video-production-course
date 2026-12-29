@@ -34,6 +34,8 @@ sources:
 - S16
 
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>On-set rehearsal does three things: blocking, prop handoffs, cue points. Do not perform the scene start to finish and spend the emotion; save it for the take.</p>
 <!-- DIAGRAM_START -->

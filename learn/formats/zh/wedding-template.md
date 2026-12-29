@@ -30,6 +30,8 @@ sources: [S89, S90, S99]
 related: [formats.brand.brand-film, formats.brand-film.brand-film-breakdown, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <p>别只给婚纱特写；衣服不能说明这一天发生了什么。</p>
 <!-- DIAGRAM_START -->

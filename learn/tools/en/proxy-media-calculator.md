@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 Before a 4K shoot even starts it can fill a drive, so the four numbers for source, proxies, cache and backups must be settled before editing. The field conditions are: proxy long edge stays at or below 1280 and original timecode must be preserved. Available resources are about 0 CNY, 1 schedule slots, 4 shots and 2 crew positions, with a storage plan table covering source, proxy, cache and backups as the final deliverable.
 

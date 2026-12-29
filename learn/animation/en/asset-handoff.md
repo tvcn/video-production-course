@@ -35,6 +35,8 @@ sources:
 - S59
 - S63
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["keyframes"]
 ---
 <p>A handoff must open on someone else&#x27;s machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use "final final" as a version.</p>
 <!-- DIAGRAM_START -->

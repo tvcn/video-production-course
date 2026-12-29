@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 content_type: practical-guide
+formats: []
+stages: ["script"]
 ---
 <p>Task: when breaking a two-page scene, use one sheet to log action, response and open question across six beats and confirm the last beat brings an observable change.</p>
 <!-- DIAGRAM_START -->

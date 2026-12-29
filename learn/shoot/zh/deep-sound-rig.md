@@ -33,6 +33,8 @@ sources:
 - S53
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>现场声音的可靠性来自双系统、无线备份和杆操位置，不是某一个贵麦克风。 本页把「双系统录音：合板不靠猜」「无线领夹：藏麦与备份」「吊杆操作：跟着动作走」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

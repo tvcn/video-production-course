@@ -30,6 +30,8 @@ sources: [S127, S112, S120, S119]
 related: [tools.tutorial.set-mediabay, tools.capability.shotgun-mic, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -29,6 +29,8 @@ deep_minutes: 9
 sources: [S97, S102, S104]
 related: [main.playbook.spine-phone-75s, main.playbook.spine-product-15s, main.playbook.spine-course-5m, formats.ad.product-ad]
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation"]
 ---
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one knowledge creator, one day, one locked tripod, one 60-second talking-head video, 6 shots (5+12+14+14+10+5 seconds). Claim, shot numbers, timecodes and filenames stay identical across the six stages, and each stage hands over one checkable file.</p>
 

@@ -28,6 +28,8 @@ deep_minutes: 7
 related: [tools.template.tool-multiplatform-cut-check, formats.case.case-podcast-vertical]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：竖屏不是把横屏塞满，而是先留出平台 UI 会盖住的区域，再把人物和字幕放进真正可见的中间。</p>

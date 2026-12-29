@@ -30,6 +30,8 @@ sources: [S142, S143, S127]
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>增光减焦把全画幅镜头压到小画幅机身上，视角变宽、光圈约快一档，但边缘可能变软。它是转接方案，不是免费升级：多赚的那一档光，是用边缘锐度、暗角和可能的对焦兼容去换的。本页用同机位同镜头、装与不装两张对比，把三项收益和代价分别量出来——视角变宽多少、进光量是否真的一档、四角有没有变软——再判断这套转接值不值得留在你的包里。</p>
 <!-- DIAGRAM_START -->

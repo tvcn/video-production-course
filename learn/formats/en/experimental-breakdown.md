@@ -33,6 +33,8 @@ sources:
 - S44
 - S44
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

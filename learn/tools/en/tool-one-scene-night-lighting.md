@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-ai-shot-continuity, formats.case.case-one-scene-night]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["script", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: write a lighting sheet for a night scene so the live unit and local generation use the same light. Take a five-row position table, live examples, prompt wording and a check method.</p>

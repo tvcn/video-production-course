@@ -29,6 +29,8 @@ deep_minutes: 9
 related: [tools.audio.audio-position, tools.tutorial.backup-3-2-1, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>噪声分三类：持续底噪（空调、风扇）、间歇噪声（关门、车）、人声瑕疵（齿音、喷麦）。持续底噪可以降噪；间歇噪声要剪掉或重录；齿音用 EQ 和 de-ess，不要全局降噪。</p>
 <!-- DIAGRAM_START -->

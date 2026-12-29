@@ -37,6 +37,8 @@ test_context: "Editorial review covered structure, bilingual correspondence, dow
 known_failures: "Known risks: treating a demonstration as performance proof, comparing mismatched conditions, and expiring promotions or platform rules."
 verified: 2026-11-28
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 

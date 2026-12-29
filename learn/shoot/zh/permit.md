@@ -33,6 +33,8 @@ sources:
 - S36
 - S23
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>拍摄许可分三层：私人场地要业主同意；公共空间可能要市政或警察许可；特殊区域（机场、地铁、公园、历史建筑）另有主管单位。先打电话问，不要到了现场再赌。</p>
 <!-- DIAGRAM_START -->

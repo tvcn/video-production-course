@@ -33,6 +33,8 @@ sources:
 - S60
 - S60
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>生成代理时不要改文件名，也不要换目录结构。剪辑软件靠原名和时间码回批；改名会让回批变成手工找文件。</p>
 <!-- DIAGRAM_START -->

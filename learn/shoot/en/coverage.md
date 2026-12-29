@@ -39,6 +39,8 @@ known_failures: 'Known failures: menus and firmware differ; uncalibrated color t
 verified: 2026-11-22
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Every scene needs at least three kinds of material: a safe master that explains the space, a reverse or over-the-shoulder, and two or three insertable action details. The edit uses them to change pace, hide cheats and rescue performance.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,8 @@ sources: [S127, S124, S125]
 test_context: "Copy, duration and budget arithmetic review only: no real crew call sheet or scheduling software. Scenes, cast, amounts, durations and completion outcomes are teaching assumptions."
 known_failures: "Page count and shot time have no fixed ratio; weather, cast performance, venues and lighting change; schedules do not replace labour rules, contracts or safety plans, and rescheduling reopens every dependency."
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

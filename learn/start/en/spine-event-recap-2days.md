@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 A summit offers one shooting day and needs the recap plus five quote cuts by noon the next day, even if the agenda changes on site. The field conditions are: the agenda may shift on the day and no track may be laid in the main hall. Available resources are about 26000 CNY, 2 schedule slots, 16 shots and 5 crew positions, with a two-minute recap, five quote shorts and one full event photo set as the final deliverable.
 

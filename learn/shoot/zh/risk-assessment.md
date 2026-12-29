@@ -33,6 +33,8 @@ sources:
 - S36
 - S31
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>风险表不是列满所有可能，而是找出“一旦发生，今天拍不成”的三五项：天气、关键人缺席、设备故障、场地被拒、交通中断。每项写触发条件、备选方案、决定时间。</p>
 <!-- DIAGRAM_START -->

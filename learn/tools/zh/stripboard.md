@@ -32,6 +32,8 @@ sources: [S127, S124, S125]
 test_context: "文案、时长与预算算术复核：未使用真实剧组通告单或排期软件；场景、演员、金额、时长和完成结果均为教学设定。"
 known_failures: "页数与镜头耗时不是固定比例；天气、演员状态、场地和灯光会变化；日程不能替代劳动规则、合同或安全计划，改期必须重新确认全部依赖项。"
 content_type: practical-guide
+formats: []
+stages: ["storyboard", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

@@ -37,6 +37,8 @@ test_context: "The example uses 25 fps non-drop-frame timecodes. All characters,
 known_failures: "Check for proxy stutter, insufficient source handles, mismatched sound versions, and subtitle or music drift after ripple edits."
 verified: 2026-11-28
 content_type: practical-guide
+formats: []
+stages: ["editing"]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

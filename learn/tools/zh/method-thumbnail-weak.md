@@ -30,6 +30,8 @@ sources: [S96, S97]
 related: [main.method.method-title-boring, main.method.method-too-long, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: ["motion-graphics-loop"]
+stages: ["generation"]
 ---
 <p>把三张候选封面并排缩到手机宽度，挡住标题，只看图：3 秒内能说出“这是关于什么”吗？再放开标题，看图和字是否说同一件事。选那张不用解释的。</p>
 <!-- DIAGRAM_START -->

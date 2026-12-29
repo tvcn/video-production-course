@@ -30,6 +30,8 @@ sources: [S89, S90]
 related: [formats.real-estate.real-estate-video-breakdown, formats.real-estate.real-estate-video-structure, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: ["product-ecommerce"]
+stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <p>别在 13 秒里塞五个卖点；观众一个都记不住。</p>
 <!-- DIAGRAM_START -->

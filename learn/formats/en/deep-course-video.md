@@ -33,6 +33,8 @@ sources:
 - S42
 - S16
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>Course video easily mistakes "covered" for "learned": the teacher talks for twelve minutes, the picture is clear, the subtitles are accurate, and the learner nods. The next day they shoot a frame and still cannot do it. The problem is not the amount of information; the course never designed what the learner does.</p>
 <!-- DIAGRAM_START -->

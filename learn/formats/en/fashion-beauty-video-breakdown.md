@@ -35,6 +35,8 @@ verified: 2026-11-22
 related: [formats.fashion.fashion-beauty-video-structure, formats.fashion.fashion-beauty-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>

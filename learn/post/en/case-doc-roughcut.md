@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
+formats: ["documentary-archive"]
+stages: []
 ---
 <p>Task: an editor has one day to rough-cut 90 minutes of documentary footage into 5 minutes using four steps, no music or transitions, just a clear story spine.</p>
 <!-- DIAGRAM_START -->

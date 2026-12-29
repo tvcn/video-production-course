@@ -31,6 +31,8 @@ deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <p>Before you start, assemble four things: one to three films you are allowed to show publicly, an honest role note for each, one specific type of client you want to serve, and the lowest day rate or project fee you can accept without resenting the job.</p>
 <!-- DIAGRAM_START -->

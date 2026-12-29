@@ -33,6 +33,8 @@ sources:
 - S13
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["finish"]
 ---
 <p>交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。 本页把「母版：交付前定一个唯一版本」「技术检查：黑帧、静帧、断音」「平台多版本交付：一版母版，多版安全区」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

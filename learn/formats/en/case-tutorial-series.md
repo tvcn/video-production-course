@@ -28,6 +28,8 @@ depth: deep
 deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 content_type: practical-guide
+formats: ["explainer-tutorial"]
+stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>Task: a two-person teaching team has 10 days for five 3-minute episodes, each teaching one action, with a shared open, subtitle style, exercise file and delivery list across all five.</p>
 <!-- DIAGRAM_START -->

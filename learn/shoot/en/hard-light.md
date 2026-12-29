@@ -34,6 +34,8 @@ sources:
 - S23
 - S25
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>Hard light has a crisp shadow edge and high contrast. Use a small source, bare lamp or distant sun; to keep it hard without clipping, lower output or add ND, not a big softbox.</p>
 <!-- DIAGRAM_START -->

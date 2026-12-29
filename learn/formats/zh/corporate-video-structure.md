@@ -35,6 +35,8 @@ deep_minutes: 9
 related: [formats.corporate.corporate-video-template, formats.deep.deep-brand-film, story.screenplay.logline]
 source_kind: sourced
 content_type: practical-guide
+formats: ["brand-corporate"]
+stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>

@@ -28,6 +28,8 @@ deep_minutes: 8
 related: [main.path.path-local-ai-film, tools.template.tool-one-scene-night-lighting, formats.case.case-one-scene-night]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["keyframes", "generation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：实拍和本地 AI 镜头剪在一起时，观众不觉得“跳”。读完拿走六项连续性核对表、每项的实拍基准写法、AI 再生成核对方法与一个完整示例。</p>

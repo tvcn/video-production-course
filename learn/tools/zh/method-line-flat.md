@@ -31,6 +31,8 @@ related: [main.method.method-music-over, main.method.method-no-actor, context.hi
 verified: 2026-11-23
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>针对“台词像念稿”，先按三个方向排查；围绕“台词像念稿”做对照试验：单变量修改，录 30 秒并排比较，再判断变化来源。</p>
 <!-- DIAGRAM_START -->

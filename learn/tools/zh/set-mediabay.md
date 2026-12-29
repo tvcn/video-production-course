@@ -33,6 +33,8 @@ sources:
 - S35
 - S35
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>拷卡不是拖进文件夹就完。用校验和工具核对源卡与目标盘，生成一份清单；三份副本分别放在机身、现场盘和离线盘。没有校验和的“拷贝完成”不算备份。</p>
 <!-- DIAGRAM_START -->

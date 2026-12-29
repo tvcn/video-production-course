@@ -37,6 +37,8 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 A restaurant cannot pause lunch service for a shoot, yet three days must produce videos, dish stills and a posting calendar. The field conditions are: lunch and dinner service cannot be disrupted and the kitchen is free for only 40 minutes. Available resources are about 7200 CNY, 3 schedule slots, 14 shots and 3 crew positions, with four 20-second vertical videos, twelve dish photos and one posting calendar as the final deliverable.
 

@@ -32,6 +32,8 @@ sources:
 - S59
 source_kind: sourced
 content_type: practical-guide
+formats: ["animation-comic"]
+stages: ["initiation", "storyboard", "generation"]
 ---
 <p>渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。 本页把「渲染：采样与噪点」「云渲染：成本与传输」「资产交接：命名、版本、缓存」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

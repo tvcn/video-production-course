@@ -32,6 +32,8 @@ sources:
 - S43
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["story", "script"]
 ---
 <p>好对白不是把心里话说出来，而是让角色说一件事、做另一件事。 本页把「潜台词：台词下面那件事」「独白：别让人物对着空气演讲」「群戏：让每个人都有事做」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

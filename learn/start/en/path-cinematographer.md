@@ -28,6 +28,8 @@ deep_minutes: 10
 related: [shoot.camera.shot-size, formats.case.case-rain-interview, formats.case.case-color-match-mixed]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation"]
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Cinematography is not a gear list; it is deciding quickly on set how much light, what lens, where light comes from and how the camera moves. Four 30-minute exercises build that judgement.</p>

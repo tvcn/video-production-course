@@ -36,6 +36,8 @@ related:
 - main.case.case-wedding
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["initiation", "generation"]
 ---
 封路拍摄真正的风险不是租金，而是申报时限、消防通道和押金占用现金流。 现场条件写着：封路时段不得超过 4 小时且须提前 10 个工作日申报；现有资源约 0 元预算、1 次排期、4 条镜头和 5 个岗位，最终交付是带时间节点的许可申请单与费用表。
 

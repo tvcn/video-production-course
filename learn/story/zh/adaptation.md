@@ -33,6 +33,8 @@ sources:
 - S42
 - S41
 content_type: practical-guide
+formats: []
+stages: ["story"]
 ---
 <p>小说用叙述进入人物内心，电影只能拍动作和声音。改编先把“他心里怎么想”翻成“他做了什么”，再决定删哪条线。</p>
 <!-- DIAGRAM_START -->

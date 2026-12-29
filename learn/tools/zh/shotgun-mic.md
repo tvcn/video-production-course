@@ -29,6 +29,8 @@ review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
 content_type: practical-guide
+formats: []
+stages: ["sound", "generation"]
 ---
 <p>枪麦是指向性工具，离得远就只能收环境；先靠近，再谈降噪。指向性只让正前方的声音相对更响，不会把远处的对白从环境里"拉"出来——距离一远，对白和环境一起衰减，后期降噪能压噪底，却救不回已经被盖住的字。本页用三个距离的同台词录音，把"多近才够"变成一个可听见的判断，而不是一支万能枪麦的幻想。</p>
 <!-- DIAGRAM_START -->

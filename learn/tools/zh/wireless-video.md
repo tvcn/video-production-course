@@ -30,6 +30,8 @@ sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: ["generation"]
 ---
 <p>无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。图传卖的是便利，不是可靠性——它不会因为标着"低延迟"就真的适合跟焦，也不会因为今天在空场好用就扛得住明天的 Wi-Fi 和人群。本页把"能不能用"拆成三件可测的事：端到端延迟、拍摄点的断点分布、以及断了之后的备份。测完再决定它该交给谁，而不是让整个剧组共用一路信号、一断全停。</p>
 <!-- DIAGRAM_START -->

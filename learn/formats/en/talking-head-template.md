@@ -35,6 +35,8 @@ sources:
 - S29
 - S16
 content_type: practical-guide
+formats: ["talking-head-ugc"]
+stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 ---
 <p>A talking-head template is one claim, three examples, one action; examples must be visible on camera.</p>
 <!-- DIAGRAM_START -->

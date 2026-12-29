@@ -36,6 +36,8 @@ related:
 - tools.audio.audio-position
 source_kind: sourced
 content_type: practical-guide
+formats: []
+stages: []
 ---
 四路机位来自不同设备，后期要在四天内让十八分钟成片的切换、对白和响度全部落到交付标准。 现场条件写着：后期只有 4 个工作日且不能再补拍；现有资源约 22000 元预算、4 次排期、24 条镜头和 4 个岗位，最终交付是18 分钟音乐会成片与 1 份分轨混音工程。
 
