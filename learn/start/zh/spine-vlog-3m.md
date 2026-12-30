@@ -83,8 +83,8 @@ stages: ["initiation"]
 - 模板字段：`client-brief` 的主题 / 路线 / 天数 / 禁区四栏。
 - 验收：每段都能在 3 天内拍到；禁区（车站安检、私人场所）写明；主题一句话能复述。
 <figure class="article-diagram" data-media-id="wf-vlog-brief-stage-02">
-  <img src="/images/diagrams/zh/wf-vlog-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（出发前）：确定旅行主题「第一次独自坐夜车到海边」，写清 6 段、3 天和不能拍的地点。；本阶段交出 brief.md：180 秒、6 段、3 天、拍摄禁区。。">
-  <figcaption>看任务边界（出发前）的动作，比产物 brief.md：180 秒、6 段、3 天、拍摄禁区。，据此通过验收：每段都能在 3 天内拍到；禁区（车站安检、私人场所）写明；主题一句话能复。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-vlog-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（出发前）：确定旅行主题「第一次独自坐夜车到海边」，写清 6 段、3 天和不能拍的地点；本阶段交出 brief.md：180 秒、6 段、3 天、拍摄禁区。">
+  <figcaption>看任务边界（出发前）的动作，比产物 brief.md：180 秒、6 段、3 天、拍摄禁区，据此通过验收：每段都能在 3 天内拍到；禁区（车站安检、私人场所）写明；主题一句话能复。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 2 · 结构设计（出发前）
@@ -94,8 +94,8 @@ stages: ["initiation"]
 - 模板字段：`shot-list` 的段号 / 地点 / 日期 / 秒数四栏。
 - 验收：6 段合计 180 秒；每天不超过 2 段；每段至少 1 个动作镜头和 1 个环境镜头。
 <figure class="article-diagram" data-media-id="wf-vlog-structure-stage-03">
-  <img src="/images/diagrams/zh/wf-vlog-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（出发前）：把 6 段分配到 S01–S06，按 10-30-40-45-35-20 分配秒数，安排每天拍 2 段。；本阶段交出 shot-sheet.csv（6 行）+ structure.md。。">
-  <figcaption>看结构设计（出发前）的动作，比产物 shot-sheet.csv（6 行）+ structure.md。，据此通过验收：6 段合计 180 秒；每天不超过 2 段；每段至少 1 个动作镜头和 。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-vlog-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（出发前）：把 6 段分配到 S01–S06，按 10-30-40-45-35-20 分配秒数，安排每天拍 2 段；本阶段交出 shot-sheet.csv（6 行）+ structure.md。">
+  <figcaption>看结构设计（出发前）的动作，比产物 shot-sheet.csv（6 行）+ structure.md，据此通过验收：6 段合计 180 秒；每天不超过 2 段；每段至少 1 个动作镜头和 。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 3 · 开机准备（每天出发前）
@@ -105,8 +105,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的日期 / 地点 / 设备 / 存储位置。
 - 验收：设备时间参照已拍；存储卡余量足够；当天主地点可拍摄。
 <figure class="article-diagram" data-media-id="wf-vlog-prepare-stage-04">
-  <img src="/images/diagrams/zh/wf-vlog-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（每天出发前）：检查电池、存储卡和防水袋；用手机显示日期拍 3 秒时间参照；确认当天主地点。；本阶段交出 prep-checklist.md + 时间参照片段。。">
-  <figcaption>看开机准备（每天出发前）的动作，比产物 prep-checklist.md + 时间参照片段。，据此通过验收：设备时间参照已拍；存储卡余量足够；当天主地点可拍摄。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-vlog-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（每天出发前）：检查电池、存储卡和防水袋；用手机显示日期拍 3 秒时间参照；确认当天主地点；本阶段交出 prep-checklist.md + 时间参照片段。">
+  <figcaption>开机准备（每天出发前）的阶段产物是 prep-checklist.md + 时间参照片段；验收标准：设备时间参照已拍；存储卡余量足够；当天主地点可拍摄。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-vlog-decision-branch-05">
   <img src="/images/diagrams/zh/wf-vlog-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：相机与手机日期设置不同，优先动作是每天拍 3 秒屏幕日期作参照，剪辑时以参照为准。">
@@ -120,8 +120,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的段号 / 日期 / 地点 / 备份位置。
 - 验收：12 条主素材齐全；每段有动作与环境；无可识别陌生人正脸。
 <figure class="article-diagram" data-media-id="wf-vlog-shoot-stage-06">
-  <img src="/images/diagrams/zh/wf-vlog-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（3 天旅行中）：每天拍 2 段，每段至少 2 条主素材；遇到路人正脸避开或改拍背影与手部动作。；本阶段交出 shoot-log.md + vlog180_S01_t01.mp4 … vlog180_S06_t02.mp4。。">
-  <figcaption>看拍摄（3 天旅行中）的动作，比产物 shoot-log.md + vlog180_S01_t01.mp4 … vlog180_S06_t02.mp4。，据此通过验收：12 条主素材齐全；每段有动作与环境；无可识别陌生人正脸。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-vlog-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（3 天旅行中）：每天拍 2 段，每段至少 2 条主素材；遇到路人正脸避开或改拍背影与手部动作；本阶段交出 shoot-log.md + vlog180_S01_t01.mp4 … vlog180_S06_t02.mp4。">
+  <figcaption>拍摄（3 天旅行中）的阶段产物是 shoot-log.md + vlog180_S01_t01.mp4 … vlog180_S06_t02.mp4；验收标准：12 条主素材齐全；每段有动作与环境；无可识别陌生人正脸。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 5 · 后期（回家后）
@@ -144,7 +144,7 @@ stages: ["initiation"]
 - 修复动作：把 3 秒日期参照片段放进序列开头对齐，按参照修正场记，并在 `review.md` 记录修正。
 
 <figure class="article-diagram" data-media-id="wf-vlog-failure-phenomenon-08">
-  <img src="/images/diagrams/zh/wf-vlog-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：同一段 S04 的相机文件比手机文件早 47 分钟，场记日期无法对应。；修复动作：把 3 秒日期参照片段放进序列开头对齐，按参照修正场记，并在 `review.md` 记录修正。。">
+  <img src="/images/diagrams/zh/wf-vlog-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：同一段 S04 的相机文件比手机文件早 47 分钟，场记日期无法对应；修复动作：把 3 秒日期参照片段放进序列开头对齐，按参照修正场记，并在 `review.md` 记录修正。">
   <figcaption>看失败现象，比原因与修复动作，据此在下一轮提前检查同一项。图为 TVCN 制作示意。</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ stages: ["initiation"]
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
 - 验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。
 <figure class="article-diagram" data-media-id="wf-vlog-deliver-stage-09">
-  <img src="/images/diagrams/zh/wf-vlog-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（回家后）：导出唯一母版 `vlog180_master`，派生发布版、封面和字幕版，完成交付清单与复盘。；本阶段交出 delivery-manifest.md + review.md。。">
-  <figcaption>看交付复盘（回家后）的动作，比产物 delivery-manifest.md + review.md。，据此通过验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-vlog-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（回家后）：导出唯一母版 `vlog180_master`，派生发布版、封面和字幕版，完成交付清单与复盘；本阶段交出 delivery-manifest.md + review.md。">
+  <figcaption>交付复盘（回家后）的阶段产物是 delivery-manifest.md + review.md；验收标准：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-vlog-version-chain-10">
   <img src="/images/diagrams/zh/wf-vlog-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：vlog180_v1-cut 到 v2-sub 再到唯一母版 master。">

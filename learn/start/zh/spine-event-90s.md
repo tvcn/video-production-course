@@ -83,8 +83,8 @@ stages: ["initiation"]
 - 模板字段：`client-brief` 的活动 / 流程 / 禁区 / 用途四栏。
 - 验收：场地许可与肖像授权范围明确；每段有明确拍摄对象；禁区写进现场图。
 <figure class="article-diagram" data-media-id="wf-event-brief-stage-02">
-  <img src="/images/diagrams/zh/wf-event-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（活动前 1 天）：确认活动流程、主舞台时间表、拍摄禁区和 6 段结构，列出 12 条主素材。；本阶段交出 brief.md：90 秒、6 段、双机分工、禁区。。">
-  <figcaption>看任务边界（活动前 1 天）的动作，比产物 brief.md：90 秒、6 段、双机分工、禁区。，据此通过验收：场地许可与肖像授权范围明确；每段有明确拍摄对象；禁区写进现场图。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-event-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（活动前 1 天）：确认活动流程、主舞台时间表、拍摄禁区和 6 段结构，列出 12 条主素材；本阶段交出 brief.md：90 秒、6 段、双机分工、禁区。">
+  <figcaption>任务边界（活动前 1 天）的阶段产物是 brief.md：90 秒、6 段、双机分工、禁区；验收标准：场地许可与肖像授权范围明确；每段有明确拍摄对象；禁区写进现场图。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 2 · 结构设计（活动前 1 天）
@@ -94,8 +94,8 @@ stages: ["initiation"]
 - 模板字段：`shot-list` 的段号 / 机位 / 对象 / 秒数四栏。
 - 验收：6 段合计 90 秒；每段至少 2 条主素材；双机不抢同一机位。
 <figure class="article-diagram" data-media-id="wf-event-structure-stage-03">
-  <img src="/images/diagrams/zh/wf-event-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（活动前 1 天）：把 6 段分配到 S01–S06，按 5-15-20-20-20-10 分配秒数，安排 A/B 机分工。；本阶段交出 shot-sheet.csv（6 行）+ structure.md。。">
-  <figcaption>看结构设计（活动前 1 天）的动作，比产物 shot-sheet.csv（6 行）+ structure.md。，据此通过验收：6 段合计 90 秒；每段至少 2 条主素材；双机不抢同一机位。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-event-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（活动前 1 天）：把 6 段分配到 S01–S06，按 5-15-20-20-20-10 分配秒数，安排 A/B 机分工；本阶段交出 shot-sheet.csv（6 行）+ structure.md。">
+  <figcaption>结构设计（活动前 1 天）的阶段产物是 shot-sheet.csv（6 行）+ structure.md；验收标准：6 段合计 90 秒；每段至少 2 条主素材；双机不抢同一机位。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 3 · 开机准备（活动当天开场前）
@@ -105,8 +105,8 @@ stages: ["initiation"]
 - 模板字段：`music` 的曲目 / 授权范围 / 平台 / 证据栏。
 - 验收：双机存储卡剩余容量足够；拍手同步完成；现场声能录到清晰致辞。
 <figure class="article-diagram" data-media-id="wf-event-prepare-stage-04">
-  <img src="/images/diagrams/zh/wf-event-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（活动当天开场前）：提前 30 分钟到场，确认电源、存储卡、双机同步和主舞台声源；拍手同步。；本阶段交出 prep-checklist.md + 场地许可与音乐授权证据。。">
-  <figcaption>看开机准备（活动当天开场前）的动作，比产物 prep-checklist.md + 场地许可与音乐授权证据。，据此通过验收：双机存储卡剩余容量足够；拍手同步完成；现场声能录到清晰致辞。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-event-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（活动当天开场前）：提前 30 分钟到场，确认电源、存储卡、双机同步和主舞台声源；拍手同步；本阶段交出 prep-checklist.md + 场地许可与音乐授权证据。">
+  <figcaption>开机准备（活动当天开场前）的阶段产物是 prep-checklist.md + 场地许可与音乐授权证据；验收标准：双机存储卡剩余容量足够；拍手同步完成；现场声能录到清晰致辞。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-event-decision-branch-05">
   <img src="/images/diagrams/zh/wf-event-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：主舞台致辞现场声没录上，优先动作是用备用机位或领夹备份声，不用配乐假装原声。">
@@ -120,8 +120,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的段号 / 机位 / 条次 / 备份位置。
 - 验收：6 段各有 2 条可用主素材；高潮与收尾有反应镜头；场记能对上文件名。
 <figure class="article-diagram" data-media-id="wf-event-shoot-stage-06">
-  <img src="/images/diagrams/zh/wf-event-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（活动当天）：A 机保主舞台，B 机拍观众反应与细节；按 S01–S06 每段至少拍 2 条主素材，场记记下时间码。；本阶段交出 shoot-log.md + evt90_S01_t01.mp4 … evt90_S06_t02.mp4。。">
-  <figcaption>看拍摄（活动当天）的动作，比产物 shoot-log.md + evt90_S01_t01.mp4 … evt90_S06_t02.mp4。，据此通过验收：6 段各有 2 条可用主素材；高潮与收尾有反应镜头；场记能对上文件名。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-event-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（活动当天）：A 机保主舞台，B 机拍观众反应与细节；按 S01–S06 每段至少拍 2 条主素材，场记记下时间码；本阶段交出 shoot-log.md + evt90_S01_t01.mp4 … evt90_S06_t02.mp4。">
+  <figcaption>拍摄（活动当天）的阶段产物是 shoot-log.md + evt90_S01_t01.mp4 … evt90_S06_t02.mp4；验收标准：6 段各有 2 条可用主素材；高潮与收尾有反应镜头；场记能对上文件名。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 5 · 后期（活动结束后）
@@ -144,7 +144,7 @@ stages: ["initiation"]
 - 修复动作：改用 B 机领夹备份声，先对齐拍手波形再剪；把「试录并回放现场声」写进 `prep-checklist.md`。
 
 <figure class="article-diagram" data-media-id="wf-event-failure-phenomenon-08">
-  <img src="/images/diagrams/zh/wf-event-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S03 主舞台致辞只有画面，调音台录音文件为空。；修复动作：改用 B 机领夹备份声，先对齐拍手波形再剪；把「试录并回放现场声」写进 `prep-checklist.md`。。">
+  <img src="/images/diagrams/zh/wf-event-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S03 主舞台致辞只有画面，调音台录音文件为空；修复动作：改用 B 机领夹备份声，先对齐拍手波形再剪；把「试录并回放现场声」写进 `prep-checklist.md`。">
   <figcaption>看失败现象，比原因与修复动作，据此在下一轮提前检查同一项。图为 TVCN 制作示意。</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ stages: ["initiation"]
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
 - 验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。
 <figure class="article-diagram" data-media-id="wf-event-deliver-stage-09">
-  <img src="/images/diagrams/zh/wf-event-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（活动结束后 1 天）：导出唯一母版 `evt90_master`，派生横屏版、封面和字幕版，完成交付清单与复盘。；本阶段交出 delivery-manifest.md + review.md。。">
-  <figcaption>看交付复盘（活动结束后 1 天）的动作，比产物 delivery-manifest.md + review.md。，据此通过验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-event-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（活动结束后 1 天）：导出唯一母版 `evt90_master`，派生横屏版、封面和字幕版，完成交付清单与复盘；本阶段交出 delivery-manifest.md + review.md。">
+  <figcaption>交付复盘（活动结束后 1 天）的阶段产物是 delivery-manifest.md + review.md；验收标准：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-event-version-chain-10">
   <img src="/images/diagrams/zh/wf-event-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：evt90_v1-cut 到 v2-sub 再到唯一母版 master。">

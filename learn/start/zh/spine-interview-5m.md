@@ -83,8 +83,8 @@ stages: ["initiation"]
 - 模板字段：`client-brief` 的受访者 / 主题 / 禁区 / 用途四栏。
 - 验收：受访者同意范围写明；每个段落有 2 个开放问题；未授权内容列为禁区。
 <figure class="article-diagram" data-media-id="wf-intv-brief-stage-02">
-  <img src="/images/diagrams/zh/wf-intv-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：确定受访者、主题和 6 段结构，写清哪些内容不拍、不公开。；本阶段交出 brief.md：受访者、主题、300 秒、6 段、同意范围。。">
-  <figcaption>看任务边界（第 1 天上午）的动作，比产物 brief.md：受访者、主题、300 秒、6 段、同意范围。，据此通过验收：受访者同意范围写明；每个段落有 2 个开放问题；未授权内容列为禁区。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-intv-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：确定受访者、主题和 6 段结构，写清哪些内容不拍、不公开；本阶段交出 brief.md：受访者、主题、300 秒、6 段、同意范围。">
+  <figcaption>任务边界（第 1 天上午）的阶段产物是 brief.md：受访者、主题、300 秒、6 段、同意范围；验收标准：受访者同意范围写明；每个段落有 2 个开放问题；未授权内容列为禁区。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 2 · 结构设计（第 1 天上午）
@@ -94,8 +94,8 @@ stages: ["initiation"]
 - 模板字段：`shot-list` 的段号 / 机位 / 景别 / 问题四栏。
 - 验收：6 段合计 300 秒；每段至少 1 个开放问题和 1 个追问；双机分工明确。
 <figure class="article-diagram" data-media-id="wf-intv-structure-stage-03">
-  <img src="/images/diagrams/zh/wf-intv-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：把 6 段分配到 S01–S06，安排 A 机全景与 B 机近景，准备 12 个追问。；本阶段交出 shot-sheet.csv（6 行）+ structure.md。。">
-  <figcaption>看结构设计（第 1 天上午）的动作，比产物 shot-sheet.csv（6 行）+ structure.md。，据此通过验收：6 段合计 300 秒；每段至少 1 个开放问题和 1 个追问；双机分工。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-intv-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：把 6 段分配到 S01–S06，安排 A 机全景与 B 机近景，准备 12 个追问；本阶段交出 shot-sheet.csv（6 行）+ structure.md。">
+  <figcaption>看结构设计（第 1 天上午）的动作，比产物 shot-sheet.csv（6 行）+ structure.md，据此通过验收：6 段合计 300 秒；每段至少 1 个开放问题和 1 个追问；双机分工。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 3 · 开机准备（第 1 天上午）
@@ -105,8 +105,8 @@ stages: ["initiation"]
 - 模板字段：`release` 的受访者 / 用途 / 期限 / 证据栏。
 - 验收：同意书签署；底噪可重放；双机画面与音频能靠拍手对齐。
 <figure class="article-diagram" data-media-id="wf-intv-prepare-stage-04">
-  <img src="/images/diagrams/zh/wf-intv-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（第 1 天上午）：布置房间、关闭空调和震动源、固定双机，先录 20 秒房间底噪和拍手同步。；本阶段交出 prep-checklist.md + 同意书与场地证据。。">
-  <figcaption>看开机准备（第 1 天上午）的动作，比产物 prep-checklist.md + 同意书与场地证据。，据此通过验收：同意书签署；底噪可重放；双机画面与音频能靠拍手对齐。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-intv-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（第 1 天上午）：布置房间、关闭空调和震动源、固定双机，先录 20 秒房间底噪和拍手同步；本阶段交出 prep-checklist.md + 同意书与场地证据。">
+  <figcaption>开机准备（第 1 天上午）的阶段产物是 prep-checklist.md + 同意书与场地证据；验收标准：同意书签署；底噪可重放；双机画面与音频能靠拍手对齐。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-intv-decision-branch-05">
   <img src="/images/diagrams/zh/wf-intv-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：受访者回答里出现未授权第三方身份，优先动作是暂停公开，改写、打码或删掉该段。">
@@ -120,8 +120,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的段号 / 机位 / 条次 / 备份位置。
 - 验收：每段双机都有可用素材；回答里出现可复述的动作与细节；场记能对上文件名。
 <figure class="article-diagram" data-media-id="wf-intv-shoot-stage-06">
-  <img src="/images/diagrams/zh/wf-intv-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（第 1 天下午）：按 6 段提问双机同时录制，A 机全景、B 机近景；每段至少留 2 条可用回答。；本阶段交出 shoot-log.md + intv300_S01_A_t01.mp4、intv300_S01_B_t01.mp4 等。。">
-  <figcaption>看拍摄（第 1 天下午）的动作，比产物 shoot-log.md + intv300_S01_A_t01.mp4、intv300_S01_B_t01.mp4 等。，据此通过验收：每段双机都有可用素材；回答里出现可复述的动作与细节；场记能对上文件名。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-intv-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（第 1 天下午）：按 6 段提问双机同时录制，A 机全景、B 机近景；每段至少留 2 条可用回答；本阶段交出 shoot-log.md + intv300_S01_A_t01.mp4、intv300_S01_B_t01.mp4 等。">
+  <figcaption>拍摄（第 1 天下午）的阶段产物是 shoot-log.md + intv300_S01_A_t01.mp4、intv300_S01_B_t01.mp4 等；验收标准：每段双机都有可用素材；回答里出现可复述的动作与细节；场记能对上文件名。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 5 · 后期（第 2 天）
@@ -144,7 +144,7 @@ stages: ["initiation"]
 - 修复动作：改问「那天你几点收到通知、你先做了什么」，重录 2 条并保留改问记录。
 
 <figure class="article-diagram" data-media-id="wf-intv-failure-phenomenon-08">
-  <img src="/images/diagrams/zh/wf-intv-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S03 两分钟回答都停在态度判断，没有一个具体时间、动作或结果。；修复动作：改问「那天你几点收到通知、你先做了什么」，重录 2 条并保留改问记录。。">
+  <img src="/images/diagrams/zh/wf-intv-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S03 两分钟回答都停在态度判断，没有一个具体时间、动作或结果；修复动作：改问「那天你几点收到通知、你先做了什么」，重录 2 条并保留改问记录。">
   <figcaption>看失败现象，比原因与修复动作，据此在下一轮提前检查同一项。图为 TVCN 制作示意。</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ stages: ["initiation"]
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
 - 验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。
 <figure class="article-diagram" data-media-id="wf-intv-deliver-stage-09">
-  <img src="/images/diagrams/zh/wf-intv-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 2 天）：导出唯一母版 `intv300_master`，派生横屏版、字幕版和封面，填写交付清单。；本阶段交出 delivery-manifest.md + review.md。。">
-  <figcaption>看交付复盘（第 2 天）的动作，比产物 delivery-manifest.md + review.md。，据此通过验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-intv-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 2 天）：导出唯一母版 `intv300_master`，派生横屏版、字幕版和封面，填写交付清单；本阶段交出 delivery-manifest.md + review.md。">
+  <figcaption>交付复盘（第 2 天）的阶段产物是 delivery-manifest.md + review.md；验收标准：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-intv-version-chain-10">
   <img src="/images/diagrams/zh/wf-intv-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：intv300_v1-cut 到 v2-sub 再到唯一母版 master。">

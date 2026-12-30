@@ -83,8 +83,8 @@ stages: ["initiation"]
 - 模板字段：`client-brief` 的商品 / 卖点 / 受众 / 限制四栏。
 - 验收：回放授权与商品素材可用；卖点能由 1 个演示证明；绝对化话术列入禁用。
 <figure class="article-diagram" data-media-id="wf-sales-brief-stage-02">
-  <img src="/images/diagrams/zh/wf-sales-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：确定商品、1 个核心卖点「6 小时保温」和直播回放授权范围，列出禁止使用的口播。；本阶段交出 brief.md：60 秒、6 段、1 件商品、1 个卖点、授权范围。。">
-  <figcaption>看任务边界（第 1 天上午）的动作，比产物 brief.md：60 秒、6 段、1 件商品、1 个卖点、授权范围。，据此通过验收：回放授权与商品素材可用；卖点能由 1 个演示证明；绝对化话术列入禁用。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-sales-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：确定商品、1 个核心卖点「6 小时保温」和直播回放授权范围，列出禁止使用的口播；本阶段交出 brief.md：60 秒、6 段、1 件商品、1 个卖点、授权范围。">
+  <figcaption>任务边界（第 1 天上午）的阶段产物是 brief.md：60 秒、6 段、1 件商品、1 个卖点、授权范围；验收标准：回放授权与商品素材可用；卖点能由 1 个演示证明；绝对化话术列入禁用。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 2 · 结构设计（第 1 天上午）
@@ -94,8 +94,8 @@ stages: ["initiation"]
 - 模板字段：`shot-list` 的段号 / 原时间码 / 卖点 / 秒数四栏。
 - 验收：6 段合计 60 秒；演示与证据各 15 秒；价格条件占 10 秒。
 <figure class="article-diagram" data-media-id="wf-sales-structure-stage-03">
-  <img src="/images/diagrams/zh/wf-sales-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：把 6 段分配到 S01–S06，按 5-10-15-15-10-5 分配秒数，给每段标 2 个原直播时间码。；本阶段交出 shot-sheet.csv（6 行）+ structure.md。。">
-  <figcaption>看结构设计（第 1 天上午）的动作，比产物 shot-sheet.csv（6 行）+ structure.md。，据此通过验收：6 段合计 60 秒；演示与证据各 15 秒；价格条件占 10 秒。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-sales-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：把 6 段分配到 S01–S06，按 5-10-15-15-10-5 分配秒数，给每段标 2 个原直播时间码；本阶段交出 shot-sheet.csv（6 行）+ structure.md。">
+  <figcaption>结构设计（第 1 天上午）的阶段产物是 shot-sheet.csv（6 行）+ structure.md；验收标准：6 段合计 60 秒；演示与证据各 15 秒；价格条件占 10 秒。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 3 · 开机准备（切片前）
@@ -105,8 +105,8 @@ stages: ["initiation"]
 - 模板字段：`music` 的曲目 / 授权范围 / 平台 / 证据栏。
 - 验收：回放原件可读；价格页有当天日期；配乐有授权；画幅竖版。
 <figure class="article-diagram" data-media-id="wf-sales-prepare-stage-04">
-  <img src="/images/diagrams/zh/wf-sales-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（切片前）：导出直播回放原文件，核对授权、音乐和商品页面截图日期，锁定竖版画幅。；本阶段交出 prep-checklist.md + 回放授权与当天价格页截图。。">
-  <figcaption>看开机准备（切片前）的动作，比产物 prep-checklist.md + 回放授权与当天价格页截图。，据此通过验收：回放原件可读；价格页有当天日期；配乐有授权；画幅竖版。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-sales-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（切片前）：导出直播回放原文件，核对授权、音乐和商品页面截图日期，锁定竖版画幅；本阶段交出 prep-checklist.md + 回放授权与当天价格页截图。">
+  <figcaption>开机准备（切片前）的阶段产物是 prep-checklist.md + 回放授权与当天价格页截图；验收标准：回放原件可读；价格页有当天日期；配乐有授权；画幅竖版。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-sales-decision-branch-05">
   <img src="/images/diagrams/zh/wf-sales-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：直播原话只说「今天价」没有写期限，优先动作是在字幕补当天页面可核对的条件或删掉价格段。">
@@ -120,8 +120,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的段号 / 原时间码 / 条次 / 备份位置。
 - 验收：12 条候选可回溯原回放；演示读数清楚；关键原声没有被剪断。
 <figure class="article-diagram" data-media-id="wf-sales-shoot-stage-06">
-  <img src="/images/diagrams/zh/wf-sales-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄/截取（第 1 天下午）：从回放为每段截取 2 条候选共 12 条，标原直播时间码；保留原声，不用生成画面补证据。；本阶段交出 shoot-log.md + sales60_S01_t01.mp4 … sales60_S06_t02.mp4。。">
-  <figcaption>看拍摄/截取（第 1 天下午）的动作，比产物 shoot-log.md + sales60_S01_t01.mp4 … sales60_S06_t02.mp4。，据此通过验收：12 条候选可回溯原回放；演示读数清楚；关键原声没有被剪断。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-sales-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄/截取（第 1 天下午）：从回放为每段截取 2 条候选共 12 条，标原直播时间码；保留原声，不用生成画面补证据；本阶段交出 shoot-log.md + sales60_S01_t01.mp4 … sales60_S06_t02.mp4。">
+  <figcaption>拍摄/截取（第 1 天下午）的阶段产物是 shoot-log.md + sales60_S01_t01.mp4 … sales60_S06_t02.mp4；验收标准：12 条候选可回溯原回放；演示读数清楚；关键原声没有被剪断。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 5 · 后期（第 1 天下午）
@@ -144,7 +144,7 @@ stages: ["initiation"]
 - 修复动作：恢复完整原句或加一行条件字幕，重截 S05 两条候选，并在 `review.md` 记录修改。
 
 <figure class="article-diagram" data-media-id="wf-sales-failure-phenomenon-08">
-  <img src="/images/diagrams/zh/wf-sales-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S05 价格句没有期限与数量条件，观众会理解成长期有效。；修复动作：恢复完整原句或加一行条件字幕，重截 S05 两条候选，并在 `review.md` 记录修改。。">
+  <img src="/images/diagrams/zh/wf-sales-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：S05 价格句没有期限与数量条件，观众会理解成长期有效；修复动作：恢复完整原句或加一行条件字幕，重截 S05 两条候选，并在 `review.md` 记录修改。">
   <figcaption>看失败现象，比原因与修复动作，据此在下一轮提前检查同一项。图为 TVCN 制作示意。</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ stages: ["initiation"]
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
 - 验收：字幕、授权、广告披露、平台规格、唯一母版、回执 7 道门全过。
 <figure class="article-diagram" data-media-id="wf-sales-deliver-stage-09">
-  <img src="/images/diagrams/zh/wf-sales-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 1 天下午）：导出唯一母版 `sales60_master`，派生竖版、封面和字幕版，填写原回放时间码对照与交付清单。；本阶段交出 delivery-manifest.md + review.md。。">
-  <figcaption>看交付复盘（第 1 天下午）的动作，比产物 delivery-manifest.md + review.md。，据此通过验收：字幕、授权、广告披露、平台规格、唯一母版、回执 7 道门全过。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-sales-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 1 天下午）：导出唯一母版 `sales60_master`，派生竖版、封面和字幕版，填写原回放时间码对照与交付清单；本阶段交出 delivery-manifest.md + review.md。">
+  <figcaption>交付复盘（第 1 天下午）的阶段产物是 delivery-manifest.md + review.md；验收标准：字幕、授权、广告披露、平台规格、唯一母版、回执 7 道门全过。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-sales-version-chain-10">
   <img src="/images/diagrams/zh/wf-sales-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：sales60_v1-cut 到 v2-sub 再到唯一母版 master。">

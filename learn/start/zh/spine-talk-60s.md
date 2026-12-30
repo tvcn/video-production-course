@@ -83,8 +83,8 @@ stages: ["initiation"]
 - 模板字段：`client-brief` 的主题 / 观众 / 3 个动作 / 禁区四栏。
 - 验收：3 个动作都能用肉眼演示；任一动作需要仪器就删掉重写。
 <figure class="article-diagram" data-media-id="wf-talk-brief-stage-02">
-  <img src="/images/diagrams/zh/wf-talk-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：把主题写成一句可验收的问题：「三步判断数据线是否异常发热」，列出 3 个可见动作。；本阶段交出 brief.md：写清 60 秒、6 镜、3 个动作、1 个反例。。">
-  <figcaption>看任务边界（第 1 天上午）的动作，比产物 brief.md：写清 60 秒、6 镜、3 个动作、1 个反例。，据此通过验收：3 个动作都能用肉眼演示；任一动作需要仪器就删掉重写。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-talk-brief-stage-02-zh.svg" width="1280" height="720" alt="任务边界（第 1 天上午）：把主题写成一句可验收的问题：「三步判断数据线是否异常发热」，列出 3 个可见动作；本阶段交出 brief.md：写清 60 秒、6 镜、3 个动作、1 个反例。">
+  <figcaption>任务边界（第 1 天上午）的阶段产物是 brief.md：写清 60 秒、6 镜、3 个动作、1 个反例；验收标准：3 个动作都能用肉眼演示；任一动作需要仪器就删掉重写。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 2 · 结构设计（第 1 天上午）
@@ -94,8 +94,8 @@ stages: ["initiation"]
 - 模板字段：`shot-list` 的镜号 / 景别 / 手势 / 秒数四栏。
 - 验收：6 镜相加 60 秒；三步合计 40 秒；反例不超过 10 秒。
 <figure class="article-diagram" data-media-id="wf-talk-structure-stage-03">
-  <img src="/images/diagrams/zh/wf-talk-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：拆成 S01–S06，按 5-12-14-14-10-5 分配秒数，把 3 个动作各放一镜。；本阶段交出 shot-sheet.csv（6 行）+ structure.md。。">
-  <figcaption>看结构设计（第 1 天上午）的动作，比产物 shot-sheet.csv（6 行）+ structure.md。，据此通过验收：6 镜相加 60 秒；三步合计 40 秒；反例不超过 10 秒。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-talk-structure-stage-03-zh.svg" width="1280" height="720" alt="结构设计（第 1 天上午）：拆成 S01–S06，按 5-12-14-14-10-5 分配秒数，把 3 个动作各放一镜；本阶段交出 shot-sheet.csv（6 行）+ structure.md。">
+  <figcaption>结构设计（第 1 天上午）的阶段产物是 shot-sheet.csv（6 行）+ structure.md；验收标准：6 镜相加 60 秒；三步合计 40 秒；反例不超过 10 秒。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 3 · 开机准备（第 1 天中午）
@@ -105,8 +105,8 @@ stages: ["initiation"]
 - 模板字段：`music` 的曲目 / 授权范围 / 平台 / 证据栏。
 - 验收：试录 10 秒回看，镜片无反光、背景无杂物、音乐有可核对授权。
 <figure class="article-diagram" data-media-id="wf-talk-prepare-stage-04">
-  <img src="/images/diagrams/zh/wf-talk-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（第 1 天中午）：锁定三脚架构图、手机竖屏画幅、提词器位置和唯一背景，确认背景音乐可用。；本阶段交出 prep-checklist.md + 授权证据。。">
-  <figcaption>看开机准备（第 1 天中午）的动作，比产物 prep-checklist.md + 授权证据。，据此通过验收：试录 10 秒回看，镜片无反光、背景无杂物、音乐有可核对授权。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-talk-prepare-stage-04-zh.svg" width="1280" height="720" alt="开机准备（第 1 天中午）：锁定三脚架构图、手机竖屏画幅、提词器位置和唯一背景，确认背景音乐可用；本阶段交出 prep-checklist.md + 授权证据。">
+  <figcaption>开机准备（第 1 天中午）的阶段产物是 prep-checklist.md + 授权证据；验收标准：试录 10 秒回看，镜片无反光、背景无杂物、音乐有可核对授权。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-talk-decision-branch-05">
   <img src="/images/diagrams/zh/wf-talk-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：某一步需要专业仪器才能判断，优先动作是删掉该步，换成肉眼可见动作或明确写「需专业检测」。">
@@ -120,8 +120,8 @@ stages: ["initiation"]
 - 模板字段：`call-sheet` 的镜号 / 条次 / 手势 / 备份位置。
 - 验收：6 镜各有保底条；每段手势清楚；场记文件名与实际文件一致。
 <figure class="article-diagram" data-media-id="wf-talk-shoot-stage-06">
-  <img src="/images/diagrams/zh/wf-talk-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（第 1 天下午）：每镜拍 2 条，共 12 条；每条先静默 2 秒再开口，报镜号与条次。；本阶段交出 shoot-log.md + talk60_S01_t01.mp4 … talk60_S06_t02.mp4。。">
-  <figcaption>看拍摄（第 1 天下午）的动作，比产物 shoot-log.md + talk60_S01_t01.mp4 … talk60_S06_t02.mp4。，据此通过验收：6 镜各有保底条；每段手势清楚；场记文件名与实际文件一致。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-talk-shoot-stage-06-zh.svg" width="1280" height="720" alt="拍摄（第 1 天下午）：每镜拍 2 条，共 12 条；每条先静默 2 秒再开口，报镜号与条次；本阶段交出 shoot-log.md + talk60_S01_t01.mp4 … talk60_S06_t02.mp4。">
+  <figcaption>拍摄（第 1 天下午）的阶段产物是 shoot-log.md + talk60_S01_t01.mp4 … talk60_S06_t02.mp4；验收标准：6 镜各有保底条；每段手势清楚；场记文件名与实际文件一致。图为 TVCN 制作示意。</figcaption>
 </figure>
 
 ### 阶段 5 · 后期（第 1 天下午）
@@ -144,7 +144,7 @@ stages: ["initiation"]
 - 修复动作：把提词器移到镜头轴外 30 度，改用纸质提示卡，重拍 S02 并记录在 `shoot-log.md`。
 
 <figure class="article-diagram" data-media-id="wf-talk-failure-phenomenon-08">
-  <img src="/images/diagrams/zh/wf-talk-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：回看 S02 时镜片出现反光，观众看不清手势与接口。；修复动作：把提词器移到镜头轴外 30 度，改用纸质提示卡，重拍 S02 并记录在 `shoot-log.md`。。">
+  <img src="/images/diagrams/zh/wf-talk-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象与修复：失败现象：回看 S02 时镜片出现反光，观众看不清手势与接口；修复动作：把提词器移到镜头轴外 30 度，改用纸质提示卡，重拍 S02 并记录在 `shoot-log.md`。">
   <figcaption>看失败现象，比原因与修复动作，据此在下一轮提前检查同一项。图为 TVCN 制作示意。</figcaption>
 </figure>
 
@@ -155,8 +155,8 @@ stages: ["initiation"]
 - 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
 - 验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。
 <figure class="article-diagram" data-media-id="wf-talk-deliver-stage-09">
-  <img src="/images/diagrams/zh/wf-talk-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 1 天下午）：导出唯一母版 `talk60_master`，派生竖屏版、封面与字幕版，填写交付清单。；本阶段交出 delivery-manifest.md + review.md。。">
-  <figcaption>看交付复盘（第 1 天下午）的动作，比产物 delivery-manifest.md + review.md。，据此通过验收：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。。图为 TVCN 制作示意。</figcaption>
+  <img src="/images/diagrams/zh/wf-talk-deliver-stage-09-zh.svg" width="1280" height="720" alt="交付复盘（第 1 天下午）：导出唯一母版 `talk60_master`，派生竖屏版、封面与字幕版，填写交付清单；本阶段交出 delivery-manifest.md + review.md。">
+  <figcaption>交付复盘（第 1 天下午）的阶段产物是 delivery-manifest.md + review.md；验收标准：字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。图为 TVCN 制作示意。</figcaption>
 </figure>
 <figure class="article-diagram" data-media-id="wf-talk-version-chain-10">
   <img src="/images/diagrams/zh/wf-talk-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：talk60_v1-cut 到 v2-sub 再到唯一母版 master。">
