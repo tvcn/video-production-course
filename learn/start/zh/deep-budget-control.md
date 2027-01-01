@@ -95,14 +95,14 @@ stages: ["initiation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-main-recording-session-takes-place-with-camera-and-co" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-400.webp 640w, /assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp" alt="预算控制：报价、预留与超支 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：预算控制：报价、预留与超支。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-400.webp 640w, /assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp" alt="预算控制：报价、预留与超支 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：预算控制：报价、预留与超支。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S38] [国家税务总局：税收政策文件](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S38] [国家税务总局：税收政策文件](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。
+- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。
 
 <!-- SOURCES_END -->

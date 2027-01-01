@@ -120,7 +120,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S18] [Dangerous Documentaries (CMSI)](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf). Reference checked 2026-12-16. Used for dangerous Documentaries (CMSI): informed consent, risk and ethical decisions in documentary production. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Used for international Documentary Association: documentary ethics, production and industry resources. This does not replace on-site testing; current official specifications and terms prevail.
+- [S18] [Dangerous Documentaries (CMSI)](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf). Reference checked 2026-12-16. Used for dangerous Documentaries (CMSI): informed consent, risk and ethical decisions in documentary production. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Used for international Documentary Association: documentary ethics, production and industry resources.
 
 <!-- SOURCES_END -->

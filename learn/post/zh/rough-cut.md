@@ -137,8 +137,8 @@ stages: ["editing"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和波纹编辑等操作术语；不用于证明本文删镜头规则或示例时长。
-- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的菜单和联动行为需单独复核。
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。用于核对剪辑页、代理与时间线功能术语；不把软件功能说明当作观众判断证据。 参考与延伸阅读
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。核对时间线、序列、修剪和波纹编辑等操作术语。
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。核对项目时间线与剪辑操作入口。
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。核对剪辑页、代理与时间线功能术语。 参考与延伸阅读
 
 <!-- SOURCES_END -->

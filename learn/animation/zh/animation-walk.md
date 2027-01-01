@@ -200,20 +200,20 @@ stages: ["storyboard", "generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-of-lumbosacral-plaxus" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp" alt="走路循环：脚落地那一下 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：走路循环：脚落地那一下。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-800.webp" alt="走路循环：脚落地那一下 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：走路循环：脚落地那一下。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-21" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-21-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-21-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-21-800.webp" alt="走路循环：脚落地那一下 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：走路循环：脚落地那一下。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-21-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-21-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-21-800.webp" alt="走路循环：脚落地那一下 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：走路循环：脚落地那一下。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对二维时间线、关键帧、绘制和图层术语；不规定走路必须使用多少张画，也不证明本文循环的表演结果。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于交叉核对关键帧、插值、绑定和图像序列概念；不把软件操作当作步态审美或人体测量标准。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对图层时序、图像序列和下游输出检查；不支撑本文的延迟帧数或脚底坐标，也不替代目标播放器测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对二维时间线、关键帧、绘制和图层术语。
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对关键帧、插值、绑定和图像序列概念。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对图层时序、图像序列和下游输出检查。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->

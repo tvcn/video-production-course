@@ -149,7 +149,7 @@ Download the [five-column continuity record (Markdown)](../../../assets/template
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S150] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S150] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers screenplay evaluation and industry access.
 
 <!-- SOURCES_END -->

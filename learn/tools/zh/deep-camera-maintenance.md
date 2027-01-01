@@ -96,19 +96,19 @@ stages: ["generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-400.webp 640w, /assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp" alt="器材维护：开机前、收工后与存放 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：Tim Walker · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-400.webp 640w, /assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-800.webp" alt="器材维护：开机前、收工后与存放 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：Tim Walker · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-cinema-camera" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-cinema-camera-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-cinema-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-cinema-camera-800.webp" alt="器材维护：开机前、收工后与存放 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：MMuzammils · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-cinema-camera-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-cinema-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-cinema-camera-800.webp" alt="器材维护：开机前、收工后与存放 相关场景与器材的图库示意照片" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：MMuzammils · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S33] [Canon 支持：Canon 支持](https://www.usa.canon.com/support) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
+- [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。
+- [S33] [Canon 支持：Canon 支持](https://www.usa.canon.com/support) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
 
 <!-- SOURCES_END -->

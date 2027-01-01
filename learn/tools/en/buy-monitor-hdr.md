@@ -166,9 +166,9 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Reference checked 2026-12-16. Covers monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
-- [S137] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/products/). Reference checked 2026-12-16. Covers film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Reference checked 2026-12-16. Covers monitor-recorders and timecode guides. · [Archived snapshot](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers on-set monitor setup and power.
+- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/products/). Reference checked 2026-12-16. Covers film stock, exposure and scanning resources.
 
 <!-- SOURCES_END -->

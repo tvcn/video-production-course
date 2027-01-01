@@ -107,7 +107,7 @@ stages: ["story"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

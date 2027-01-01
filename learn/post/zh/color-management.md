@@ -116,20 +116,20 @@ stages: ["editing"]
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-lrt-broadcast-museum" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-400.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-800.webp" alt="色彩管理：把 LUT 放在正确的位置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：色彩管理：把 LUT 放在正确的位置。 <span class="media-credit">摄影：Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-400.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-800.webp" alt="色彩管理：把 LUT 放在正确的位置 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：色彩管理：把 LUT 放在正确的位置。 <span class="media-credit">摄影：Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-video-editor-011" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-011-400.webp 640w, /assets/media/derived/photo-post-video-editor-011-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-011-800.webp" alt="色彩管理：把 LUT 放在正确的位置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：色彩管理：把 LUT 放在正确的位置。 <span class="media-credit">摄影：Amuzujoe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-011-400.webp 640w, /assets/media/derived/photo-post-video-editor-011-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-011-800.webp" alt="色彩管理：把 LUT 放在正确的位置 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：色彩管理：把 LUT 放在正确的位置。 <span class="media-credit">摄影：Amuzujoe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对「先分清四种空间」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「LUT 放在哪：三个节点，不要乱穿」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「交接：把 LUT、节点和参考帧一起交」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对「先分清四种空间」一节的术语/方法/规则（ACES 色彩规范）。
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。核对「LUT 放在哪：三个节点，不要乱穿」一节的术语/方法/规则（BT.709 高清电视参数）。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。核对「交接：把 LUT、节点和参考帧一起交」一节的术语/方法/规则（Resolve 官方产品/文档入口）。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->

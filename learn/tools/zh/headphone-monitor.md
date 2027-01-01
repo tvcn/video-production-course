@@ -111,15 +111,15 @@ stages: ["sound", "generation"]
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-400.webp 640w, /assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp" alt="监听耳机：闭耳与漏音 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：监听耳机：闭耳与漏音。 <span class="media-credit">摄影：Roland Tanglao · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-400.webp 640w, /assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-800.webp" alt="监听耳机：闭耳与漏音 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：监听耳机：闭耳与漏音。 <span class="media-credit">摄影：Roland Tanglao · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/support)。参考资料核对日期：2026-12-16。用于核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。参考资料核对日期：2026-12-16。用于核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/support)。参考资料核对日期：2026-12-16。核对耳机与话筒技术资料。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。参考资料核对日期：2026-12-16。核对电气连接、接地与触电防护。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->

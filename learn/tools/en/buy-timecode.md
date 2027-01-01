@@ -97,7 +97,7 @@ Quantified recheck: record 8-hour drift under 1 frame, three-camera sync and at 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terms, method and boundaries against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check terms, method and boundaries against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Checks terms, method and boundaries against SMPTE standards portal, not specific camera specs. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Checks terms, method and boundaries against HLS protocol spec, not live-operations advice. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 
 <!-- SOURCES_END -->

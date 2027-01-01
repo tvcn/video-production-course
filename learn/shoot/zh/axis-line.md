@@ -155,20 +155,20 @@ stages: ["generation"]
 - 最终以连续播放的画面为准；现场俯视图用于预防，不替代成片验收。
 
 <figure class="article-photo" data-media-id="photo-shoot-jan-parti" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-400.webp 640w, /assets/media/derived/photo-shoot-jan-parti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-400.webp 640w, /assets/media/derived/photo-shoot-jan-parti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-filming-at-round-table-club-building-again-new-orlea" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。仅作为摄影机与镜头系统术语背景；本页的轴线、桥接与剪辑判断来自通用制作方法整理，ARRI 页面不直接证明这些规则。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；不把官方规格当作轴线规则或现场效果的实测。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断本页示例的现场表现。 本页没有声称客户项目、观众测试或跨轴效果实测；示例为演算条件，最终需在实际镜头与剪辑中复核。
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。核对机型名称与产品背景。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。核对机型名称与产品背景。 本页没有声称客户项目、观众测试或跨轴效果实测；示例为演算条件，最终需在实际镜头与剪辑中复核。
 
 <!-- SOURCES_END -->

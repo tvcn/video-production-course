@@ -150,8 +150,8 @@ Download the [Phone Resources and Delivery Record](../../assets/templates/method
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting.
+- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
 
 <!-- SOURCES_END -->

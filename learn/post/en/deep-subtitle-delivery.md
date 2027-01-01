@@ -166,7 +166,7 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 ## References and further reading
 
 - [S-EXT1] [Ofcom: Guidelines on providing TV and on-demand access services](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — checked 2026-12-27. Supports the subtitle accuracy, readability and audio-description quality requirements statements in "Subtitle delivery: SDH, multilingual, audio description"; follow the current official page for exact terms and values.
-- [S68] [W3C: WebVTT specification](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.
-- [S06] [W3C: Captions and subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification. Sources and further reading
+- [S68] [W3C: WebVTT specification](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Checks WebVTT timecodes, cue structure and track text.
+- [S06] [W3C: Captions and subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Checks caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification. Sources and further reading
 
 <!-- SOURCES_END -->

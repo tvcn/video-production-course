@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../shoot-lens-dirty-fix/">镜头脏点现场排查：3 个位置 2 分钟确认</a> · <a href="../shoot-two-person-interview-2cam/">双人访谈 2 机位：2 人同框不跳轴的摆位图</a>
 <figure class="article-photo" data-media-id="photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-400.webp 640w, /assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp" alt="夜市实拍：没有补光时高感光度怎么设不糊 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：夜市实拍：没有补光时高感光度怎么设不糊。 <span class="media-credit">摄影：Nandancine · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-400.webp 640w, /assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp" alt="夜市实拍：没有补光时高感光度怎么设不糊 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：夜市实拍：没有补光时高感光度怎么设不糊。 <span class="media-credit">摄影：Nandancine · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

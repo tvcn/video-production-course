@@ -113,14 +113,14 @@ stages: ["generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp" alt="片子太长 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：片子太长。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-800.webp" alt="片子太长 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：片子太长。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Sundance Institute：剧情片项目](https://www.sundance.org/programs/feature-film)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [No Film School：电影人如何自我推广](https://nofilmschool.com/how-to-market-yourself)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Sundance Institute：剧情片项目](https://www.sundance.org/programs/feature-film)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S104] [No Film School：电影人如何自我推广](https://nofilmschool.com/how-to-market-yourself)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
 
 <!-- SOURCES_END -->

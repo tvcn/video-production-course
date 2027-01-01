@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../shoot-two-person-interview-2cam/">双人访谈 2 机位：2 人同框不跳轴的摆位图</a> · <a href="../shoot-practical-window-mix/">窗光加实用灯：1 个午后面临的色温与光比</a>
 <figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-800.webp" alt="镜头脏点现场排查：3 个位置 2 分钟确认 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：镜头脏点现场排查：3 个位置 2 分钟确认。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-800.webp" alt="镜头脏点现场排查：3 个位置 2 分钟确认 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：镜头脏点现场排查：3 个位置 2 分钟确认。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

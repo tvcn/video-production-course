@@ -82,8 +82,8 @@ stages: ["story"]
 ## 同站延伸
 <a href="../story-adaptation-true-event/">真实事件改编：从 3000 字报道到 1 场戏的取舍</a> · <a href="../story-rehearsal-blocking-90/">90 分钟排练安排：读、走、定 3 段怎么分</a>
 <figure class="article-photo" data-media-id="photo-story-thomasfentonatfanfestbts" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-thomasfentonatfanfestbts-400.webp 640w, /assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp" alt="给演员调戏用动词：3 种指令比“再自然点”有效 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1074" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：给演员调戏用动词：3 种指令比“再自然点”有效。 <span class="media-credit">摄影：Filmwatcher · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-thomasfentonatfanfestbts-400.webp 640w, /assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp" alt="给演员调戏用动词：3 种指令比“再自然点”有效 相关场景与器材的图库示意照片" width="1280" height="1074" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：给演员调戏用动词：3 种指令比“再自然点”有效。 <span class="media-credit">摄影：Filmwatcher · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

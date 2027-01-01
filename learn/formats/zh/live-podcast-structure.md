@@ -95,20 +95,20 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 <p>这类片子通常 1 个录制日 + 1–2 个后期日：先录「一个问题」和「一个反例」，这两段决定能不能截断；粗剪按单元排，不按时间排。验收只看三件事：每个 3–5 分钟单元是否完整、反例是否真被讲清、结论后是否留下一集钩子。不要用「内容很干货」当验收。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-theatre-stage-albert-hall-looking-stage-left-showing" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-400.webp 640w, /assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp" alt="直播播客结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：直播播客结构：六个拍点。 <span class="media-credit">摄影：Johnscotaus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-400.webp 640w, /assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp" alt="直播播客结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：直播播客结构：六个拍点。 <span class="media-credit">摄影：Johnscotaus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-a-mini-professional-video-camera-at-che-kung-tem" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-400.webp 640w, /assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp" alt="直播播客结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：直播播客结构：六个拍点。 <span class="media-credit">摄影：Peachyeung316 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-400.webp 640w, /assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp" alt="直播播客结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：直播播客结构：六个拍点。 <span class="media-credit">摄影：Peachyeung316 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「镜头怎么落：六个任务」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则）。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（TikTok 社区准则）。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。核对「镜头怎么落：六个任务」一节的术语/方法/规则（YouTube 上传编码建议）。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

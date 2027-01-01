@@ -116,20 +116,20 @@ stages: ["editing", "finish"]
 | 检查 6 | 三种监视器各看一遍 QC。 | 通过/不通过，记日期 |
 
 <figure class="article-photo" data-media-id="photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-400.webp 640w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp" alt="HDR 全流程：从监看到交付，不要只在最后加亮 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：HDR 全流程：从监看到交付，不要只在最后加亮。 <span class="media-credit">摄影：Marco Raaphorst from The Hague, The Netherlands · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-400.webp 640w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp" alt="HDR 全流程：从监看到交付，不要只在最后加亮 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：HDR 全流程：从监看到交付，不要只在最后加亮。 <span class="media-credit">摄影：Marco Raaphorst from The Hague, The Netherlands · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-uni-color-14352551000" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uni-color-14352551000-400.webp 640w, /assets/media/derived/photo-post-uni-color-14352551000-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uni-color-14352551000-800.webp" alt="HDR 全流程：从监看到交付，不要只在最后加亮 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="959" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：HDR 全流程：从监看到交付，不要只在最后加亮。 <span class="media-credit">摄影：Tamaki Sono · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uni-color-14352551000-400.webp 640w, /assets/media/derived/photo-post-uni-color-14352551000-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uni-color-14352551000-800.webp" alt="HDR 全流程：从监看到交付，不要只在最后加亮 相关场景与器材的图库示意照片" width="1280" height="959" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：HDR 全流程：从监看到交付，不要只在最后加亮。 <span class="media-credit">摄影：Tamaki Sono · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对「调色：先做 HDR，再做 SDR trim」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「交付：平台、母版、字幕与 QC」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对「调色：先做 HDR，再做 SDR trim」一节的术语/方法/规则（ACES 色彩规范）。
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BT.709 高清电视参数）。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。核对「交付：平台、母版、字幕与 QC」一节的术语/方法/规则（Resolve 官方产品/文档入口）。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->

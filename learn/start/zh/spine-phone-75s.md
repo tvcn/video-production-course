@@ -215,15 +215,15 @@ stages: ["initiation"]
 - 判据来自站内的 [一句话故事](https://learn.tvcn.org/article/logline/)、[3-2-1 备份](https://learn.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://learn.tvcn.org/article/subtitle-cps/) 等既有方法页；本页不新增未经核实的平台规则。
 
 <figure class="article-photo" data-media-id="photo-main-beyond-film-school-at-the-2025-new-jersey-film-e" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-400.webp 640w, /assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-800.webp" alt="贯通主干：7 天用手机做一条 75 秒短片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：贯通主干：7 天用手机做一条 75 秒短片。 <span class="media-credit">摄影：Tzim78 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-400.webp 640w, /assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-beyond-film-school-at-the-2025-new-jersey-film-e-800.webp" alt="贯通主干：7 天用手机做一条 75 秒短片 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：贯通主干：7 天用手机做一条 75 秒短片。 <span class="media-credit">摄影：Tzim78 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## 参考与延伸阅读
+## 来源与核对说明
 
-- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。核对分镜、场记与制片流程术语。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 <!-- SOURCES_END -->

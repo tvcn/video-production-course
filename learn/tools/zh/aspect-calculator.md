@@ -155,20 +155,20 @@ stages: ["initiation", "generation", "finish"]
 - 最终以目标交付文件、目标画幅播放和接收方预览验收；最大像素够用只是其中一个条件。
 
 <figure class="article-photo" data-media-id="photo-tools-five-d-mount-cinema-camera-lenses-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp" alt="画幅比计算器：最大裁切不等于安全构图 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：JosephCoston · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-02-800.webp" alt="画幅比计算器：最大裁切不等于安全构图 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：JosephCoston · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-400.webp 640w, /assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-800.webp" alt="画幅比计算器：最大裁切不等于安全构图 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：TurnOnTheNight · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-400.webp 640w, /assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611-800.webp" alt="画幅比计算器：最大裁切不等于安全构图 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：画幅比计算器：最大裁切不等于安全构图。 <span class="media-credit">摄影：TurnOnTheNight · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。用于核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。核对机身说明书与录制规格。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
 
 <!-- SOURCES_END -->

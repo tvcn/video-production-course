@@ -82,8 +82,8 @@ stages: []
 ## 同站延伸
 <a href="../post-export-bitrate-ladder/">导出码率阶梯：同 1 条片 3 个版本怎么不糊</a> · <a href="../post-multicam-sync-sample/">多机位同步：用 1 段拍手声对齐 4 台素材的 3 步</a>
 <figure class="article-photo" data-media-id="photo-post-editing-department-of-faculty-of-dramatic-arts-i" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-400.webp 640w, /assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp" alt="粗剪反馈整理：把 50 条意见合并成 10 个决策 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：粗剪反馈整理：把 50 条意见合并成 10 个决策。 <span class="media-credit">摄影：Faculty of Dramatic Arts in Belgrade · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-400.webp 640w, /assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp" alt="粗剪反馈整理：把 50 条意见合并成 10 个决策 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：粗剪反馈整理：把 50 条意见合并成 10 个决策。 <span class="media-credit">摄影：Faculty of Dramatic Arts in Belgrade · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

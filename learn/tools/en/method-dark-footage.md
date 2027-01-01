@@ -111,7 +111,7 @@ Check the figures: drop ISO to native, shoot 30 seconds across 3 stops to compar
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S104] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
 
 <!-- SOURCES_END -->

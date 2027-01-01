@@ -149,20 +149,20 @@ stages: ["editing"]
 - 示例为虚构时间线演算，未进行观众理解率、设备或软件实测；最终按参考画面、声音和目标交付版本验收。
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-3-400.webp 640w, /assets/media/derived/photo-post-splice-vision-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-3-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-3-400.webp 640w, /assets/media/derived/photo-post-splice-vision-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-3-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。用于核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。参考资料核对日期：2026-12-16。用于核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对后期协作与剪辑工作流文章。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。核对剪辑与音乐授权实践文章。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。参考资料核对日期：2026-12-16。核对 ProRes 编码家族与工作流。 · [存档快照](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
 <!-- SOURCES_END -->

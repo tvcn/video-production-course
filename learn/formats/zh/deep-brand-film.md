@@ -100,19 +100,19 @@ stages: ["initiation", "story", "script", "keyframes", "generation", "editing", 
 <a href="../../assets/templates/deep-brand-film-record.zh.md" download>下载品牌片记录模板（Markdown）</a> 模板包含本页专属字段：前 5 秒动作、1 句可反对的主张与 1 个反例、1 人 1 动作的证据、结尾 1 个可见动作、90 秒结构勾选。每份只记录可观察事实，不用「有匠心」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-formats-wikinews-broadcast-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="966" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Wikimedia Commons contributor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片" width="1280" height="966" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Wikimedia Commons contributor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
 
 <!-- SOURCES_END -->

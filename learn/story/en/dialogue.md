@@ -218,6 +218,6 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 ## References and further reading
 
 - [S-EXT1] [BBC Writersroom: script and dialogue writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the how dialogue carries objectives and subtext statements in "Dialogue: Let Them Fight with Words, Not Explain"; follow the current official page for exact terms and values.
-- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results.
+- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal.
 
 <!-- SOURCES_END -->

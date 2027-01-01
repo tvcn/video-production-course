@@ -103,15 +103,15 @@ stages: ["initiation", "generation"]
 <ul><li>前期超：器材、场地、人员天数增加。先砍范围，不要砍保险和安全。</li><li>拍摄超：每天少拍一个镜头，连续三天就会拖垮后期。把剩余镜头按“没有它能不能交”重排。</li><li>后期超：修改轮次没有上限，或素材量超出预算。把修改写进合同，按轮次计价。</li><li>支出分了已发生和待发生，非必要已砍。</li><li>找出范围变化：场景、天数或修改轮次。</li><li>增项已和客户谈，没有自己吞。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-01-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-01-800.webp" alt="预算超了 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：预算超了。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-01-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-01-800.webp" alt="预算超了 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：预算超了。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。核对青年影像项目与制作学习路径。
 
 <!-- SOURCES_END -->

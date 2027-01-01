@@ -169,7 +169,7 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.
-- [S14] [YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-28. Used as a reminder to check current publication rules; not a thumbnail design specification or evidence for dimensions, traffic or creative performance. Follow these six stages to take "Does the Cover Still Read at 200 Pixels?" from idea to a deliverable file. At each stage for Does the Cover Still Read at 200 Pixels?, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery. | Stage | Required reading | Artifact | |---|---|---|
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Checks accuracy, harm and editorial judgement principles.
+- [S14] [YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-28. Used as a reminder to check current publication rules. Follow these six stages to take "Does the Cover Still Read at 200 Pixels?" from idea to a deliverable file. At each stage for Does the Cover Still Read at 200 Pixels?, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery. | Stage | Required reading | Artifact | |---|---|---|
 
 <!-- SOURCES_END -->

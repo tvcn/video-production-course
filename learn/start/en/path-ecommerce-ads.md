@@ -128,7 +128,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S90] [Google Ads Help](https://support.google.com/google-ads/). Reference checked 2026-12-16. Used for google Ads Help: baseline guidance on ad formats, creative and testing. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
-- [S93] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods. This does not replace on-site testing; current official specifications and terms prevail.
+- [S90] [Google Ads Help](https://support.google.com/google-ads/). Reference checked 2026-12-16. Used for google Ads Help: baseline guidance on ad formats, creative and testing. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S93] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods.
 
 <!-- SOURCES_END -->

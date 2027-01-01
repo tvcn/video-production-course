@@ -162,7 +162,7 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export; not used to confirm version-specific channel behavior, encoder results, loudness compliance or receiver performance. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

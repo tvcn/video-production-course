@@ -157,15 +157,15 @@ stages: ["sound", "generation", "finish"]
 - 最终以项目可读性复核和交付方现行书面规格分别验收；任一缺失都不能宣称合规。
 
 <figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp" alt="字幕 CPS 计算器：项目工作线不是平台规则 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕 CPS 计算器：项目工作线不是平台规则。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-800.webp" alt="字幕 CPS 计算器：项目工作线不是平台规则 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：字幕 CPS 计算器：项目工作线不是平台规则。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。核对录音机、时码与输入设置。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
 
 <!-- SOURCES_END -->

@@ -110,7 +110,7 @@ Variables have no unit price: actor reschedule, extra location and extra version
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S38] [State Taxation Administration of China: Tax Policy Documents](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S38] [State Taxation Administration of China: Tax Policy Documents](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — accessed 2026-11-26. Checks the terms, method or rule in the "What to look for" section.
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — accessed 2026-11-26. Checks terms, method and boundaries.
 
 <!-- SOURCES_END -->

@@ -161,8 +161,8 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
 
 <!-- SOURCES_END -->

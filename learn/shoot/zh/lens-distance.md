@@ -151,21 +151,21 @@ stages: ["generation"]
 > 意图分工：本页负责焦距、机位距离与透视关系；同集群先读 [机位高度记录：先量眼高，再决定偏移](https://learn.tvcn.org/article/camera-height/) 建立视点与画幅判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-400.webp 640w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp" alt="焦距：先决定观众站多远 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：焦距：先决定观众站多远。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-400.webp 640w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-800.webp" alt="焦距：先决定观众站多远 相关场景与器材的图库示意照片" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：焦距：先决定观众站多远。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-the-sting-film-on-location-in-pasadena" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-400.webp 640w, /assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-800.webp" alt="焦距：先决定观众站多远 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="831" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：焦距：先决定观众站多远。 <span class="media-credit">摄影：A. T. Service · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-400.webp 640w, /assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-800.webp" alt="焦距：先决定观众站多远 相关场景与器材的图库示意照片" width="1280" height="831" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：焦距：先决定观众站多远。 <span class="media-credit">摄影：A. T. Service · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S141] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对电影定焦镜头系列与参数入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/corporate/en/home.html)。参考资料核对日期：2026-12-16。用于核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。参考资料核对日期：2026-12-16。用于核对无人机注册与空域规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S141] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对电影定焦镜头系列与参数入口。
+- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/corporate/en/home.html)。参考资料核对日期：2026-12-16。核对电影镜头像场、卡口与规格。
+- [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。参考资料核对日期：2026-12-16。核对无人机注册与空域规则。 · [存档快照](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 <!-- SOURCES_END -->

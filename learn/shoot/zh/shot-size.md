@@ -155,21 +155,21 @@ stages: ["storyboard", "generation"]
 - 最终以交付画幅在目标屏幕与观看距离下的可读性、动作完整性和前后镜头衔接验收；名称不保证观众感受。
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp" alt="景别记录：让信息、画幅裁切和观看距离一起成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-4-800.webp" alt="景别记录：让信息、画幅裁切和观看距离一起成立 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-400.webp 640w, /assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-800.webp" alt="景别记录：让信息、画幅裁切和观看距离一起成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Martin Kraft · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-400.webp 640w, /assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis-800.webp" alt="景别记录：让信息、画幅裁切和观看距离一起成立 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：景别记录：让信息、画幅裁切和观看距离一起成立。 <span class="media-credit">摄影：Martin Kraft · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。用于核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。参考资料核对日期：2026-12-16。用于核对英国无人机飞行与隐私边界；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。核对摄影摄像教学与器材文章。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。核对高处作业与坠落防护要求。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。参考资料核对日期：2026-12-16。核对英国无人机飞行与隐私边界。 · [存档快照](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
 <!-- SOURCES_END -->

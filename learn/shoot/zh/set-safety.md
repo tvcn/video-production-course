@@ -110,19 +110,19 @@ stages: ["generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-shoot-gaffer-project-177369245" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-400.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp" alt="现场安全：电线、高处、道路 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-400.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp" alt="现场安全：电线、高处、道路 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp" alt="现场安全：电线、高处、道路 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp" alt="现场安全：电线、高处、道路 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先保人，再保镜头」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S36] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。核对「先保人，再保镜头」一节的术语/方法/规则（纪录片风险与伦理手册）。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（广电总局官网）。
 
 <!-- SOURCES_END -->

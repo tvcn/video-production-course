@@ -83,15 +83,15 @@ stages: ["generation"]
 <h2>验收</h2><ul><li>独奏对白，每个字都听清。</li><li>对白段音乐降了六到十分贝。</li><li>降了还盖就删音乐，用环境声托底。</li><li>对白段音乐做了自动化，不是整段一刀切。</li><li>关掉字幕后随机抽 3 句对白都能听清。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-12" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp" alt="音乐盖对白 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：音乐盖对白。 <span class="media-credit">摄影：Retired electrician · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp" alt="音乐盖对白 相关场景与器材的图库示意照片" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：音乐盖对白。 <span class="media-credit">摄影：Retired electrician · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Shure：音频知识库](https://www.shure.com/en-US/performance-production/louder/knowledge-base)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [Sound on Sound：录音与混音技巧](https://www.soundonsound.com/techniques)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S152] [Shure：音频知识库](https://www.shure.com/en-US/performance-production/louder/knowledge-base)。参考资料核对日期：2026-12-16。用于核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Shure：音频知识库](https://www.shure.com/en-US/performance-production/louder/knowledge-base)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S104] [Sound on Sound：录音与混音技巧](https://www.soundonsound.com/techniques)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
+- [S152] [Shure：音频知识库](https://www.shure.com/en-US/performance-production/louder/knowledge-base)。参考资料核对日期：2026-12-16。核对纪录片伦理、制作与发行资源。
 
 <!-- SOURCES_END -->

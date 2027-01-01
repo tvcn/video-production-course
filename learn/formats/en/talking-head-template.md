@@ -97,8 +97,8 @@ Do not use three adjectives as examples; if the camera cannot show it, viewers w
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check terminology and method against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Checks the terminology and method in “A usable 60-second segment table” against YouTube community rules.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Accessed 2026-11-26. Checks the terminology and method in “Fill three lines before rolling” against TikTok community rules.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Checks terminology and method against YouTube upload encoding recommendations.
 
 <!-- SOURCES_END -->

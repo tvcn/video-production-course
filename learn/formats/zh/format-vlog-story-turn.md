@@ -82,8 +82,8 @@ stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "fini
 ## 同站延伸
 <a href="../format-interview-2cam-rule/">双机访谈怎么不跳轴：2 台机位 + 1 条视线规则</a> · <a href="../format-course-lesson-6min/">课程切片：6 分钟 1 节课的 4 段结构</a>
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-800.webp" alt="Vlog 转折设计：3 分钟日常里放 1 个真实变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：Vlog 转折设计：3 分钟日常里放 1 个真实变化。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7139-43606-800.webp" alt="Vlog 转折设计：3 分钟日常里放 1 个真实变化 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：Vlog 转折设计：3 分钟日常里放 1 个真实变化。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

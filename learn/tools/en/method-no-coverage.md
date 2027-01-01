@@ -107,8 +107,8 @@ What goes wrong: if 5 angles all show the speaker in step 5, the missing shot is
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S150] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S104] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
+- [S150] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers screenplay evaluation and industry access.
 
 <!-- SOURCES_END -->

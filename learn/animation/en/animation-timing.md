@@ -204,9 +204,9 @@ Blender documentation checks keyframe, interpolation and curve terminology; Brit
 </figure>
 
 <!-- SOURCES_START -->
-## References and further reading
+## Sources and verification notes
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks animation as a frame-by-frame technique and its conceptual background. It does not support this page's weight judgements, hold lengths or physical parameters. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks animation as a frame-by-frame technique and its conceptual background. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks keyframe, interpolation, curve and timeline terminology. Default software curves are not treated as material models, and the documentation does not prove the constructed action's aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 <!-- SOURCES_END -->

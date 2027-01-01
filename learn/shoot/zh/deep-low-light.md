@@ -96,19 +96,19 @@ stages: ["generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-2026-path-full" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2026-path-full-400.webp 640w, /assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：BlueHypercane761 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2026-path-full-400.webp 640w, /assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2026-path-full-800.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：BlueHypercane761 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-video-recording-behind-shibuya-stream" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-400.webp 640w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-800.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：Syced · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-400.webp 640w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-800.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：Syced · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。
 
 <!-- SOURCES_END -->

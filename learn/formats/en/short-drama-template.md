@@ -96,9 +96,9 @@ Do not rescue every segment with a new character; if the person does not change,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Reference checked 2026-12-16. Covers ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
-- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Reference checked 2026-12-16. Covers ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
-- [S91] [TikTok: TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes). Reference checked 2026-12-16. Covers vertical short-video creative conventions; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S93] [Google: Think with Google](https://business.google.com/en-all/think/). Reference checked 2026-12-16. Covers public video-viewing and consumer insights; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Reference checked 2026-12-16. Covers ad creative specs and placement rules. · [Archived snapshot](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Reference checked 2026-12-16. Covers ad copy and creative policy. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S91] [TikTok: TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes). Reference checked 2026-12-16. Covers vertical short-video creative conventions.
+- [S93] [Google: Think with Google](https://business.google.com/en-all/think/). Reference checked 2026-12-16. Covers public video-viewing and consumer insights.
 
 <!-- SOURCES_END -->

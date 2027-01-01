@@ -146,14 +146,14 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 > 意图分工：本页负责 AI 项目的素材、人物、声音、条款、商用范围与披露证据链，不负责工具选型。先在 <a href="https://learn.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路是否可追溯，再回本页完成使用前的权利核对。
 
 <figure class="article-photo" data-media-id="photo-main-video-production-revolution-ride-san-diego" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-400.webp 640w, /assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp" alt="AI 素材与商用权利核对 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 素材与商用权利核对。 <span class="media-credit">摄影：Pattymooney · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-400.webp 640w, /assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp" alt="AI 素材与商用权利核对 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 素材与商用权利核对。 <span class="media-credit">摄影：Pattymooney · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S97] [美国版权局：版权与人工智能](https://www.copyright.gov/ai/)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S96] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [美国版权局：版权与人工智能](https://www.copyright.gov/ai/)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S96] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
 
 <!-- SOURCES_END -->

@@ -135,20 +135,20 @@ stages: ["generation"]
 | 检查 6 | 客户审片有版本号和截止时间。 | 通过/不通过，记日期 |
 
 <figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-400.webp 640w, /assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Senthi Aathavan Senthilverl · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-400.webp 640w, /assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Senthi Aathavan Senthilverl · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「测试口径：用同一条 4K 时间线」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「先定流程：六个环节，不是六个软件」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「决策树：先定项目，再定工具」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。核对「测试口径：用同一条 4K 时间线」一节的术语/方法/规则（Premiere Pro 官方指南）。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。核对「先定流程：六个环节，不是六个软件」一节的术语/方法/规则（Final Cut Pro 官方指南）。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。核对「决策树：先定项目，再定工具」一节的术语/方法/规则（Avid 资源中心）。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

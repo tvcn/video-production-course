@@ -126,20 +126,20 @@ stages: ["story"]
 - 最终以目标设备上的回放和完整场景连续性验收，不以监视器前的一句“感觉对了”验收。
 
 <figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="838" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片" width="1280" height="838" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-screenplay-manuscripts-of-in-time-with-you-intro" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [Actors’ Equity：演员与排练资源](https://www.actorsequity.org/) — 2026-12-27 核对。用于支撑《表演指导：排练、给笔记、尺度》中排练、演员指导与工作条件相关表述；具体条款与参数以官方现行页面为准。
-- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对“动机与目标转化为可见行为”“排练程序不唯一”“分段排练与走位”的说明；不把该教学项目当作电影片场规范，也不用于验证本页复合场景、笔记格式或验收门槛。
+- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。核对“动机与目标转化为可见行为”“排练程序不唯一”“分段排练与走位”的说明。
 - 经验边界：本页没有可披露的具名项目或实测样本。场景、动作和回放判据用于演示工作方法，采用前应在自己的演员、剧本、机位和安全条件下重新验证。
 
 <!-- SOURCES_END -->

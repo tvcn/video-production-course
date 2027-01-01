@@ -156,8 +156,8 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。核对青年影像项目与制作学习路径。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。核对英国电影与电视教育项目。
 
 <!-- SOURCES_END -->

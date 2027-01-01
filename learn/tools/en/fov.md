@@ -162,8 +162,8 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S123] [DJI: DJI Support](https://www.dji.com/support). Reference checked 2026-12-16. Covers drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S123] [DJI: DJI Support](https://www.dji.com/support). Reference checked 2026-12-16. Covers drone and gimbal documentation. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 <!-- SOURCES_END -->

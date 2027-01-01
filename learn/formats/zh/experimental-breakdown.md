@@ -120,19 +120,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/music-vi
 <ul><li>前 20 秒能建立规则。</li><li>第一次重复完整，不切碎。</li><li>每次重复只改一个变量。</li><li>第三次重复让预期接近失效。</li><li>打破只发生一次。</li><li>打破后停在后果，至少 10 秒。</li><li>全片没有旁白解释。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-formats-armin-on-air-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-400.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片（非本页实测）" width="640" height="473" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：warrenski from Cape Town, South Africa · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-400.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片" width="640" height="473" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：warrenski from Cape Town, South Africa · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
-- [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对「时间码拆解：8 个节点」一节的术语/方法/规则（奥斯卡档案与修复资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+- [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。核对「拉片前先定三个变量」一节的术语/方法/规则（MoMA 电影收藏资料）。 · [存档快照](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
+- [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。核对「时间码拆解：8 个节点」一节的术语/方法/规则（奥斯卡档案与修复资料）。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 
 <!-- SOURCES_END -->

@@ -163,20 +163,20 @@ stages: ["editing"]
 取 30 秒素材，先按镜头自然结束点剪成基础版，再复制一版，只做一个动作切点或一个反应时长的修改。两版使用同一声音，连续播放并各写一句“观众何时知道下一步”。若无法指出信息差异，这次修改只是个人偏好，不应作为节奏结论。
 
 <figure class="article-photo" data-media-id="photo-post-film-editing-workstation" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-400.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Marcel Oosterwijk · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-400.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Marcel Oosterwijk · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-mehdi-soltani-studio-padan-audiobook-record-2023" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-400.webp 640w, /assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-400.webp 640w, /assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和播放等操作术语；不用于证明删镜规则、反应时长或示例效果。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。用于核对项目时间线与剪辑操作入口；不同版本的联动和代理行为需单独复核。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。用于核对剪辑页、代理和时间线功能术语；软件功能说明不是观众判断证据。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。核对时间线、序列、修剪和播放等操作术语。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-28 访问。核对项目时间线与剪辑操作入口。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-28 访问。核对剪辑页、代理和时间线功能术语；软件功能说明不是观众判断证据。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->

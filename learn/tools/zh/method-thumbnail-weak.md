@@ -95,14 +95,14 @@ stages: ["generation"]
 <ul><li>曝光不足：平台没有把封面推给目标观众。先看发布时间、标题关键词和首帧，不要只改图。</li><li>信息不清：缩到 120px 宽还看不出主体。裁掉背景，只留一张脸、一个物件或一个动作。</li><li>标题与画面对不上：封面承诺的内容正文没有。点击进来会立刻掉线，长期更伤。</li><li>对比不足：脸和背景同色、字压在花背景上。用纯色块或暗角把主体推出来。</li><li>封面有人、有动作、有反差，不是空景。</li><li>主体占画面三分之一以上，背景压暗。</li><li>手机尺寸看三秒能说出谁在做什么。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-main-video-filmmaking" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-filmmaking-400.webp 640w, /assets/media/derived/photo-main-video-filmmaking-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-filmmaking-800.webp" alt="封面没人点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：封面没人点。 <span class="media-credit">摄影：2018McC · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-filmmaking-400.webp 640w, /assets/media/derived/photo-main-video-filmmaking-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-filmmaking-800.webp" alt="封面没人点 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：封面没人点。 <span class="media-credit">摄影：2018McC · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S96] [YouTube 帮助：社区准则](https://support.google.com/youtube/answer/2801973)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S97] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [YouTube 帮助：社区准则](https://support.google.com/youtube/answer/2801973)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
+- [S97] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
 
 <!-- SOURCES_END -->

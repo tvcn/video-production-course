@@ -161,19 +161,19 @@ stages: ["generation", "finish", "delivery"]
 > 意图分工：本页负责“多去处交付规格、实际文件验收和回执”；需要排查具体压缩问题时，再进入相应的编码与故障修复文章。
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-400.webp 640w, /assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-400.webp 640w, /assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对上传编码、容器和音视频字段；不是所有平台的统一标准，具体限制以当前页面和项目规范为准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。核对上传编码、容器和音视频字段。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。核对专业交付中的分项规范和资产说明。
 
 <!-- SOURCES_END -->

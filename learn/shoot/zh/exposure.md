@@ -132,20 +132,20 @@ stages: ["generation"]
 > 意图分工：本页负责「曝光三角：先把高光保住」的现场曝光细节；同集群先读 [ND 计算器：换滤镜不靠猜](https://learn.tvcn.org/article/nd-calculate/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-800.webp" alt="曝光三角：先把高光保住 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：曝光三角：先把高光保住。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-800.webp" alt="曝光三角：先把高光保住 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：曝光三角：先把高光保住。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-800.webp" alt="曝光三角：先把高光保住 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：曝光三角：先把高光保住。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-800.webp" alt="曝光三角：先把高光保住 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：曝光三角：先把高光保住。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [ITU-R BT.709：高清电视制作与交换参数](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-12-27 核对。用于支撑《曝光三角：先把高光保住》中曝光与色彩还原的参考标准相关表述；具体条款与参数以官方现行页面为准。
-- [S53] [Sony：FX6 产品规格](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 复核。用于核对 FX6 机身控制、内置 ND 与感光度等公开规格；具体菜单路径以随机固件说明书为准。该页不验证本页的假设测光数、项目阈值、噪声表现或曝光算术示例。
+- [S53] [Sony：FX6 产品规格](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 复核。核对 FX6 机身控制、内置 ND 与感光度等公开规格；具体菜单路径以随机固件说明书为准。该页不验证本页的假设测光数、项目阈值、噪声表现或曝光算术示例。
 - 参数边界：场景参数表是起始配方，不是品牌推荐值或 TVCN 实测值；使用前需在实际镜头、灯光、录制模式和目标观看链上重测。
 
 <!-- SOURCES_END -->

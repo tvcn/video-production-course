@@ -100,15 +100,15 @@ stages: ["initiation", "generation"]
 <ul><li>快门、光圈、ISO 三项输入与现场设置一致。</li><li>环境 EV 来自实测，不是猜的。</li><li>算出的 ND 档数与实际滤镜一致，曝光落在目标。</li><li>能用「ND 计算器：换滤镜不靠猜」的判断处理一个新案例，并写下依据。</li><li>在「ND 计算器：换滤镜不靠猜」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-tools-audio-mixers-musicvox" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixers-musicvox-400.webp 640w, /assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp" alt="ND 计算器：换滤镜不靠猜 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="773" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：ND 计算器：换滤镜不靠猜。 <span class="media-credit">摄影：AKX_ from Finland · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixers-musicvox-400.webp 640w, /assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp" alt="ND 计算器：换滤镜不靠猜 相关场景与器材的图库示意照片" width="1280" height="773" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：ND 计算器：换滤镜不靠猜。 <span class="media-credit">摄影：AKX_ from Finland · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。用于核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。核对 LED 灯具供电、调光与附件。
 
 <!-- SOURCES_END -->

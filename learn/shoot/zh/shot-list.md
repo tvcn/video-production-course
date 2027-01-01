@@ -108,20 +108,20 @@ stages: ["storyboard", "generation"]
 <ul><li>拍摄清单写到别人能替你执行</li><li>清单按机位和光线分组，不是按剧本页码。</li><li>每个必拍镜头后面都写了替代方案。</li><li>收工前能对照清单说清楚哪几行还没拿到。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-7" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「按机位和光线排」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「每一行都留一个替代」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「收工前对照清单」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对「按机位和光线排」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。核对「每一行都留一个替代」一节的术语/方法/规则（ALEXA 35 官方规格）。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。核对「收工前对照清单」一节的术语/方法/规则（FX6 官方规格）。
 
 <!-- SOURCES_END -->

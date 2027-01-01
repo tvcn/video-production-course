@@ -95,7 +95,7 @@ Review setup for Buy Audio First: Windows 11 workstation + iPhone 13, Chrome 131
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check terminology and method against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terms, method and boundaries against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Checks terminology and method against BS.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Checks terms, method and boundaries against SMPTE standards portal, not specific camera specs. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->

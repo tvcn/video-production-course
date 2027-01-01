@@ -164,9 +164,9 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S126] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data.
+- [S126] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers colour-temperature and lighting gel data.
 
 <!-- SOURCES_END -->

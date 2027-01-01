@@ -175,9 +175,9 @@ Download and duplicate the [camera selection and test template](../../../assets/
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. It is not a universal brand ranking. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check public recording formats, frame rates and licence limits for one model. It is not a physical test or purchase recommendation. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check public formats, ports, power and cooling information for one model. Project testing is still required.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Checks public recording formats, frame rates and licence limits for one model. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Checks public formats, ports, power and cooling information for one model. Project testing is still required.
 - [ARRI: AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — Accessed 2026-11-28. Used to distinguish sensor mode, recording format and distribution format, and to explain how sensor mode affects lens coverage and recording data rate.
 
 <!-- SOURCES_END -->

@@ -163,21 +163,21 @@ stages: ["generation"]
 > 意图分工：本页负责「相机选型与完整拍摄系统验收」的具体执行；同集群先读 [购买相机：先定预算，再定机身](https://learn.tvcn.org/article/buy-camera-budget/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-400.webp 640w, /assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：F123 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-400.webp 640w, /assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：F123 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流；不是通用品牌排名。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对具体型号的公开录制格式、帧率与许可证限制；不构成本页实测或购买建议。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。核对具体型号的公开录制格式、帧率与许可证限制。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。
 - [ARRI：AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — 2026-11-28 访问。用于区分传感器模式、录制格式与发行格式，并说明传感器模式会影响镜头覆盖和记录数据率。
 
 <!-- SOURCES_END -->

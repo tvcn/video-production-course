@@ -127,7 +127,7 @@ Do not smooth it over with "we all want the film to be good"; unresolved waiting
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources.
 
 <!-- SOURCES_END -->

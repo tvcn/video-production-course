@@ -158,7 +158,7 @@ Download the sound-layering record. It keeps dialogue faults, ambience sources, 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness and true peak from dialogue intelligibility; it does not validate music balance, denoise strength or the example's creative decisions. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio clip, automation and mixing entry points; feature names and linking behaviour require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness and true peak from dialogue intelligibility. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Checks timeline, audio clip, automation and mixing entry points; feature names and linking behaviour require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

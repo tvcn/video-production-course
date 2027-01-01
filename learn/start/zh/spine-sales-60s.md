@@ -199,15 +199,15 @@ stages: ["initiation"]
 - 60 秒、6 段、95→60 摄氏度与 12 条候选是演练数据，不对应真实商品检测或销售结果。
 
 <figure class="article-photo" data-media-id="photo-main-behind-the-scene" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scene-400.webp 640w, /assets/media/derived/photo-main-behind-the-scene-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scene-800.webp" alt="贯通主干：60 秒直播切片带货短片 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：贯通主干：60 秒直播切片带货短片。 <span class="media-credit">摄影：Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scene-400.webp 640w, /assets/media/derived/photo-main-behind-the-scene-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scene-800.webp" alt="贯通主干：60 秒直播切片带货短片 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：贯通主干：60 秒直播切片带货短片。 <span class="media-credit">摄影：Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## 参考与延伸阅读
+## 来源与核对说明
 
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。核对独立制作与发行公开报道。
 
 <!-- SOURCES_END -->

@@ -120,7 +120,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S91] [TikTok Creative Codes](https://www.tiktok.com/business/creativecenter). Reference checked 2026-12-16. Used for tikTok Creative Codes: short-video openings, pacing and creative dimensions. This does not replace on-site testing; current official specifications and terms prevail.
-- [S93] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods. This does not replace on-site testing; current official specifications and terms prevail.
+- [S91] [TikTok Creative Codes](https://www.tiktok.com/business/creativecenter). Reference checked 2026-12-16. Used for tikTok Creative Codes: short-video openings, pacing and creative dimensions.
+- [S93] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for think with Google: consumer decisions, creative and campaign measurement methods.
 
 <!-- SOURCES_END -->

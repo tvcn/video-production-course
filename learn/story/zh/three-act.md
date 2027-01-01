@@ -146,14 +146,14 @@ stages: ["story"]
 
 <section><h2>意图边界</h2><p>本页负责三幕功能、转折与全片因果检验；同集群 owner 为 <a href="https://learn.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a>，先在那里判断中点是否真正改变方法，再回到本页搭三幕骨架。人物选择、旁白和构图分别到对应页面，不用分钟比例替代功能判断。</p></section>
 <figure class="article-photo" data-media-id="photo-story-office-typewriter-desk-employee-plug-fortepan-22" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-400.webp 640w, /assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp" alt="三幕片的骨架：把人物往墙上逼 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="922" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：三幕片的骨架：把人物往墙上逼。 <span class="media-credit">摄影：FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-400.webp 640w, /assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp" alt="三幕片的骨架：把人物往墙上逼 相关场景与器材的图库示意照片" width="1280" height="922" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：三幕片的骨架：把人物往墙上逼。 <span class="media-credit">摄影：FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [BBC Writersroom：剧本结构资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《三幕片的骨架：把人物往墙上逼》中三幕结构与剧本开发实践相关表述；具体条款与参数以官方现行页面为准。
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->

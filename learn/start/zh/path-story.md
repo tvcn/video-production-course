@@ -94,8 +94,8 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对独立电影人项目与资源入口。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。核对分镜、场记与制片流程术语。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 <!-- SOURCES_END -->

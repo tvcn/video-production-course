@@ -148,8 +148,8 @@ Download the [six-shot product case record template (Markdown)](../../../assets/
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S103] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S103] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film industry and festival reporting.
 
 <!-- SOURCES_END -->

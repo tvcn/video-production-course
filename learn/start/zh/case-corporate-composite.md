@@ -172,20 +172,20 @@ stages: ["initiation"]
 - 最终验收同时看三件事：主线是否可懂、动作是否真实且获授权、交付文件是否合格；任何一项都不能用精美画面替代。
 
 <figure class="article-photo" data-media-id="photo-main-filmmaking-kit" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-filmmaking-kit-400.webp 640w, /assets/media/derived/photo-main-filmmaking-kit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-filmmaking-kit-800.webp" alt="企业案例：工厂与三个部门 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：企业案例：工厂与三个部门。 <span class="media-credit">摄影：Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-filmmaking-kit-400.webp 640w, /assets/media/derived/photo-main-filmmaking-kit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-filmmaking-kit-800.webp" alt="企业案例：工厂与三个部门 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：企业案例：工厂与三个部门。 <span class="media-credit">摄影：Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-16" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-16-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-16-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-16-800.webp" alt="企业案例：工厂与三个部门 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：企业案例：工厂与三个部门。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-16-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-16-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-16-800.webp" alt="企业案例：工厂与三个部门 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：企业案例：工厂与三个部门。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。核对独立制作与发行公开报道。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对独立电影人项目与资源入口。
+- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
 
 <!-- SOURCES_END -->

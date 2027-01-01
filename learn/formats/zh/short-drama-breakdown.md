@@ -113,21 +113,21 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/drama/)�
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-400.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp" alt="短剧拉片：30 秒一个反转 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：短剧拉片：30 秒一个反转。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-400.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp" alt="短剧拉片：30 秒一个反转 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：短剧拉片：30 秒一个反转。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-bell-howell-film-projector-recreation-hall-the-r-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-400.webp 640w, /assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp" alt="短剧拉片：30 秒一个反转 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：短剧拉片：30 秒一个反转。 <span class="media-credit">摄影：Malcolmxl5 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-400.webp 640w, /assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp" alt="短剧拉片：30 秒一个反转 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：短剧拉片：30 秒一个反转。 <span class="media-credit">摄影：Malcolmxl5 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。用于核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S88] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S92] [Vimeo：Vimeo Handbook](https://vimeo.com/handbook)。参考资料核对日期：2026-12-16。用于核对视频发布与压缩设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。核对剪辑与音乐授权实践文章。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。核对分镜、场记与制片流程术语。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S88] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对平台创作规范与观众留存方法。
+- [S92] [Vimeo：Vimeo Handbook](https://vimeo.com/handbook)。参考资料核对日期：2026-12-16。核对视频发布与压缩设置。
 
 <!-- SOURCES_END -->

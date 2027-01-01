@@ -121,8 +121,8 @@ The template carries a condition sheet, logs for the three confirmations, failur
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S123] [DJI: DJI Support](https://www.dji.com/support). Reference checked 2026-12-16. Covers drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs.
+- [S123] [DJI: DJI Support](https://www.dji.com/support). Reference checked 2026-12-16. Covers drone and gimbal documentation. · [Archived snapshot](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 <!-- SOURCES_END -->

@@ -151,20 +151,20 @@ stages: ["initiation"]
 - 本页不提供法律意见；最终以实际同意文件、权利清单、隐私复核和可播放成片验收，所有结果不构成传播效果承诺。
 
 <figure class="article-photo" data-media-id="photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="纪录案例：不可重来的九十分钟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Wistula · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="纪录案例：不可重来的九十分钟 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Wistula · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-20" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-20-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-20-800.webp" alt="纪录案例：不可重来的九十分钟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-20-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-20-800.webp" alt="纪录案例：不可重来的九十分钟 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：纪录案例：不可重来的九十分钟。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S105] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。核对纪录片伦理、制作与发行资源。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S105] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对英国电影与电视教育项目。
 
 <!-- SOURCES_END -->

@@ -86,20 +86,20 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 <ul><li>每个段落一行，问题与反例不合并。</li><li>画面写谁在说、说到哪一句，不写「干货」。</li><li>声音写两人收音与停顿，含独立备份。</li><li>通过线可判断，例如「这段单独截出能听懂」。</li><li>需要两位嘉宾同时在场的行先录。</li><li>收工前表、单元素材与收音备份一起归档。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-formats-studio-fonologia-musicale-rai" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-400.webp 640w, /assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp" alt="直播播客模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：直播播客模板：一张表拍完。 <span class="media-credit">摄影：pensierarte · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-400.webp 640w, /assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-800.webp" alt="直播播客模板：一张表拍完 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：直播播客模板：一张表拍完。 <span class="media-credit">摄影：pensierarte · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-400.webp 640w, /assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-800.webp" alt="直播播客模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：直播播客模板：一张表拍完。 <span class="media-credit">摄影：Daderot · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-400.webp 640w, /assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg-800.webp" alt="直播播客模板：一张表拍完 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：直播播客模板：一张表拍完。 <span class="media-credit">摄影：Daderot · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（YouTube 社区准则）。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。核对「表格：五列加通过线」一节的术语/方法/规则（TikTok 社区准则）。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议）。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

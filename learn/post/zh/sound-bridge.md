@@ -166,19 +166,19 @@ stages: ["sound"]
 如果每个转场都提前 1 秒，观众很快就会预期“先听见、后看见”，桥变成套路。可复用模型是：硬切 → 找迷路 → 写一个任务 → 加一种声音 → 有声、静音、仅声音三遍复验。写不出任务，就撤掉桥。
 
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp" alt="声音先走：J-cut 与 L-cut 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp" alt="声音先走：J-cut 与 L-cut 相关场景与器材的图库示意照片" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-uwe-karpa" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uwe-karpa-400.webp 640w, /assets/media/derived/photo-post-uwe-karpa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uwe-karpa-800.webp" alt="声音先走：J-cut 与 L-cut 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Eric Hordes · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uwe-karpa-400.webp 640w, /assets/media/derived/photo-post-uwe-karpa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uwe-karpa-800.webp" alt="声音先走：J-cut 与 L-cut 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：声音先走：J-cut 与 L-cut。 <span class="media-credit">摄影：Eric Hordes · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接；不用于证明桥长、淡入淡出或 J/L 的创意效果。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段和编辑操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。核对时间线、音频片段和编辑操作入口。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

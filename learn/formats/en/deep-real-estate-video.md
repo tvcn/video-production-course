@@ -122,7 +122,7 @@ Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scen
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Checks the terms, method or rule in the "What to look for" section. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — accessed 2026-11-26. Checks terms, method and boundaries. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

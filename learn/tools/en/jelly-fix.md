@@ -81,7 +81,7 @@ stages: ["generation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the direction of motion for rolling shutter" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check terminology and method against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260722013633/https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Checks the terminology and method in “Read the direction of motion for rolling shutter” against FX6 official specs.
+- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Checks terminology and method against Pocket Cinema Camera 6K specs.
 
 <!-- SOURCES_END -->

@@ -120,14 +120,14 @@ stages: ["sound", "generation"]
 > 意图分工：本页负责「音频接口：输入与增益」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-a-new-day-in-samoa-film-reel-8972699595" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-400.webp 640w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-800.webp" alt="音频接口：输入与增益 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：音频接口：输入与增益。 <span class="media-credit">摄影：Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-400.webp 640w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-800.webp" alt="音频接口：输入与增益 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：音频接口：输入与增益。 <span class="media-credit">摄影：Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [Audio Engineering Society：音频工程标准与资源](https://www.aes.org/) — 2026-12-27 核对。用于支撑《音频接口：输入与增益》中音频接口、电平与数字音频基础相关表述；具体条款与参数以官方现行页面为准。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口）。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->

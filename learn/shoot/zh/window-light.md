@@ -177,20 +177,20 @@ stages: ["sound", "generation"]
 - BT.709 资料用于 HD SDR 色彩与观看条件背景，不证明某一窗光比例，也不替代 HDR 或特定显示器的验证。
 
 <figure class="article-photo" data-media-id="photo-shoot-shooting-autumn" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-400.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-800.webp" alt="一扇窗怎么当主光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：一扇窗怎么当主光。 <span class="media-credit">摄影：George Morland · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-400.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-800.webp" alt="一扇窗怎么当主光 相关场景与器材的图库示意照片" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：一扇窗怎么当主光。 <span class="media-credit">摄影：George Morland · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-400.webp 640w, /assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp" alt="一扇窗怎么当主光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：一扇窗怎么当主光。 <span class="media-credit">摄影：maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-400.webp 640w, /assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp" alt="一扇窗怎么当主光 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：一扇窗怎么当主光。 <span class="media-credit">摄影：maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及设备术语；不是一窗布光教程，不验证本文现场效果。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。核对摄影机、镜头与灯光资料入口及设备术语。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-28 访问。用于查找相关标准与制作流程背景；该入口本身不提供本文相机曝光或反光板距离参数。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-28 访问。用于核对 HD SDR 的色域、传递函数与观看条件，支持目标监视器验收一节；不用于证明 4:1 或肤色必然成立，也不替代 HDR 测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-28 访问。核对 HD SDR 的色域、传递函数与观看条件，支持目标监视器验收一节。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 
 <!-- SOURCES_END -->

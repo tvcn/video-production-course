@@ -114,15 +114,15 @@ stages: ["keyframes", "sound", "generation"]
 > 意图分工：本页负责「AI 音频工具：授权与音质」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-400.webp 640w, /assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp" alt="AI 音频工具：授权与音质 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 音频工具：授权与音质。 <span class="media-credit">摄影：Blackholeratvoyager1 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-400.webp 640w, /assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for-800.webp" alt="AI 音频工具：授权与音质 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 音频工具：授权与音质。 <span class="media-credit">摄影：Blackholeratvoyager1 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。参考资料核对日期：2026-12-16。用于核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。核对录音机、时码与输入设置。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。参考资料核对日期：2026-12-16。核对录音机输入、增益与文件格式。 · [存档快照](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
 
 <!-- SOURCES_END -->

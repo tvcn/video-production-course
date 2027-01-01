@@ -82,8 +82,8 @@ stages: ["story", "script"]
 ## 同站延伸
 <a href="../story-dialogue-subtext-pass/">潜台词改写：把 10 句直说台词改成动作的 3 步</a> · <a href="../story-table-read-30min/">剧本围读 30 分钟：4 个环节把问题读出来</a>
 <figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-03" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-800.webp" alt="场景目标与障碍：每场写 2 行让对白自然 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：场景目标与障碍：每场写 2 行让对白自然。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-03-800.webp" alt="场景目标与障碍：每场写 2 行让对白自然 相关场景与器材的图库示意照片" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：场景目标与障碍：每场写 2 行让对白自然。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -82,8 +82,8 @@ stages: ["script", "generation"]
 ## 同站延伸
 <a href="../shoot-night-street-exposure/">夜市实拍：没有补光时高感光度怎么设不糊</a> · <a href="../shoot-lens-dirty-fix/">镜头脏点现场排查：3 个位置 2 分钟确认</a>
 <figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp" alt="现场保护：1 个镜头最少拍几秒才够剪 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：现场保护：1 个镜头最少拍几秒才够剪。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp" alt="现场保护：1 个镜头最少拍几秒才够剪 相关场景与器材的图库示意照片" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：现场保护：1 个镜头最少拍几秒才够剪。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

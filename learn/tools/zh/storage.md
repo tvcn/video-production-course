@@ -176,20 +176,20 @@ stages: ["generation", "delivery"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-400.webp 640w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp" alt="素材管理：当天备份，命名可查 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：Tony Webster · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-400.webp 640w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-800.webp" alt="素材管理：当天备份，命名可查 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：Tony Webster · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-groundwater-monitoring-borehole-in-a-field-geogr" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-400.webp 640w, /assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-800.webp" alt="素材管理：当天备份，命名可查 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：TCExplorer · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-400.webp 640w, /assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-groundwater-monitoring-borehole-in-a-field-geogr-800.webp" alt="素材管理：当天备份，命名可查 相关场景与器材的图库示意照片" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：素材管理：当天备份，命名可查。 <span class="media-credit">摄影：TCExplorer · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 来源库访问日期 2026-11-26。用于核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语；不构成备份规范，也不证明本页任何硬盘或复制速度。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。用于核对“项目归档”中输出文件的编码与播放术语；不负责命名规则、备份份数或现场放行决策。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 来源库访问日期 2026-11-26。核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。核对“项目归档”中输出文件的编码与播放术语。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 来源库访问日期 2026-11-26。用于说明码率与录制模式必须从具体设备规格取得；本页示例不声称来自该机实测。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->

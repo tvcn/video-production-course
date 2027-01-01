@@ -103,19 +103,19 @@ stages: ["story", "script"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-400.webp 640w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Department of Labor. 1913 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-400.webp 640w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-800.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Department of Labor. 1913 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-photo-three-female-technicians-at-editing-tables-wor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-400.webp 640w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-800.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-400.webp 640w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-800.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
-- [S34] [Adobe Premiere Pro 用户指南：Adobe Premiere Pro 用户指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S34] [Adobe Premiere Pro 用户指南：Adobe Premiere Pro 用户指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 
 <!-- SOURCES_END -->

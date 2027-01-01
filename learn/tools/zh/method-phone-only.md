@@ -144,15 +144,15 @@ stages: ["generation"]
 - 本页不替代场地安全、设备说明和隐私授权；高温、电池异常或结构风险出现时立即停用设备。
 
 <figure class="article-photo" data-media-id="photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="只有手机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：只有手机。 <span class="media-credit">摄影：Original: Dispe / Derivative work: Danyele · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="只有手机 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：只有手机。 <span class="media-credit">摄影：Original: Dispe / Derivative work: Danyele · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。用于核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S102] [IndieWire：电影栏目](https://www.indiewire.com/category/film/)。参考资料核对日期：2026-12-16。核对独立制作与发行公开报道。
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
 
 <!-- SOURCES_END -->

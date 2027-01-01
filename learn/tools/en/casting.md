@@ -168,9 +168,9 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S121] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers microphone settings, firmware and guides; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Reference checked 2026-12-16. Covers camera manuals and recording specs.
+- [S121] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers microphone settings, firmware and guides.
 
 <!-- SOURCES_END -->

@@ -172,8 +172,8 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

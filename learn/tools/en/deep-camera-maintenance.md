@@ -111,7 +111,7 @@ stages: ["generation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S33] [Canon Support: Canon Support](https://www.usa.canon.com/support) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
+- [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Checks the terms, method or rule in the "What to look for" section.
+- [S33] [Canon Support: Canon Support](https://www.usa.canon.com/support) — accessed 2026-11-26. Checks terms, method and boundaries. · [Archived snapshot](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
 
 <!-- SOURCES_END -->

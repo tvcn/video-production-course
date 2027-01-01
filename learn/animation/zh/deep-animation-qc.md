@@ -196,13 +196,13 @@ stages: ["storyboard", "generation"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-28" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp" alt="动画 QC：从镜头到资产 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-800.webp" alt="动画 QC：从镜头到资产 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-34" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-34-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-34-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-34-800.webp" alt="动画 QC：从镜头到资产 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-34-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-34-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-34-800.webp" alt="动画 QC：从镜头到资产 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：动画 QC：从镜头到资产。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 ## 怎么选
@@ -216,8 +216,8 @@ stages: ["storyboard", "generation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S62] [Blender 5.3 官方手册：Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html)，以及 [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html)。2026-11-28 访问。支撑相对路径、外部依赖、文件移动和版本兼容段落；不支撑本页的验收阈值或渲染性能。
-- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对 Harmony 场景、资产和导出术语；具体选项以项目锁定版本为准，不把文档当作动画审美标准。
-- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)，其中渲染与导出章节用于输出检查。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。支撑输出模块、渲染队列、导出和下游输出检查段落；不支撑本页构造演练的真实运行结果。
+- [S62] [Blender 5.3 官方手册：Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html)，以及 [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html)。2026-11-28 访问。支撑相对路径、外部依赖、文件移动和版本兼容段落。
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。核对 Harmony 场景、资产和导出术语；具体选项以项目锁定版本为准，不把文档当作动画审美标准。
+- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)，其中渲染与导出章节用于输出检查。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。支撑输出模块、渲染队列、导出和下游输出检查段落。
 
 <!-- SOURCES_END -->

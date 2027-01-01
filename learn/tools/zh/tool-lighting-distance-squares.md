@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../tool-audio-cable-xlr/">音频线材选择：长距离 XLR 与 3.5mm 怎么选</a> · <a href="../tool-delivery-spec-check/">平台交付规格：竖屏 3 个常见被拒原因与修正</a>
 <figure class="article-photo" data-media-id="photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-400.webp 640w, /assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp" alt="灯光距离平方定律：灯退远 1 倍亮度变成多少 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：灯光距离平方定律：灯退远 1 倍亮度变成多少。 <span class="media-credit">摄影：greyfiveys · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-400.webp 640w, /assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp" alt="灯光距离平方定律：灯退远 1 倍亮度变成多少 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：灯光距离平方定律：灯退远 1 倍亮度变成多少。 <span class="media-credit">摄影：greyfiveys · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

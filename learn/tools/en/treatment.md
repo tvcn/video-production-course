@@ -84,7 +84,7 @@ stages: ["generation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check terminology and method against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-26. Checks the terminology and method in “A one-page treatment answers three questions” against WGA contract and credit resources.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Checks terminology and method against China's Civil Code.
 
 <!-- SOURCES_END -->

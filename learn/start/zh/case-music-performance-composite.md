@@ -162,20 +162,20 @@ stages: ["initiation"]
 - 最终以项目授权文件、实际导出画面与声音、目标播放设备和现场安全确认验收；本页没有真实客户数据、客户引语或效果统计。
 
 <figure class="article-photo" data-media-id="photo-main-studio-c-ardent-studios-cropped" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-400.webp 640w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp" alt="音乐表演案例：先过授权门，再同步声音与画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="777" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：Katie from Memphis, TN, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-400.webp 640w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp" alt="音乐表演案例：先过授权门，再同步声音与画面 相关场景与器材的图库示意照片" width="1280" height="777" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：Katie from Memphis, TN, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp" alt="音乐表演案例：先过授权门，再同步声音与画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp" alt="音乐表演案例：先过授权门，再同步声音与画面 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：音乐表演案例：先过授权门，再同步声音与画面。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对独立电影人项目与资源入口。
+- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。核对青年影像项目与制作学习路径。
 
 <!-- SOURCES_END -->

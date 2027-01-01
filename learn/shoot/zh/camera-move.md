@@ -151,20 +151,20 @@ stages: ["generation"]
 > 意图分工：本页负责运镜理由、路径、时间与停止；同集群先读 [稳定器：走路的节奏](https://learn.tvcn.org/article/stabilizer/) 建立运动方式与执行判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp" alt="运镜：先问为什么动，再问怎么动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运镜：先问为什么动，再问怎么动。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town1-800.webp" alt="运镜：先问为什么动，再问怎么动 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运镜：先问为什么动，再问怎么动。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-400.webp 640w, /assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-800.webp" alt="运镜：先问为什么动，再问怎么动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运镜：先问为什么动，再问怎么动。 <span class="media-credit">摄影：Jasmin Hagendorfer · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-400.webp 640w, /assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon-800.webp" alt="运镜：先问为什么动，再问怎么动 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运镜：先问为什么动，再问怎么动。 <span class="media-credit">摄影：Jasmin Hagendorfer · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。用于核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。核对高处作业与坠落防护要求。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。核对高处作业风险评估原则。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
 
 <!-- SOURCES_END -->

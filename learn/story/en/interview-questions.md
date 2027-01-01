@@ -197,6 +197,6 @@ Separate "recordable," "quotable" and "publishable." Permission to record does n
 ## References and further reading
 
 - [S-EXT1] [Society of Professional Journalists: Code of Ethics](https://www.spj.org/ethicscode.asp) — checked 2026-12-27. Supports the consent, accuracy, privacy and harm in interviews statements in "Stop Asking \"How Did You Feel\": Ask for an Action"; follow the current official page for exact terms and values.
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports consent, fairness, accuracy, privacy and harm principles; it does not prescribe this page's question formulas, three-second pause, 30-minute budget or interview results. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports consent, fairness, accuracy, privacy and harm principles. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

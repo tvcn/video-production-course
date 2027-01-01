@@ -167,9 +167,9 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Reference checked 2026-12-16. Covers UK drone flight and privacy limits; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Reference checked 2026-12-16. Covers UK drone flight and privacy limits. · [Archived snapshot](https://web.archive.org/web/20261209135438/https://www.caa.co.uk/drones/)
 
 <!-- SOURCES_END -->

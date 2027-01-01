@@ -141,7 +141,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Practical guidance from a working filmmaker on positioning, portfolio and spec work, and the cash-flow questions that come before taking on client projects; it does not replace a field test or local legal advice, and current terms on the official site prevail.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Practical guidance from a working filmmaker on positioning, portfolio and spec work, and the cash-flow questions that come before taking on client projects.
 - [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Programme overview for Sundance Institute's artist support, fellowships, and career-development resources; useful for understanding how funded career support works, though it is not a rate card and current programme terms on the official site prevail.
 
 <!-- SOURCES_END -->

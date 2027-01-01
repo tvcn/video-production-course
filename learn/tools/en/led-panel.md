@@ -121,8 +121,8 @@ The template carries a condition sheet, logs for the colour and brightness tests
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Reference checked 2026-12-16. Covers LED power, dimming and modifiers.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
 
 <!-- SOURCES_END -->

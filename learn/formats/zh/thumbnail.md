@@ -159,18 +159,18 @@ stages: ["initiation", "script", "storyboard", "keyframes", "generation", "editi
 <p>不要问“哪个更高级”，改问“你看到了谁或什么、正在发生什么、以为接下来会讲什么”。记录回答中的主语、动作和预期词，再定位到主体、裁切或文字。只有当测试者说出的承诺与成片一致，审美偏好才有参考意义。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-garneau-theater-projectionist-in-the-projection" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-400.webp 640w, /assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Rhododendrites · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-400.webp 640w, /assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Rhododendrites · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、伤害与内容判断原则；不用于规定封面尺寸，也不证明本文的构图规则或测试方法能提高点击。
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 访问。用于提醒发布前核对当前内容规则；不是缩略图设计规范，不能作为尺寸、流量或创意效果的依据。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。核对准确性、伤害与内容判断原则。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 访问。用于提醒发布前核对当前内容规则。
 <!-- SOURCES_END -->

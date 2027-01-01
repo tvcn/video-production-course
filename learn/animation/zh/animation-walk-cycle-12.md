@@ -82,8 +82,8 @@ stages: ["storyboard", "keyframes", "generation"]
 ## 同站延伸
 <a href="../animation-squash-stretch/">挤压拉伸：球落地反弹的 3 个变形节点</a> · <a href="../animation-lip-sync-vowels/">口型同步：8 个口型怎么覆盖 90% 对白</a>
 <figure class="article-photo" data-media-id="photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-400.webp 640w, /assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp" alt="走路循环 12 帧：4 个关键姿势怎么排 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：走路循环 12 帧：4 个关键姿势怎么排。 <span class="media-credit">摄影：CopperHerons35 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-400.webp 640w, /assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani-800.webp" alt="走路循环 12 帧：4 个关键姿势怎么排 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：走路循环 12 帧：4 个关键姿势怎么排。 <span class="media-credit">摄影：CopperHerons35 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

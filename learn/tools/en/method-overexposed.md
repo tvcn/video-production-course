@@ -111,7 +111,7 @@ Check the figures: use ND or stop down to bring highlights back into scope, shoo
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S97] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

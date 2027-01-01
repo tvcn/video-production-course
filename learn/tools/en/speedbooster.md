@@ -120,8 +120,8 @@ The template has a condition sheet, a with/without comparison log, failure attri
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Reference checked 2026-12-16. Covers cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261202231613/https://www.sigma-global.com/en/cine-lenses/)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs.
+- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Reference checked 2026-12-16. Covers cine lens focal lengths and mount options. · [Archived snapshot](https://web.archive.org/web/20261202231613/https://www.sigma-global.com/en/cine-lenses/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
 
 <!-- SOURCES_END -->

@@ -134,9 +134,9 @@ This page only covers "Interview Breakdown: Make a Person Land in Three Minutes"
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S94] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers audio storytelling and interview practice; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S87] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film history and restoration notes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Reference checked 2026-12-16. Covers editing and music licensing practice. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S94] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers audio storytelling and interview practice.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S87] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film history and restoration notes.
 
 <!-- SOURCES_END -->

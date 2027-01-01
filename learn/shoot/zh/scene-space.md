@@ -151,20 +151,20 @@ stages: ["script", "generation"]
 - 建筑、电力、器材支撑和特殊效果安全不由本布局方法覆盖，必须由相应专业人员确认。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studio-cargo-entrance" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：Hidalgo944 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：Hidalgo944 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="885" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片" width="1280" height="885" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。用于核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。用于核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。参考资料核对日期：2026-12-16。核对高处作业与坠落防护要求。 · [存档快照](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。参考资料核对日期：2026-12-16。核对高处作业风险评估原则。 · [存档快照](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
 
 <!-- SOURCES_END -->

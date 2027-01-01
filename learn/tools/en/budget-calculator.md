@@ -183,9 +183,9 @@ The template covers the total basis, bucket limits, line items, completion forec
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S144] [Tilta: Tilta Support](https://tilta.com/support/). Reference checked 2026-12-16. Covers rigs, power and support accessories; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
+- [S144] [Tilta: Tilta Support](https://tilta.com/support/). Reference checked 2026-12-16. Covers rigs, power and support accessories. · [Archived snapshot](https://web.archive.org/web/20261013092425/https://tilta.com/support/)
 
 <!-- SOURCES_END -->

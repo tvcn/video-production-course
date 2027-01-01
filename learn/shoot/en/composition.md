@@ -202,8 +202,8 @@ Ask who drives the moment, where they are going, how many layers remain and what
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and related equipment terminology; it is not a general composition tutorial and does not verify the viewing-order conclusions here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for device and delivery-frame review; it is not an independent composition test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to confirming delivery-frame conditions in an example; it does not prove any subject-position percentage.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Checks the camera, lens and lighting documentation entry and related equipment terminology. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Checks camera specifications and Log-C/colour-pipeline terminology as background for device and delivery-frame review. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Checks body, recording-format and interface terminology relevant to confirming delivery-frame conditions in an example.
 
 <!-- SOURCES_END -->

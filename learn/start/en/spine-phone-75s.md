@@ -209,8 +209,8 @@ The template holds fixed data, the 8 shot lengths, a 24-take backup log and 5 ac
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S104] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Covers storyboard, continuity and production terms. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 <!-- SOURCES_END -->

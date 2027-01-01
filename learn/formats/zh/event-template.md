@@ -82,20 +82,20 @@ stages: []
 <a href="../../assets/templates/event-template-record.zh.md" download>下载event template工作记录模板（Markdown）</a>
 
 <figure class="article-photo" data-media-id="photo-formats-design-for-a-stage-set-met-dp819357" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-400.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Eugène Ciceri · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-400.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Eugène Ciceri · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-cz-stochowa-film-projector-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-400.webp 640w, /assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1010" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Paweł &#x27;pbm&#x27; Szubert (talk) · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-400.webp 640w, /assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片" width="1280" height="1010" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Paweł &#x27;pbm&#x27; Szubert (talk) · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。参考资料核对日期：2026-12-16。用于核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
-- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。参考资料核对日期：2026-12-16。用于核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。用于核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。参考资料核对日期：2026-12-16。核对广告素材规格与投放规则。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。参考资料核对日期：2026-12-16。核对广告文案与素材政策。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。核对剪辑与音乐授权实践文章。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
 <!-- SOURCES_END -->

@@ -82,8 +82,8 @@ stages: ["initiation", "delivery"]
 ## 同站延伸
 <a href="../main-shoot-day-contingency/">拍摄日意外预案：下雨、设备坏、演员迟到各留几小时</a> · <a href="../main-content-calendar-90d/">90 天内容排期：1 个小团队怎么不断更</a>
 <figure class="article-photo" data-media-id="photo-main-camera-with-operator" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-camera-with-operator-400.webp 640w, /assets/media/derived/photo-main-camera-with-operator-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-camera-with-operator-800.webp" alt="交付包清单：除成片外客户真正需要的 6 个文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：交付包清单：除成片外客户真正需要的 6 个文件。 <span class="media-credit">摄影：Md.Mijanur rahman Mijan · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-camera-with-operator-400.webp 640w, /assets/media/derived/photo-main-camera-with-operator-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-camera-with-operator-800.webp" alt="交付包清单：除成片外客户真正需要的 6 个文件 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：交付包清单：除成片外客户真正需要的 6 个文件。 <span class="media-credit">摄影：Md.Mijanur rahman Mijan · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

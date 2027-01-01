@@ -82,8 +82,8 @@ stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "g
 ## 同站延伸
 <a href="../format-brand-film-proof/">品牌片证据链：把 1 句主张配齐 3 层可见证据</a> · <a href="../format-hybrid-event-2cam/">活动直播加精剪：2 机位 30 分钟素材怎么分两版交付</a>
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp" alt="教程片 3 步法：把“会做”拍成“跟着能做成” 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：教程片 3 步法：把“会做”拍成“跟着能做成”。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp" alt="教程片 3 步法：把“会做”拍成“跟着能做成” 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：教程片 3 步法：把“会做”拍成“跟着能做成”。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

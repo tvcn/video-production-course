@@ -88,7 +88,7 @@ stages: ["story"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。用于核对「副线必须改变主线的一个选择」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。核对「副线必须改变主线的一个选择」一节的术语/方法/规则（WGA 合同与署名资源）。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
 
 <!-- SOURCES_END -->

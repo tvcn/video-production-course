@@ -153,21 +153,21 @@ stages: ["generation"]
 - 最终以原始素材文件、首尾回放、部门变更确认和剪辑试接验收；本页不替代备份校验与正式岗位规范。
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-15" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp" alt="打板与连续性：让每条 take 都能回写到剪辑 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-800.webp" alt="打板与连续性：让每条 take 都能回写到剪辑 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3265-edit" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-400.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-800.webp" alt="打板与连续性：让每条 take 都能回写到剪辑 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-400.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3265-edit-800.webp" alt="打板与连续性：让每条 take 都能回写到剪辑 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：打板与连续性：让每条 take 都能回写到剪辑。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。用于核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/civil-drones)。参考资料核对日期：2026-12-16。用于核对欧盟无人机开放类别与飞行限制；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。核对广播电视制作与编辑培训资源。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/civil-drones)。参考资料核对日期：2026-12-16。核对欧盟无人机开放类别与飞行限制。
 
 <!-- SOURCES_END -->

@@ -109,7 +109,7 @@ Recheck: 10 seconds at the end, two choices, and a 2-second stop after the choic
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S97] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

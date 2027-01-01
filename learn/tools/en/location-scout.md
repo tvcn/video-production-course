@@ -159,8 +159,8 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

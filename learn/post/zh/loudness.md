@@ -105,19 +105,19 @@ stages: ["sound", "finish"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-post-audiovisualstudio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-audiovisualstudio-400.webp 640w, /assets/media/derived/photo-post-audiovisualstudio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-audiovisualstudio-800.webp" alt="响度：平台目标与真峰值 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：响度：平台目标与真峰值。 <span class="media-credit">摄影：Oscar · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-audiovisualstudio-400.webp 640w, /assets/media/derived/photo-post-audiovisualstudio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-audiovisualstudio-800.webp" alt="响度：平台目标与真峰值 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：响度：平台目标与真峰值。 <span class="media-credit">摄影：Oscar · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-400.webp 640w, /assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-800.webp" alt="响度：平台目标与真峰值 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：响度：平台目标与真峰值。 <span class="media-credit">摄影：Ting Yuet Tsang 08 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-400.webp 640w, /assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon-800.webp" alt="响度：平台目标与真峰值 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：响度：平台目标与真峰值。 <span class="media-credit">摄影：Ting Yuet Tsang 08 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「对白优先，响度按平台，真峰值留余量」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。核对「对白优先，响度按平台，真峰值留余量」一节的术语/方法/规则（BS.1770 响度测量方法）。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Avid 资源中心）。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

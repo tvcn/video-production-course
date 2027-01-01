@@ -82,8 +82,8 @@ stages: ["sound", "generation"]
 ## 同站延伸
 <a href="../tool-tripod-load-calc/">三脚架承重与风载：10kg 云台挂 6kg 机器够不够</a> · <a href="../tool-lav-visibility-check/">领夹麦隐形检查：3 种衣领的固定位置与摩擦测试</a>
 <figure class="article-photo" data-media-id="photo-tools-wooden-camera-zip-box-pro" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-400.webp 640w, /assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp" alt="录音增益分级：把峰值定在 -12dBFS 的 3 步设置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="927" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：录音增益分级：把峰值定在 -12dBFS 的 3 步设置。 <span class="media-credit">摄影：MariahMartinez1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-400.webp 640w, /assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp" alt="录音增益分级：把峰值定在 -12dBFS 的 3 步设置 相关场景与器材的图库示意照片" width="1280" height="927" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：录音增益分级：把峰值定在 -12dBFS 的 3 步设置。 <span class="media-credit">摄影：MariahMartinez1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

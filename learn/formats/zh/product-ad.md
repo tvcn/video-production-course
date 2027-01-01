@@ -174,20 +174,20 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/pr
 - 最终以原速素材、证据来源、目标手机预览和已批准文案验收；平台规则不替代广告合规审查。
 
 <figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-400.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp" alt="产品广告：把15秒做成问题、证据和一个动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：产品广告：把15秒做成问题、证据和一个动作。 <span class="media-credit">摄影：Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-400.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp" alt="产品广告：把15秒做成问题、证据和一个动作 相关场景与器材的图库示意照片" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：产品广告：把15秒做成问题、证据和一个动作。 <span class="media-credit">摄影：Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp" alt="产品广告：把15秒做成问题、证据和一个动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="690" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：产品广告：把15秒做成问题、证据和一个动作。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp" alt="产品广告：把15秒做成问题、证据和一个动作 相关场景与器材的图库示意照片" width="1280" height="690" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：产品广告：把15秒做成问题、证据和一个动作。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于发布前核对平台限制；不是广告效果或产品证据标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明15秒结构、转化率或比较方法。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代广告主张、证据和地区合规审查。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于发布前核对平台限制。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。核对内容与发布要求。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

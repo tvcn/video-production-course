@@ -121,7 +121,7 @@ Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath an
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
-- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Checks the terms, method or rule in the "What to look for" section. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Checks terms, method and boundaries. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 
 <!-- SOURCES_END -->

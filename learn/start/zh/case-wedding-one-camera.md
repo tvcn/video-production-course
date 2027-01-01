@@ -90,7 +90,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界；不验证本演练的数值与预算。
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 核对采访、隐私与公平呈现的通用编辑边界。
 - [W3C WAI：Media Captions](https://www.w3.org/WAI/media/av/captions/) — 核对字幕与无障碍交付的基本要求。
 - [EBU R128](https://tech.ebu.ch/publications/r128) — 核对响度与音频交付的通用口径。
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — 核对字幕文件格式与时间轴规范。

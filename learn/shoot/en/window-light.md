@@ -189,8 +189,8 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and equipment terminology; it is not a one-window lighting tutorial and does not verify the field results here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Checks the camera, lens and lighting documentation entry and equipment terminology. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used to locate standards and production-process context; the portal itself does not provide the camera-exposure or reflector-distance settings in this article. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Used to check HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section; it does not prove 4:1 or a skin result and does not replace HDR testing. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Checks HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 
 <!-- SOURCES_END -->

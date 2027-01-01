@@ -110,7 +110,7 @@ Recheck: 3 seconds on each side of the cut, one shared action, sound 1 second ea
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Blackmagic Design: DaVinci Resolve Edit](https://www.blackmagicdesign.com/products/davinciresolve/edit). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S97] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

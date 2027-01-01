@@ -174,8 +174,8 @@ Download and duplicate the [music-performance clearance, sync and sound record (
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S100] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources.
+- [S100] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways.
 
 <!-- SOURCES_END -->

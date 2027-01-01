@@ -201,20 +201,20 @@ stages: ["story", "script"]
 > 意图分工：本页负责「对白、听者反应与场景转折」的具体执行；同集群先读 [欲望与赌注：输了会失去什么](https://learn.tvcn.org/article/want-stakes/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-easyhdr-preset-selective-color-blue" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-400.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp" alt="对白：让人物用嘴争，不用嘴解释 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Acabashi · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-400.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp" alt="对白：让人物用嘴争，不用嘴解释 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Acabashi · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-rich-monitor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rich-monitor-400.webp 640w, /assets/media/derived/photo-story-rich-monitor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rich-monitor-800.webp" alt="对白：让人物用嘴争，不用嘴解释 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="849" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Megmegsmegs · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rich-monitor-400.webp 640w, /assets/media/derived/photo-story-rich-monitor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rich-monitor-800.webp" alt="对白：让人物用嘴争，不用嘴解释 相关场景与器材的图库示意照片" width="1280" height="849" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：对白：让人物用嘴争，不用嘴解释。 <span class="media-credit">摄影：Megmegsmegs · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [BBC Writersroom：剧本与对白写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《对白：让人物用嘴争，不用嘴解释》中对白如何承载人物目标与潜台词相关表述；具体条款与参数以官方现行页面为准。
-- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界；不证明本页对白句式、45 秒预算或具体场景效果。
+- [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界。
 - 经验边界：本页提供的是可复用写作与排练方法，不声称来自具名客户、真实受访者或实验室测试。文中的办公室、人物、台词、时长与反应均为 TVCN 编写的演示条件。
 - 采用前应在自己的剧本、演员和片长条件下重新读稿；需要舞台训练、声音表演或特定戏剧体系时，另查对应专业资料。
 

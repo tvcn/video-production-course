@@ -162,9 +162,9 @@ The template covers budget boundaries, default formula checks, average and peak,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S107] [FFmpeg: FFmpeg Documentation](https://ffmpeg.org/documentation.html). Reference checked 2026-12-16. Covers transcoding, muxing and CLI options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S140] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers timecode sync and Bluetooth setup; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S107] [FFmpeg: FFmpeg Documentation](https://ffmpeg.org/documentation.html). Reference checked 2026-12-16. Covers transcoding, muxing and CLI options. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data.
+- [S140] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers timecode sync and Bluetooth setup.
 
 <!-- SOURCES_END -->

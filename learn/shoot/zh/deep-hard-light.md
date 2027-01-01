@@ -101,19 +101,19 @@ stages: ["generation"]
 <a href="../../assets/templates/deep-hard-light-record.zh.md" download>下载现场硬光：硬、混、实用记录模板（Markdown）</a> 模板包含本页专属字段：侧后方灯位与影子落点图、五官是否被切断、10 厘米微调记录、冷暖双光源的白平衡锁定、灯泡降 1 档与补光记录。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp" alt="现场硬光：硬、混、实用 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：现场硬光：硬、混、实用。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a-800.webp" alt="现场硬光：硬、混、实用 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：现场硬光：硬、混、实用。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-400.webp 640w, /assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-800.webp" alt="现场硬光：硬、混、实用 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="881" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：现场硬光：硬、混、实用。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-400.webp 640w, /assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299-800.webp" alt="现场硬光：硬、混、实用 相关场景与器材的图库示意照片" width="1280" height="881" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：现场硬光：硬、混、实用。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口）。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->

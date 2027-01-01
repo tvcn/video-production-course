@@ -124,7 +124,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for no Film School production resources: indie workflow, camera roles and on-set practice. This does not replace on-site testing; current official specifications and terms prevail.
-- [S98] [StudioBinder blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Used for studioBinder blog: shot lists, camera blocking and directing diagrams. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S97] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for no Film School production resources: indie workflow, camera roles and on-set practice.
+- [S98] [StudioBinder blog](https://www.studiobinder.com/blog/). Reference checked 2026-12-16. Used for studioBinder blog: shot lists, camera blocking and directing diagrams. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 <!-- SOURCES_END -->

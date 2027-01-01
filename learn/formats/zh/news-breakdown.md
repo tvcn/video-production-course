@@ -116,19 +116,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/15
 <ul><li>前 5 秒是一个已核实事实。</li><li>地点有三个地理细节，不是摆拍。</li><li>目击者原声，没有替他们下结论。</li><li>每条资料有日期与来源。</li><li>背景用时间线，不用长旁白。</li><li>已知/未知两列图出现。</li><li>结尾明确说不知道什么/下一步。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-formats-film-screen-in-the-jeu-de-paume" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-400.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：DiscoA340 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-400.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：DiscoA340 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「时间码拆解：8 个节点」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。核对「拉片前先定三个变量」一节的术语/方法/规则（AP 新闻价值观）。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对「时间码拆解：8 个节点」一节的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

@@ -126,7 +126,7 @@ What goes wrong: If step 1 deletes the 1 scene carrying motivation, the characte
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Sundance Institute: Feature Film Program](https://www.sundance.org/programs/feature-film). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S104] [No Film School: How to Market Yourself as a Filmmaker](https://nofilmschool.com/how-to-market-yourself). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
 
 <!-- SOURCES_END -->

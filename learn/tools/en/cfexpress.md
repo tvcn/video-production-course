@@ -119,8 +119,8 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Reference checked 2026-12-16. Covers gear buying and technical primers; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Reference checked 2026-12-16. Covers camera manuals and firmware downloads. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Reference checked 2026-12-16. Covers gear buying and technical primers. · [Archived snapshot](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
 
 <!-- SOURCES_END -->

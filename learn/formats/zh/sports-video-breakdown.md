@@ -102,19 +102,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/15
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-broadcast-studio-in-gaylord-college-of-journalis" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-400.webp 640w, /assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="955" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：Kiddo27 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-400.webp 640w, /assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片" width="1280" height="955" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：Kiddo27 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。核对「逐段拆解：五列对齐」一节的术语/方法/规则（YouTube 社区准则）。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->

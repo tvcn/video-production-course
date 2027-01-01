@@ -109,8 +109,8 @@ Check the figures: build RAID 0 for working media only, move 30 seconds of foota
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S129] [Manfrotto: Manfrotto Support](https://www.manfrotto.com/global-en/). Reference checked 2026-12-16. Covers tripod, head and payload guidance; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S128] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers photographic and lighting filter data.
+- [S129] [Manfrotto: Manfrotto Support](https://www.manfrotto.com/global-en/). Reference checked 2026-12-16. Covers tripod, head and payload guidance.
 
 <!-- SOURCES_END -->

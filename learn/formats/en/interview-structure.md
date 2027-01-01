@@ -204,7 +204,7 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material.
 - [S14] [YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports only the pre-publication platform risk check, not interview craft, camera choices or the composite case. Follow these six stages to take "Interview Structure: The Question Matters More" from idea to a deliverable file. At each stage for Interview Structure, open the required pages, save the listed artifact, and clear the subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery. | Stage | Required reading | Artifact | |---|---|---|
 
 <!-- SOURCES_END -->

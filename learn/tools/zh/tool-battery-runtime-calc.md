@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../tool-light-power-calc/">灯光功率与插座：3 盏 300W 灯 10A 插座够不够</a> · <a href="../tool-nd-stops-calc/">ND 减光档位：1/1000 秒想降到 1/50 要几档</a>
 <figure class="article-photo" data-media-id="photo-tools-skymaster-dt-500-control-panel-pcb-91720" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-400.webp 640w, /assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp" alt="电池续航计算：4 块 50Wh 能撑几小时怎么算 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：电池续航计算：4 块 50Wh 能撑几小时怎么算。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-400.webp 640w, /assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-skymaster-dt-500-control-panel-pcb-91720-800.webp" alt="电池续航计算：4 块 50Wh 能撑几小时怎么算 相关场景与器材的图库示意照片" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：电池续航计算：4 块 50Wh 能撑几小时怎么算。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -147,19 +147,19 @@ stages: ["story"]
 <section><h2>意图边界</h2><p>本页负责单场冲突的目标、阻力、代价与升级；同集群先读 <a href="https://learn.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a> 建立全片转折判断，再回到本页逐场填写四格。对白潜台词、场面覆盖和构图分别到对应页面，不在本页增加镜头参数。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-400.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：Coolcaesar · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-400.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：冲突：两个人都得有道理。 <span class="media-credit">摄影：Coolcaesar · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-mr-s-r-crockett-with-hammond-typewriter" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-400.webp 640w, /assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="912" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：John Moffat · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-400.webp 640w, /assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片" width="1280" height="912" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：冲突：两个人都得有道理。 <span class="media-credit">摄影：John Moffat · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [BBC Writersroom：剧本与冲突写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《冲突：两个人都得有道理》中以目标、障碍和选择组织冲突相关表述；具体条款与参数以官方现行页面为准。
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->

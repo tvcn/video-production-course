@@ -155,21 +155,21 @@ stages: ["generation"]
 - 最终以接收方书面规格、同一信号链上的实际文件、目标模式校准报告和可控环境联合验收。
 
 <figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。参考资料核对日期：2026-12-16。用于核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
-- [S137] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。参考资料核对日期：2026-12-16。用于核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。参考资料核对日期：2026-12-16。核对监视记录仪与时间码说明。 · [存档快照](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对现场监视器设置与供电。
+- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。参考资料核对日期：2026-12-16。核对胶片规格、曝光与扫描资料。
 
 <!-- SOURCES_END -->

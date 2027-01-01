@@ -94,7 +94,7 @@ stages: ["generation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BT.2020 超高清参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202192158/https://www.itu.int/rec/R-REC-BT.2020/en)
+- [S24] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ACES 色彩规范）。
+- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BT.2020 超高清参数）。 · [存档快照](https://web.archive.org/web/20261202192158/https://www.itu.int/rec/R-REC-BT.2020/en)
 
 <!-- SOURCES_END -->

@@ -154,21 +154,21 @@ stages: ["initiation", "generation"]
 - 最终以授权预算版本、每日预测、实结账目和未用额度释放签收共同验收。
 
 <figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：John Sears · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：John Sears · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-camera-zenit-11-on-a-tripod" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-400.webp 640w, /assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-400.webp 640w, /assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp" alt="预算预备金：先触发，再审批，每天预测完工 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：预算预备金：先触发，再审批，每天预测完工。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。参考资料核对日期：2026-12-16。用于核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。核对录音机、时码与输入设置。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。参考资料核对日期：2026-12-16。核对套件、快装与承重配件说明。 · [存档快照](https://web.archive.org/web/20261201100150/https://www.smallrig.com/support)
 
 <!-- SOURCES_END -->

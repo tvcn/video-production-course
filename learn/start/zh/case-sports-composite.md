@@ -161,20 +161,20 @@ stages: ["initiation"]
 - 最终以现场负责人批准、实际画面与声音、官方身份记录和目标设备验收；本页没有真实客户数据、客户引语或效果统计。
 
 <figure class="article-photo" data-media-id="photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-400.webp 640w, /assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp" alt="运动案例：不可重拍时刻、长焦与安全边界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：Ddcvrrrr · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-400.webp 640w, /assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an-800.webp" alt="运动案例：不可重拍时刻、长焦与安全边界 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：Ddcvrrrr · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-400.webp 640w, /assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-800.webp" alt="运动案例：不可重拍时刻、长焦与安全边界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="844" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：NASA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-400.webp 640w, /assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came-800.webp" alt="运动案例：不可重拍时刻、长焦与安全边界 相关场景与器材的图库示意照片" width="1280" height="844" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动案例：不可重拍时刻、长焦与安全边界。 <span class="media-credit">摄影：NASA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S148] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S105] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。核对英国电影与电视教育项目。
+- [S148] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对独立电影人项目与资源入口。
 
 <!-- SOURCES_END -->

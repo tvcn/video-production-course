@@ -82,8 +82,8 @@ stages: ["storyboard", "generation"]
 ## 同站延伸
 <a href="../animation-keyframe-spacing/">关键帧间距：3 种间距让同一个动作快慢不同</a> · <a href="../animation-anticipation-3f/">预备动作：3 帧反方向让动作更有力</a>
 <figure class="article-photo" data-media-id="photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-400.webp 640w, /assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-800.webp" alt="分镜画幅与安全区：16:9 素材怎么留 9:16 裁切 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1014" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：分镜画幅与安全区：16:9 素材怎么留 9:16 裁切。 <span class="media-credit">摄影：Daderot · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-400.webp 640w, /assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara-800.webp" alt="分镜画幅与安全区：16:9 素材怎么留 9:16 裁切 相关场景与器材的图库示意照片" width="1280" height="1014" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：分镜画幅与安全区：16:9 素材怎么留 9:16 裁切。 <span class="media-credit">摄影：Daderot · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

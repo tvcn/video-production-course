@@ -124,8 +124,8 @@ The template has a condition sheet, logs for the quality and rights gates, failu
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Reference checked 2026-12-16. Covers recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Reference checked 2026-12-16. Covers recorder inputs, gain and file formats. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
 
 <!-- SOURCES_END -->

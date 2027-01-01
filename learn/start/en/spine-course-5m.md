@@ -210,8 +210,8 @@ The template holds section and shot timings, the 16-take backup log, student rev
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [IndieWire: Film](https://www.indiewire.com/category/film/). Reference checked 2026-12-16. Covers indie production and distribution reporting.
+- [S148] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent filmmaker programmes and resources.
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources.
 
 <!-- SOURCES_END -->

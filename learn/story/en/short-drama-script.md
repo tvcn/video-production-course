@@ -97,9 +97,9 @@ Check the figures: list 1 state change every 30 seconds, giving a 60-second dram
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S147] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers screenwriting education and interview archive; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S70] [Animation Mentor: 12 Principles of Animation](https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/). Reference checked 2026-12-16. Covers anticipation, follow-through and squash-and-stretch; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S147] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers screenwriting education and interview archive.
+- [S70] [Animation Mentor: 12 Principles of Animation](https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/). Reference checked 2026-12-16. Covers anticipation, follow-through and squash-and-stretch.
 
 <!-- SOURCES_END -->

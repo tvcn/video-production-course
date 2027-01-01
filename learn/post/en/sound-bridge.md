@@ -177,7 +177,7 @@ If every transition leads by one second, viewers soon expect "hear first, see se
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio-clip and editing entry points; feature names and linked behavior require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Checks timeline, audio-clip and editing entry points; feature names and linked behavior require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 
 <!-- SOURCES_END -->

@@ -97,7 +97,7 @@ Quantified recheck: record brightness (1000 nits), 3D LUT loading and a Rec.709 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check terms, method and boundaries against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — Accessed 2026-11-26. Used to check terms, method and boundaries against BT.2020 UHD parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202192158/https://www.itu.int/rec/R-REC-BT.2020/en)
+- [S24] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Checks terms, method and boundaries against ACES color specification.
+- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — Accessed 2026-11-26. Checks terms, method and boundaries against BT.2020 UHD parameters, not on-set exposure advice. · [Archived snapshot](https://web.archive.org/web/20261202192158/https://www.itu.int/rec/R-REC-BT.2020/en)
 
 <!-- SOURCES_END -->

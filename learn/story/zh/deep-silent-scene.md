@@ -95,19 +95,19 @@ stages: ["story"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-400.webp 640w, /assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp" alt="无对白场景：不靠台词讲完一段 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：无对白场景：不靠台词讲完一段。 <span class="media-credit">摄影：Fatihah Umi · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-400.webp 640w, /assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-800.webp" alt="无对白场景：不靠台词讲完一段 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：无对白场景：不靠台词讲完一段。 <span class="media-credit">摄影：Fatihah Umi · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-ansel-adams-farm-workers-and-mt-williamson" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-400.webp 640w, /assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-800.webp" alt="无对白场景：不靠台词讲完一段 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：无对白场景：不靠台词讲完一段。 <span class="media-credit">摄影：Ansel Adams · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-400.webp 640w, /assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ansel-adams-farm-workers-and-mt-williamson-800.webp" alt="无对白场景：不靠台词讲完一段 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：无对白场景：不靠台词讲完一段。 <span class="media-credit">摄影：Ansel Adams · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。
+- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

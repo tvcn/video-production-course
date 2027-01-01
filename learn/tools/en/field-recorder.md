@@ -119,8 +119,8 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Reference checked 2026-12-16. Covers recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Reference checked 2026-12-16. Covers recorder inputs, gain and file formats. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Reference checked 2026-12-16. Covers recorders, timecode and input settings. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 <!-- SOURCES_END -->

@@ -155,8 +155,8 @@ Download the subtitle production and delivery record. It includes a master card,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check guidance on readability, speakers, sound information and different caption needs; delivery still follows the destination specification. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
-- [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-28. Used to check upload-file and encoding delivery boundaries; it does not define universal subtitle line, timing or regional acceptance rules. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Checks cue timing, file structure and format limits. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Checks guidance on readability, speakers, sound information and different caption needs; delivery still follows the destination specification. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+- [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-28. Checks upload-file and encoding delivery boundaries. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

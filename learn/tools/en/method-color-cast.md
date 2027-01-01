@@ -152,8 +152,8 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S105] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Blackmagic Design: DaVinci Resolve Color](https://www.blackmagicdesign.com/products/davinciresolve/color). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Reference checked 2026-12-16. Covers youth filmmaking programmes and pathways.
+- [S105] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers UK film and TV education programmes.
 
 <!-- SOURCES_END -->

@@ -110,7 +110,7 @@ Check the figures: switch off air conditioning, fridge and lights, record 30 sec
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [Sound on Sound: Techniques](https://www.soundonsound.com/techniques). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S97] [Sound on Sound: Techniques](https://www.soundonsound.com/techniques). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

@@ -123,21 +123,21 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/ta
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片（非本页实测）" width="640" height="427" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：采访拉片：3 分钟怎么让人物成立。 <span class="media-credit">摄影：Paulo Guereta from São Paulo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片" width="640" height="427" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：采访拉片：3 分钟怎么让人物成立。 <span class="media-credit">摄影：Paulo Guereta from São Paulo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：采访拉片：3 分钟怎么让人物成立。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：采访拉片：3 分钟怎么让人物成立。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。用于核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
-- [S94] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对音频叙事与采访制作规范；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。用于核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
-- [S87] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影史与修复版本资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。参考资料核对日期：2026-12-16。核对剪辑与音乐授权实践文章。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S94] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对音频叙事与采访制作规范。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。参考资料核对日期：2026-12-16。核对分镜、场记与制片流程术语。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S87] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对电影史与修复版本资料。
 
 <!-- SOURCES_END -->

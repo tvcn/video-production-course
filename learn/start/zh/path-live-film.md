@@ -98,8 +98,8 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
 
 <!-- SOURCES_END -->

@@ -102,14 +102,14 @@ stages: ["initiation", "delivery"]
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-main-pixelmusica-video-production-team" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-pixelmusica-video-production-team-400.webp 640w, /assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp" alt="交付风险：从母版到客户回执 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：交付风险：从母版到客户回执。 <span class="media-credit">摄影：Le Martel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-pixelmusica-video-production-team-400.webp 640w, /assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp" alt="交付风险：从母版到客户回执 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：交付风险：从母版到客户回执。 <span class="media-credit">摄影：Le Martel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。
+- [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

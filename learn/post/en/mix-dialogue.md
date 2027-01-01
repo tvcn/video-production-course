@@ -161,8 +161,8 @@ Download the dialogue premix and device-check record. It places the reference li
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Reference checked 2026-12-16. Covers programme loudness and true-peak targets; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S88] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles.
+- [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Reference checked 2026-12-16. Covers programme loudness and true-peak targets.
+- [S88] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers platform creator guidance and retention.
 
 <!-- SOURCES_END -->

@@ -153,7 +153,7 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S97] [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
+- [S96] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers independent storytelling development resources.
 
 <!-- SOURCES_END -->

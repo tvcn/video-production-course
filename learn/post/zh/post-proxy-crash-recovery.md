@@ -82,8 +82,8 @@ stages: []
 ## 同站延伸
 <a href="../post-loudness-dialogue-first/">对白优先混音：-16 LUFS 下音乐与音效怎么让位</a> · <a href="../post-subtitle-burn-vs-srt/">字幕烧录还是外挂：3 个平台规格怎么选</a>
 <figure class="article-photo" data-media-id="photo-post-recording-studio-console-for-daw-work-2016-03-23" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-400.webp 640w, /assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-800.webp" alt="剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="774" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设。 <span class="media-credit">摄影：Dayron Villaverde from Miami, USA · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-400.webp 640w, /assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-recording-studio-console-for-daw-work-2016-03-23-800.webp" alt="剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设 相关场景与器材的图库示意照片" width="1280" height="774" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设。 <span class="media-credit">摄影：Dayron Villaverde from Miami, USA · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

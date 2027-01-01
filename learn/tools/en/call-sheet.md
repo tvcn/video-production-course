@@ -171,8 +171,8 @@ Download and duplicate the [call sheet and change record template](../../../asse
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere.
-- [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-28. Used to remind producers to confirm contracts, privacy and location rights under applicable law and project documents. It does not directly prescribe these fields. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S41] [Writers Guild of America: Theatrical and Television Basic Agreement](https://www.wga.org/contracts/contracts/mba) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people.
+- [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-28. Used to remind producers to confirm contracts, privacy and location rights under applicable law and project documents. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [OSHA: Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — Accessed 2026-11-28. Supports emergency-plan elements such as reporting, evacuation routes, accountability, rescue duties and contacts. This page borrows field logic and does not claim the rule applies at every shoot location.
 
 <!-- SOURCES_END -->

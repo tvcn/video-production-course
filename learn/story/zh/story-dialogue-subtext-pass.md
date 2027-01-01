@@ -82,8 +82,8 @@ stages: ["story", "script"]
 ## 同站延伸
 <a href="../story-table-read-30min/">剧本围读 30 分钟：4 个环节把问题读出来</a> · <a href="../story-actor-adjust-verbs/">给演员调戏用动词：3 种指令比“再自然点”有效</a>
 <figure class="article-photo" data-media-id="photo-story-film-production" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-400.webp 640w, /assets/media/derived/photo-story-film-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-800.webp" alt="潜台词改写：把 10 句直说台词改成动作的 3 步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：潜台词改写：把 10 句直说台词改成动作的 3 步。 <span class="media-credit">摄影：Yemi festus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-400.webp 640w, /assets/media/derived/photo-story-film-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-800.webp" alt="潜台词改写：把 10 句直说台词改成动作的 3 步 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：潜台词改写：把 10 句直说台词改成动作的 3 步。 <span class="media-credit">摄影：Yemi festus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

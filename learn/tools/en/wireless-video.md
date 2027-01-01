@@ -119,8 +119,8 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S138] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S145] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Reference checked 2026-12-16. Covers wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S138] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers wireless video transmitters and latency.
+- [S145] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers wireless video and phone monitoring setup.
+- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Reference checked 2026-12-16. Covers wireless audio spectrum and power rules.
 
 <!-- SOURCES_END -->

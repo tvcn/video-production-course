@@ -174,8 +174,8 @@ Take thirty seconds of footage. Cut a baseline at natural shot endings, duplicat
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and playback terminology; not used to prove shot-removal rules, reaction durations or example outcomes. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
-- [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Used to check project timeline and editing entry points; linked-clip and proxy behavior still require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
-- [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Checks timeline, sequence, trimming and playback terminology. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Checks project timeline and editing entry points; linked-clip and proxy behavior still require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Checks edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 
 <!-- SOURCES_END -->

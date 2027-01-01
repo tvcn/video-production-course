@@ -166,8 +166,8 @@ It includes the input chain, light comparison, contact points, test timecodes, c
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S73] [Blender Foundation: Blender Compositing](https://docs.blender.org/manual/en/latest/compositing/index.html). Reference checked 2026-12-16. Covers compositing nodes and output flow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
-- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S110] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S73] [Blender Foundation: Blender Compositing](https://docs.blender.org/manual/en/latest/compositing/index.html). Reference checked 2026-12-16. Covers compositing nodes and output flow. · [Archived snapshot](https://web.archive.org/web/20261120060322/https://docs.blender.org/manual/en/latest/compositing/index.html)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles.
+- [S110] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers ACES colour pipeline and delivery.
 
 <!-- SOURCES_END -->

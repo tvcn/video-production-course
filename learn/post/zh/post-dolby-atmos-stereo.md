@@ -82,8 +82,8 @@ stages: ["finish"]
 ## 同站延伸
 <a href="../post-proxy-crash-recovery/">剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设</a> · <a href="../post-loudness-dialogue-first/">对白优先混音：-16 LUFS 下音乐与音效怎么让位</a>
 <figure class="article-photo" data-media-id="photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-400.webp 640w, /assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp" alt="沉浸声混音：5.1 总线降到立体声不塌的 3 步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="544" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：沉浸声混音：5.1 总线降到立体声不塌的 3 步。 <span class="media-credit">摄影：File:Yamaha GS1 FM Synthesizer (inside), Center for Computer Research in Music and Acoustics (CCRMA), Stanford University (2015-04-26 01.45.47 by Daniel Hart... · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-400.webp 640w, /assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp" alt="沉浸声混音：5.1 总线降到立体声不塌的 3 步 相关场景与器材的图库示意照片" width="1280" height="544" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：沉浸声混音：5.1 总线降到立体声不塌的 3 步。 <span class="media-credit">摄影：File:Yamaha GS1 FM Synthesizer (inside), Center for Computer Research in Music and Acoustics (CCRMA), Stanford University (2015-04-26 01.45.47 by Daniel Hart... · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

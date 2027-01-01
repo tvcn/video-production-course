@@ -142,14 +142,14 @@ stages: ["generation"]
 - 最终以原始素材、目标设备和交付尺寸验收；精确灯光、镜头测试或显示校准需使用相应专业方法。
 
 <figure class="article-photo" data-media-id="photo-main-a-behind-the-scene-of-ek-kaktarua-film" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-400.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp" alt="画面很平 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：画面很平。 <span class="media-credit">摄影：RohiniChatterjee · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-400.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp" alt="画面很平 相关场景与器材的图库示意照片" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：画面很平。 <span class="media-credit">摄影：RohiniChatterjee · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S97] [Blackmagic Design：DaVinci Resolve 调色页面](https://www.blackmagicdesign.com/products/davinciresolve/color)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S96] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [Blackmagic Design：DaVinci Resolve 调色页面](https://www.blackmagicdesign.com/products/davinciresolve/color)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
+- [S96] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
 
 <!-- SOURCES_END -->

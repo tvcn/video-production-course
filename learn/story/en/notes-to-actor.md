@@ -97,9 +97,9 @@ Check the figures: give 1 note for the next take, walk half a beat slower, run 3
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S95] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S83] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers journalism ethics and verification practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S95] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers oral-history interview method and archive ethics.
+- [S96] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S83] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers journalism ethics and verification practice.
 
 <!-- SOURCES_END -->

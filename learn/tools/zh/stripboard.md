@@ -147,20 +147,20 @@ stages: ["storyboard", "generation"]
 - 所有项目、金额、时长和结果均为教学设定；最终以锁定的通告单、现场实际和交付清单验收。
 
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：AndyP543 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：AndyP543 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-sirius-genlock-amiga-video-editing-peripheral-26" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-400.webp 640w, /assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-400.webp 640w, /assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。用于核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S125] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。核对 LED 灯具供电、调光与附件。
+- [S125] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对闪光灯与持续灯使用说明。
 
 <!-- SOURCES_END -->

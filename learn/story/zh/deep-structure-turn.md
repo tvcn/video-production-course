@@ -102,19 +102,19 @@ stages: ["story"]
 <a href="../../assets/templates/deep-structure-turn-record.zh.md" download>下载中点转向记录模板（Markdown）</a> 模板包含本页专属字段：目标原文并列比对、左右两栏各 3 个动作、有效/失效各 1 条证据、结尾第 1 个动作或沉默、场号/时间/内外景/声音提示 4 项、场务找景结果。每份只记录可观察事实，不用「反转很大」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-story-a-dynamic-xlr-microphone-weisre-dm-701" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-400.webp 640w, /assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-800.webp" alt="结构转折：中点、结尾、格式 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：结构转折：中点、结尾、格式。 <span class="media-credit">摄影：BRONSKIARCHIVE · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-400.webp 640w, /assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-800.webp" alt="结构转折：中点、结尾、格式 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：结构转折：中点、结尾、格式。 <span class="media-credit">摄影：BRONSKIARCHIVE · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-scott-alexander-and-larry-karaszewski-on-a-sound" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-400.webp 640w, /assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-800.webp" alt="结构转折：中点、结尾、格式 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：结构转折：中点、结尾、格式。 <span class="media-credit">摄影：Poorlarry · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-400.webp 640w, /assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-scott-alexander-and-larry-karaszewski-on-a-sound-800.webp" alt="结构转折：中点、结尾、格式 相关场景与器材的图库示意照片" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：结构转折：中点、结尾、格式。 <span class="media-credit">摄影：Poorlarry · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->

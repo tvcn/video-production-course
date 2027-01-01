@@ -86,7 +86,7 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/ta
 ## 怎么做
 
 1. 写一张观点卡：观众是谁、看完记住什么、相信这一点的证据是什么、最后做什么。四项各一句，写不出就暂停拍摄。
-2. 把书面稿改成口语块。每块只承担结论、理由、例子、转折或动作之一；主语和动词提前，删掉“综上所述”等只在纸上连接段落的词。
+2. 把书面稿改成口语块。每块只承担结论、理由、例子、转折或动作之一；主语和动词提前，删掉只在纸上承上启下、口语里不会说的连接词。
 3. 让主讲人按正常表达读完整稿，标记实际秒数、换气点和忘词位置。纸面字数只用于比较版本，不能替代试读。
 4. 按60秒预算重排：开头3秒、观点与理由18秒、第一例子18秒、反例或动作15秒、结束6秒。证据插入必须跟在引用它的句子后面。
 5. 先录两条完整主口播，再补证据镜头。两条之间只改一个变量，例如语速、视线或卡片措辞，便于判断变化来自哪里。
@@ -173,20 +173,20 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/ta
 - 平台上传与社区规则只约束发布行为，不证明本页的创意结构有效。
 
 <figure class="article-photo" data-media-id="photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-400.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-400.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-800.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-c-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-800.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-3-800.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于提醒发布前核对平台规则；不是口播创作、试读或完播标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
-- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不是收音、构图或观众测试规范。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于提醒发布前核对平台规则。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。核对发布限制。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

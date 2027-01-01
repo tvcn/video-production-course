@@ -120,19 +120,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/short/)�
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-400.webp 640w, /assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：ArildV · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-400.webp 640w, /assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：ArildV · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-dominion-theatre-stage-the-devil-wears-prada" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-400.webp 640w, /assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="897" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：APK · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-400.webp 640w, /assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片" width="1280" height="897" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：APK · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「时间码拆解：8 个节点」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对「拉片前先定三个变量」一节的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对「时间码拆解：8 个节点」一节的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

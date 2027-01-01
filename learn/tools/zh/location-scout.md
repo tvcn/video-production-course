@@ -147,20 +147,20 @@ stages: ["generation"]
 - 本页不提供法律意见，不替代许可、保险或应急预案；所有项目、金额、时长和结果均为教学设定。
 
 <figure class="article-photo" data-media-id="photo-tools-sony-camera-long-life-battery-52276161454" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-400.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1098" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-400.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片" width="1280" height="1098" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-industar-i-96-u-ussr-lens-img-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-400.webp 640w, /assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="658" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-400.webp 640w, /assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片" width="1280" height="658" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。核对录音机、时码与输入设置。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
 
 <!-- SOURCES_END -->

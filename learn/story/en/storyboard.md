@@ -208,7 +208,7 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for moving-image and narrative context, not to verify on-set equipment, action outcomes or coverage thresholds here. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Recorded source-page access date 2026-11-26. Used for moving-image and narrative context, not to verify on-set equipment, action outcomes or coverage thresholds here. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->

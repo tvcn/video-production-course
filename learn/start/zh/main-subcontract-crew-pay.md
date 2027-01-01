@@ -82,8 +82,8 @@ stages: ["initiation"]
 ## 同站延伸
 <a href="../main-kpi-video-brief/">视频需求单：把“大气一点”翻成 4 个可验收指标</a> · <a href="../main-equipment-insurance-claim/">器材损坏理赔：现场先拍 5 张照片再收工</a>
 <figure class="article-photo" data-media-id="photo-main-filmmaking-in-ourzazate" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-filmmaking-in-ourzazate-400.webp 640w, /assets/media/derived/photo-main-filmmaking-in-ourzazate-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-filmmaking-in-ourzazate-800.webp" alt="外包团队结算：按节点付款怎么写不扯皮 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：外包团队结算：按节点付款怎么写不扯皮。 <span class="media-credit">摄影：Saphabmr · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-filmmaking-in-ourzazate-400.webp 640w, /assets/media/derived/photo-main-filmmaking-in-ourzazate-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-filmmaking-in-ourzazate-800.webp" alt="外包团队结算：按节点付款怎么写不扯皮 相关场景与器材的图库示意照片" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：外包团队结算：按节点付款怎么写不扯皮。 <span class="media-credit">摄影：Saphabmr · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

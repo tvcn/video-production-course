@@ -160,20 +160,20 @@ stages: ["initiation"]
 - 最终以实际文件、规则卡、场记和复测记录验收；本页没有真实客户数据、观众反馈、市场均值或成功率。
 
 <figure class="article-photo" data-media-id="photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-400.webp 640w, /assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp" alt="实验影像案例：一条规则，三次重复 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Jim.henderson · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-400.webp 640w, /assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-800.webp" alt="实验影像案例：一条规则，三次重复 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Jim.henderson · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-22" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-22-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-22-800.webp" alt="实验影像案例：一条规则，三次重复 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-22-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-22-800.webp" alt="实验影像案例：一条规则，三次重复 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：实验影像案例：一条规则，三次重复。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。参考资料核对日期：2026-12-16。核对青年影像项目与制作学习路径。
+- [S104] [美国电影艺术与科学学院：规则与参评资格](https://www.oscars.org/oscars/rules-eligibility)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
 
 <!-- SOURCES_END -->

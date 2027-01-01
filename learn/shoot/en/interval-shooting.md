@@ -109,8 +109,8 @@ The template carries a condition table, the interval/duration/frame-rate sums, a
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Reference checked 2026-12-16. Covers photo and video learning articles. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
 
 <!-- SOURCES_END -->

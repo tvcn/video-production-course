@@ -106,19 +106,19 @@ stages: ["story"]
 > 意图分工：本页负责「结尾：停在选择之后」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-400.webp 640w, /assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp" alt="结尾：停在选择之后 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="779" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：结尾：停在选择之后。 <span class="media-credit">摄影：Martin Pettitt · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-400.webp 640w, /assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp" alt="结尾：停在选择之后 相关场景与器材的图库示意照片" width="1280" height="779" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：结尾：停在选择之后。 <span class="media-credit">摄影：Martin Pettitt · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-tetrahedral-amorphous-carbon-thin-film" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-400.webp 640w, /assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-800.webp" alt="结尾：停在选择之后 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1047" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：结尾：停在选择之后。 <span class="media-credit">摄影：Daniel Schwen · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-400.webp 640w, /assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tetrahedral-amorphous-carbon-thin-film-800.webp" alt="结尾：停在选择之后 相关场景与器材的图库示意照片" width="1280" height="1047" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：结尾：停在选择之后。 <span class="media-credit">摄影：Daniel Schwen · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。用于核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：电影与电视基础协议](https://www.wga.org/contracts/contracts/mba) — 2026-11-26 访问。核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源）。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
 
 <!-- SOURCES_END -->

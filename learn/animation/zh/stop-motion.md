@@ -195,20 +195,20 @@ Kodak 资料用于理解胶片曝光与扫描背景，Blender 手册用于核对
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp" alt="定格动画：一张一张拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：定格动画：一张一张拍。 <span class="media-credit">摄影：iNK Stories · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp" alt="定格动画：一张一张拍 相关场景与器材的图库示意照片" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：定格动画：一张一张拍。 <span class="media-credit">摄影：iNK Stories · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp" alt="定格动画：一张一张拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：定格动画：一张一张拍。 <span class="media-credit">摄影：iNK Stories · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp" alt="定格动画：一张一张拍 相关场景与器材的图库示意照片" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：定格动画：一张一张拍。 <span class="media-credit">摄影：iNK Stories · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
-## 参考与延伸阅读
+## 来源与核对说明
 
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对胶片曝光、规格与扫描的背景概念；不把胶片资料当作数码相机、LED 调光或快门设置说明，也不验证本例灯光稳定性。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
-- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对图像序列、时间线、帧率和逐帧回放相关概念；不规定现场布光、模型位移或拍摄效率。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。访问日期：2026-11-26（2026-11-28 复核用途映射）。用于核对定格动画作为逐帧制作技术的背景；不支撑本文设备选择、毫米级位移或验收阈值。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对胶片曝光、规格与扫描的背景概念。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对图像序列、时间线、帧率和逐帧回放相关概念。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。访问日期：2026-11-26（2026-11-28 复核用途映射）。核对定格动画作为逐帧制作技术的背景。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 
 <!-- SOURCES_END -->

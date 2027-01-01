@@ -173,7 +173,7 @@ Write the intended destinations and required specifications into the next shooti
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to locate upload encoding, container and audio/video fields. It is not a universal platform standard; current documentation and project specifications govern. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S28] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules.
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Existing source record dated 2026-11-26. Used to locate upload encoding, container and audio/video fields. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Existing source record dated 2026-11-26. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules.
 
 <!-- SOURCES_END -->

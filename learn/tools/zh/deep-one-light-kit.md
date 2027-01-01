@@ -102,19 +102,19 @@ stages: ["generation"]
 <a href="../../assets/templates/deep-one-light-kit-record.zh.md" download>下载单灯套装：柔光、反光、色温记录模板（Markdown）</a> 模板包含本页专属字段：45 度灯位与 1 米基线、鼻子影子方向描述、0.8 米与 1.5 米两张对比、眼神光大小变化、白面与金面的白平衡记录。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-tools-sony-pcm-7030-of-dr-20111102a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-400.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp" alt="单灯套装：柔光、反光、色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：单灯套装：柔光、反光、色温。 <span class="media-credit">摄影：DRs Kulturarvsprojekt from Copenhagen, Danmark · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-400.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp" alt="单灯套装：柔光、反光、色温 相关场景与器材的图库示意照片" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：单灯套装：柔光、反光、色温。 <span class="media-credit">摄影：DRs Kulturarvsprojekt from Copenhagen, Danmark · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-400.webp 640w, /assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp" alt="单灯套装：柔光、反光、色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：单灯套装：柔光、反光、色温。 <span class="media-credit">摄影：beeki from Scheeßel, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-400.webp 640w, /assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp" alt="单灯套装：柔光、反光、色温 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：单灯套装：柔光、反光、色温。 <span class="media-credit">摄影：beeki from Scheeßel, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（SMPTE 标准入口）。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 
 <!-- SOURCES_END -->

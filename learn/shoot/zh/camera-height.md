@@ -153,20 +153,20 @@ stages: ["generation"]
 - 最终以目标画幅、观看尺寸和连续播放验收；特种支撑与高处拍摄必须另行做安全评估。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="882" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片" width="1280" height="882" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景；不直接证明观众对高、低机位的情绪反应。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；本页几何计算与示例不是该机型的实测结果。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。 本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。核对机型名称与产品背景；本页几何计算与示例不是该机型的实测结果。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。核对机型名称与产品背景。 本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
 
 <!-- SOURCES_END -->

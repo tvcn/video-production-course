@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../shoot-mic-wind-three-layer/">户外防风收音：3 层防风什么时候会失效</a> · <a href="../shoot-mixed-color-led-daylight/">混光拍摄：LED 日光片与窗光对不齐时的 3 个修正</a>
 <figure class="article-photo" data-media-id="photo-shoot-used-135-film-cartridges" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-used-135-film-cartridges-400.webp 640w, /assets/media/derived/photo-shoot-used-135-film-cartridges-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-used-135-film-cartridges-800.webp" alt="稳定器行走：3 个脚步与 2 个手部控制让画面不飘 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：稳定器行走：3 个脚步与 2 个手部控制让画面不飘。 <span class="media-credit">摄影：Petar Milošević · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-used-135-film-cartridges-400.webp 640w, /assets/media/derived/photo-shoot-used-135-film-cartridges-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-used-135-film-cartridges-800.webp" alt="稳定器行走：3 个脚步与 2 个手部控制让画面不飘 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：稳定器行走：3 个脚步与 2 个手部控制让画面不飘。 <span class="media-credit">摄影：Petar Milošević · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

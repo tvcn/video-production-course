@@ -198,20 +198,20 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 - 最终以主镜头规格、目标画幅、动作可读性、声音质量和许可范围验收；本页不替代法律、安全和录音专业判断。
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-800.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：B-roll：让那句话有画面。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-400.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-800.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-400.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-800.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：B-roll：让那句话有画面。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及制作术语；不是 B-roll 清单教程，不验证本文时间预算。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景；不是独立素材测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。核对摄影机、镜头与灯光资料入口及制作术语。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件。
 
 <!-- SOURCES_END -->

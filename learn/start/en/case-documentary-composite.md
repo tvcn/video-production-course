@@ -162,8 +162,8 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S105] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S152] [International Documentary Association: Programs](https://www.documentary.org/programs). Reference checked 2026-12-16. Covers documentary ethics, production and distribution.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S105] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers UK film and TV education programmes.
 
 <!-- SOURCES_END -->

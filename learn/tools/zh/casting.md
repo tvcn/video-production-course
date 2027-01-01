@@ -156,21 +156,21 @@ stages: ["story", "generation"]
 > 意图分工：本页负责选角的角色动作、同意与隐私入口、试镜评分、配对关系和替代方案；owner 为 `story.directing.rehearsal`。先读 <a href="https://learn.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立演员工作的总判断，再回到本页完成选人；排练方法与现场表演指导不在本页扩展。
 
 <figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-camera-battery-pack-33834965383" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp" alt="选角工作手册：同意、试镜、关系与替代方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：Tinh tế Photo · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-400.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-camera-battery-pack-33834965383-800.webp" alt="选角工作手册：同意、试镜、关系与替代方案 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：Tinh tế Photo · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-cologne-germany-fixed-fire-fighting-monitor-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-400.webp 640w, /assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-800.webp" alt="选角工作手册：同意、试镜、关系与替代方案 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-400.webp 640w, /assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cologne-germany-fixed-fire-fighting-monitor-01-800.webp" alt="选角工作手册：同意、试镜、关系与替代方案 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：选角工作手册：同意、试镜、关系与替代方案。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。用于核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S121] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对话筒设置、固件与使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。参考资料核对日期：2026-12-16。核对机身说明书与录制规格。
+- [S121] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对话筒设置、固件与使用说明。
 
 <!-- SOURCES_END -->

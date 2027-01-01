@@ -82,8 +82,8 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 ## 同站延伸
 <a href="../format-explainer-whiteboard/">白板讲解片：40 秒讲清一个概念的 4 笔顺序</a> · <a href="../format-mini-doc-5min/">5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表</a>
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp" alt="播客录影视频切片：3 机位 90 秒高光怎么截 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：播客录影视频切片：3 机位 90 秒高光怎么截。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp" alt="播客录影视频切片：3 机位 90 秒高光怎么截 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：播客录影视频切片：3 机位 90 秒高光怎么截。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

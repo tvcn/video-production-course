@@ -139,6 +139,6 @@ The template contains an objective table, silent blocking marks, a one-note log,
 ## References and further reading
 
 - [S-EXT1] [Actors’ Equity: actor and rehearsal resources](https://www.actorsequity.org/) — checked 2026-12-27. Supports the rehearsal, actor direction and working conditions statements in "Performance direction: rehearsal, notes, scale"; follow the current official page for exact terms and values.
-- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Used to check the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging. It is not treated as a film-set standard and does not verify the composite scenes, note formula or acceptance thresholds on this page.
+- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Checks the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging.
 
 <!-- SOURCES_END -->

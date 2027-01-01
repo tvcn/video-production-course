@@ -212,8 +212,8 @@ Carry the loop record into production with anticipation and character-support ch
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance.
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks 2D timeline, keyframe, drawing and layer terminology.
 - [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Cross-checks keyframe, interpolation, rigging and image-sequence concepts. Software operation is not a gait-aesthetic or body-measurement standard. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks layer timing, image sequences and downstream output. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->

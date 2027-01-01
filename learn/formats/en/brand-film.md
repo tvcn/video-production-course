@@ -184,7 +184,7 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices; not a source for brand strategy, pricing or marketing performance. References and further reading
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Checks accuracy, conflicts of interest and harm principles.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices. References and further reading
 
 <!-- SOURCES_END -->

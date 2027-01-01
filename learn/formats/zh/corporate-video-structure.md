@@ -98,19 +98,19 @@ stages: ["initiation", "story", "script", "keyframes", "generation", "editing", 
 <p>这类片子通常 1 个拍摄日 + 2–3 个后期日：先拍「一个人出场」和「旧办法失败」这两个不可替代动作，再补空镜；粗剪先排六拍顺序，声音最后进。验收只看三件事：六拍是否各有一句话、第一拍是不是问题而不是 logo、结果有没有可核对的前后对比。不要用「感觉高级」当验收。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-2026-world-club-challenge-sky-sports-broadcasting" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-400.webp 640w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Hullian111 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-400.webp 640w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-800.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Hullian111 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-entrance-to-lime-pictures" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-entrance-to-lime-pictures-400.webp 640w, /assets/media/derived/photo-formats-entrance-to-lime-pictures-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-entrance-to-lime-pictures-800.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="762" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Rodhullandemu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-entrance-to-lime-pictures-400.webp 640w, /assets/media/derived/photo-formats-entrance-to-lime-pictures-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-entrance-to-lime-pictures-800.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="762" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Rodhullandemu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（Pixar 叙事课程）。
 
 <!-- SOURCES_END -->

@@ -82,8 +82,8 @@ stages: ["finish"]
 ## 同站延伸
 <a href="../post-dolby-atmos-stereo/">沉浸声混音：5.1 总线降到立体声不塌的 3 步</a> · <a href="../post-proxy-crash-recovery/">剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设</a>
 <figure class="article-photo" data-media-id="photo-post-red-rose-in-a-basket-no-edits-perform-post-produ" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-400.webp 640w, /assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-800.webp" alt="HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点。 <span class="media-credit">摄影：Sabalo22 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-400.webp 640w, /assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-red-rose-in-a-basket-no-edits-perform-post-produ-800.webp" alt="HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点。 <span class="media-credit">摄影：Sabalo22 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

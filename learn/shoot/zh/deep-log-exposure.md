@@ -102,20 +102,20 @@ stages: ["generation"]
 <a href="../../assets/templates/deep-log-exposure-record.zh.md" download>下载Log 与曝光：波形、假色、ND记录模板（Markdown）</a> 模板包含本页专属字段：人脸中灰偏上 1 档的波形读数、最亮处收 1 档的伪色变化、每场 1 帧色卡、ND 档位与曝光三角回调、1 句曝光意图。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-shoot-clapper-bridge-110" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-clapper-bridge-110-400.webp 640w, /assets/media/derived/photo-shoot-clapper-bridge-110-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-clapper-bridge-110-800.webp" alt="Log 与曝光：波形、假色、ND 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：Log 与曝光：波形、假色、ND。 <span class="media-credit">摄影：Chris Light · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-clapper-bridge-110-400.webp 640w, /assets/media/derived/photo-shoot-clapper-bridge-110-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-clapper-bridge-110-800.webp" alt="Log 与曝光：波形、假色、ND 相关场景与器材的图库示意照片" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：Log 与曝光：波形、假色、ND。 <span class="media-credit">摄影：Chris Light · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-macro-home-studio-img-4432" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-macro-home-studio-img-4432-400.webp 640w, /assets/media/derived/photo-shoot-macro-home-studio-img-4432-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-macro-home-studio-img-4432-800.webp" alt="Log 与曝光：波形、假色、ND 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：Log 与曝光：波形、假色、ND。 <span class="media-credit">摄影：Rama · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-macro-home-studio-img-4432-400.webp 640w, /assets/media/derived/photo-shoot-macro-home-studio-img-4432-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-macro-home-studio-img-4432-800.webp" alt="Log 与曝光：波形、假色、ND 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：Log 与曝光：波形、假色、ND。 <span class="media-credit">摄影：Rama · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格）。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（FX6 官方规格）。
 
 <!-- SOURCES_END -->

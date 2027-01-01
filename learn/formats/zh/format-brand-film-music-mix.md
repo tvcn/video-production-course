@@ -82,8 +82,8 @@ stages: ["initiation", "story", "script", "keyframes", "generation", "editing", 
 ## 同站延伸
 <a href="../format-podcast-video-clip/">播客录影视频切片：3 机位 90 秒高光怎么截</a> · <a href="../format-explainer-whiteboard/">白板讲解片：40 秒讲清一个概念的 4 笔顺序</a>
 <figure class="article-photo" data-media-id="photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-400.webp 640w, /assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-800.webp" alt="品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐。 <span class="media-credit">摄影：Sergej Majboroda · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-400.webp 640w, /assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav-800.webp" alt="品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐 相关场景与器材的图库示意照片" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐。 <span class="media-credit">摄影：Sergej Majboroda · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

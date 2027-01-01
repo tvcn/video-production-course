@@ -104,20 +104,20 @@ stages: ["generation", "delivery"]
 <a href="../../assets/templates/deep-backup-321-record.zh.md" download>下载3-2-1 备份：从卡到异地记录模板（Markdown）</a> 模板包含本页专属字段：卡上文件数 N、三份拷贝各自的文件数与存放位置、介质种类、异地或云端标记、写权限分配、卡格式化时点。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-tools-vision-mixer-22114818135" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vision-mixer-22114818135-400.webp 640w, /assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp" alt="3-2-1 备份：从卡到异地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：3-2-1 备份：从卡到异地。 <span class="media-credit">摄影：Alex Liivet from Chester, United Kingdom · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vision-mixer-22114818135-400.webp 640w, /assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vision-mixer-22114818135-800.webp" alt="3-2-1 备份：从卡到异地 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：3-2-1 备份：从卡到异地。 <span class="media-credit">摄影：Alex Liivet from Chester, United Kingdom · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-eta-mixer-1986" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-eta-mixer-1986-400.webp 640w, /assets/media/derived/photo-tools-eta-mixer-1986-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-eta-mixer-1986-800.webp" alt="3-2-1 备份：从卡到异地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：3-2-1 备份：从卡到异地。 <span class="media-credit">摄影：Liilia Moroz · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-eta-mixer-1986-400.webp 640w, /assets/media/derived/photo-tools-eta-mixer-1986-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-eta-mixer-1986-800.webp" alt="3-2-1 备份：从卡到异地 相关场景与器材的图库示意照片" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：3-2-1 备份：从卡到异地。 <span class="media-credit">摄影：Liilia Moroz · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
-- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（FFmpeg 编解码/封装文档）。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（YouTube 上传编码建议）。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（URSA Mini Pro 12K 官方规格）。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->

@@ -128,7 +128,7 @@ Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 na
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Experimental can be strange, but it needs a traceable rule" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
-- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check terminology and method against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Checks the terminology and method in “Experimental can be strange, but it needs a traceable rule” against MoMA film collection.
+- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Checks terminology and method against Academy archive and restoration material.
 
 <!-- SOURCES_END -->

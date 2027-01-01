@@ -173,19 +173,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/deliver/
 <p>此标题用于兼容旧内容导航。本段只提供方法，不把虚构摊贩例子描述成匿名客户复盘，也不沿用其中的预算、客户成果或平台表现。可复用的是等待真实决定和逐句核对证据，不可照搬的是具体人物、时长和授权条件。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-surveyor-television-camera" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-400.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-800.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-400.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-800.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-800.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-800.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-28 访问。用于理解档案、来源和作品语境的术语；不用于证明本文的变化结构、时间码或观众反应。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、公正性、伤害与同意等编辑原则；不是拍摄授权文件，也不替代发布地法律与平台规则。 参考与延伸阅读
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-28 访问。用于理解档案、来源和作品语境的术语。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。核对准确性、公正性、伤害与同意等编辑原则。 参考与延伸阅读
 
 <!-- SOURCES_END -->

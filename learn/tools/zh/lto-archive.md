@@ -112,15 +112,15 @@ stages: ["generation", "delivery"]
 > 意图分工：本页负责「LTO 归档：长期冷备」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-tools-sound-technician-with-mixer-boom-slate-and-multiple" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-400.webp 640w, /assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp" alt="LTO 归档：长期冷备 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：LTO 归档：长期冷备。 <span class="media-credit">摄影：Pattymooney · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-400.webp 640w, /assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-800.webp" alt="LTO 归档：长期冷备 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：LTO 归档：长期冷备。 <span class="media-credit">摄影：Pattymooney · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。参考资料核对日期：2026-12-16。用于核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。参考资料核对日期：2026-12-16。核对无线音频频谱与发射功率规则。
+- [S128] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对摄影滤镜与照明色纸资料。
 
 <!-- SOURCES_END -->

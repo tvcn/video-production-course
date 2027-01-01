@@ -179,6 +179,6 @@ This method applies to narration that can be revised against a stable picture. L
 ## References and further reading
 
 - [S-EXT1] [BBC Writersroom: narration and script writing resources](https://www.bbc.co.uk/writersroom/) — checked 2026-12-27. Supports the what narration should carry and how to write it statements in "Voice-Over: Do Not Summarize What the Picture Already Says"; follow the current official page for exact terms and values.
-- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect.
+- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information.
 
 <!-- SOURCES_END -->

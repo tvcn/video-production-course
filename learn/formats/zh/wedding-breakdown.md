@@ -120,19 +120,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/travel/)
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-tv-compound-2472287409" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-400.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Brian Cantoni · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-400.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Brian Cantoni · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-4400" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「时间码拆解：11 个节点」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对「拉片前先定三个变量」一节的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对「时间码拆解：11 个节点」一节的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

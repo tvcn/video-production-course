@@ -184,20 +184,20 @@ stages: []
 > 意图分工：本页负责「采访问题、细节追问与同意边界」的具体执行；同集群先读 [访谈结构：问题比机位重要](https://learn.tvcn.org/article/interview-structure/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-story-t-te-t-te-production" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-400.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-800.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Tête à Tête · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-400.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-800.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Tête à Tête · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-400.webp 640w, /assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="754" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Press Information Department · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-400.webp 640w, /assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片" width="1280" height="754" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Press Information Department · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [SPJ：新闻职业道德规范](https://www.spj.org/ethicscode.asp) — 2026-12-27 核对。用于支撑《采访别问“你有什么感受”：把问题换成动作》中采访同意、准确、隐私与伤害原则相关表述；具体条款与参数以官方现行页面为准。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对同意、公平、准确、隐私与伤害原则；不规定本页的问题句式、三秒停顿、30 分钟预算或具体采访结果。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。核对同意、公平、准确、隐私与伤害原则。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - 经验边界：本页没有可披露的具名项目、真实受访者或实测样本。问题、回答、时长和候选结构用于演示可执行方法，不代表某一客户的采访结果。
 - 采用前应结合预访、被访者语言、现场声音、当地法律和制作方的同意流程重新设计；涉及敏感经历时，优先保护被访者的停止与复核权利。
 

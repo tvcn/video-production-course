@@ -95,20 +95,20 @@ stages: ["generation"]
 模板含条件表、间隔/时长/帧率算式、曝光锁定记录与验收栏；验收“延时摄影：定间隔，锁曝光”只认可观察事实：参数表与风格标签都不能代替现场结论。
 
 <figure class="article-photo" data-media-id="photo-shoot-video-assistant-referee-en-el-estadio-azteca-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-400.webp 640w, /assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp" alt="延时摄影：定间隔，锁曝光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：延时摄影：定间隔，锁曝光。 <span class="media-credit">摄影：ProtoplasmaKid · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-400.webp 640w, /assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1-800.webp" alt="延时摄影：定间隔，锁曝光 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：延时摄影：定间隔，锁曝光。 <span class="media-credit">摄影：ProtoplasmaKid · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-vancouver-film-school-production-site-2011-02-24" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-400.webp 640w, /assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-800.webp" alt="延时摄影：定间隔，锁曝光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：延时摄影：定间隔，锁曝光。 <span class="media-credit">摄影：vancouverfilmschool · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-400.webp 640w, /assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-vancouver-film-school-production-site-2011-02-24-800.webp" alt="延时摄影：定间隔，锁曝光 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：延时摄影：定间隔，锁曝光。 <span class="media-credit">摄影：vancouverfilmschool · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。用于核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。用于核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。核对摄影摄像教学与器材文章。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。核对广播电视制作与编辑培训资源。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
 
 <!-- SOURCES_END -->

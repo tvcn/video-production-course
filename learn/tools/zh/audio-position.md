@@ -159,21 +159,21 @@ stages: ["sound", "generation"]
 - 本页没有进行具体设备或场地实测；例子是教学设定。最终以实际话筒和录音机说明书、录制文件、项目规范与目标设备回放为准。
 
 <figure class="article-photo" data-media-id="photo-tools-modern-mixing-console-32961446438" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-400.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp" alt="录音入门：话筒位置比设备贵更重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-400.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-800.webp" alt="录音入门：话筒位置比设备贵更重要 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-faders-of-a-mixing-console-46771748902" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-400.webp 640w, /assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-800.webp" alt="录音入门：话筒位置比设备贵更重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-400.webp 640w, /assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-800.webp" alt="录音入门：话筒位置比设备贵更重要 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：录音入门：话筒位置比设备贵更重要。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分响度、真峰值与现场电平术语；不提供话筒摆位标准，也不验证本页示例。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-28 访问。用于核对专业音视频标准与时间码、信号链术语入口；不直接规定本页领夹或枪麦距离。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分响度、真峰值与现场电平术语。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-28 访问。核对专业音视频标准与时间码、信号链术语入口。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [Shure：SM87A 用户指南](https://www.shure.com/en-US/docs/guide/SM87A) — 2026-11-28 访问。用于支持话筒指向、距离、近距离效应与环境噪声会影响音色；该页针对具体话筒，不能替代其他型号说明书。
-- [ZOOM：F3 操作手册](https://zoomcorp.com/manuals/f3-en/) — 2026-11-28 访问。用于说明 32-bit float WAV 在数字录音层面的低电平分辨率和数字削波恢复优势；不证明所有设备都能避免模拟过载。
+- [ZOOM：F3 操作手册](https://zoomcorp.com/manuals/f3-en/) — 2026-11-28 访问。用于说明 32-bit float WAV 在数字录音层面的低电平分辨率和数字削波恢复优势。
 
 <!-- SOURCES_END -->

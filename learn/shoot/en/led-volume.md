@@ -108,7 +108,7 @@ Do not build the pretty background first; if tracking drifts, all of it is waste
 ## References and further reading
 
 - [S-EXT1] [Epic Games: Virtual Production](https://www.unrealengine.com/en-US/virtual-production) — checked 2026-12-27. Supports the LED virtual-shooting workflow and real-time engine limits statements in "LED Volume: Track First, Light Second"; follow the current official page for exact terms and values.
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Wall light and colour temperature" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check terminology and method against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Checks the terminology and method in “Wall light and colour temperature” against ARRI camera.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Checks terminology and method against ALEXA 35 official specs.
 
 <!-- SOURCES_END -->

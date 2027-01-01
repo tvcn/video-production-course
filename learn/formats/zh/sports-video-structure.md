@@ -98,19 +98,19 @@ stages: []
 <p>这类片子通常 1–2 个拍摄日 + 2–3 个后期日：先拍「第一次失败」和「临界点」，这两段一旦错过训练周期就补不回；粗剪先排六个动作节点，配乐最后进。验收只看三件事：目标是否在动作里成立、失败与临界点是否实拍、呼吸与步频声是否保留。不要用「燃」当验收。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-exterior-lighting-tuschinski-theater" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-400.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp" alt="运动短片结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片结构：六个拍点。 <span class="media-credit">摄影：Verne Equinox · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-400.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp" alt="运动短片结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片结构：六个拍点。 <span class="media-credit">摄影：Verne Equinox · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-c" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp" alt="运动短片结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片结构：六个拍点。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp" alt="运动短片结构：六个拍点 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片结构：六个拍点。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（YouTube 社区准则）。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->

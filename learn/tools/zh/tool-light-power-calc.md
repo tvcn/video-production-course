@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../tool-nd-stops-calc/">ND 减光档位：1/1000 秒想降到 1/50 要几档</a> · <a href="../tool-storage-time-calc/">存储卡可录时长：128GB 在 200Mbps 下能录多久</a>
 <figure class="article-photo" data-media-id="photo-tools-photo-camera-and-video-camera-unsplash" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-400.webp 640w, /assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-800.webp" alt="灯光功率与插座：3 盏 300W 灯 10A 插座够不够 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：灯光功率与插座：3 盏 300W 灯 10A 插座够不够。 <span class="media-credit">摄影：Florian Klauer florianklauer · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-400.webp 640w, /assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photo-camera-and-video-camera-unsplash-800.webp" alt="灯光功率与插座：3 盏 300W 灯 10A 插座够不够 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：灯光功率与插座：3 盏 300W 灯 10A 插座够不够。 <span class="media-credit">摄影：Florian Klauer florianklauer · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

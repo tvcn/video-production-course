@@ -150,8 +150,8 @@ Play 60 seconds of the scene with subtitles off after the music drop. If any lin
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [Sound on Sound: Techniques](https://www.soundonsound.com/techniques). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S152] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers film education programs and archive entry.
+- [S104] [Sound on Sound: Techniques](https://www.soundonsound.com/techniques). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
+- [S152] [Shure: Knowledge Base](https://www.shure.com/en-US/performance-production/louder/knowledge-base). Reference checked 2026-12-16. Covers documentary ethics, production and distribution.
 
 <!-- SOURCES_END -->

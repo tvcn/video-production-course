@@ -165,8 +165,8 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only; it does not directly prove audience emotional responses to camera height. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only. The geometry and examples here are not measured results from that camera. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene. This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only. This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
 
 <!-- SOURCES_END -->

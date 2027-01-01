@@ -188,8 +188,8 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
-- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive"; it does not set naming rules, copy counts or card-release decisions. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore". · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive". · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - [S57] [Blackmagic: URSA Mini Pro 12K Specifications](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Source-registry access date 2026-11-26. Supports the instruction to obtain bitrate and recording mode from the specific device specification; the example is not claimed as a measurement from that camera. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 
 <!-- SOURCES_END -->

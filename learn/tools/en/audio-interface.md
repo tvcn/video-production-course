@@ -132,6 +132,6 @@ The template carries a condition sheet, logs for the noise and gain tests, failu
 ## References and further reading
 
 - [S-EXT1] [Audio Engineering Society: standards and resources](https://www.aes.org/) — checked 2026-12-27. Supports the audio interfaces, levels and digital-audio basics statements in "Audio Interface: Inputs and Gain"; follow the current official page for exact terms and values.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check terminology and method against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Checks terminology and method against SMPTE standards portal.
 
 <!-- SOURCES_END -->

@@ -176,19 +176,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/brand/)�
 <p>此标题用于兼容旧内容导航。本段不提供或复述匿名客户、城市、预算与成果；90 秒维修例子明确属于教学推演。可复用的是删去与人物证据无关的城市和场面，不可照搬的是具体场景、品牌承诺与授权条件。</p>
 
 <figure class="article-photo" data-media-id="photo-formats-studio-wien-schautv-schau-aktuell" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-400.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp" alt="品牌片：先让人相信一句话 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片：先让人相信一句话。 <span class="media-credit">摄影：Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-400.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp" alt="品牌片：先让人相信一句话 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片：先让人相信一句话。 <span class="media-credit">摄影：Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp" alt="品牌片：先让人相信一句话 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片：先让人相信一句话。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp" alt="品牌片：先让人相信一句话 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片：先让人相信一句话。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对准确性、利益冲突和伤害等编辑原则；不是广告合规意见，也不证明本文的品牌片结构或案例有效。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于理解人物目标、阻碍和选择等叙事概念；不是品牌策略、报价或营销效果来源。 参考与延伸阅读
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。核对准确性、利益冲突和伤害等编辑原则。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于理解人物目标、阻碍和选择等叙事概念。 参考与延伸阅读
 
 <!-- SOURCES_END -->

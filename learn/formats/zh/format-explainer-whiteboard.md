@@ -82,8 +82,8 @@ stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "g
 ## 同站延伸
 <a href="../format-mini-doc-5min/">5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表</a> · <a href="../format-vertical-cliffhanger/">竖屏短剧卡点：每集 90 秒里 3 个必须出现的钩子</a>
 <figure class="article-photo" data-media-id="photo-formats-studio-lac-tv-notturno" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-lac-tv-notturno-400.webp 640w, /assets/media/derived/photo-formats-studio-lac-tv-notturno-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-lac-tv-notturno-800.webp" alt="白板讲解片：40 秒讲清一个概念的 4 笔顺序 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：白板讲解片：40 秒讲清一个概念的 4 笔顺序。 <span class="media-credit">摄影：Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-lac-tv-notturno-400.webp 640w, /assets/media/derived/photo-formats-studio-lac-tv-notturno-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-lac-tv-notturno-800.webp" alt="白板讲解片：40 秒讲清一个概念的 4 笔顺序 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：白板讲解片：40 秒讲清一个概念的 4 笔顺序。 <span class="media-credit">摄影：Saverio Caracciolo · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

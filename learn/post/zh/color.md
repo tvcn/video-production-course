@@ -163,20 +163,20 @@ stages: ["editing"]
 保留参考静帧、节点顺序、显示说明和每个例外镜头的理由。没有这些信息，下一个调色师只能看到结果，无法判断哪些差异是叙事选择，哪些是待修问题。
 
 <figure class="article-photo" data-media-id="photo-post-kexp-studio-03-video-editing-room" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-400.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Joe Mabel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-400.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：调色：先统一，再风格。 <span class="media-credit">摄影：Joe Mabel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-a-time-for-experimentation-38896311835" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-400.webp 640w, /assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Clive Varley from Blackpool, Britain · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-400.webp 640w, /assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：调色：先统一，再风格。 <span class="media-credit">摄影：Clive Varley from Blackpool, Britain · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S110] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S106] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。用于核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S110] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对 ACES 色彩流程与交付。
+- [S106] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对后期协作与剪辑工作流文章。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。核对剪辑、调色与交付培训入口。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->

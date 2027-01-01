@@ -82,8 +82,8 @@ stages: ["storyboard", "generation"]
 ## 同站延伸
 <a href="../animation-loop-seam-fix/">循环动画接缝：让首尾 1 帧看不出来的 3 个修正</a> · <a href="../animation-3d-blockout-cam/">3D 布局阶段：先定 1 个镜头焦距再摆道具</a>
 <figure class="article-photo" data-media-id="photo-animation-early-character-depiction" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-early-character-depiction-400.webp 640w, /assets/media/derived/photo-animation-early-character-depiction-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-early-character-depiction-800.webp" alt="口型同步：8 个口型怎么覆盖 90% 对白 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="549" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：口型同步：8 个口型怎么覆盖 90% 对白。 <span class="media-credit">摄影：W017 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-early-character-depiction-400.webp 640w, /assets/media/derived/photo-animation-early-character-depiction-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-early-character-depiction-800.webp" alt="口型同步：8 个口型怎么覆盖 90% 对白 相关场景与器材的图库示意照片" width="1280" height="549" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：口型同步：8 个口型怎么覆盖 90% 对白。 <span class="media-credit">摄影：W017 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

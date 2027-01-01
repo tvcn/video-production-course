@@ -112,20 +112,20 @@ stages: ["storyboard", "generation"]
 - 最终以目标项目上的回放和交付标准验收。
 
 <figure class="article-photo" data-media-id="photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-400.webp 640w, /assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp" alt="动画软件：2D、3D、定格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：动画软件：2D、3D、定格。 <span class="media-credit">摄影：Amelia Hollis · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-400.webp 640w, /assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-800.webp" alt="动画软件：2D、3D、定格 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：动画软件：2D、3D、定格。 <span class="media-credit">摄影：Amelia Hollis · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-400.webp 640w, /assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-800.webp" alt="动画软件：2D、3D、定格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：动画软件：2D、3D、定格。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-400.webp 640w, /assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-800.webp" alt="动画软件：2D、3D、定格 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：动画软件：2D、3D、定格。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。用于核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S125] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对摄影滤镜种类与系数说明。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。参考资料核对日期：2026-12-16。核对 LED 灯具供电、调光与附件。
+- [S125] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对闪光灯与持续灯使用说明。
 
 <!-- SOURCES_END -->

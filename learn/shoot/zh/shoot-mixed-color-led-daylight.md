@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../shoot-scene-length-min-prize/">现场保护：1 个镜头最少拍几秒才够剪</a> · <a href="../shoot-night-street-exposure/">夜市实拍：没有补光时高感光度怎么设不糊</a>
 <figure class="article-photo" data-media-id="photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-400.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp" alt="混光拍摄：LED 日光片与窗光对不齐时的 3 个修正 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：混光拍摄：LED 日光片与窗光对不齐时的 3 个修正。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class Zachary Guth · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-400.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9128-800.webp" alt="混光拍摄：LED 日光片与窗光对不齐时的 3 个修正 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：混光拍摄：LED 日光片与窗光对不齐时的 3 个修正。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class Zachary Guth · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

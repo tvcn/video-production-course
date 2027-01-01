@@ -96,8 +96,8 @@ Do not let the subject read a résumé; a résumé has no images
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S94] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers audio storytelling and interview practice; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Reference checked 2026-12-16. Covers ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
-- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Reference checked 2026-12-16. Covers ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S94] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers audio storytelling and interview practice.
+- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Reference checked 2026-12-16. Covers ad creative specs and placement rules. · [Archived snapshot](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118?hl=en). Reference checked 2026-12-16. Covers ad copy and creative policy. · [Archived snapshot](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 
 <!-- SOURCES_END -->

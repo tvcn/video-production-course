@@ -107,19 +107,19 @@ stages: ["generation"]
 <ul><li>第一次开机，先把这 6 件事写下来</li><li>通告上的地址，司机能直接导航到。</li><li>最不可复制的光，在开机后两小时内拍完。</li><li>收工前，素材在另一块盘上能打开。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8614" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：第一次开机，先把这 6 件事写下来。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：第一次开机，先把这 6 件事写下来。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-production-camera-4k-improved" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：第一次开机，先把这 6 件事写下来。 <span class="media-credit">摄影：Smashing Film · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片" width="1280" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：第一次开机，先把这 6 件事写下来。 <span class="media-credit">摄影：Smashing Film · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先拍光，再拍戏」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口）。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对「先拍光，再拍戏」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 
 <!-- SOURCES_END -->

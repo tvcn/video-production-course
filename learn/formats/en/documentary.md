@@ -184,7 +184,7 @@ AI route: [open the matching AI studio practice page](https://ai.tvcn.org/en/del
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Used to check accuracy, impartiality, harm and consent principles; not a filming release or a substitute for local law and platform rules. References and further reading
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used for archive, provenance and work-context terminology.
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Checks accuracy, impartiality, harm and consent principles. References and further reading
 
 <!-- SOURCES_END -->

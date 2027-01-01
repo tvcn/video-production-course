@@ -159,9 +159,9 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S95] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S149] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Reference checked 2026-12-16. Covers classical discussion of plot, structure and imitation. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Reference checked 2026-12-16. Covers broadcast production and editorial training. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers oral-history interview method and archive ethics.
+- [S149] [Sundance Institute: Artist Accelerator](https://www.sundance.org/artist-accelerator/). Reference checked 2026-12-16. Covers screenplay competition and conference info.
 
 <!-- SOURCES_END -->

@@ -149,7 +149,7 @@ Download the [Rejection Evidence and Classification Record](../../assets/templat
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S104] [YouTube Help: Community Guidelines](https://support.google.com/youtube/answer/2801973). Reference checked 2026-12-16. Covers Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [YouTube Help: Community Guidelines](https://support.google.com/youtube/answer/2801973). Reference checked 2026-12-16. Covers Academy rules and film archive entry.
+- [S96] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers independent storytelling development resources.
 
 <!-- SOURCES_END -->

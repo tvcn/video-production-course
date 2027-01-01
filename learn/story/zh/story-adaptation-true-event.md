@@ -82,8 +82,8 @@ stages: ["story"]
 ## 同站延伸
 <a href="../story-rehearsal-blocking-90/">90 分钟排练安排：读、走、定 3 段怎么分</a> · <a href="../story-opening-5pages/">短片开场前 5 页：让观众 90 秒内知道跟谁走</a>
 <figure class="article-photo" data-media-id="photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-400.webp 640w, /assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-800.webp" alt="真实事件改编：从 3000 字报道到 1 场戏的取舍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：真实事件改编：从 3000 字报道到 1 场戏的取舍。 <span class="media-credit">摄影：Theresa Arzadon-Labajo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-400.webp 640w, /assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-fantasy-worlds-of-myth-and-magic-emp-seattle-gam-800.webp" alt="真实事件改编：从 3000 字报道到 1 场戏的取舍 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：真实事件改编：从 3000 字报道到 1 场戏的取舍。 <span class="media-credit">摄影：Theresa Arzadon-Labajo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

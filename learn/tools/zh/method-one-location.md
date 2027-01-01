@@ -144,14 +144,14 @@ stages: ["generation"]
 - 最终以目标画幅、镜头条、声音回放和交付要求为准；高风险动作、复杂群戏或特殊许可需另做安全与制作评估。
 
 <figure class="article-photo" data-media-id="photo-main-4rk-studio-rocky" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-4rk-studio-rocky-400.webp 640w, /assets/media/derived/photo-main-4rk-studio-rocky-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-4rk-studio-rocky-800.webp" alt="只有一个房间 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：只有一个房间。 <span class="media-credit">摄影：RegionalQueenslander · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-4rk-studio-rocky-400.webp 640w, /assets/media/derived/photo-main-4rk-studio-rocky-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-4rk-studio-rocky-800.webp" alt="只有一个房间 相关场景与器材的图库示意照片" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：只有一个房间。 <span class="media-credit">摄影：RegionalQueenslander · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
+- [S97] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对独立制作流程与器材经验文章。
 
 <!-- SOURCES_END -->

@@ -90,20 +90,20 @@ stages: ["generation"]
 | 检查 7 | 成片尺寸下看不到绿色溢色或黑边。 | 通过/不通过，记日期 |
 
 <figure class="article-photo" data-media-id="photo-post-cmx-img-9561" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cmx-img-9561-400.webp 640w, /assets/media/derived/photo-post-cmx-img-9561-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cmx-img-9561-800.webp" alt="抠像：先抠边缘，再调色 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：抠像：先抠边缘，再调色。 <span class="media-credit">摄影：. Telecineguy at en.wikipedia · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cmx-img-9561-400.webp 640w, /assets/media/derived/photo-post-cmx-img-9561-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cmx-img-9561-800.webp" alt="抠像：先抠边缘，再调色 相关场景与器材的图库示意照片" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：抠像：先抠边缘，再调色。 <span class="media-credit">摄影：. Telecineguy at en.wikipedia · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-student-crew-sound-engineer-and-pole-picker" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-400.webp 640w, /assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-800.webp" alt="抠像：先抠边缘，再调色 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：抠像：先抠边缘，再调色。 <span class="media-credit">摄影：WANGYIFAN2024 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-400.webp 640w, /assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-student-crew-sound-engineer-and-pole-picker-800.webp" alt="抠像：先抠边缘，再调色 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：抠像：先抠边缘，再调色。 <span class="media-credit">摄影：WANGYIFAN2024 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S110] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。用于核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S106] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对后期协作与剪辑工作流文章。
+- [S110] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对 ACES 色彩流程与交付。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。参考资料核对日期：2026-12-16。核对剪辑、调色与交付培训入口。 · [存档快照](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->

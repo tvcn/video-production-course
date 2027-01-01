@@ -85,16 +85,16 @@ stages: ["story", "script"]
 | 检查 3 | 结尾停在一个未回答的问题上，没有总结。 | 通过/不通过，记日期 |
 
 <figure class="article-photo" data-media-id="photo-story-hungary-fortepan-94983" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-hungary-fortepan-94983-400.webp 640w, /assets/media/derived/photo-story-hungary-fortepan-94983-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-hungary-fortepan-94983-800.webp" alt="短剧剧本：30 秒一个钩子 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1050" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：短剧剧本：30 秒一个钩子。 <span class="media-credit">摄影：FOTO:Fortepan — ID 94983: Adományozó/Donor: UVATERV. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-hungary-fortepan-94983-400.webp 640w, /assets/media/derived/photo-story-hungary-fortepan-94983-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-hungary-fortepan-94983-800.webp" alt="短剧剧本：30 秒一个钩子 相关场景与器材的图库示意照片" width="1280" height="1050" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：短剧剧本：30 秒一个钩子。 <span class="media-credit">摄影：FOTO:Fortepan — ID 94983: Adományozó/Donor: UVATERV. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。参考资料核对日期：2026-12-16。用于核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S147] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对编剧教育与访谈档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S70] [Animation Mentor：动画十二原则](https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/)。参考资料核对日期：2026-12-16。用于核对预备、跟随与挤压拉伸等原则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对独立叙事开发与工作坊资源。
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。参考资料核对日期：2026-12-16。核对情节、结构与模仿的古典论述。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S147] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对编剧教育与访谈档案入口。
+- [S70] [Animation Mentor：动画十二原则](https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/)。参考资料核对日期：2026-12-16。核对预备、跟随与挤压拉伸等原则。
 
 <!-- SOURCES_END -->

@@ -144,8 +144,8 @@ stages: ["editing"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and ripple-editing terminology; not used to prove the shot-removal rules or example runtime.
-- [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Used to check project timeline and editing entry points; menus and linked-clip behavior still require version-specific review.
-- [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Used to check edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. Sources and further reading
+- [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Checks timeline, sequence, trimming and ripple-editing terminology.
+- [S60] [Apple: Final Cut Pro user guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-28. Checks project timeline and editing entry points; menus and linked-clip behavior still require version-specific review.
+- [S30] [DaVinci Resolve: official documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-28. Checks edit-page, proxy and timeline terminology; software feature descriptions are not evidence of audience response. Sources and further reading
 
 <!-- SOURCES_END -->

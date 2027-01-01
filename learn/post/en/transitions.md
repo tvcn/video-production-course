@@ -155,8 +155,8 @@ Download the transition decision record. It captures the hard-cut baseline, chan
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
-- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Covers editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers post collaboration and editing workflow articles.
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Reference checked 2026-12-16. Covers ProRes codec family and workflow. · [Archived snapshot](https://web.archive.org/web/20260917003449/https://support.apple.com/en-us/101963)
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Covers editing, grading and delivery training. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->

@@ -102,19 +102,19 @@ stages: ["story", "script"]
 <a href="../../assets/templates/deep-scene-stitch-record.zh.md" download>下载场面衔接记录模板（Markdown）</a> 模板包含本页专属字段：相邻 2 场共同动作/物件/声音、无字幕 1 遍复述、2 个插入镜头及其替代台词、1 到 2 秒时长、3 格评审改动、共同动作清单。每份只记录可观察事实，不用「顺」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-story-screenplay-manuscripts-of-in-time-with-you-20150912" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp" alt="场景缝合：转场、插入、看板 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：场景缝合：转场、插入、看板。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp" alt="场景缝合：转场、插入、看板 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：场景缝合：转场、插入、看板。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-a-young-doctor-s-notebook-scripts-8339511594" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-400.webp 640w, /assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp" alt="场景缝合：转场、插入、看板 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="694" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：场景缝合：转场、插入、看板。 <span class="media-credit">摄影：Alan Connor from London, UK · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-400.webp 640w, /assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp" alt="场景缝合：转场、插入、看板 相关场景与器材的图库示意照片" width="1280" height="694" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：场景缝合：转场、插入、看板。 <span class="media-credit">摄影：Alan Connor from London, UK · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->

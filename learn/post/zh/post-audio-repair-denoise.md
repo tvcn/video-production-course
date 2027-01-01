@@ -82,8 +82,8 @@ stages: ["sound"]
 ## 同站延伸
 <a href="../post-deliver-ffmpeg-check/">交付前技术检查：用 4 个参数查成片有没有坏</a> · <a href="../post-titlesafe-thumbnail/">短视频封面：标题安全区与 3 个尺寸裁切</a>
 <figure class="article-photo" data-media-id="photo-post-commodore-64-at-video-game-museum-in-berlin-4594" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-400.webp 640w, /assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-800.webp" alt="降噪别过头：保留人声的 3 个参数上限 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：降噪别过头：保留人声的 3 个参数上限。 <span class="media-credit">摄影：Marcin Wichary from San Francisco, Calif. · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-400.webp 640w, /assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-commodore-64-at-video-game-museum-in-berlin-4594-800.webp" alt="降噪别过头：保留人声的 3 个参数上限 相关场景与器材的图库示意照片" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：降噪别过头：保留人声的 3 个参数上限。 <span class="media-credit">摄影：Marcin Wichary from San Francisco, Calif. · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

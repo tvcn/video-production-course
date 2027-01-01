@@ -120,19 +120,19 @@ AI 对应路线：[打开 AI 分站对应实战页](https://ai.tvcn.org/explaine
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-disney-animation-building-entrance-51010919125" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-400.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Tony Mariotti from Los Angeles, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-400.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Tony Mariotti from Los Angeles, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-nfts-tv-studio-in-2018" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-400.webp 640w, /assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Enbytv · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-400.webp 640w, /assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Enbytv · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「时间码拆解：10 个节点」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程）。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。核对「时间码拆解：10 个节点」一节的术语/方法/规则（YouTube 上传编码建议）。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 
 <!-- SOURCES_END -->

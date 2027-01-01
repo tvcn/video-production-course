@@ -109,8 +109,8 @@ Set-up: a community theatre autumn season, budget 12000 CNY, 3 schedule slots, 1
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern.
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern.
-- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern.
+- [S100] [Film Independent: Artist Development Programs](https://www.filmindependent.org/programs/). Official entry checked on 2026-12-16 for film education programmes and archive entry points.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths.
+- [S105] [International Documentary Association: Programs](https://www.documentary.org/programs). Official entry checked on 2026-12-16 for UK film and television education programmes.
 
 <!-- SOURCES_END -->

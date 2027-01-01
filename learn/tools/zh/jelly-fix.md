@@ -85,7 +85,7 @@ stages: ["generation"]
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「果冻先看“运动方向”」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S58] [Blackmagic：Pocket Cinema Camera 6K 规格](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pocket Cinema Camera 6K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260722013633/https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。核对「果冻先看“运动方向”」一节的术语/方法/规则（FX6 官方规格）。
+- [S58] [Blackmagic：Pocket Cinema Camera 6K 规格](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pocket Cinema Camera 6K 官方规格）。 · [存档快照](https://web.archive.org/web/20260722013633/https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs)
 
 <!-- SOURCES_END -->

@@ -83,14 +83,14 @@ stages: ["generation"]
 <h2>验收</h2><ul><li>解释性台词删了，只留欲望和阻力。</li><li>每句台词有动作或对象。</li><li>演员对着真人说，不对空气或镜头。</li><li>每句台词都能说出想改变对方什么。</li><li>30 秒对比里至少有一处真实停顿，不是全程用力。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-11" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp" alt="台词像念稿 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="830" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：台词像念稿。 <span class="media-credit">摄影：Retired electrician · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp" alt="台词像念稿 相关场景与器材的图库示意照片" width="1280" height="830" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：台词像念稿。 <span class="media-credit">摄影：Retired electrician · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S100] [Blackmagic Design：DaVinci Resolve 调色页面](https://www.blackmagicdesign.com/products/davinciresolve/color)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S104] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。用于核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [Blackmagic Design：DaVinci Resolve 调色页面](https://www.blackmagicdesign.com/products/davinciresolve/color)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
+- [S104] [LEE Filters：彩色效果滤镜](https://www.leefilters.com/lighting/colour-effect-1.html)。参考资料核对日期：2026-12-16。核对学院规则与影片资料入口。
 
 <!-- SOURCES_END -->

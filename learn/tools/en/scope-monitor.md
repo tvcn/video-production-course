@@ -188,9 +188,9 @@ Download and duplicate the [scope field record template](../../../assets/templat
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
-- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Reference checked 2026-12-16. Covers headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S119] [Shure: Shure User Guides](https://pubs.shure.com/guide/). Reference checked 2026-12-16. Covers dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Reference checked 2026-12-16. Covers electrical connection, grounding and shock protection. · [Archived snapshot](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
+- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/support). Reference checked 2026-12-16. Covers headphone and microphone technical support.
+- [S119] [Shure: Shure User Guides](https://pubs.shure.com/guide/). Reference checked 2026-12-16. Covers dynamic, condenser and wireless mic guides. · [Archived snapshot](https://web.archive.org/web/20240106183955/https://pubs.shure.com/guide)
 
 <!-- SOURCES_END -->

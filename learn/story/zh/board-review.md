@@ -79,19 +79,19 @@ stages: ["story", "storyboard"]
 <a href="../../assets/templates/board-review-record.zh.md" download>下载board review工作记录模板（Markdown）</a>
 
 <figure class="article-photo" data-media-id="photo-story-ingersoll-screenplay-xk6008" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-400.webp 640w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Pongmania · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-400.webp 640w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Pongmania · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-secretary-at-typewriter-1912-3192197470" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-400.webp 640w, /assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1026" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-400.webp 640w, /assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片" width="1280" height="1026" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「看板子先看“能不能拍”，不看“画得好不好”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对「看板子先看“能不能拍”，不看“画得好不好”」一节的术语/方法/规则（Pixar 叙事课程）。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->

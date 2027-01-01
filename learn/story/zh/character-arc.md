@@ -147,19 +147,19 @@ stages: ["story"]
 <section><h2>意图边界</h2><p>本页负责同一压力下的选择变化、代价和首尾状态；同集群先读 <a href="https://learn.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立人物欲望与全片赌注，再回到本页设计三次选择。对白潜台词、儿童表演与构图分别到对应页面。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-400.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：玄史生 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-400.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：玄史生 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-from-plan-film-49669513112" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-from-plan-film-49669513112-400.webp 640w, /assets/media/derived/photo-story-from-plan-film-49669513112-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-from-plan-film-49669513112-800.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1042" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：sandro bisotti · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-from-plan-film-49669513112-400.webp 640w, /assets/media/derived/photo-story-from-plan-film-49669513112-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-from-plan-film-49669513112-800.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片" width="1280" height="1042" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：sandro bisotti · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [BBC Writersroom：剧本与角色写作资源](https://www.bbc.co.uk/writersroom/) — 2026-12-27 核对。用于支撑《人物弧光：不是变好，是选择变了》中角色目标、变化与剧本写作实践相关表述；具体条款与参数以官方现行页面为准。
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。
 
 <!-- SOURCES_END -->

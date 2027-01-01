@@ -82,21 +82,21 @@ stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "g
 <a href="../../assets/templates/short-drama-template-record.zh.md" download>下载short drama template工作记录模板（Markdown）</a>
 
 <figure class="article-photo" data-media-id="photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-400.webp 640w, /assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp" alt="短剧模板：30 秒一个钩子 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：短剧模板：30 秒一个钩子。 <span class="media-credit">摄影：g_sakketos · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-400.webp 640w, /assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp" alt="短剧模板：30 秒一个钩子 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：短剧模板：30 秒一个钩子。 <span class="media-credit">摄影：g_sakketos · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-stuart-wolfe-the-artist-s-studio-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-400.webp 640w, /assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp" alt="短剧模板：30 秒一个钩子 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：短剧模板：30 秒一个钩子。 <span class="media-credit">摄影：Smokeonthewater · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-400.webp 640w, /assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp" alt="短剧模板：30 秒一个钩子 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：短剧模板：30 秒一个钩子。 <span class="media-credit">摄影：Smokeonthewater · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。参考资料核对日期：2026-12-16。用于核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
-- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。参考资料核对日期：2026-12-16。用于核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
-- [S91] [TikTok：TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes)。参考资料核对日期：2026-12-16。用于核对竖屏短视频创意规范；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S93] [Google：Think with Google](https://business.google.com/en-all/think/)。参考资料核对日期：2026-12-16。用于核对消费者与视频观看公开洞察；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。参考资料核对日期：2026-12-16。核对广告素材规格与投放规则。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。参考资料核对日期：2026-12-16。核对广告文案与素材政策。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S91] [TikTok：TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes)。参考资料核对日期：2026-12-16。核对竖屏短视频创意规范。
+- [S93] [Google：Think with Google](https://business.google.com/en-all/think/)。参考资料核对日期：2026-12-16。核对消费者与视频观看公开洞察。
 
 <!-- SOURCES_END -->

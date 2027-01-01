@@ -183,13 +183,13 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：访谈结构：问题比机位重要。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-rt-outside-broadcast-unit-december-2009-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-400.webp 640w, /assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：William Murphy · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-400.webp 640w, /assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-rt-outside-broadcast-unit-december-2009-2-800.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：访谈结构：问题比机位重要。 <span class="media-credit">摄影：William Murphy · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 ## 怎么选
@@ -203,6 +203,6 @@ stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "e
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。
+- [S16] [BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。
 - [S14] [YouTube 社区准则](https://support.google.com/youtube/answer/2801973)。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。仅支撑发布前平台风险检查，不支撑访谈创意、镜头选择或本文复合案例。
 <!-- SOURCES_END -->

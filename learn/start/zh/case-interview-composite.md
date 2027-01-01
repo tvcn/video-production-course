@@ -163,20 +163,20 @@ stages: ["initiation"]
 - 最终以实际文件、授权版本、隐私表、反馈回执和目标播放验收；本页没有真实客户数据、客户引语、观众反馈或成功率。
 
 <figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="访谈案例：问题链、隐私与双机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="访谈案例：问题链、隐私与双机 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-25-lukas-moodyson" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp" alt="访谈案例：问题链、隐私与双机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp" alt="访谈案例：问题链、隐私与双机 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：访谈案例：问题链、隐私与双机。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。用于核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。用于核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S152] [International Documentary Association：项目与资源](https://www.documentary.org/programs)。参考资料核对日期：2026-12-16。核对纪录片伦理、制作与发行资源。
+- [S148] [Film Independent：艺术家发展项目](https://www.filmindependent.org/programs/)。参考资料核对日期：2026-12-16。核对独立电影人项目与资源入口。
+- [S100] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对电影教育项目与影片档案入口。
 
 <!-- SOURCES_END -->

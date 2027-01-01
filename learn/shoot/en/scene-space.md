@@ -163,8 +163,8 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
-- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Reference checked 2026-12-16. Covers work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Reference checked 2026-12-16. Covers work-at-height and fall protection. · [Archived snapshot](https://web.archive.org/web/20261026114614/https://www.osha.gov/fall-protection)
+- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Reference checked 2026-12-16. Covers work-at-height risk assessment. · [Archived snapshot](https://web.archive.org/web/20261130222057/https://www.hse.gov.uk/work-at-height/)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
 
 <!-- SOURCES_END -->

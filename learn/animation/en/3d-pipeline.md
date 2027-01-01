@@ -233,7 +233,7 @@ Carry the shot record into production with the animatic and retrospective. Read 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks scene files, linked resources, relative paths, proxy display and rendering terminology. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks output module, render queue, image sequences and downstream output checks. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 <!-- SOURCES_END -->

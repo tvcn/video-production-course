@@ -82,8 +82,8 @@ stages: ["initiation", "story", "script", "keyframes", "generation", "editing", 
 ## 同站延伸
 <a href="../format-hybrid-event-2cam/">活动直播加精剪：2 机位 30 分钟素材怎么分两版交付</a> · <a href="../format-vlog-story-turn/">Vlog 转折设计：3 分钟日常里放 1 个真实变化</a>
 <figure class="article-photo" data-media-id="photo-formats-monitoring-a-live-transmission-130802-n-kl657-05" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-400.webp 640w, /assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-800.webp" alt="品牌片证据链：把 1 句主张配齐 3 层可见证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：品牌片证据链：把 1 句主张配齐 3 层可见证据。 <span class="media-credit">摄影：Canadian Forces PO 2 Jennifer Lebron · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-400.webp 640w, /assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-monitoring-a-live-transmission-130802-n-kl657-05-800.webp" alt="品牌片证据链：把 1 句主张配齐 3 层可见证据 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：品牌片证据链：把 1 句主张配齐 3 层可见证据。 <span class="media-credit">摄影：Canadian Forces PO 2 Jennifer Lebron · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

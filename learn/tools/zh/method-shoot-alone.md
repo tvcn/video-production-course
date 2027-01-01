@@ -148,14 +148,14 @@ stages: ["generation"]
 - 最终以项目用途、目标播放设备、动作完整性、可懂声音和交付方文件规范验收；涉及安全时，现场安全负责人和适用规则优先于本页步骤。
 
 <figure class="article-photo" data-media-id="photo-main-sony-d1-vtr" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-d1-vtr-400.webp 640w, /assets/media/derived/photo-main-sony-d1-vtr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-d1-vtr-800.webp" alt="一个人怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：一个人怎么拍。 <span class="media-credit">摄影：Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-d1-vtr-400.webp 640w, /assets/media/derived/photo-main-sony-d1-vtr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-d1-vtr-800.webp" alt="一个人怎么拍 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：一个人怎么拍。 <span class="media-credit">摄影：Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与灯光技术文档入口，用于核对具体设备的录制、对焦与曝光操作；它不是单人拍摄流程的规范，也不证明本文步骤在某一机型上的表现。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对隐私、同意与拍摄风险的编辑原则；它不提供摄影机操作参数，也不替代拍摄地许可。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与灯光技术文档入口，核对具体设备的录制、对焦与曝光操作；它不是单人拍摄流程的规范，也不证明本文步骤在某一机型上的表现。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。核对隐私、同意与拍摄风险的编辑原则；它不提供摄影机操作参数，也不替代拍摄地许可。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

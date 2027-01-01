@@ -110,15 +110,15 @@ jam sync 只是把几台设备的时钟在某个瞬间对齐，之后每台机�
 - 设备、时长与换电节奏会改变漂移量；最终以目标项目上的回放和帧位差验收。
 
 <figure class="article-photo" data-media-id="photo-tools-drum-microphone-setting-studio-d-bu-cdia" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-400.webp 640w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp" alt="时间码：多机同步 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：时间码：多机同步。 <span class="media-credit">摄影：dan paluska · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-400.webp 640w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp" alt="时间码：多机同步 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：时间码：多机同步。 <span class="media-credit">摄影：dan paluska · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。用于核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。用于核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
-- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。参考资料核对日期：2026-12-16。用于核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。参考资料核对日期：2026-12-16。核对摄影摄像教学与器材文章。 · [存档快照](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。参考资料核对日期：2026-12-16。核对录音机、时码与输入设置。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。参考资料核对日期：2026-12-16。核对录音机输入、增益与文件格式。 · [存档快照](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
 
 <!-- SOURCES_END -->

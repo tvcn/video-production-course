@@ -205,10 +205,10 @@ Kodak material explains the background of film exposure and scanning, the Blende
 </figure>
 
 <!-- SOURCES_START -->
-## References and further reading
+## Sources and verification notes
 
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks background concepts in film exposure, specifications and scanning. Film material is not treated as digital-camera, LED-dimmer or shutter documentation and does not verify this example's lighting stability. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks image sequences, timelines, frame rates and frame-by-frame playback. It does not prescribe set lighting, model travel or capture efficiency. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks stop motion as a frame-by-frame technique. It does not support this page's equipment choices, millimetre travel or acceptance thresholds. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks image sequences, timelines, frame rates and frame-by-frame playback. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). Accessed 2026-11-26 (purpose mapping reviewed 2026-11-28). Checks stop motion as a frame-by-frame technique. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 
 <!-- SOURCES_END -->

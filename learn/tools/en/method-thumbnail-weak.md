@@ -117,7 +117,7 @@ Do not pile on giant text and arrows; the thumbnail tells a story before it show
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S96] [YouTube Help: Community Guidelines](https://support.google.com/youtube/answer/2801973). Reference checked 2026-12-16. Covers independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [YouTube Help: Community Guidelines](https://support.google.com/youtube/answer/2801973). Reference checked 2026-12-16. Covers independent storytelling development resources.
+- [S97] [Academy of Motion Picture Arts and Sciences: Rules & Eligibility](https://www.oscars.org/oscars/rules-eligibility). Reference checked 2026-12-16. Covers indie production workflow and gear articles.
 
 <!-- SOURCES_END -->

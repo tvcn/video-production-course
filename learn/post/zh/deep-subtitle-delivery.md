@@ -151,13 +151,13 @@ stages: ["finish"]
 </ul>
 
 <figure class="article-photo" data-media-id="photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-400.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="698" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：Kyler Chin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-400.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片" width="1280" height="698" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：Kyler Chin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-140517-n-hg258-004-14021226777" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-400.webp 640w, /assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-400.webp 640w, /assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- DEEP_DIVE_END -->
@@ -166,7 +166,7 @@ stages: ["finish"]
 ## 参考与延伸阅读
 
 - [S-EXT1] [Ofcom：电视与点播无障碍服务指南（字幕与音频描述）](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — 2026-12-27 核对。用于支撑《字幕交付：SDH、多语、音频描述》中字幕准确性、可读性与音频描述的质量要求相关表述；具体条款与参数以官方现行页面为准。
-- [S68] [W3C：WebVTT 规范](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。用于核对 WebVTT 的时间码、cue 与轨道文本结构；不用于证明某平台接受该格式，也不验证示例阅读速度。
-- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-28 访问。用于核对字幕、说话人、重要声音和可及性任务的概念；具体格式、行数和播放方式仍以项目与目标地区规格为准。 参考与延伸阅读
+- [S68] [W3C：WebVTT 规范](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。核对 WebVTT 的时间码、cue 与轨道文本结构。
+- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-28 访问。核对字幕、说话人、重要声音和可及性任务的概念；具体格式、行数和播放方式仍以项目与目标地区规格为准。 参考与延伸阅读
 
 <!-- SOURCES_END -->

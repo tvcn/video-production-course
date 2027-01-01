@@ -86,7 +86,7 @@ stages: ["finish"]
 ## 参考与延伸阅读
 
 - [S-EXT1] [Ofcom：电视与点播无障碍服务指南（字幕与音频描述）](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — 2026-12-27 核对。用于支撑《听障字幕：不只写对白》中字幕准确性、可读性与音频描述的质量要求相关表述；具体条款与参数以官方现行页面为准。
-- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「SDH 要写“听见了什么”」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
-- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。核对「SDH 要写“听见了什么”」一节的术语/方法/规则（WebVTT 字幕格式）。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（W3C 字幕/说明指南）。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 
 <!-- SOURCES_END -->

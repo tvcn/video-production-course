@@ -208,8 +208,8 @@ stages: ["storyboard", "generation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender 5.3 Manual: Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html) and [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html). Accessed 2026-11-28. Supports relative paths, external dependencies, file moves and version compatibility; it does not support this page's acceptance thresholds or render performance.
+- [S62] [Blender 5.3 Manual: Opening & Saving](https://docs.blender.org/manual/en/5.3/files/blend/open_save.html) and [Compatibility](https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html). Accessed 2026-11-28. Supports relative paths, external dependencies, file moves and version compatibility.
 - [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Used to check Harmony scene, asset and export terminology; confirm options in the locked project version and do not treat the documentation as an animation aesthetic standard.
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html), including its rendering and exporting chapters. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports output module, render queue, export and downstream output checks; it does not verify the constructed exercise as a real run.
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html), including its rendering and exporting chapters. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Supports output module, render queue, export and downstream output checks.
 
 <!-- SOURCES_END -->

@@ -90,7 +90,7 @@ Simulated scenario: a woodblock New Year print maker works in a 25-square-metre 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness; does not validate the exercise figures or budget.
+- [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — checks general editorial boundaries on consent, privacy and fairness.
 - [W3C WAI: Media Captions](https://www.w3.org/WAI/media/av/captions/) — checks the baseline requirements for captions and accessible delivery.
 - [EBU R128](https://tech.ebu.ch/publications/r128) — checks the common reference for loudness and audio delivery.
 - [W3C WebVTT](https://www.w3.org/TR/webvtt1/) — checks the caption file format and timing specification.

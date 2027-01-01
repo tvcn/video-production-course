@@ -125,7 +125,7 @@ stages: ["initiation"]
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for frame.io blog: post collaboration, proxy and delivery workflows. This does not replace on-site testing; current official specifications and terms prevail.
-- [S111] [DaVinci Resolve training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Used for daVinci Resolve training: editing, grading, audio and delivery workflow. This does not replace on-site testing; current official specifications and terms prevail. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [S106] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Used for frame.io blog: post collaboration, proxy and delivery workflows.
+- [S111] [DaVinci Resolve training](https://www.blackmagicdesign.com/products/davinciresolve/training). Reference checked 2026-12-16. Used for daVinci Resolve training: editing, grading, audio and delivery workflow. · [Archived snapshot](https://web.archive.org/web/20261210124331/https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 <!-- SOURCES_END -->

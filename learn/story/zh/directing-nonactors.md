@@ -145,21 +145,21 @@ stages: ["story"]
 <section><h2>意图边界</h2><p>本页负责非职业演员的同意、安全边界、动作任务、排练和剪辑核对；同集群先读 <a href="https://learn.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立排练总流程，再回到本页处理非职业主体的特殊边界。结尾选择、群戏调度和构图分别到对应页面；高风险动作不在本页范围。</p></section>
 
 <figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-400.webp 640w, /assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-400.webp 640w, /assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。参考资料核对日期：2026-12-16。用于核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。用于核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
-- [S95] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。用于核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S149] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。用于核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。参考资料核对日期：2026-12-16。核对情节、结构与模仿的古典论述。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。参考资料核对日期：2026-12-16。核对广播电视制作与编辑培训资源。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company)。参考资料核对日期：2026-12-16。核对口述史采访方法与档案伦理。
+- [S149] [Sundance Institute：Artist Accelerator 艺术家扶持项目](https://www.sundance.org/artist-accelerator/)。参考资料核对日期：2026-12-16。核对剧本竞赛与编剧会议公开信息。
 
 <!-- SOURCES_END -->

@@ -82,8 +82,8 @@ stages: ["generation"]
 ## 同站延伸
 <a href="../tool-crew-rate-calc/">小团队报价：3 人 2 天拍摄怎么算不亏的人工成本</a> · <a href="../tool-focus-distance-calc/">对焦距离与景深：85mm f/2 在 3 米处清晰范围有多深</a>
 <figure class="article-photo" data-media-id="photo-tools-audio-mixer-wide-shot" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-wide-shot-400.webp 640w, /assets/media/derived/photo-tools-audio-mixer-wide-shot-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-wide-shot-800.webp" alt="监看亮度选择：1000nit 还是 2000nit 取决于环境照度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：监看亮度选择：1000nit 还是 2000nit 取决于环境照度。 <span class="media-credit">摄影：Lchader · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-wide-shot-400.webp 640w, /assets/media/derived/photo-tools-audio-mixer-wide-shot-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-wide-shot-800.webp" alt="监看亮度选择：1000nit 还是 2000nit 取决于环境照度 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：监看亮度选择：1000nit 还是 2000nit 取决于环境照度。 <span class="media-credit">摄影：Lchader · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -103,20 +103,20 @@ stages: ["generation"]
 <a href="../../assets/templates/deep-camera-move-record.zh.md" download>下载运镜：手持、稳定器、覆盖记录模板（Markdown）</a> 模板包含本页专属字段：24mm 与 50mm 各 10 秒三步的地平线漂移（≤2%）、头部上三分之一位置与 2% 上下漂移、3–4 秒换气点、步频与焦距记录、失败回放路径。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-shoot-filming-at-round-table-club-building-again-new-orlea-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp" alt="运镜：手持、稳定器、覆盖 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="730" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运镜：手持、稳定器、覆盖。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2-800.webp" alt="运镜：手持、稳定器、覆盖 相关场景与器材的图库示意照片" width="1280" height="730" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运镜：手持、稳定器、覆盖。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-800.webp" alt="运镜：手持、稳定器、覆盖 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运镜：手持、稳定器、覆盖。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-800.webp" alt="运镜：手持、稳定器、覆盖 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运镜：手持、稳定器、覆盖。 <span class="media-credit">摄影：IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ARRI 摄影机、镜头与灯光资料）。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（ALEXA 35 官方规格）。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（FX6 官方规格）。
 
 <!-- SOURCES_END -->

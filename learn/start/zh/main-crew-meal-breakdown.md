@@ -82,8 +82,8 @@ stages: ["initiation"]
 ## 同站延伸
 <a href="../main-portfolio-case-3/">作品集只放 3 个项目：每个项目写清 4 个数字</a> · <a href="../main-phone-filming-4rules/">手机拍片 4 条规则：小团队 1 机位也能交</a>
 <figure class="article-photo" data-media-id="photo-main-behind-the-scenes-of-tulkintoja-interpretations" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-800.webp" alt="拍摄日用餐与休息：10 小时通告怎么不违劳动惯例 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄日用餐与休息：10 小时通告怎么不违劳动惯例。 <span class="media-credit">摄影：Aatos Äijö · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-tulkintoja-interpretations-800.webp" alt="拍摄日用餐与休息：10 小时通告怎么不违劳动惯例 相关场景与器材的图库示意照片" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄日用餐与休息：10 小时通告怎么不违劳动惯例。 <span class="media-credit">摄影：Aatos Äijö · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

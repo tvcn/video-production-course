@@ -85,19 +85,19 @@ stages: []
 <ul><li>每个段落一行，失败与结果不合并。</li><li>画面写起步、跑崩、喘息，不写「燃」。</li><li>声音写呼吸与步频，含独立备份。</li><li>通过线可判断，例如「喘息在同一镜头里可见」。</li><li>需要跟拍训练日的行先排。</li><li>收工前表、训练素材与声音备份一起归档。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-formats-serbian-television-usa-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-serbian-television-usa-studio-400.webp 640w, /assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp" alt="运动短片模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="764" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片模板：一张表拍完。 <span class="media-credit">摄影：MikeCcormic · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-serbian-television-usa-studio-400.webp 640w, /assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp" alt="运动短片模板：一张表拍完 相关场景与器材的图库示意照片" width="1280" height="764" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片模板：一张表拍完。 <span class="media-credit">摄影：MikeCcormic · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-c-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp" alt="运动短片模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：运动短片模板：一张表拍完。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp" alt="运动短片模板：一张表拍完 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：运动短片模板：一张表拍完。 <span class="media-credit">摄影：U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。核对「表格：五列加通过线」一节的术语/方法/规则（YouTube 社区准则）。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->

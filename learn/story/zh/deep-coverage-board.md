@@ -101,19 +101,19 @@ stages: ["story", "storyboard"]
 <a href="../../assets/templates/deep-coverage-board-record.zh.md" download>下载镜头表记录模板（Markdown）</a> 模板包含本页专属字段：镜号/景别/动作/秒数 4 列、场地图 2 个可达机位、8 秒拆镜结果、动作与台词合并 2 格、全景/中景/近景/插入 4 类、第三人复述顺序。每份只记录可观察事实，不用「好看」这类无法执行的结论。
 
 <figure class="article-photo" data-media-id="photo-story-script-writing-camp" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-script-writing-camp-400.webp 640w, /assets/media/derived/photo-story-script-writing-camp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-script-writing-camp-800.webp" alt="覆盖与分镜：从 Shot Sheet 到 Animatic 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：覆盖与分镜：从 Shot Sheet 到 Animatic。 <span class="media-credit">摄影：AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-script-writing-camp-400.webp 640w, /assets/media/derived/photo-story-script-writing-camp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-script-writing-camp-800.webp" alt="覆盖与分镜：从 Shot Sheet 到 Animatic 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：覆盖与分镜：从 Shot Sheet 到 Animatic。 <span class="media-credit">摄影：AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-story-peregrine-fund-at-condor-day-55534808764" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-400.webp 640w, /assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp" alt="覆盖与分镜：从 Shot Sheet 到 Animatic 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1022" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：覆盖与分镜：从 Shot Sheet 到 Animatic。 <span class="media-credit">摄影：Grand Canyon NPS · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-400.webp 640w, /assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp" alt="覆盖与分镜：从 Shot Sheet 到 Animatic 相关场景与器材的图库示意照片" width="1280" height="1022" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：覆盖与分镜：从 Shot Sheet 到 Animatic。 <span class="media-credit">摄影：Grand Canyon NPS · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Pixar 叙事课程）。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BFI 档案资料）。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 
 <!-- SOURCES_END -->

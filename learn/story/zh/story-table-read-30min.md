@@ -82,8 +82,8 @@ stages: ["story"]
 ## 同站延伸
 <a href="../story-actor-adjust-verbs/">给演员调戏用动词：3 种指令比“再自然点”有效</a> · <a href="../story-adaptation-true-event/">真实事件改编：从 3000 字报道到 1 场戏的取舍</a>
 <figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-04" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp" alt="剧本围读 30 分钟：4 个环节把问题读出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：剧本围读 30 分钟：4 个环节把问题读出来。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp" alt="剧本围读 30 分钟：4 个环节把问题读出来 相关场景与器材的图库示意照片" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：剧本围读 30 分钟：4 个环节把问题读出来。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

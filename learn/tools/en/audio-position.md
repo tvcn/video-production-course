@@ -171,9 +171,9 @@ Download and duplicate the [microphone position and recording template](../../..
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology; it does not provide microphone placement rules or verify the examples. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used as an institutional reference for timecode, signal-chain and professional audio-video standards; it does not prescribe the distances on this page. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used as an institutional reference for timecode, signal-chain and professional audio-video standards. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [Shure: SM87A User Guide](https://www.shure.com/en-US/docs/guide/SM87A) — Accessed 2026-11-28. Supports the effects of direction, distance, proximity effect and ambient noise on tone. It concerns one microphone and does not replace other model manuals.
-- [ZOOM: F3 Operation Manual](https://zoomcorp.com/manuals/f3-en/) — Accessed 2026-11-28. Supports the low-level resolution and digital-clipping recovery benefits of 32-bit float WAV. It does not prove that every device avoids analog overload.
+- [ZOOM: F3 Operation Manual](https://zoomcorp.com/manuals/f3-en/) — Accessed 2026-11-28. Supports the low-level resolution and digital-clipping recovery benefits of 32-bit float WAV.
 
 <!-- SOURCES_END -->

@@ -114,7 +114,7 @@ What goes wrong: if the commercial source still has a harsh sibilance on one lin
 ## References and further reading
 
 - [S-EXT1] [Hugging Face Diffusers documentation](https://huggingface.co/docs/diffusers/index) — checked 2026-12-27. Supports the diffusion pipelines, memory and inference workflow statements in "AI toolchain: generation, voice, render"; follow the current official page for exact terms and values.
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check terminology and method against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check terminology and method against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Checks terminology and method against the original GAN paper.
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Checks terminology and method against the original DDPM paper.
 
 <!-- SOURCES_END -->

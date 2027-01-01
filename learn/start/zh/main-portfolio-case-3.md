@@ -82,8 +82,8 @@ stages: ["initiation"]
 ## 同站延伸
 <a href="../main-phone-filming-4rules/">手机拍片 4 条规则：小团队 1 机位也能交</a> · <a href="../main-first-paid-job-3days/">第一次接商单：3 天 1 人 1 机怎么排不翻车</a>
 <figure class="article-photo" data-media-id="photo-main-nightschool-films-video-production" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-nightschool-films-video-production-400.webp 640w, /assets/media/derived/photo-main-nightschool-films-video-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-nightschool-films-video-production-800.webp" alt="作品集只放 3 个项目：每个项目写清 4 个数字 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：作品集只放 3 个项目：每个项目写清 4 个数字。 <span class="media-credit">摄影：Geordiedouglasday · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-nightschool-films-video-production-400.webp 640w, /assets/media/derived/photo-main-nightschool-films-video-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-nightschool-films-video-production-800.webp" alt="作品集只放 3 个项目：每个项目写清 4 个数字 相关场景与器材的图库示意照片" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：作品集只放 3 个项目：每个项目写清 4 个数字。 <span class="media-credit">摄影：Geordiedouglasday · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

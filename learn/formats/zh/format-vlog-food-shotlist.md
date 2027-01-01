@@ -82,8 +82,8 @@ stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "fini
 ## 同站延伸
 <a href="../format-wedding-ceremony-3cam/">婚礼仪式 3 机位：10 分钟流程不丢关键瞬间</a> · <a href="../format-brand-film-music-mix/">品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐</a>
 <figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-800.webp" alt="美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7138-43606-800.webp" alt="美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

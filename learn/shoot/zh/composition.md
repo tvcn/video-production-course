@@ -190,20 +190,20 @@ stages: ["keyframes", "generation"]
 > 意图分工：本页负责「构图、视线方向与画幅边界」的具体执行；同集群先读 [机位高度：蹲下比换镜头有用](https://learn.tvcn.org/article/camera-height/) 建立总判断，再回到本页。
 
 <figure class="article-photo" data-media-id="photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-400.webp 640w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank Kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-400.webp 640w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-800.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank Kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-400.webp 640w, /assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-800.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-400.webp 640w, /assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-800.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头和灯光资料入口及本页相关设备术语；不是通用构图教程，也不验证本文的观看顺序结论。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景；不是独立构图测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。核对摄影机、镜头和灯光资料入口及本页相关设备术语。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件。
 
 <!-- SOURCES_END -->

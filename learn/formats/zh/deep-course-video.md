@@ -104,19 +104,19 @@ stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "g
 <!-- DEEP_DIVE_END -->
 
 <figure class="article-photo" data-media-id="photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-400.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Sigma Software Labs · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-400.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Sigma Software Labs · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-inscription-062" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="826" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片" width="1280" height="826" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。核对“判断”一节的术语、方法或规则。
+- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对“边界”一节的术语、方法或规则。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->

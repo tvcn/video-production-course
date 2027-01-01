@@ -169,9 +169,9 @@ This method applies when the camera or performers can move and the same action c
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S141] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Reference checked 2026-12-16. Covers drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
+- [S127] [LEE Filters: Colour Effect Filters](https://www.leefilters.com/lighting/colour-effect-1.html). Reference checked 2026-12-16. Covers photographic filter types and factors.
+- [S141] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company). Reference checked 2026-12-16. Covers cine prime lens series and specs.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Reference checked 2026-12-16. Covers cine lens coverage, mounts and specs.
+- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Reference checked 2026-12-16. Covers drone registration and airspace rules. · [Archived snapshot](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 <!-- SOURCES_END -->
