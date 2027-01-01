@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["vertical-drama"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: for a five-episode series, one bible page records the shared open, character rules, caption style, episode runtime and deliverables for checking before each shoot.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Series bible template; eac
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Series bible template: shared rules and delivery sheet for 5 episodes” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

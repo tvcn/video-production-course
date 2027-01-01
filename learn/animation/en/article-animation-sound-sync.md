@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: ["storyboard", "sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: an animator needs to align three audio tracks, dialogue, action sound and music, in a 15-second 24fps short, logging dialogue start frames and keeping final drift within one frame.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Animation lip-sync and sound sync 
 <a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a> · <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Animation lip-sync and sound sync: keeping 24fps drift within 1 frame” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

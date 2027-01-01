@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: ["storyboard", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: before handing a character rig to an animator, record three bone chains, five test poses and one reopen-the-project recheck on a single sheet so broken controls surface before handoff.</p>
 <!-- DIAGRAM_START -->
@@ -82,6 +84,8 @@ Set-up: one character, 3 bone chains, 5 poses. Recalc: 3 chains x 1 reopen test 
 <a href="../template-mg-storyboard/">Motion-graphics storyboard: a 3-scene, 4-layer template</a> · <a href="../history-cel-to-digital/">From cel to digital paint: 3 shifts in animation production</a>
 
 <!-- SOURCES_START -->
-Practice note: “Rig handoff checklist: a 3-bone-chain test template” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

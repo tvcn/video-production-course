@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Hold a white reflector 1 m below the face, switch to silver for a 1-stop stronger fill, and check the camera monitor before the shot.</p>
 <p>The five surfaces are five fill strengths, not five styles; start white, not silver. Of the five, white, silver and gold add fill, while black takes light away — treating them as "style filters" to swap at random only scrambles skin tone and light direction. This page sets out a fixed lighting order so every surface change has a reason and a comparison shot.</p>
@@ -105,6 +107,8 @@ The template carries the surface order, a comparison shot for each change, mount
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Reflector: Five Surfaces, One Job” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["script"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：编剧要在 5 天内重写 1 场 2 页戏，让场景结尾发生 1 个明确变化，并按诊断、定变化、重排节拍、朗读验证 4 步留下修改记录。</p>
@@ -88,6 +90,8 @@ stages: ["script"]
 <a href="../template-scene-breakdown/">一场戏节拍拆解表：6 拍与变化检查模板</a> · <a href="../template-dialogue-pass/">对白精修记录表：3 轮删改把 400 字压到 280 字</a>
 
 <!-- SOURCES_START -->
-本页《5 天一场戏重写学习路径》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。结构、场景数与台词效果会随题材、演员和拍摄条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

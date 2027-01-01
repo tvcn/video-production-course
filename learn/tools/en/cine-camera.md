@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits "can this camera do the job" into three repeatable self-tests instead of a spec-sheet contest.</p>
 <!-- DIAGRAM_START -->
@@ -112,6 +114,8 @@ The template has a condition sheet, a log for the three tests, failure attributi
 > Intent split: this page covers the practical details of "Cine Camera: Sensor, Mount, Codec"; start with <a href="https://learn.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Cine Camera: Sensor, Mount, Codec” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

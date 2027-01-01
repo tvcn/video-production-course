@@ -33,6 +33,8 @@ known_failures: "Gusts, capsule direction, clothing rub, wireless interference a
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Wind noise is not one "rushing" sound. Identify whether <strong>wind hits the microphone</strong>, or whether <strong>clothing, supports and wireless links</strong> create noise. Make one change at a time through <strong>wind protection, position and clothing isolation</strong>. Monitor on <strong>headphones</strong> and retain test files. Post may treat usable audio only; dialogue swallowed by wind needs a pickup or rewrite, not music or denoise as cover.</p>
@@ -143,6 +145,8 @@ Download the [Outdoor Wind Monitoring and Pickup Record](../../assets/templates/
 - Wind, lightning, traffic and structural hazards take priority over recording. This does not replace permission, device instructions or the safety lead.
 
 <!-- SOURCES_START -->
-Experience note: "Wind Noise Outside" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

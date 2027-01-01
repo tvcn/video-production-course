@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <p>Task: in a 3-minute hybrid, the talking-head argument and documentary segments must sit on one spine instead of splitting into talk then footage, with transitions capped at two.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Hybrid format boundaries goes wron
 <a href="../case-live-podcast-video/">Case breakdown: a 3-camera setup for a 60-minute live podcast video</a> · <a href="../case-tutorial-series/">Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</a>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

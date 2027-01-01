@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。本页把「无线稳不稳」拆成扫频、藏麦和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -108,6 +110,8 @@ stages: ["generation"]
 <figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-lav-system.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
 
 <!-- SOURCES_START -->
-本页《无线领夹系统：频段与备份》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

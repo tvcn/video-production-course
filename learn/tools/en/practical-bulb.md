@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns "can I use this bulb" into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->
@@ -108,6 +110,8 @@ The template has a dimming and colour log, flicker and rendering tests, failure 
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Practical Bulb: Color Temperature and Dimming” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

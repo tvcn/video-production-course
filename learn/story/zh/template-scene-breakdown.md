@@ -29,6 +29,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["script"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：拆解 1 场 2 页戏时，用 1 张表写清 6 个节拍里每拍的动作、回应和悬念，并确认最后 1 拍带来可观察变化。</p>
@@ -90,6 +92,8 @@ stages: ["script"]
 <a href="../template-dialogue-pass/">对白精修记录表：3 轮删改把 400 字压到 280 字</a> · <a href="../article-subtext-action/">把潜台词落成动作：3 个改写步骤</a>
 
 <!-- SOURCES_START -->
-本页《一场戏节拍拆解表：6 拍与变化检查模板》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。结构、场景数与台词效果会随题材、演员和拍摄条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

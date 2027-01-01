@@ -30,6 +30,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: indoors at 1/50 second and ISO 100 with normal exposure, you want 1/100 second to reduce motion blur; calculate what ISO restores brightness.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Exposure swaps goes wrong; each sy
 <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a>
 
 <!-- SOURCES_START -->
-Practice note: “Exposure swaps: doubling ISO equals one stop of shutter” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, camera position, focal length, exposure and sound change with the camera, lens and on-location light, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

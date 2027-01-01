@@ -31,6 +31,8 @@ related: [main.method.method-actor-stiff, main.method.method-ai-consistency, con
 content_type: practical-guide
 formats: []
 stages: ["initiation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -136,6 +138,8 @@ Download and duplicate the [7-day production record template](../../../assets/te
 - Final acceptance is complete playback on the target device. A successful export does not prove audience understanding or permission to publish.
 
 <!-- SOURCES_START -->
-Experience note: "Your First Film in 7 Days" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, budget, schedule and crew roles need to be scaled to the time and gear you can actually get, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>If the stream drops, viewers do not wait; if audio clips, a sharp image does not save it. The order is network, audio, backup recording, cameras, lighting.</p>
 <!-- DIAGRAM_START -->
@@ -99,6 +101,8 @@ Do not rely on venue Wi-Fi alone; one drop erases the stream
 | Check 3 | The disconnect drill logs switchover and recovers within ten seconds. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Practice note: “Live Streaming Kit” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想安排外景拍摄的读者需要看清天气管理的 3 个阶段：看天出工、按 24 小时预报排期、按 3 小时窗口表分工，并比较各自的准备时间。</p>
@@ -86,6 +88,8 @@ stages: ["sound", "generation"]
 <a href="../literacy-lens-focal/">焦段语言：广角、标准、长焦各给观众的 3 种信息</a> · <a href="../article-exposure-swap/">曝光换算：ISO 翻倍等于 1 档快门怎么换</a>
 
 <!-- SOURCES_START -->
-《外景拍摄与天气窗口：从看天出工到 3 小时窗口表》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。机位、焦段、曝光与收音会随机型、镜头和现场光线条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["story", "script"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -87,6 +89,8 @@ stages: ["story", "script"]
 </figure>
 
 <!-- SOURCES_START -->
-本页《潜台词改写：把 10 句直说台词改成动作的 3 步》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。结构、场景数与台词效果会随题材、演员和拍摄条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

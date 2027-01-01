@@ -29,6 +29,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["explainer-tutorial"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人教学小组要在 10 天内完成 5 集各 3 分钟教程，每集只教 1 个动作，并保证 5 集片头、字幕规范、练习文件和交付清单统一。</p>
@@ -84,6 +86,8 @@ stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "g
 <a href="../case-sports-highlight/">案例拆解：90 秒体育集锦的 6 段节奏与素材管理</a> · <a href="../path-first-format/">7 天选片型并拍第一条片学习路径</a>
 
 <!-- SOURCES_START -->
-本页《案例拆解：5 集×3 分钟教程系列的结构与交付》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。片长、镜头数与节奏要按你的发布平台和手头素材调整，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

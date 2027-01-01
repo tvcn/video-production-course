@@ -30,6 +30,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: three cameras, one colour chart, five seconds per camera. Recalc: 3 x 5 
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Multicam colour management: bringing three cameras into one timeline” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

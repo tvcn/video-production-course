@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["product-ecommerce", "animation-comic", "motion-graphics-loop"]
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a small team has 5 days to deliver a 30-second motion-graphics product launch film with four layers and three scenes, logging layer durations, entry order and delivery checks in a table.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Case breakdown goes wrong; the “
 <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a> · <a href="../case-2d-explainer-60s/">Case breakdown: 8-layer structure of a 60-second 2D explainer animation</a>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

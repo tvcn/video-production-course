@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>需要快速移动、狭窄空间或低角度时，三脚架不如独脚架、桌面架或稳定器。不要为了「稳」牺牲拍得到。本页把「脚架够不够稳」变成称重量和轻推两件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -108,6 +110,8 @@ stages: ["generation"]
 <figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-tripod.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
 
 <!-- SOURCES_START -->
-本页《三脚架：云台与承重》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

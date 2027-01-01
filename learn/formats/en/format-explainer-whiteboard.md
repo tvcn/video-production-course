@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["explainer-tutorial"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: 40 seconds total, four strokes at ten seconds each, narration capped at 
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: ["storyboard", "sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：动画师要在 24fps 的 15 秒短片里对齐口型、动作音和音乐 3 条音轨，需要按帧记录对白起点，并把最终声画误差控制在 1 帧以内。</p>
@@ -86,6 +88,8 @@ stages: ["storyboard", "sound", "generation"]
 <a href="../case-stop-motion-ad/">案例拆解：15 秒黏土定格广告的 24fps 交接</a> · <a href="../case-mg-product-launch/">案例拆解：30 秒 MG 产品发布短片的 4 图层节奏</a>
 
 <!-- SOURCES_START -->
-《动画口型与音效同步：把 24fps 误差压到 1 帧》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

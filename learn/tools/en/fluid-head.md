@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Balance the camera on the tripod, set tilt drag to 3, and record a 10-second pan to check start, stop, and horizon before the shot.</p>
 <p>A fluid head is about drag: starts and stops must be smooth, not snappy. It solves "pan smoothly from a tripod," not "be more stable" as a universal answer. This page uses a three-second start, five-second pan and three-second stop with the full rig mounted to set drag and counterbalance to a reproducible position.</p>
@@ -107,6 +109,8 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 > Intent split: this page covers the practical details of "Fluid Head: Pan and Tilt Need Drag"; start with <a href="https://learn.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Practice note: “Fluid Head: Pan and Tilt Need Drag” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

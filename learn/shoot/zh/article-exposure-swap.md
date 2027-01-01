@@ -29,6 +29,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：在室内 1/50 秒、ISO 100 曝光正常时，想把快门提到 1/100 秒减少运动模糊，需要算出 ISO 应调到多少并确认画面亮度不变。</p>
@@ -86,6 +88,8 @@ stages: ["generation"]
 <a href="../article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a> · <a href="../history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a>
 
 <!-- SOURCES_START -->
-关于《曝光换算：ISO 翻倍等于 1 档快门怎么换》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。机位、焦段、曝光与收音会随机型、镜头和现场光线条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

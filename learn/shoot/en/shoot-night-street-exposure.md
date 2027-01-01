@@ -30,6 +30,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: 25fps, 1/50 shutter, ISO from 3,200, widest iris f/1.8. Recalc: 1/50 cor
 </figure>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Night market shooting: setting high ISO without mush when there is no fill” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, camera position, focal length, exposure and sound change with the camera, lens and on-location light, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

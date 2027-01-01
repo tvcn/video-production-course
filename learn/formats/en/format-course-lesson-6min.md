@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["explainer-tutorial"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: 360 seconds equals 30 + 90 + 180 + 60. Recalc: demonstration steps 180 /
 </figure>
 
 <!-- SOURCES_START -->
-Practice note: “Course lessons: a four-part structure for six-minute lessons” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

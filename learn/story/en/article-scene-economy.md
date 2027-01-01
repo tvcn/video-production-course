@@ -30,6 +30,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["story", "script"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a short-film team with one interior location has 2 days for six scenes, needing three zones, two lighting setups and one schedule to order the shoot.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Low-budget scene economy; 
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Low-budget scene economy: 3 conditions for shooting 6 scenes in one space” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, structure, scene count and dialogue effect change with the subject, cast and shooting conditions, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

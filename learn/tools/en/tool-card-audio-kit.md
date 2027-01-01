@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>Audio starter: shotgun, lav, recorder, headphones; dialogue first. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
@@ -89,6 +91,8 @@ stages: ["sound", "generation", "delivery"]
 <a href="../../../assets/templates/tool-card-audio-kit-record.en.md" download>Download the Audio Starter Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Audio Starter Kit” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

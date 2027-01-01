@@ -30,6 +30,8 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
 content_type: practical-guide
 formats: []
 stages: ["initiation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: three projects, four numbers each, one ownership note each. Recalc: 3 x 
 </figure>
 
 <!-- SOURCES_START -->
-Editorial note: “A three-project portfolio: four numbers for every project” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, budget, schedule and crew roles need to be scaled to the time and gear you can actually get, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

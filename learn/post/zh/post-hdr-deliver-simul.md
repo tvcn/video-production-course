@@ -29,6 +29,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: ["finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -87,6 +89,8 @@ stages: ["finish"]
 </figure>
 
 <!-- SOURCES_START -->
-本页《HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。剪辑、调色与声音参数会随软件版本、播放设备和监听环境变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

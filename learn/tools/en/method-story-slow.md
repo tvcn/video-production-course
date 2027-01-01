@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Write the 3-act shot plan first: 5 slow establishing shots, 1 interview scene, and a 30-second ending image before shooting.</p>
 <p>Show only the first eight seconds to someone who has not seen it, muted, then ask: who did you see, what did they want, what blocked them? If they cannot answer, the opening has not started. Do not use music or titles to supply the answer.</p>
@@ -100,6 +102,8 @@ Do not narrate the backstory in voice-over or titles; the audience came to watch
 | Check 3 | Backstory is split into two or three beats inside later actions. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Working note: what follows on “The Opening Is Too Slow” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -30,6 +30,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: ["editing"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: when cutting a 60-second film, plan shots in 3- and 6-second units, lock ten main cut points first, then check where a 6-second hold beats a 3-second cut.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Editing rhythm goes wrong; every �
 <a href="../case-doc-roughcut/">Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut</a> · <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a>
 
 <!-- SOURCES_START -->
-Practice note: “Editing rhythm: placing cuts on 3-second and 6-second breathing points” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

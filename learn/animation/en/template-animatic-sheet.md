@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: ["storyboard"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: before animating a 15-second scene, use one sheet to check that each of six shots shows one visible change within 2.5 seconds and to mark voice cues and pauses.</p>
 <!-- DIAGRAM_START -->
@@ -83,6 +85,8 @@ Set-up: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.5 se
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Animatic sheet: a 6-shot rhythm check template” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

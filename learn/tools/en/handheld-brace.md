@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Two hands on the camera, elbows against ribs, viewfinder to brow, feet shoulder-width, knees soft. Walk heel-first and move the body with the camera; do not let the arms swing alone.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ stages: ["generation"]
 | Check 3 | Arms are not extended and the center of gravity stays close. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Practice note: “Handheld Brace: Three Contact Points” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

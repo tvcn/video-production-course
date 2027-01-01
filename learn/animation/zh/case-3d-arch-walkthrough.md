@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：建筑可视化小组要在 3 天内交出 45 秒 3D 建筑漫游，只用 1 台虚拟相机、3 种材质与 1 条路径，并记录镜头速度、采样和导出参数。</p>
@@ -86,6 +88,8 @@ stages: []
 <a href="../case-2d-explainer-60s/">案例拆解：60 秒 2D 科普动画的 8 图层拆解</a> · <a href="../case-loop-game-asset/">案例拆解：8 帧循环游戏道具的 24fps 交付</a>
 
 <!-- SOURCES_START -->
-关于《案例拆解：45 秒 3D 建筑漫游的单镜头路径》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

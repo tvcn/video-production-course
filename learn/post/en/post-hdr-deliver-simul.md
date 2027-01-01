@@ -30,6 +30,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: ["finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: HDR master peak 1,000 nits, SDR target peak 100 nits, 60-second runtime.
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Simultaneous HDR and SDR delivery: four checks from one timeline” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

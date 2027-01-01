@@ -30,6 +30,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: when watching or shooting, distinguish what wide, normal and telephoto lenses each convey, then shoot one take at each of two focal lengths in one scene to compare.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Focal length language goes wrong; 
 <a href="../article-exposure-swap/">Exposure swaps: doubling ISO equals one stop of shutter</a> · <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Focal length language: what wide, normal and telephoto each tell the viewer” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, camera position, focal length, exposure and sound change with the camera, lens and on-location light, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["product-ecommerce", "animation-comic", "motion-graphics-loop"]
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：小团队要在 5 天内交付一条 30 秒 MG 产品发布短片，画面含 4 个图层、3 个场景，需要把每层时长、出场顺序和交付检查写成表。</p>
@@ -86,6 +88,8 @@ stages: ["generation"]
 <a href="../case-3d-arch-walkthrough/">案例拆解：45 秒 3D 建筑漫游的单镜头路径</a> · <a href="../case-2d-explainer-60s/">案例拆解：60 秒 2D 科普动画的 8 图层拆解</a>
 
 <!-- SOURCES_START -->
-《案例拆解：30 秒 MG 产品发布短片的 4 图层节奏》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

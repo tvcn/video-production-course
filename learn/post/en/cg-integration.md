@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <p>CG-live integration fails at light direction and lens distortion. Record the live key position, color temperature, focal length and aperture, then render CG with the same set. Color can be graded; light position cannot.</p>
 <!-- DIAGRAM_START -->
@@ -78,6 +80,8 @@ stages: []
 | Check 3 | Grain and distortion align and the CG boundary disappears at delivery size. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Practice note: “CG Integration: Match Light, Shadow, Atmosphere” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

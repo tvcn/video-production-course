@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
 stages: ["keyframes"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 名动画师要在 1 天内交付一个 8 帧循环游戏道具，画布 128×128、循环 3 秒，需要输出精灵图和 2 档尺寸并写清循环检查结果。</p>
@@ -90,6 +92,8 @@ stages: ["keyframes"]
 <a href="../path-2d-short/">7 天 2D 短片学习路径</a> · <a href="../path-3d-shot/">5 天 3D 单镜头学习路径</a>
 
 <!-- SOURCES_START -->
-本页《案例拆解：8 帧循环游戏道具的 24fps 交付》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

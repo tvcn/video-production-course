@@ -30,6 +30,8 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: recording dialogue outdoors in a force-3 breeze, apply a windscreen, shelter the mic and move closer, then run one 30-second test to confirm clear speech before rolling.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Windproof location sound goes wron
 <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a> · <a href="../literacy-lens-focal/">Focal length language: what wide, normal and telephoto each tell the viewer</a>
 
 <!-- SOURCES_START -->
-Production note: “Windproof location sound: 3 fixes and one 30-second test” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, camera position, focal length, exposure and sound change with the camera, lens and on-location light, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["brand-corporate"]
 stages: ["initiation", "story", "script", "keyframes", "generation", "editing", "finish", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: 30-second film, 120BPM music. Recalc: 120 x 30 / 60 = 60 beats; each bea
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Brand film music selection: aligning 30 seconds of shots to the beat” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

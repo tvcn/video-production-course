@@ -29,6 +29,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪辑前把 4K 素材转成 1080p 代理时，需要按 5 项检查确认文件名、帧率、时码、色彩空间和原素材回链都没有变，避免剪完无法套底。</p>
@@ -88,6 +90,8 @@ stages: []
 <a href="../article-edit-rhythm-beat/">剪辑节奏：按 3 秒与 6 秒呼吸点排镜头</a> · <a href="../case-doc-roughcut/">案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</a>
 
 <!-- SOURCES_START -->
-《代理流程检查工具：5 项确认不掉素材》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。剪辑、调色与声音参数会随软件版本、播放设备和监听环境变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

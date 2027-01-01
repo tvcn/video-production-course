@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>先补声音，再补光，最后才补镜头。观众能容忍画面平，但忍不了对白听不清。机身决定上限，录音和布光决定下限。</p>
 <!-- DIAGRAM_START -->
@@ -87,6 +89,8 @@ stages: ["generation", "delivery"]
 <a href="../../assets/templates/tool-card-basic-kit-record.zh.md" download>下载tool card basic kit工作记录模板（Markdown）</a>
 
 <!-- SOURCES_START -->
-本页《最低设备组合》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

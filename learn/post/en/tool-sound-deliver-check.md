@@ -30,6 +30,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: ["sound"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: before platform delivery, split sound into dialogue, effects and music tracks, check peaks, total loudness and accidental silence on each, and play back on three devices.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Sound delivery check tool;
 </figure>
 
 <!-- SOURCES_START -->
-Editorial note: “Sound delivery check tool: 3 tracks and 3 metrics” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>需要快速覆盖多景别、空间狭小时，变焦更实用；定焦不是「更专业」，只是更受限制。本页把定焦的价值落到一件可验证的事上：逼你换机位，而换机位往往比拧变焦环更有用。</p>
 <!-- DIAGRAM_START -->
@@ -111,6 +113,8 @@ stages: ["generation"]
 </figure>
 
 <!-- SOURCES_START -->
-本页《定焦镜头：先走动，再变焦》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

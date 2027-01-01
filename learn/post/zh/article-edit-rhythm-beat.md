@@ -29,6 +29,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: []
 stages: ["editing"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪一条 60 秒短片时，需要用 3 秒和 6 秒两个节奏单位排镜头，先确定 10 个主切点，再检查哪里该停 6 秒、哪里 3 秒就切。</p>
@@ -86,6 +88,8 @@ stages: ["editing"]
 <a href="../case-doc-roughcut/">案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</a> · <a href="../case-vertical-drama-post/">案例拆解：2 分钟竖屏短剧的后期交付包</a>
 
 <!-- SOURCES_START -->
-《剪辑节奏：按 3 秒与 6 秒呼吸点排镜头》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。剪辑、调色与声音参数会随软件版本、播放设备和监听环境变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

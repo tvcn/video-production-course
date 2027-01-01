@@ -30,6 +30,8 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
 content_type: practical-guide
 formats: []
 stages: ["initiation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: three masters, one SRT, three covers, two text documents and one archive
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Delivery pack checklist: the six files a client needs beyond the cut” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, budget, schedule and crew roles need to be scaled to the time and gear you can actually get, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

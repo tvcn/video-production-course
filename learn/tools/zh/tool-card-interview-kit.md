@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: ["talking-head-ugc"]
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>采访双机：A 机中景、B 机近景，外加枪麦和备用领夹；剪辑才有选择。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
@@ -103,6 +105,8 @@ stages: ["generation", "delivery"]
 - 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
-本页《采访双机》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

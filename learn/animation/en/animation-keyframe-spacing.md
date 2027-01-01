@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["kids-storybook", "animation-comic"]
 stages: ["storyboard", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -40,37 +42,52 @@ stages: ["storyboard", "generation"]
  <figcaption>This figure maps Keyframe spacing: three spacings that change the speed of one action in order — Set start and end: draw the first and last frames of the action and mark total frames, such as eight drawings for one wave; then Make the even version: place in-betweens at equal spacing between ends for a linear baseline.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<figure data-media-id="animation-animation-keyframe-spacing-deep-check">
- <img src="/images/diagrams/en/animation-animation-keyframe-spacing-check-en.svg" width="1280" height="720" alt="Keyframe spacing: three spacings that change the speed of on three-step field check diagram">
-</figure>
 
-## The key animation decision
-<p><strong>Three keyframe spacings: even equals linear, tight in the middle eases in and out, open in the middle accelerates; draw eight frames of one action three times to compare.</strong></p>
+## Eight drawings, three completely different speeds
 
-## Scope and limits
+Beginners often treat “faster” as “more drawings”. What actually controls speed is how many drawings sit between key poses and how far apart they are. For example, take one wave and draw it three times: keep the first and last drawings fixed, put six in between, and change only their spacing.
 
-<ul><li>Not covered by “Keyframe spacing: three spacings that change the speed of one action”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
+Even spacing feels like a hand pulled on a string at constant speed — no start, no stop. Gather the four middle drawings toward the centre and leave two open drawings at each end: the hand eases up, snaps through the middle and settles. That is ease in and out. Reverse it — dense at both ends, one big jump in the middle — and the hand flicks out, which suits a strike, a surprise reaction or cartoon exaggeration.
 
-## How to do it
+## Steps: lay it out on paper first
 
-<ol><li>Set start and end: draw the first and last frames of the action and mark total frames, such as eight drawings for one wave.</li><li>Make the even version: place in-betweens at equal spacing between ends for a linear baseline.</li><li>Make ease in and out: gather in-betweens toward the middle of the move, leaving two open frames at each end to slow start and finish.</li><li>Make acceleration: spread middle frames while tightening both ends, play all three side by side and log the speed difference.</li></ol>
+Say the wave uses eight drawings, numbered 1 to 8, with the hand at lower left on 1 and upper right on 8:
 
-## Worked example
+1. Fix drawings 1 and 8 and write down the total of 8; this step sets only the start pose, end pose and length.
+2. Make the even baseline: place drawings 2–7 at 1/7, 2/7 … of the path, with equal displacement every step.
+3. Make the ease-in-out version: 2 and 3 stay near the start, 4 and 5 cross the centre, 6 and 7 stay near the end. The middle two can cover more than half the distance.
+4. Make the accelerate version: 2 and 3 hug the start, 4 and 5 open up, 6 and 7 hug the end. Put the biggest jump in the first half if you want a sudden snap that gets caught.
+5. Play all three side by side and ask someone who has not seen your roughs which one accelerates and which one eases. If they cannot tell, the spacing difference is usually too small — not the viewer’s fault.
 
-Set-up: one action, eight drawings, first and last fixed, six in-betweens. Recalc: even spacing gives one step between frames; ease in and out keeps two open frames at each end and packs four mid-frames central; acceleration reverses it; three versions total 24 drawings. Retest: a viewer watching three side-by-side versions must point out which accelerates and which eases.
+Use this table to compare the three versions while you revise:
 
-## Acceptance
+| Spacing plan | How the six in-betweens sit | What it reads as | Best for |
+| --- | --- | --- | --- |
+| Even | Equal displacement, spread evenly | Constant pull, no start or stop | Machinery, conveyor belts, steady pans |
+| Ease in and out | Two drawings hug each end, two middle drawings take the biggest step | Slow start, quick middle, gentle settle | Waves, head turns, standing up, sitting down |
+| Accelerate (dense ends) | Hug the start, open up in the middle, settle at the end | Snaps out, gets caught, a little alarm | Strikes, surprise reactions, cartoon exaggeration |
 
-| Check | Pass signal | Record |
-|---|---|---|
-| Check 1 | Set start and end: draw the first and last frames of the action and mark total frames, such as eight drawings for one wave. | Pass / fail, with date |
-| Check 2 | Make the even version: place in-betweens at equal spacing between ends for a linear baseline. | Pass / fail, with date |
-| Check 3 | Make ease in and out: gather in-betweens toward the middle of the move, leaving two open frames at each end to slow start and finish. | Pass / fail, with date |
-| Check 4 | Make acceleration: spread middle frames while tightening both ends, play all three side by side and log the speed difference. | Pass / fail, with date |
+## Checks before delivery
 
-## Same-site next reads
+- [ ] Poses 1 and 8 are locked, with total drawings and frame rate written beside them.
+- [ ] The same 8-drawing action has been played side by side in all three spacings, and a viewer can tell even, ease and accelerate apart.
+- [ ] Where the action slows down, the displacement really gets smaller instead of every drawing travelling far.
+- [ ] Wrist, fingers and shoulder lead and follow rather than the whole arm sliding sideways.
+- [ ] Walk and run loops have their seam checked separately, not only the one-way timing.
 
-<a href="../animation-anticipation-3f/">Anticipation: three frames of counter-motion that give an action weight</a> · <a href="../animation-walk-cycle-12/">A 12-frame walk cycle: ordering the four key poses</a>
+## Spacing is not frame rate
+
+The same eight drawings last 0.67 s on a 12 fps timeline and 0.33 s on 24 fps. Changing the frame rate changes the total duration, not the internal slow-fast relation. Set duration and frame rate first, then adjust spacing; doing it the other way round does not make the action faster, it just crushes the whole clip.
+
+If the acceleration needs finer tuning, do not squeeze it into eight drawings. Add one breakdown at the point of biggest speed change; that works better than spreading six drawings evenly. For walks and runs, check the loop seam separately rather than only the one-way timing. Next, read [Anticipation: three frames of counter-motion](../animation-anticipation-3f/) and [A 12-frame walk cycle: ordering the four key poses](../animation-walk-cycle-12/).
+
+## Common mistakes: three ways it usually goes wrong
+
+**Every drawing is “full”.** If the ease-in and ease-out drawings still travel a long way, the result reads as linear. Slow down by daring to move less.
+
+**Only spacing changes, not the pose.** A wave is not the whole arm sliding sideways. Wrist, fingers and shoulder need to lead and follow; otherwise the spacing is right and the hand still looks like paper sliding on glass.
+
+**Pulling an easing curve without checking the key poses.** A curve allocates time; it cannot decide whether the hand should be straight or bent mid-wave. Block it on paper first, then tune the curve.
 
 <figure class="article-photo" data-media-id="photo-animation-aktor-motion-capture" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-aktor-motion-capture-400.webp 640w, /assets/media/derived/photo-animation-aktor-motion-capture-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-aktor-motion-capture-800.webp" alt="Licensed stock context photo related to Keyframe spacing: three spacings that change the speed of one action (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -78,6 +95,8 @@ Set-up: one action, eight drawings, first and last fixed, six in-betweens. Recal
 </figure>
 
 <!-- SOURCES_START -->
-Production note: “Keyframe spacing: three spacings that change the speed of one action” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Do a field check before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

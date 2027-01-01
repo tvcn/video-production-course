@@ -30,6 +30,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: mic to recorder eight meters, one XLR and a 0.3-meter 3.5mm adapter. Rec
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Audio cables: choosing XLR versus 3.5mm over distance” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

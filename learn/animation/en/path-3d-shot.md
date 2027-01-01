@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a learner with basic modeling knowledge has 5 days for one 5-second 3D shot, handing off one file for each of five stages: blockout, materials, lighting, render and delivery.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break 5-day single-shot 3D learn
 </figure>
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “5-day single-shot 3D learning path” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -30,6 +30,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: target speech peak -12dBFS, noise floor cap -60dBFS, max peak -6dBFS. Re
 </figure>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Gain staging for location sound: three steps to land peaks at -12dBFS” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

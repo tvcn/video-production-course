@@ -29,6 +29,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["initiation", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：短片预算从 10 万元被砍到 9 万元时，需要在 30 分钟内列出减 1 万元的 3 项优先削减项，并保证安全、保险和后期费用不被砍。</p>
@@ -90,6 +92,8 @@ stages: ["initiation", "generation"]
 <a href="../tool-location-scout-sheet/">勘景记录工具：1 个场地 6 项 30 分钟查完</a> · <a href="../tool-shoot-day-timer/">拍摄日时间块工具：8 小时拍 6 场的 30 分钟块</a>
 
 <!-- SOURCES_START -->
-《预算削减工具：砍 10% 时先动哪 3 项》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

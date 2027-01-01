@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: ["scenery-atmosphere"]
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>For a 3-day shoot, pack 1 camera, 3 batteries, 2 cards, a compact tripod, and a 10-second test clip before leaving for the shoot.</p>
 <p>Travel light: one body, one lens, small stabilizer, two batteries, one ND, one pouch. This page joins Light, Full and Leave behind into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
@@ -91,6 +93,8 @@ stages: ["generation", "delivery"]
 <a href="../../../assets/templates/tool-card-travel-kit-record.en.md" download>Download the Travel Kit record template (Markdown)</a>
 
 <!-- SOURCES_START -->
-Production note: “Travel Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Turn the three lines into three beats: opening, conflict, ending; one action per beat. Read it to someone who has not seen it and ask them to retell it. If they cannot, the structure is unclear, not the actor.</p>
 <!-- DIAGRAM_START -->
@@ -100,6 +102,8 @@ Do not start with pages of dialogue; lines without action play like a reading on
 | Check 3 | Read in order, cause and effect are clear and repeats are gone. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Practice note: “You Cannot Write a Script” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

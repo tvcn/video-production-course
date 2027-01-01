@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["script", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Write three sentences: what they want at the start, what blocks them, what they do by the end. If the third sentence does not exist, the scene has no event. Do not rescue it with more angles and music.</p>
 <!-- DIAGRAM_START -->
@@ -98,6 +100,8 @@ Do not keep a static scene alive with "mood."
 | Check 3 | If the state did not change, the scene is cut or merged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Working note: what follows on “A Scene Has No Change” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

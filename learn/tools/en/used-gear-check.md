@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Body: shutter count, sensor dead pixels, card slots, ports, screw marks. Lens: fungus, haze, scratches, aperture blades, autofocus. Audio: battery corrosion and XLR locks. Test each in person.</p>
 <!-- DIAGRAM_START -->
@@ -71,6 +73,8 @@ stages: ["generation"]
 | Check 3 | White-wall and sky frames show no dead pixels or vignetting. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Practice note: “Used Gear Check: Shutter, Mount, Sensor” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

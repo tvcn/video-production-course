@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: ["public-service"]
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>Accessibility check: captions, contrast, audio description, loudness, flicker; one by one before delivery. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
@@ -97,6 +99,8 @@ stages: ["generation", "delivery"]
 <aside class="regional-note"><p><strong>For US, UK and EU readers</strong></p><p>Mainland-China examples remain on this page about Accessibility Check Kit because they are part of the method; adapt them to the market you work in. Read platform names as reference points, not the only options: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are given as-is without conversion. Before signing or invoicing anything connected with Accessibility Check Kit, check local contract, tax, insurance and consent rules with advisers in that jurisdiction.</p></aside>
 
 <!-- SOURCES_START -->
-Production note: “Accessibility Check Kit” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

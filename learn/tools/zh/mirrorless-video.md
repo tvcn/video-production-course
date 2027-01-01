@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>需要长时间采访、极端低光或专业音频时，微单是妥协方案；用带主动散热的机器或摄像机。不要用「电影感」掩盖过热停机。本页把微单拍视频拆成三项独立自测，各自给结论。</p>
 <!-- DIAGRAM_START -->
@@ -111,6 +113,8 @@ stages: ["generation"]
 > 意图分工：本页负责「微单拍视频：过热、果冻、裁切」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/buy-camera-budget/">购买相机：先定预算，再定机身</a> 建立总判断，再回到本页。
 
 <!-- SOURCES_START -->
-本页《微单拍视频：过热、果冻、裁切》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

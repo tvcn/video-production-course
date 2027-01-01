@@ -30,6 +30,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a three-person team has 15 days to finish a 15-second clay stop-motion ad, shooting at 12fps and delivering at 24fps, with a checkable handoff record for storyboard, props, shooting and post.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a> · <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a>
 
 <!-- SOURCES_START -->
-Production note: “Case breakdown: a 15-second clay stop-motion ad handoff at 24fps” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, frame rates, keyframe spacing and loop lengths shift with the software, aspect ratio and character scale, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

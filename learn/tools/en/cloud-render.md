@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing. This page treats upload, render, and download-and-rerun as three separate bills: measure real upstream first, price one test shot second, then count reruns and final download. Time is only saved when all three are accounted for — looking at price per frame alone is how upload and iterations eat the saving.</p>
 <!-- DIAGRAM_START -->
@@ -98,6 +100,8 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 - Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.
 
 <!-- SOURCES_START -->
-Practice note: “Cloud Render: Cost and Transfer” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

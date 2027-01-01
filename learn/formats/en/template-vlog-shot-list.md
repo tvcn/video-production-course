@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["scenery-atmosphere"]
 stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a solo Vlogger shooting in one day uses an eight-shot list recording framing, duration, place and one action per shot, capping two takes each and 30 minutes total.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Vlog shot list template; e
 </figure>
 
 <!-- SOURCES_START -->
-Practice note: “Vlog shot list template: 8 shots for a one-day shoot” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

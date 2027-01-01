@@ -29,6 +29,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: []
 stages: ["initiation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次拍片的人要在 7 天内从口播、产品展示、活动快剪 3 个片型中选定 1 个，并完成 1 条 60 秒成片和 1 份交付表。</p>
@@ -90,6 +92,8 @@ stages: ["initiation"]
 <a href="../template-live-run-sheet/">直播流程单模板：60 分钟 12 段逐段检查</a> · <a href="../template-series-bible/">系列片圣经模板：5 集统一设定与交付表</a>
 
 <!-- SOURCES_START -->
-关于《7 天选片型并拍第一条片学习路径》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。片长、镜头数与节奏要按你的发布平台和手头素材调整，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

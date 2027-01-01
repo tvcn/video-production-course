@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["sound", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Room tone is not silence; it is the space&#x27;s floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p>
 <!-- DIAGRAM_START -->
@@ -78,6 +80,8 @@ stages: ["sound", "generation"]
 | Check 3 | Playback contains no sustained air-conditioner or fridge hum. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Editorial note: “Room Tone: Thirty Seconds per Location” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

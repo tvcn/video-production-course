@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>For fast movement, tight spaces or low angles, a monopod, tabletop rig or gimbal beats a tripod. Do not trade "can shoot it" for "steady." This page turns "is the tripod steady enough" into two checkable things: weigh it and push it.</p>
 <!-- DIAGRAM_START -->
@@ -107,6 +109,8 @@ The template has a weighing record, push and long-exposure tests, failure attrib
 <figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-tripod.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
 <!-- SOURCES_START -->
-Production note: “Tripod: Load and Head” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

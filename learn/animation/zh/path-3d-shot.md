@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic"]
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：有基础建模概念的个人要在 5 天内走完一个 5 秒 3D 单镜头，按白模、材质、灯光、渲染、交付 5 个阶段各交 1 件文件。</p>
@@ -90,6 +92,8 @@ stages: []
 <a href="../template-animatic-sheet/">动画样片表：6 镜节奏检查模板</a> · <a href="../template-rig-checklist/">绑定交付检查表：3 条骨骼链测试模板</a>
 
 <!-- SOURCES_START -->
-本页《5 天 3D 单镜头学习路径》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

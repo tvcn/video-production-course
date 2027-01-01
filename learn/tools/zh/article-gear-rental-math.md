@@ -29,6 +29,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：3 天拍摄需要 1 台相机和 2 支镜头时，要用 3 个临界点判断租还是买：租金是否超过售价 15%、年使用是否超过 20 天、维护与折旧是否可控。</p>
@@ -86,6 +88,8 @@ stages: ["generation"]
 <a href="../tool-budget-trim/">预算削减工具：砍 10% 时先动哪 3 项</a> · <a href="../tool-location-scout-sheet/">勘景记录工具：1 个场地 6 项 30 分钟查完</a>
 
 <!-- SOURCES_START -->
-关于《器材租赁算账：3 天拍摄租还是买的 3 个临界点》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

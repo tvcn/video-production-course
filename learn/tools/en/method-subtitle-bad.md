@@ -33,6 +33,8 @@ known_failures: "Variable frame rate, start offsets, proxies, software versions 
 content_type: practical-guide
 formats: []
 stages: ["generation", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>When subtitles are hard to read or wrong, do not reach for a thicker outline. Confirm the <strong>timebase</strong>: sequence rate, timeline start, source start and export start. Then fix <strong>semantic line breaks, proper names, numbers and obstructions</strong>, disable old subtitle layers and reimport. Every parameter and example is a teaching assumption.</p>
@@ -141,6 +143,8 @@ Download the [Subtitle Reference and Proofreading Record](../../assets/templates
 - Automatic captions do not replace proofreading. Legal, medical or financial text needs appropriate professional verification.
 
 <!-- SOURCES_START -->
-Experience note: "The Subtitles Are Hard to Read" is an editorial field note from TVCN's production experience, not a controlled test or published study. Treat its figures as starting points and verify them on your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

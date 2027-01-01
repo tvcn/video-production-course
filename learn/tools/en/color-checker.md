@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation", "editing"]
+evidence_status: working-note
+tested: false
 ---
 <p>The chart is not an opening ritual; it is an anchor for post. At each scene, lamp change or color-temperature change, fill one third of frame with the chart, sharp and correctly exposed. Do not shoot it only on take one.</p>
 <!-- DIAGRAM_START -->
@@ -82,6 +84,8 @@ stages: ["generation", "editing"]
 | Check 3 | Post matching uses the chart, not memory. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Editorial note: “Color Checker: Shoot It Before the Scene” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

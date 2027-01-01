@@ -29,6 +29,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: ["talking-head-ugc", "documentary-archive"]
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人小组要用 1 天采访 1 位社区修表匠，剪出 5 分钟纪录短片，只用 3 个问题段落和 2 段空镜讲清他为何坚持这门手艺。</p>
@@ -88,6 +90,8 @@ stages: []
 <a href="../path-scene-rewrite/">5 天一场戏重写学习路径</a> · <a href="../template-scene-breakdown/">一场戏节拍拆解表：6 拍与变化检查模板</a>
 
 <!-- SOURCES_START -->
-关于《案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。结构、场景数与台词效果会随题材、演员和拍摄条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

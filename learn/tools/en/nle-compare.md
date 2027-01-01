@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation", "editing"]
+evidence_status: working-note
+tested: false
 ---
 <p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns "does it work" into four comparable records.</p>
 <!-- DIAGRAM_START -->
@@ -105,6 +107,8 @@ The template carries a four-item comparison, the one-minute test log, the projec
 - Team habits and project scale change the weighting; accept against whether delivery stays on schedule and avoids rework.
 
 <!-- SOURCES_START -->
-Practice note: “Choosing an NLE: Start With the Project” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

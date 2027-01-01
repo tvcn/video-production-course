@@ -30,6 +30,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["initiation", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: when a CNY 100,000 short-film budget drops to 90,000, list three priority cuts worth 10,000 in 30 minutes while protecting safety, insurance and post costs.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Budget trim tool; each fai
 </figure>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Budget trim tool: which 3 lines to cut first when trimming 10%” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

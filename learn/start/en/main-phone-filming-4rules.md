@@ -30,6 +30,8 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
 content_type: practical-guide
 formats: []
 stages: ["initiation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DIAGRAM_START -->
 
@@ -78,6 +80,8 @@ Set-up: one phone, one external lav, two-second pre-roll per take. Recalc: 30 ta
 </figure>
 
 <!-- SOURCES_START -->
-Practice note: “Four phone-filming rules: delivering with one phone and a small crew” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, budget, schedule and crew roles need to be scaled to the time and gear you can actually get, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

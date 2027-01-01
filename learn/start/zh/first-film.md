@@ -30,6 +30,8 @@ related: [main.method.method-actor-stiff, main.method.method-ai-consistency, con
 content_type: practical-guide
 formats: []
 stages: ["initiation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -136,6 +138,8 @@ stages: ["initiation"]
 - 最终以目标播放设备上的完整文件验收；导出成功不等于观众看懂，也不等于可公开发布。
 
 <!-- SOURCES_START -->
-关于《7 天第一条片》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。预算、周期与人员分工要按你的实际时间和可借设备收缩，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

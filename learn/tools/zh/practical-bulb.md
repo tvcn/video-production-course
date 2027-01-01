@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>需要精确重复、长时间拍摄或与影视灯混用时，不要用不可控的家用灯泡。它适合做画面里的实用光源，不适合当主光。本页把「这盏灯能不能用」变成调光、色温、显色三件可观察的事。</p>
 <!-- DIAGRAM_START -->
@@ -109,6 +111,8 @@ stages: ["generation"]
 </figure>
 
 <!-- SOURCES_START -->
-本页《实用灯泡：色温与调光》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

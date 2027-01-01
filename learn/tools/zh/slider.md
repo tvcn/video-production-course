@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>滑轨最容易暴露起停：先慢起、匀走、缓停，别让轮子声进对白。一条横移好不好，观众看的就是头尾那一下——中间匀速谁都能推，起停一急，画面和水杯一起晃。本页用一杯水和一次回放，把"画面稳"和"声音干净"分开验收。</p>
 <!-- DIAGRAM_START -->
@@ -107,6 +109,8 @@ stages: ["generation"]
 > 意图分工：本页负责「滑轨：起停与声音」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/gimbal-balance/">稳定器调平：开机前五分钟</a> 建立总判断，再回到本页。
 
 <!-- SOURCES_START -->
-本页《滑轨：起停与声音》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

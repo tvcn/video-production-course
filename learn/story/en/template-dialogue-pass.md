@@ -30,6 +30,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["story", "script"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: cut a 400-character scene to 280 or fewer while preserving the lead's goal and ending change, logging three passes with characters cut and reasons.</p>
 <!-- DIAGRAM_START -->
@@ -84,6 +86,8 @@ The failures below are the ones that most often break Dialogue polish log; each 
 </figure>
 
 <!-- SOURCES_START -->
-Editorial note: “Dialogue polish log: 3 passes from 400 to 280 characters” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, structure, scene count and dialogue effect change with the subject, cast and shooting conditions, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

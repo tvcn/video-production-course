@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns "is the stand stable" into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->
@@ -111,6 +113,8 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 > Intent split: this page covers the practical details of "Light Stand: Sandbag Everything"; start with <a href="https://learn.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Production note: “Light Stand: Sandbag Everything” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

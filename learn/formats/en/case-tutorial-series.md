@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: ["explainer-tutorial"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a two-person teaching team has 10 days for five 3-minute episodes, each teaching one action, with a shared open, subtitle style, exercise file and delivery list across all five.</p>
 <!-- DIAGRAM_START -->
@@ -79,6 +81,8 @@ Set-up: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recalc: 2
 <a href="../case-sports-highlight/">Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</a> · <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a>
 
 <!-- SOURCES_START -->
-Production note: “Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -29,6 +29,8 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 content_type: practical-guide
 formats: ["animation-comic", "motion-graphics-loop"]
 stages: ["storyboard", "generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：制作 MG 短片前，用 1 张动态分镜表把 30 秒拆成 3 个 10 秒场景，并写清 4 个图层在每个场景的进入秒数与运动方式。</p>
@@ -90,6 +92,8 @@ stages: ["storyboard", "generation"]
 <a href="../history-cel-to-digital/">从赛璐珞到数码上色：动画制作流程的 3 次迁移</a> · <a href="../history-stop-motion-evolution/">定格动画技术演进：从逐帧摆拍到数字合成</a>
 
 <!-- SOURCES_START -->
-本页《MG 动态分镜表：3 场景 4 图层模板》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。帧率、关键帧间距与循环长度会随软件、画幅和角色比例变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

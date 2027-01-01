@@ -29,6 +29,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：校园体育社要在比赛后 2 小时内发出 90 秒集锦，需要从 4 路机位素材里先记 12 个时间码，再按 6 段各 15 秒剪出节奏。</p>
@@ -86,6 +88,8 @@ stages: []
 <a href="../path-first-format/">7 天选片型并拍第一条片学习路径</a> · <a href="../template-live-run-sheet/">直播流程单模板：60 分钟 12 段逐段检查</a>
 
 <!-- SOURCES_START -->
-关于《案例拆解：90 秒体育集锦的 6 段节奏与素材管理》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。片长、镜头数与节奏要按你的发布平台和手头素材调整，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

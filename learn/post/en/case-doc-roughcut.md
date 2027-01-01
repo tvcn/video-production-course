@@ -30,6 +30,8 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 content_type: practical-guide
 formats: ["documentary-archive"]
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <p>Task: an editor has one day to rough-cut 90 minutes of documentary footage into 5 minutes using four steps, no music or transitions, just a clear story spine.</p>
 <!-- DIAGRAM_START -->
@@ -79,6 +81,8 @@ Set-up: 90 minutes of footage, 12 timecodes, five segments near 60 seconds. Reca
 <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a> · <a href="../tool-sound-deliver-check/">Sound delivery check tool: 3 tracks and 3 metrics</a>
 
 <!-- SOURCES_START -->
-Working note: what follows on “Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, editing, grading and sound settings shift with the software version, playback device and monitoring environment, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

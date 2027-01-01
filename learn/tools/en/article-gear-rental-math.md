@@ -30,6 +30,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Task: for a three-day shoot needing one camera and two lenses, use three break-even checks: rental at 15% of price, annual use beyond 20 days and manageable maintenance and depreciation.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Gear rental math goes wrong; each 
 <a href="../tool-budget-trim/">Budget trim tool: which 3 lines to cut first when trimming 10%</a> · <a href="../tool-location-scout-sheet/">Location scout tool: 6 checks in 30 minutes per location</a>
 
 <!-- SOURCES_START -->
-Production note: “Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>A zoom saves time but charges you in weight, aperture and image quality; ask which one you can least afford to lose today. The value of a zoom is fewer lens changes and fewer missed angles. Its cost is spread across three places: constant fast apertures are heavier, edges and backlight fail sooner than the center, and the image breathes while focusing. This page does not declare a winner. It gives a set of on-set checks — turn "convenience" into the specific step it saves, measure each cost, and then decide whether the trade is worth it.</p>
 <!-- DIAGRAM_START -->
@@ -101,6 +103,8 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 > Intent split: this page covers the practical details of "Zoom Lens: Convenience Has a Cost"; start with <a href="https://learn.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Practice note: “Zoom Lens: Convenience Has a Cost” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

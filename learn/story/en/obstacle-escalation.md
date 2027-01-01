@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["story"]
+evidence_status: working-note
+tested: false
 ---
 <p>Obstacle escalation is not piling more misfortune on the hero. It makes the same goal demand a higher price each time: first face, then time, then a relationship. The audience stays because the next choice is harder than the last.</p>
 <!-- DIAGRAM_START -->
@@ -78,6 +80,8 @@ stages: ["story"]
 | Check 3 | After the third, the character must choose and cannot go back unchanged. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Field note: this page records how TVCN handles “Escalation: Same Wall, Higher Cost” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, structure, scene count and dialogue effect change with the subject, cast and shooting conditions, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>Ask what relationship the move reveals: foreground blocking giving way to a face, one person&#x27;s back to another&#x27;s face, an empty chair to a doorway. Without a change in relationship, the move is decoration.</p>
 <!-- DIAGRAM_START -->
@@ -82,6 +84,8 @@ stages: ["generation"]
 | Check 3 | Movement comes from the slider, not a forced wrist. | Pass / fail, with date |
 
 <!-- SOURCES_START -->
-Production note: “Slider Shot: Head, Body, Tail” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

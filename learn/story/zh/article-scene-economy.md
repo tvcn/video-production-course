@@ -29,6 +29,8 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 content_type: practical-guide
 formats: []
 stages: ["story", "script"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：只有 1 个室内空间的短片小组要在 2 天内拍完 6 场戏，需要把空间分成 3 个区角、准备 2 套灯光，并按 1 份时间表安排拍摄顺序。</p>
@@ -88,6 +90,8 @@ stages: ["story", "script"]
 <a href="../tool-read-through-check/">剧本围读检查工具：90 分钟读完并记 3 类问题</a> · <a href="../case-short-drama-pilot/">案例拆解：2 分钟竖屏短剧首集的 3 次钩子</a>
 
 <!-- SOURCES_START -->
-《小成本场景经济：1 个空间拍 6 场戏的 3 个条件》来自 TVCN 编辑部的制作经验，并非受控实测或行业标准。文中的数字仅作起点，请先在自己的器材和场地上复测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。结构、场景数与台词效果会随题材、演员和拍摄条件变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

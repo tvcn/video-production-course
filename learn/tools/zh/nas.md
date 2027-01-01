@@ -31,6 +31,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation", "delivery"]
+evidence_status: working-note
+tested: false
 ---
 <p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了「团队感」提前上复杂存储。本页把「共享是否安全」拆成权限、冲突和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
@@ -112,6 +114,8 @@ stages: ["generation", "delivery"]
 > 意图分工：本页负责「NAS：团队共享」的可执行细节；同集群先读 <a href="https://learn.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
 
 <!-- SOURCES_START -->
-本页《NAS：团队共享》是 TVCN 编辑部的经验整理，不是受控实测或行业标准。数字只作起点；先在自有机身与场地上试一次。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

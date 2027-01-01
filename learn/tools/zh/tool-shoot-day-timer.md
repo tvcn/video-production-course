@@ -29,6 +29,8 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 天 8 小时拍摄日要完成 6 场戏，需要用 30 分钟为 1 个时间块，算清换场、吃饭和每场拍摄各占几块，留出至少 2 块缓冲。</p>
@@ -90,6 +92,8 @@ stages: ["generation"]
 <a href="../tool-crew-role-check/">小团队分工检查工具：4 人拍 1 天各担 3 件事</a> · <a href="../article-gear-rental-math/">器材租赁算账：3 天拍摄租还是买的 3 个临界点</a>
 
 <!-- SOURCES_START -->
-本页《拍摄日时间块工具：8 小时拍 6 场的 30 分钟块》记录的是 TVCN 编采与制作经验，不是实验室实测或行业标准；动手前请拿自有机身与场地做一次实测。
+**工作稿，不是实测报告。** 这一页由 TVCN 编辑部按公开教程和制作经验整理，没有附独立实验数据。工具规格、价格、地区可用性和软件版本会随时间变化，文中数字只适合当作起点。
+
+**动手前自己验一次。** 用你手头的设备、软件版本和真实场地，按文中步骤做一段 30 秒到 2 分钟的小样；结果不一致时，以你的现场记录为准，一次只改一个变量再试。
 
 <!-- SOURCES_END -->

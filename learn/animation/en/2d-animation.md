@@ -55,23 +55,13 @@ stages: ["storyboard", "generation"]
 </figure>
 <!-- DIAGRAM_END -->
 
-## The animation answer
-The task is to make an action that another person can understand without sound, while leaving a reusable record of poses, frame numbers and layers. Start with five key poses: beginning, anticipation, turn, follow-through and end. Add breakdowns to control acceleration and deceleration, then add inbetweens only after the keys work. A loop is not a copied section of animation; its last frame must return to the first with continuous velocity, balance and deformation.
+## Make the action readable with the sound off
 
-Use two gates in order. First, decide whether the key poses explain the action without sound. Only a pass earns breakdowns and inbetweens. If the action is unclear, change the keys instead of hiding the problem with more drawings. Deliver the action test, frame chart, loop-seam check and fix record together.
+Reduce the action to five key poses: start, anticipation, turn, follow-through and settle. Play them at the planned frame numbers with the sound muted and show them to someone who has not seen the boards. If they can say “the right hand pushes the card past the table edge and stops”, the skeleton works. If not, fix the poses before adding inbetweens — extra drawings only make a wrong direction harder to undo.
 
-## When to use it
+Once the skeleton reads, breakdowns have one job: deciding how speed changes. Push a pose toward the turn to accelerate; leave a cushion before the stop to decelerate. Inbetweens come last: they carry the path and volume, not the rhythm. Treat a loop separately. The last frame must hand velocity, balance and deformation back to the first, not merely look similar; for an in-place cycle, lock the ground reference or the character will look like it is skating.
 
-| Input or condition | Where to confirm it | Common mistake or limit |
-|---|---|---|
-| Action purpose | Boards, dialogue or brief: what the character reaches for or avoids | Writing only make it move, with no start or result |
-| Delivery frame rate and range | Shot list, animation preset and downstream edit specification | Using the preview rate as the delivery rate |
-| Key poses | Reference video, character design, centre of gravity and contact marks | Treating evenly spaced inbetweens as key poses |
-| Layer plan | Character, prop, background, hair and cloth layer list | Putting every element on the same timing |
-| Loop boundary | Loop shot notes, first-frame pose and required exit velocity | Demanding identical first and last images |
-| Review conditions | Target player, delivery size and muted review setup | Judging only enlarged stills on the author's workstation |
-
-This workflow suits beginners working on 2D characters, props and graphic motion. The animator needs frame-by-frame playback, visible frame numbers, layer duplication and image-sequence export. It does not diagnose rig failures, 3D character animation or complex collision repair; move those problems to the appropriate pipeline.
+This order suits beginners working with 2D characters, props and graphic motion, with frame-by-frame playback, visible frame numbers, layer duplication and image-sequence export. Rig failures, 3D character animation and complex collision repair belong elsewhere. The 48-frame example below is a constructed teaching case, not client footage or a software benchmark.
 
 ## How to do it
 
@@ -148,7 +138,7 @@ Final decision: do not begin inbetweening or paint until the five key poses pass
 | Contours flicker when inbetweens are added | Balance, proportion or layer registration changes on every drawing | Restore common key-pose references and change shape only where needed |
 | A 48-frame file plays for less than two seconds | Downstream interprets the sequence at another frame rate | Keep 48 frames, reinterpret at 24 fps and verify first and last timestamps |
 
-## Acceptance checklist
+## Run through this before delivery
 
 - [ ] The action intent fits one sentence with an object and end state.
 - [ ] Five key poses pass a muted retelling test.
@@ -164,7 +154,7 @@ Final decision: do not begin inbetweening or paint until the five key poses pass
 
 [Download the 2D animation action and loop record (Markdown)](../../../assets/templates/2d-animation-record.en.md). It covers action conditions, key poses, breakdowns, layer lag, loop seams, A/B review and fixes. Duplicate it for each action or cycle, and add a separate retest result after every fix.
 
-## Limits
+## Where this advice stops applying
 
 - Five key poses are a beginner-friendly constructed starting point, not a requirement for every action. Complex contact or direction changes may need more keys.
 - The 48 frames come from 2 seconds × 24 fps. Pose coordinates demonstrate the workflow; they are not a physical simulation, client case or drawing-efficiency data.

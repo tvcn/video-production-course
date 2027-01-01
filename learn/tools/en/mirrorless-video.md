@@ -32,6 +32,8 @@ source_kind: experience
 content_type: practical-guide
 formats: []
 stages: ["generation"]
+evidence_status: working-note
+tested: false
 ---
 <p>For long interviews, extreme low light or professional audio, a mirrorless body is a compromise; use an actively cooled camera or camcorder. Do not hide overheating behind "cinematic." This page splits mirrorless video into three independent self-tests, each with its own verdict.</p>
 <!-- DIAGRAM_START -->
@@ -111,6 +113,8 @@ The template has a condition sheet, a log for the three tests, failure attributi
 > Intent split: this page covers the practical details of "Mirrorless for Video: Heat, Rolling Shutter, Crop"; start with <a href="https://learn.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- SOURCES_START -->
-Practice note: “Mirrorless for Video: Heat, Rolling Shutter, Crop” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, tool specs, prices, regional availability and software versions change over time, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->

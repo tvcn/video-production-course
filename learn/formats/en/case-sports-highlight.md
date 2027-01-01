@@ -30,6 +30,8 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 content_type: practical-guide
 formats: []
 stages: []
+evidence_status: working-note
+tested: false
 ---
 <p>Task: a campus sports club has 2 hours after a game to post a 90-second highlight, logging 12 timecodes from 4 camera angles before cutting six 15-second parts.</p>
 <!-- DIAGRAM_START -->
@@ -80,6 +82,8 @@ The failures below cover the most common ways Case breakdown goes wrong; the “
 <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a> · <a href="../template-live-run-sheet/">Live run sheet template: 12 segments across 60 minutes</a>
 
 <!-- SOURCES_START -->
-Practice note: “Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
+**Working note, not a lab report.** TVCN editors compiled this page from public tutorials and production experience; it has no independent test data behind it. In practice, run time, shot count and pacing need to be adjusted to your platform and available footage, so treat the numbers as starting points.
+
+**Check it yourself before you commit.** Run the steps once with your own camera, software version and location, and keep a 30-second to 2-minute sample. If the result differs, trust your own record and change one variable at a time.
 
 <!-- SOURCES_END -->
