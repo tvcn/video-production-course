@@ -31,6 +31,8 @@ formats: ["talking-head-ugc", "documentary-archive"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人小组要用 1 天采访 1 位社区修表匠，剪出 5 分钟纪录短片，只用 3 个问题段落和 2 段空镜讲清他为何坚持这门手艺。</p>

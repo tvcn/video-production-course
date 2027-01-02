@@ -31,6 +31,8 @@ formats: []
 stages: ["script", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

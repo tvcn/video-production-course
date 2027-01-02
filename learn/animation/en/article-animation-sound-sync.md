@@ -32,6 +32,8 @@ formats: ["animation-comic"]
 stages: ["storyboard", "sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: an animator needs to align three audio tracks, dialogue, action sound and music, in a 15-second 24fps short, logging dialogue start frames and keeping final drift within one frame.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ formats: []
 stages: ["sound"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: before platform delivery, split sound into dialogue, effects and music tracks, check peaks, total loudness and accidental silence on each, and play back on three devices.</p>
 <!-- DIAGRAM_START -->

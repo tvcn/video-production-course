@@ -33,6 +33,9 @@ formats: []
 stages: ["keyframes", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>只有一盏灯时，先决定它从哪来：侧后方做轮廓，侧前方做脸，顶光做压迫。方向定错，加十盏灯也救不回来。补光用白墙、泡沫板或反光板，不要再加第二盏同方向的灯。</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,9 @@ formats: []
 stages: ["initiation", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：短片预算从 10 万元被砍到 9 万元时，需要在 30 分钟内列出减 1 万元的 3 项优先削减项，并保证安全、保险和后期费用不被砍。</p>

@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns "is the stand stable" into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,8 @@ formats: ["product-ecommerce", "animation-comic", "motion-graphics-loop"]
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：小团队要在 5 天内交付一条 30 秒 MG 产品发布短片，画面含 4 个图层、3 个场景，需要把每层时长、出场顺序和交付检查写成表。</p>

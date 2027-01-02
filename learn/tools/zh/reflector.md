@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>反光板五合一不是五种风格，是五种补光强度；先用白色，别一上来就银面。五张面里，白、银、金是补光，黑是用来压暗的——把它们当成"风格滤镜"乱换，只会把肤色和光向搞乱。本页给一个固定的试光顺序，让每次换面都有理由、有样张对比。</p>
 <!-- DIAGRAM_START -->

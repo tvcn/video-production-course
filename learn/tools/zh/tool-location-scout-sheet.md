@@ -31,6 +31,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：勘景时要在 30 分钟里看完 1 个场地并写清光线、电源、噪声、进出、撤场和最近医院 6 项，最后给出能拍或不能拍的 1 个结论。</p>

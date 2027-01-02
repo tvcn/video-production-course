@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>机身看快门数、CMOS 坏点、卡槽、接口和螺丝痕迹；镜头看霉、雾、划痕、光圈叶片和自动对焦；录音设备看电池仓腐蚀和 XLR 锁扣。每一项都能当场测。</p>
 <!-- DIAGRAM_START -->

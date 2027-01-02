@@ -32,6 +32,8 @@ formats: []
 stages: ["sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: recording dialogue outdoors in a force-3 breeze, apply a windscreen, shelter the mic and move closer, then run one 30-second test to confirm clear speech before rolling.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: before turning 4K footage into 1080p proxies, run five checks that filename, frame rate, timecode, color space and original relink stay intact so the final conform works.</p>
 <!-- DIAGRAM_START -->

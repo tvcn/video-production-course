@@ -32,6 +32,8 @@ formats: ["animation-comic", "motion-graphics-loop", "game-tech-trailer"]
 stages: ["keyframes"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: one animator has 1 day to deliver an 8-frame looping game prop on a 128x128 canvas with a 3-second loop, exporting a sprite sheet and two sizes plus a loop-check record.</p>
 <!-- DIAGRAM_START -->

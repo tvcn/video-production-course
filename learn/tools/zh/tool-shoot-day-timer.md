@@ -31,6 +31,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：1 天 8 小时拍摄日要完成 6 场戏，需要用 30 分钟为 1 个时间块，算清换场、吃饭和每场拍摄各占几块，留出至少 2 块缓冲。</p>

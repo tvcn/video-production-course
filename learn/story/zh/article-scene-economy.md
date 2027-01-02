@@ -31,6 +31,8 @@ formats: []
 stages: ["story", "script"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：只有 1 个室内空间的短片小组要在 2 天内拍完 6 场戏，需要把空间分成 3 个区角、准备 2 套灯光，并按 1 份时间表安排拍摄顺序。</p>

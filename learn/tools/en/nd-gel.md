@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For precise, repeatable light reduction, use lens ND or electronic ND, not a guess with a gel. Gels are for colour and atmosphere, not measurement. This page turns "which gel, where" into three observable checks.</p>
 <!-- DIAGRAM_START -->

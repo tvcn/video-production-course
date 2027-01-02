@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>A matte box cuts stray light before holding filters; a cheap one can leak and ruin the frame. This page treats blocking light and holding filters as two separate jobs: first prove the box itself does not leak, then talk about filter stages. The two have different tests and different failure signals; adjusting them together only makes the problem harder to read.</p>
 <!-- DIAGRAM_START -->

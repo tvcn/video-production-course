@@ -32,6 +32,9 @@ formats: []
 stages: ["story", "script"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: cut a 400-character scene to 280 or fewer while preserving the lead's goal and ending change, logging three passes with characters cut and reasons.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ formats: ["product-ecommerce", "animation-comic", "motion-graphics-loop"]
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a small team has 5 days to deliver a 30-second motion-graphics product launch film with four layers and three scenes, logging layer durations, entry order and delivery checks in a table.</p>
 <!-- DIAGRAM_START -->

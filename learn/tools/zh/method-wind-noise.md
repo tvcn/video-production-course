@@ -35,6 +35,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>风噪不是单一的“呼呼声”。先确认是风撞到<strong>麦克风</strong>，还是<strong>衣物、支架和无线链路</strong>产生噪声；再用<strong>防风、位置、衣物隔离</strong>做最小改变。每次现场<strong>戴耳机监听</strong>并留测试文件。后期只处理仍可用的录音，被风吞掉的对白必须补录或改稿，不用音乐和降噪掩盖。</p>

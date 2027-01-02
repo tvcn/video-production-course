@@ -31,6 +31,9 @@ formats: []
 stages: ["script"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：拆解 1 场 2 页戏时，用 1 张表写清 6 个节拍里每拍的动作、回应和悬念，并确认最后 1 拍带来可观察变化。</p>

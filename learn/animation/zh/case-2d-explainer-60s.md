@@ -31,6 +31,8 @@ formats: ["kids-storybook", "animation-comic", "explainer-tutorial"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：2 人小组要在 4 天内做完一条 60 秒 2D 科普动画，按 4 段各 15 秒推进，全片图层不超过 8 个，并交付可改字的分层工程。</p>

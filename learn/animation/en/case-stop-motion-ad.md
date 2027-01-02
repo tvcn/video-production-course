@@ -32,6 +32,8 @@ formats: ["animation-comic"]
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a three-person team has 15 days to finish a 15-second clay stop-motion ad, shooting at 12fps and delivering at 24fps, with a checkable handoff record for storyboard, props, shooting and post.</p>
 <!-- DIAGRAM_START -->

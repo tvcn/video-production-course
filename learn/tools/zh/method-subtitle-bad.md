@@ -35,6 +35,9 @@ formats: []
 stages: ["generation", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>字幕难读或错误，不要先描粗字体。先确认<strong>时间基准</strong>：序列帧率、时间轴起点、原素材起点和导出起点是否一致；随后处理<strong>语义断行、专名、数字、遮挡</strong>，最后删除旧字幕层并重新导入。所有参数与案例均为教学设定。</p>

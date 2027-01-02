@@ -31,6 +31,8 @@ formats: ["kids-storybook", "animation-comic"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -72,6 +74,8 @@ tested: false
 - [ ] 慢下来的地方位移真的变小了，而不是每格还画得很满。
 - [ ] 手腕、手指和肩膀有先后，不是整条手臂平移。
 - [ ] 走路或跑步循环单独检查了首尾接缝，没有只盯单程速度。
+
+<a href="../../assets/templates/animation-keyframe-spacing-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 间距和帧率不是一回事
 

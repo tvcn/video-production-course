@@ -32,6 +32,9 @@ formats: []
 stages: ["initiation", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: when a CNY 100,000 short-film budget drops to 90,000, list three priority cuts worth 10,000 in 30 minutes while protecting safety, insurance and post costs.</p>
 <!-- DIAGRAM_START -->

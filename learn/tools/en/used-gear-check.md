@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Body: shutter count, sensor dead pixels, card slots, ports, screw marks. Lens: fungus, haze, scratches, aperture blades, autofocus. Audio: battery corrosion and XLR locks. Test each in person.</p>
 <!-- DIAGRAM_START -->

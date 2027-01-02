@@ -31,6 +31,8 @@ formats: []
 stages: ["script"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：编剧要在 5 天内重写 1 场 2 页戏，让场景结尾发生 1 个明确变化，并按诊断、定变化、重排节拍、朗读验证 4 步留下修改记录。</p>

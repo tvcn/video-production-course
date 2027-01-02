@@ -34,6 +34,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For one person and one project, power and management cost exceed a direct SSD. Do not buy complex storage early for a "team" feeling. This page splits "is sharing safe" into three checkable things: permissions, conflicts and backup.</p>
 <!-- DIAGRAM_START -->

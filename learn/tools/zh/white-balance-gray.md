@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>白平衡不是对着天空或白墙点一下。把灰卡放在人物脸的位置，朝摄影机，确保它和人物受同一束光；混合光下，灰卡只能代表一个方向。</p>
 <!-- DIAGRAM_START -->

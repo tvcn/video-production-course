@@ -32,6 +32,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: for a three-day shoot needing one camera and two lenses, use three break-even checks: rental at 15% of price, annual use beyond 20 days and manageable maintenance and depreciation.</p>
 <!-- DIAGRAM_START -->

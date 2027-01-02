@@ -34,6 +34,9 @@ formats: []
 stages: ["generation", "editing"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns "does it work" into four comparable records.</p>
 <!-- DIAGRAM_START -->

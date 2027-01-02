@@ -32,6 +32,8 @@ formats: ["talking-head-ugc", "documentary-archive"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a two-person team has one day with a community watch repairer to cut a 5-minute documentary using three question sections and two silent sequences to show why he keeps the craft.</p>
 <!-- DIAGRAM_START -->

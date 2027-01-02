@@ -31,6 +31,9 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：导播要在 60 分钟直播前用 1 张流程单确认 12 段各 5 分钟的画面、声音、字幕和检查人，任何一段缺项就不开播。</p>

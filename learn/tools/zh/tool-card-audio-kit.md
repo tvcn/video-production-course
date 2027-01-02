@@ -33,6 +33,9 @@ formats: []
 stages: ["sound", "generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>录音入门组合：枪麦、领夹、录音机、监听耳机；先保对白，再谈环境。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

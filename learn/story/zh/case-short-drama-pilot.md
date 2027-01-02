@@ -31,6 +31,8 @@ formats: ["vertical-drama"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：短剧小组要在 2 分钟内写完首集，让没看过前情的观众看懂人物想要什么，并在 0–3 秒、30 秒、90 秒各放 1 次钩子。</p>

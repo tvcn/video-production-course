@@ -31,6 +31,9 @@ formats: []
 stages: ["story", "script"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：把一场 400 字对白压到 280 字以内，同时保留人物目标和结尾变化；需要 3 轮删改记录，每轮写清删了多少字和为什么。</p>

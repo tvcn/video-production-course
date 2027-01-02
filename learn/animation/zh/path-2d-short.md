@@ -31,6 +31,8 @@ formats: ["animation-comic"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次做 2D 短片的个人要在 7 天内走完 15 秒短片的 4 个阶段，每阶段交出 1 件可检查文件，并最终导出 1 条带字幕母版。</p>

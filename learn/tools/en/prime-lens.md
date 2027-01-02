@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For fast coverage of many shot sizes or tight spaces, a zoom is more practical; a prime is not "more professional," only more constrained. This page puts the prime's value on one verifiable thing: it makes you change position, which usually beats turning a zoom ring.</p>
 <!-- DIAGRAM_START -->

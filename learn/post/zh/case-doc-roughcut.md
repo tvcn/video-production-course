@@ -31,6 +31,8 @@ formats: ["documentary-archive"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪辑师要在 1 天内把 90 分钟纪录片素材剪出 5 分钟粗剪，不先加音乐和转场，只用 4 步把故事主线拼清楚。</p>

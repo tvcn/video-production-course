@@ -31,6 +31,8 @@ formats: []
 stages: ["story"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：写完一场对白戏后，要把 3 句潜台词改写成可拍摄动作，让演员不用解释心理也能演出来，并给摄影留下可拍对象。</p>

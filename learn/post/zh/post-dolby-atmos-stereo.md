@@ -31,6 +31,9 @@ formats: []
 stages: ["finish"]
 evidence_status: working-note
 tested: false
+editorial_status: archived
+editorial_action_date: 2027-01-02
+editorial_archived_reason: "价格、地区、平台或授权时效强，未取得可长期复核的公开依据：从主索引撤下并加 noindex，仅保留历史记录。"
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->

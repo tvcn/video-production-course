@@ -32,6 +32,8 @@ formats: ["talking-head-ugc"]
 stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DIAGRAM_START -->
 

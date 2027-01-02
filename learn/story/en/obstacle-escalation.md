@@ -34,6 +34,8 @@ formats: []
 stages: ["story"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Obstacle escalation is not piling more misfortune on the hero. It makes the same goal demand a higher price each time: first face, then time, then a relationship. The audience stays because the next choice is harder than the last.</p>
 <!-- DIAGRAM_START -->

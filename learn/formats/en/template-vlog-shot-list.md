@@ -32,6 +32,9 @@ formats: ["scenery-atmosphere"]
 stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: a solo Vlogger shooting in one day uses an eight-shot list recording framing, duration, place and one action per shot, capping two takes each and 30 minutes total.</p>
 <!-- DIAGRAM_START -->

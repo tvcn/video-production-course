@@ -34,6 +34,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Pack 2 cards, 1 card reader, 1 SSD, and a labeled cable pouch, then test a 10-second record to both cards before leaving for the shoot.</p>
 <p>Backup kit: reader, SSD, hard drive; offload, verify, and move offsite the same day. This page joins Minimum, Working and Team into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>

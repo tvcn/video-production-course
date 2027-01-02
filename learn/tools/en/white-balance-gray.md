@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>White balance is not clicking on sky or a white wall. Place the card at the face position, facing camera, in the same light as the subject. Under mixed light it represents one direction only.</p>
 <!-- DIAGRAM_START -->

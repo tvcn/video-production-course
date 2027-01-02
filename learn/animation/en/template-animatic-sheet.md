@@ -32,6 +32,9 @@ formats: ["animation-comic"]
 stages: ["storyboard"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: before animating a 15-second scene, use one sheet to check that each of six shots shows one visible change within 2.5 seconds and to mark voice cues and pauses.</p>
 <!-- DIAGRAM_START -->

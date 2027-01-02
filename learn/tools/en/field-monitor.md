@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>If the delivery only needs the camera screen, do not add a monitor for "professional look." It adds weight, cables and another power failure point. This page turns "does the screen look right" into three checkable things: standard brightness, the waveform, and a monitoring LUT.</p>
 <!-- DIAGRAM_START -->

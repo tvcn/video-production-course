@@ -31,6 +31,8 @@ formats: []
 stages: ["editing"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪一条 60 秒短片时，需要用 3 秒和 6 秒两个节奏单位排镜头，先确定 10 个主切点，再检查哪里该停 6 秒、哪里 3 秒就切。</p>

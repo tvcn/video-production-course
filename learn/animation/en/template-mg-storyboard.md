@@ -32,6 +32,9 @@ formats: ["animation-comic", "motion-graphics-loop"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: before producing a motion-graphics film, use one board to split 30 seconds into three 10-second scenes and log the entry second and motion for four layers in each scene.</p>
 <!-- DIAGRAM_START -->

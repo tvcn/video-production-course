@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Write the 3-act shot plan first: 5 slow establishing shots, 1 interview scene, and a 30-second ending image before shooting.</p>
 <p>Show only the first eight seconds to someone who has not seen it, muted, then ask: who did you see, what did they want, what blocked them? If they cannot answer, the opening has not started. Do not use music or titles to supply the answer.</p>

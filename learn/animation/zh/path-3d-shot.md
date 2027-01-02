@@ -31,6 +31,8 @@ formats: ["animation-comic"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：有基础建模概念的个人要在 5 天内走完一个 5 秒 3D 单镜头，按白模、材质、灯光、渲染、交付 5 个阶段各交 1 件文件。</p>

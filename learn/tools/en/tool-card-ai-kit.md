@@ -34,6 +34,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>An AI workflow is not "one prompt and a finished film." Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
 <!-- DIAGRAM_START -->

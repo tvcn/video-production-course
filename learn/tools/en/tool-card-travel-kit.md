@@ -34,6 +34,9 @@ formats: ["scenery-atmosphere"]
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For a 3-day shoot, pack 1 camera, 3 batteries, 2 cards, a compact tripod, and a 10-second test clip before leaving for the shoot.</p>
 <p>Travel light: one body, one lens, small stabilizer, two batteries, one ND, one pouch. This page joins Light, Full and Leave behind into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>

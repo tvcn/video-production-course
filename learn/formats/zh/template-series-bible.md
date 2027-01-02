@@ -31,6 +31,9 @@ formats: ["vertical-drama"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：做 5 集系列短片时，需要 1 份系列圣经把 5 集的统一片头、角色设定、字幕规范、每集时长和交付物写在同一页，供每集开拍前对照。</p>

@@ -32,6 +32,8 @@ formats: ["vertical-drama"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a short-drama team must write a 2-minute pilot that explains what the lead wants to a new viewer and places one hook at 0-3, 30 and 90 seconds.</p>
 <!-- DIAGRAM_START -->

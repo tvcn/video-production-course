@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Video assist handles playback, marks, and backup; when the director can see the last take immediately, the set moves faster. But the role is not worth measured by "one more person" — it is worth its keep when the director says "play that take" and it appears within seconds. This page splits playback, marking and backup into three verifiable jobs: latency lives in the monitoring chain, marking in retrieval granularity, backup in a verification record.</p>
 <!-- DIAGRAM_START -->

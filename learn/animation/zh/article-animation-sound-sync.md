@@ -31,6 +31,8 @@ formats: ["animation-comic"]
 stages: ["storyboard", "sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：动画师要在 24fps 的 15 秒短片里对齐口型、动作音和音乐 3 条音轨，需要按帧记录对白起点，并把最终声画误差控制在 1 帧以内。</p>

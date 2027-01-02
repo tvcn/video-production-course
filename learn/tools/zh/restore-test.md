@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>每月随机抽一个项目，从备份恢复到另一块盘，打开工程、链接素材、导出 10 秒。恢复失败，备份就等于没有。</p>
 <!-- DIAGRAM_START -->

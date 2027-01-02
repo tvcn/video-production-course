@@ -31,6 +31,8 @@ formats: ["animation-comic"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：建筑可视化小组要在 3 天内交出 45 秒 3D 建筑漫游，只用 1 台虚拟相机、3 种材质与 1 条路径，并记录镜头速度、采样和导出参数。</p>

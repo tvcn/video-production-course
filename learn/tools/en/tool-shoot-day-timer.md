@@ -32,6 +32,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: an eight-hour shoot day must cover six scenes; using 30-minute blocks, work out moves, meals and shoot time per scene, leaving at least two buffer blocks.</p>
 <!-- DIAGRAM_START -->

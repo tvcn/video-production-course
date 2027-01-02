@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>用滑轨时先问：移动要让观众多看到什么关系？前景遮挡到露出人物、从一个人的背到另一个人的脸、从空椅到门口。没有关系变化，移动就是多余。</p>
 <!-- DIAGRAM_START -->

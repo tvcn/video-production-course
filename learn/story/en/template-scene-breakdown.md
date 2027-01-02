@@ -32,6 +32,9 @@ formats: []
 stages: ["script"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: when breaking a two-page scene, use one sheet to log action, response and open question across six beats and confirm the last beat brings an observable change.</p>
 <!-- DIAGRAM_START -->

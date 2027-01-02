@@ -31,6 +31,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剧本围读要在 90 分钟内读完 30 页并记下问题，按节奏、动机、台词 3 类分类，会后 24 小时内分派到人和截止日。</p>

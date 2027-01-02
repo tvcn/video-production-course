@@ -33,6 +33,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Sound first, light second, lenses last. Viewers forgive a flat image; they do not forgive dialogue they cannot hear. The body sets the ceiling; sound and lighting set the floor.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion. But its value is not "looking professional" — it is the ability to move focus from a near subject to a far one, steadily and one-handed, when you cannot let the camera guess. This page turns "can you follow focus" into a measurable drill with three floor marks and ten pulls.</p>
 <!-- DIAGRAM_START -->

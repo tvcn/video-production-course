@@ -31,6 +31,8 @@ formats: ["animation-comic"]
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：3 人小组要在 15 天内做完一条 15 秒黏土定格广告，按 12fps 实拍、24fps 交付，并把分镜、道具、拍摄和后期四道交接写成可复核记录。</p>

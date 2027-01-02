@@ -32,6 +32,9 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: before a 60-minute live show the director uses one run sheet to confirm picture, audio, captions and owner for 12 five-minute segments; a missing entry blocks going live.</p>
 <!-- DIAGRAM_START -->

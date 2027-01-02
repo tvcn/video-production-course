@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>如果最终交付只需相机自带屏幕，不要为了「专业感」加监视器。它会增加重量、线缆和供电故障点。本页把「屏幕看着对不对」换成三件可核对的事：标准亮度、波形、监看 LUT。</p>
 <!-- DIAGRAM_START -->

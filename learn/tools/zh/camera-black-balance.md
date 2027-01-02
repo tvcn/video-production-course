@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>盖住镜头、关掉所有光，用拍摄时的同一帧率、快门和增益做黑平衡；不同设置做的黑平衡不能通用。做完拍一条纯黑，放大看有没有固定亮点或色斑。</p>
 <!-- DIAGRAM_START -->

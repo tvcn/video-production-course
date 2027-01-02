@@ -32,6 +32,8 @@ formats: []
 stages: ["story"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: after drafting a dialogue scene, rewrite three subtext lines as filmable actions so actors can play intent without explaining psychology and camera has something to shoot.</p>
 <!-- DIAGRAM_START -->

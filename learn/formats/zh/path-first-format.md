@@ -31,6 +31,8 @@ formats: []
 stages: ["initiation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次拍片的人要在 7 天内从口播、产品展示、活动快剪 3 个片型中选定 1 个，并完成 1 条 60 秒成片和 1 份交付表。</p>

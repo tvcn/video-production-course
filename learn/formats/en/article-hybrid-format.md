@@ -32,6 +32,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: in a 3-minute hybrid, the talking-head argument and documentary segments must sit on one spine instead of splitting into talk then footage, with transitions capped at two.</p>
 <!-- DIAGRAM_START -->

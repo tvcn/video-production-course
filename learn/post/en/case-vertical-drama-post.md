@@ -32,6 +32,8 @@ formats: ["vertical-drama"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a vertical short drama needs a 2-minute post delivery, and the platform takes only 9:16 1080x1920; post must hand over master, subtitles, cover, vertical version and clean version as five checked items.</p>
 <!-- DIAGRAM_START -->

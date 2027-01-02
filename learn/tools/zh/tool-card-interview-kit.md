@@ -33,6 +33,9 @@ formats: ["talking-head-ugc"]
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>采访双机：A 机中景、B 机近景，外加枪麦和备用领夹；剪辑才有选择。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

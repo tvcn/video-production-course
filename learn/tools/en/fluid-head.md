@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Balance the camera on the tripod, set tilt drag to 3, and record a 10-second pan to check start, stop, and horizon before the shot.</p>
 <p>A fluid head is about drag: starts and stops must be smooth, not snappy. It solves "pan smoothly from a tripod," not "be more stable" as a universal answer. This page uses a three-second start, five-second pan and three-second stop with the full rig mounted to set drag and counterbalance to a reproducible position.</p>

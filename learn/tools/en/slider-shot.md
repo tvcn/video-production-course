@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Ask what relationship the move reveals: foreground blocking giving way to a face, one person&#x27;s back to another&#x27;s face, an empty chair to a doorway. Without a change in relationship, the move is decoration.</p>
 <!-- DIAGRAM_START -->

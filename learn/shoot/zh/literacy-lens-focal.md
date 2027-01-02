@@ -31,6 +31,8 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：看片或自己拍摄时，需要分清广角、标准、长焦 3 种焦段各传递什么信息，并能在 1 个场景里用 2 个焦段各拍 1 条做对照。</p>

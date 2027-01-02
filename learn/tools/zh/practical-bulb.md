@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>需要精确重复、长时间拍摄或与影视灯混用时，不要用不可控的家用灯泡。它适合做画面里的实用光源，不适合当主光。本页把「这盏灯能不能用」变成调光、色温、显色三件可观察的事。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>视频助理负责回放、标记和备份；导演能立刻看到刚才那条，拍摄速度会快很多。但岗位的价值不在"多一个人"，而在导演说"放刚才那条"时，能在几秒内调出来。本页把回放、标记、备份拆成三个可验收的动作：延迟看监看链路，标记看检索粒度，备份看校验记录。</p>
 <!-- DIAGRAM_START -->

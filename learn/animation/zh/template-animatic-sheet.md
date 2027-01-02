@@ -31,6 +31,9 @@ formats: ["animation-comic"]
 stages: ["storyboard"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：做 15 秒动画前的样片时，需要用 1 张表检查 6 个镜头是否都在 2.5 秒内完成 1 个可见变化，并把配音和停顿点标出来。</p>

@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns "can I use this bulb" into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->

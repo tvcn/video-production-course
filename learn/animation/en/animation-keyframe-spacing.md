@@ -32,6 +32,8 @@ formats: ["kids-storybook", "animation-comic"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DIAGRAM_START -->
 
@@ -74,6 +76,8 @@ Use this table to compare the three versions while you revise:
 - [ ] Where the action slows down, the displacement really gets smaller instead of every drawing travelling far.
 - [ ] Wrist, fingers and shoulder lead and follow rather than the whole arm sliding sideways.
 - [ ] Walk and run loops have their seam checked separately, not only the one-way timing.
+
+<a href="../../assets/templates/animation-keyframe-spacing-record.en.md" download>Download the worksheet for this page (Markdown)</a>
 
 ## Spacing is not frame rate
 

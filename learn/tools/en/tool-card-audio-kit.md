@@ -33,6 +33,9 @@ formats: []
 stages: ["sound", "generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Audio starter: shotgun, lav, recorder, headphones; dialogue first. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->

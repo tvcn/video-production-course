@@ -32,6 +32,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a table read must cover 30 pages in 90 minutes, log issues in three categories, pacing, motivation and dialogue, and assign owner and due date within 24 hours.</p>
 <!-- DIAGRAM_START -->

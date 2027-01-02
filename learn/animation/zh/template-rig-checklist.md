@@ -31,6 +31,9 @@ formats: ["animation-comic"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：绑定师要把角色交给动画师前，用 1 张表记录 3 条骨骼链、5 个测试姿势和 1 次重新打开工程后的复查结果，避免交接后才暴露控制器失效。</p>

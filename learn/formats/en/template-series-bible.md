@@ -32,6 +32,9 @@ formats: ["vertical-drama"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: for a five-episode series, one bible page records the shared open, character rules, caption style, episode runtime and deliverables for checking before each shoot.</p>
 <!-- DIAGRAM_START -->

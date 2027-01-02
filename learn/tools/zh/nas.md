@@ -33,6 +33,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了「团队感」提前上复杂存储。本页把「共享是否安全」拆成权限、冲突和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->

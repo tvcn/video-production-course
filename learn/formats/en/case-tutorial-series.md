@@ -32,6 +32,8 @@ formats: ["explainer-tutorial"]
 stages: ["initiation", "story", "script", "storyboard", "keyframes", "sound", "generation", "editing", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a two-person teaching team has 10 days for five 3-minute episodes, each teaching one action, with a shared open, subtitle style, exercise file and delivery list across all five.</p>
 <!-- DIAGRAM_START -->

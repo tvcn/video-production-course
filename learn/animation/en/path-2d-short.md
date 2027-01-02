@@ -32,6 +32,8 @@ formats: ["animation-comic"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a first-time 2D filmmaker has 7 days to cover four stages for a 15-second short, handing off one checkable file per stage and exporting one subtitled master.</p>
 <!-- DIAGRAM_START -->

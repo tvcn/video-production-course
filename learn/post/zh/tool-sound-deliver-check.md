@@ -31,6 +31,8 @@ formats: []
 stages: ["sound"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：成片交平台前要检查声音，需把对白、音效、音乐分成 3 条音轨，逐轨核对峰值、总响度和有没有意外静音，再在 3 个设备上回放。</p>

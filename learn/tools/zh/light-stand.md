@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>需要挂大柔光箱或高过人头时，小灯架会翻；用重型架或桁架。不要用背包代替沙袋。本页把"灯架稳不稳"变成两步可复现的动作：先配重，再轻推验证。</p>
 <!-- DIAGRAM_START -->

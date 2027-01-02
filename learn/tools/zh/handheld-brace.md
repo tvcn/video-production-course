@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>双手握机，肘贴肋骨，取景器贴眉骨；脚与肩同宽，膝盖微屈。移动时脚跟先着地，身体带着相机走，不要手臂单独晃。</p>
 <!-- DIAGRAM_START -->

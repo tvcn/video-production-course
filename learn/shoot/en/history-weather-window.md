@@ -32,6 +32,8 @@ formats: []
 stages: ["sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: readers planning exterior shoots need three weather-management stages, reading the sky, scheduling on 24-hour forecasts and splitting crews by 3-hour window sheets, and their prep times.</p>
 <!-- DIAGRAM_START -->

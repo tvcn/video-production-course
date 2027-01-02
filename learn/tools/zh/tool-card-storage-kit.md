@@ -33,6 +33,9 @@ formats: []
 stages: ["generation", "delivery"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>备份三件套：读卡器、SSD、机械硬盘；当天拷、当天校验、当天异地。 本页把「最低档」「工作档」「团队档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->

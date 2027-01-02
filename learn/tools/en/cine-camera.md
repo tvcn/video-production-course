@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits "can this camera do the job" into three repeatable self-tests instead of a spec-sheet contest.</p>
 <!-- DIAGRAM_START -->

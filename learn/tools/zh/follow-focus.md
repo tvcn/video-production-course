@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>跟焦器让焦点变化有刻度、有手感；自动对焦在暗处和快速运动时不一定靠得住。但它的价值不是"看起来专业"，而是当你需要焦点从近处的人移到远处的物、又不能让机器猜的时候，你能单手稳定地做到。本页用三个地面标记和十次跟焦，把"能不能跟准"变成一个可测的动作。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing. This page treats upload, render, and download-and-rerun as three separate bills: measure real upstream first, price one test shot second, then count reruns and final download. Time is only saved when all three are accounted for — looking at price per frame alone is how upload and iterations eat the saving.</p>
 <!-- DIAGRAM_START -->

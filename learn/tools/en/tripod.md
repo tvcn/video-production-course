@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>For fast movement, tight spaces or low angles, a monopod, tabletop rig or gimbal beats a tripod. Do not trade "can shoot it" for "steady." This page turns "is the tripod steady enough" into two checkable things: weigh it and push it.</p>
 <!-- DIAGRAM_START -->

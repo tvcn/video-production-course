@@ -32,6 +32,8 @@ formats: ["kids-storybook", "animation-comic", "explainer-tutorial"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a two-person team has 4 days to make a 60-second 2D explainer in four 15-second sections, keeping the film to eight layers or fewer and delivering an editable layered project.</p>
 <!-- DIAGRAM_START -->

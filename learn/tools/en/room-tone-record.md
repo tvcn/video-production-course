@@ -34,6 +34,9 @@ formats: []
 stages: ["sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Room tone is not silence; it is the space&#x27;s floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p>
 <!-- DIAGRAM_START -->

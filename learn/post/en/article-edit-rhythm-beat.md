@@ -32,6 +32,8 @@ formats: []
 stages: ["editing"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: when cutting a 60-second film, plan shots in 3- and 6-second units, lock ten main cut points first, then check where a 6-second hold beats a 3-second cut.</p>
 <!-- DIAGRAM_START -->

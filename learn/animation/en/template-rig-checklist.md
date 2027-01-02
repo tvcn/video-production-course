@@ -32,6 +32,9 @@ formats: ["animation-comic"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: before handing a character rig to an animator, record three bone chains, five test poses and one reopen-the-project recheck on a single sheet so broken controls surface before handoff.</p>
 <!-- DIAGRAM_START -->

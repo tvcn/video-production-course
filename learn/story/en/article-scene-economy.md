@@ -32,6 +32,8 @@ formats: []
 stages: ["story", "script"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a short-film team with one interior location has 2 days for six scenes, needing three zones, two lighting setups and one schedule to order the shoot.</p>
 <!-- DIAGRAM_START -->

@@ -31,6 +31,9 @@ formats: []
 stages: ["initiation", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：4 人小团队要在 1 天内拍完 6 场戏，需要用 1 张表给每人分配 3 件事、1 个备份人和 1 个交接时间，并确认没有空缺职责。</p>

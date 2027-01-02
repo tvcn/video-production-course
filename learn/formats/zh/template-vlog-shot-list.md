@@ -31,6 +31,9 @@ formats: ["scenery-atmosphere"]
 stages: ["initiation", "storyboard", "keyframes", "generation", "editing", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：一个人用 1 天拍 Vlog 时，需要 1 张 8 镜清单写清每镜景别、时长、地点和 1 个动作，控制每镜 2 条、总素材 30 分钟内。</p>

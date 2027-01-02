@@ -32,6 +32,8 @@ formats: []
 stages: ["script"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a writer has 5 days to rewrite one two-page scene so it ends with one clear change, logging the work across diagnosis, defining the change, reordering beats and reading aloud.</p>
 <!-- DIAGRAM_START -->

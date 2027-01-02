@@ -32,6 +32,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: in a 30-minute scout, log six items for one location, light, power, noise, access, wrap and nearest hospital, then give one can-shoot or cannot-shoot verdict.</p>
 <!-- DIAGRAM_START -->

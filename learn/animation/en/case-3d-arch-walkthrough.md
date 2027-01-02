@@ -32,6 +32,8 @@ formats: ["animation-comic"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: an archviz team has 3 days to deliver a 45-second 3D architecture walkthrough using one virtual camera, three materials and one path, logging camera speed, samples and export settings.</p>
 <!-- DIAGRAM_START -->

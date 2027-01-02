@@ -35,6 +35,9 @@ formats: []
 stages: ["generation", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>When subtitles are hard to read or wrong, do not reach for a thicker outline. Confirm the <strong>timebase</strong>: sequence rate, timeline start, source start and export start. Then fix <strong>semantic line breaks, proper names, numbers and obstructions</strong>, disable old subtitle layers and reimport. Every parameter and example is a teaching assumption.</p>

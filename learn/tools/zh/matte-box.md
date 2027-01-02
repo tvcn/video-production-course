@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>遮光斗先挡杂光，再装滤镜；便宜的遮光斗可能漏光，反而毁画面。本页把「挡光」和「装滤镜」当成两件独立的事：先证明遮光斗本身不漏光，再谈滤镜槽。两件事的测试方法和失败信号完全不同，混在一起调，只会越调越乱。</p>
 <!-- DIAGRAM_START -->

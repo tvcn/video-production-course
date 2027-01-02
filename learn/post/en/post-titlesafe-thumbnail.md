@@ -32,6 +32,8 @@ formats: ["motion-graphics-loop"]
 stages: ["finish"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DIAGRAM_START -->
 

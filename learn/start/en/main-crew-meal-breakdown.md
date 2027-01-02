@@ -32,6 +32,9 @@ formats: []
 stages: ["initiation"]
 evidence_status: working-note
 tested: false
+editorial_status: archived
+editorial_action_date: 2027-01-02
+editorial_archived_reason: "Time-sensitive pricing, region, platform or licensing claims lacking a long-lived public basis: removed from the main index, marked noindex, kept as a historical record only."
 ---
 <!-- DIAGRAM_START -->
 

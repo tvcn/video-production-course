@@ -32,6 +32,9 @@ formats: []
 stages: ["initiation", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Task: a four-person crew has one day for six scenes and needs one sheet assigning each person three duties, one backup and one handoff time, with no unowned task.</p>
 <!-- DIAGRAM_START -->

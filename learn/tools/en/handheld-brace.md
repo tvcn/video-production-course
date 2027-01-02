@@ -34,6 +34,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Two hands on the camera, elbows against ribs, viewfinder to brow, feet shoulder-width, knees soft. Walk heel-first and move the body with the camera; do not let the arms swing alone.</p>
 <!-- DIAGRAM_START -->

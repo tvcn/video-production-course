@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>让对方做三个动作：进门、找东西、听到一个坏消息。不要给形容词，只给动词。看反应是否自然、是否能重复。不能重复的人，进现场会耗掉所有时间。</p>
 <!-- DIAGRAM_START -->

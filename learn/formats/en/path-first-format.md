@@ -32,6 +32,8 @@ formats: []
 stages: ["initiation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a first-time filmmaker has 7 days to choose one of three formats, talking head, product demo or event highlight, and finish one 60-second film plus a delivery sheet.</p>
 <!-- DIAGRAM_START -->

@@ -32,6 +32,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a campus sports club has 2 hours after a game to post a 90-second highlight, logging 12 timecodes from 4 camera angles before cutting six 15-second parts.</p>
 <!-- DIAGRAM_START -->

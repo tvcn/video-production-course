@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>把这三行写成开头、冲突、结尾三个 beat，每个 beat 只写一个动作。读给一个没看过的人，问他能不能复述。不能复述，不是演员问题，是结构还没写清。</p>
 <!-- DIAGRAM_START -->

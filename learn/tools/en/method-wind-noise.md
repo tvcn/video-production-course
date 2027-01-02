@@ -35,6 +35,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>Wind noise is not one "rushing" sound. Identify whether <strong>wind hits the microphone</strong>, or whether <strong>clothing, supports and wireless links</strong> create noise. Make one change at a time through <strong>wind protection, position and clothing isolation</strong>. Monitor on <strong>headphones</strong> and retain test files. Post may treat usable audio only; dialogue swallowed by wind needs a pickup or rewrite, not music or denoise as cover.</p>

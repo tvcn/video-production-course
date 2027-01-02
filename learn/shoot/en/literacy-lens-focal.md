@@ -32,6 +32,8 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: when watching or shooting, distinguish what wide, normal and telephoto lenses each convey, then shoot one take at each of two focal lengths in one scene to compare.</p>
 <!-- DIAGRAM_START -->

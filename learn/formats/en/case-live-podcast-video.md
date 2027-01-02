@@ -32,6 +32,8 @@ formats: ["talking-head-ugc"]
 stages: ["initiation", "story", "script", "keyframes", "sound", "generation", "editing", "finish"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: a two-host podcast team must live-stream a 60-minute video show within a three-camera, two-mic budget, logging camera roles, audio backup and switching rhythm in a sheet.</p>
 <!-- DIAGRAM_START -->

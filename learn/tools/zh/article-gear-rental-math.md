@@ -31,6 +31,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：3 天拍摄需要 1 台相机和 2 支镜头时，要用 3 个临界点判断租还是买：租金是否超过售价 15%、年使用是否超过 20 天、维护与折旧是否可控。</p>

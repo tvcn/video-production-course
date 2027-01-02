@@ -31,6 +31,8 @@ formats: []
 stages: ["sound", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想安排外景拍摄的读者需要看清天气管理的 3 个阶段：看天出工、按 24 小时预报排期、按 3 小时窗口表分工，并比较各自的准备时间。</p>

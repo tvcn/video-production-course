@@ -31,6 +31,9 @@ formats: ["animation-comic", "motion-graphics-loop"]
 stages: ["storyboard", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：制作 MG 短片前，用 1 张动态分镜表把 30 秒拆成 3 个 10 秒场景，并写清 4 个图层在每个场景的进入秒数与运动方式。</p>

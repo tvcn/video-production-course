@@ -33,6 +33,9 @@ formats: []
 stages: ["script", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>用三句话写：开始他想要什么、什么阻挡、结束他做了什么。写不出第三句，这场戏没有事件。不要用更多机位和音乐去救一个没有变化的场景。</p>
 <!-- DIAGRAM_START -->

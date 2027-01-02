@@ -31,6 +31,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：做 3 分钟混合片型时，需要把口播观点和纪录段落放在 1 条主线上，避免前半口播、后半素材的断裂，并控制 2 次转场。</p>

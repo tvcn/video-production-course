@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>把前 8 秒单独放给没看过的人，关掉声音，问他：你看到谁、想要什么、被什么挡住？如果答不出，开头就还没开始。不要用音乐和字幕补答案。</p>
 <!-- DIAGRAM_START -->

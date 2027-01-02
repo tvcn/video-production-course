@@ -33,6 +33,8 @@ formats: []
 stages: ["story"]
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>一个人对镜头说话，最怕变成朗读。先给他一个对象：不在场的人、镜子里的自己、一个物件；再给他一个动作：收拾、写字、开车。动作打断独白，观众才感到他在想，不是在背。</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>稳定器先调平再开机；电机一直在救不平衡，画面就会抖，电池也撑不住。稳定器不是拿来"抵消"一台没调好的机器——电机越用力，画面越抖、电掉得越快。本页用开机听电机和走十米直线两个动作，把"调平"和"步伐"分开验收。</p>
 <!-- DIAGRAM_START -->

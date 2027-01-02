@@ -31,6 +31,8 @@ formats: []
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：剪辑前把 4K 素材转成 1080p 代理时，需要按 5 项检查确认文件名、帧率、时码、色彩空间和原素材回链都没有变，避免剪完无法套底。</p>

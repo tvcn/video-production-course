@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>预算有限、团队小于三人或只需要轻便单机时，电影机不是必需；微单加外录可能更适合。不要用机器等级替代故事。本页把「判断一台电影机能不能用」拆成三项可复现的自测，而不是比参数表。</p>
 <!-- DIAGRAM_START -->

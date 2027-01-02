@@ -33,6 +33,9 @@ formats: []
 stages: ["generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>需要快速移动、狭窄空间或低角度时，三脚架不如独脚架、桌面架或稳定器。不要为了「稳」牺牲拍得到。本页把「脚架够不够稳」变成称重量和轻推两件可核对的事。</p>
 <!-- DIAGRAM_START -->

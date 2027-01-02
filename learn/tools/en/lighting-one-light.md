@@ -33,6 +33,9 @@ formats: []
 stages: ["keyframes", "generation"]
 evidence_status: working-note
 tested: false
+editorial_status: downgraded
+editorial_action_date: 2027-01-02
+editorial_role: tool-card
 ---
 <p>Place one light 45 degrees off the subject nose, flag the spill, and record a 10-second camera test before the interview.</p>
 <p>With one lamp, decide where it comes from: side-back for a rim, side-front for the face, top for pressure. Wrong direction cannot be saved by ten more lamps. Fill with a white wall, foam board or reflector, not a second lamp from the same side.</p>

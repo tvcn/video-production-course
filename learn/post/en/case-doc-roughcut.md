@@ -32,6 +32,8 @@ formats: ["documentary-archive"]
 stages: []
 evidence_status: working-note
 tested: false
+editorial_status: upgraded
+editorial_action_date: 2027-01-02
 ---
 <p>Task: an editor has one day to rough-cut 90 minutes of documentary footage into 5 minutes using four steps, no music or transitions, just a clear story spine.</p>
 <!-- DIAGRAM_START -->
